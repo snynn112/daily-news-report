@@ -11,5 +11,18 @@
       "제외: 11/9~11/13 기사(Congress 연말 일정·Hegseth 탄핵 관련 The Hill·Newsweek·Epoch Times·KOTA, SCOTUSblog 망명 중단 사건 — 48시간 초과), 11/16 중국 신규주택가격(The Standard·Xinhua — 48시간 초과), 11/8 타이위안 화재(Dawn), 11/21 ICE 법원모독 기사(IBTimes), AP 기사를 게재한 ClickOnDetroit(지역 방송 재게재), 단독 출처의 엔비디아 CEO 관련 주장, Benzinga·Investing.com·콘텐츠팜 등 2-2 비허용 출처, 미국 사건사고(검색 결과가 위키 목록·콘텐츠팜뿐)·중국 사건사고(최근 48시간 기사 없음)",
       "Yahoo Finance 2건은 자체 기자(Schonberger, Werschkul) 기사로 판단해 사용. 링크 쏠림(Yahoo Finance 2/11)은 열람 가능한 최신 기사가 적어 불가피. 모든 섹션·그룹 note는 빈 문자열"
     ]
+  },
+  "part2": {
+    "status": "partial",
+    "startedAt": "2026-11-29T04:47:00+09:00",
+    "finishedAt": "2026-11-29T04:53:02+09:00",
+    "notes": [
+      "3개 섹션 12개 그룹, 기사 13건(항목 기준), 빈 그룹 6: 아시아-태평양 사회 및 문화, 동유럽 경제·사회 및 문화·사건사고, 서유럽 사회 및 문화·사건사고. 3건 미만 그룹: 아시아-태평양 경제 2건·사건사고 1건, 서유럽 정치 2건·경제 1건, 동유럽 정치 3건(상한 내). part3·part4 보강 권장",
+      "원인: 웹 검색 결과가 제목·주소 위주이고 11/27~29일자 기사 색인이 적음. 본문은 웹 열람 보조 에이전트로 확인했고, France 24(독일 예산)·Ouest-France는 robots 차단, CNBC(스페인 총선)·Japan Times(다카이치 지지율·중국 정상회담 기사)·bne IntelliNews(폴란드 헌재 기사)는 client_error로 열리지 않아 제외",
+      "본문을 직접 읽은 기사: Korea JoongAng Daily 2건, Al Jazeera 3건, Taipei Times(AFP), Nippon.com(Jiji) 1건, ABC News(호주) 4건, Notes From Poland, Turkish Minute, Euronews 3건, The Local, blue News, The Irish Times, Retail Gazette",
+      "제외(48시간 초과 또는 비신뢰 출처): Newspoll 보도(11/23, The New Daily), 영국 여론조사 More in Common·YouGov(11/18 The London Economic), 프랑스 예산 하원 부결(11/4~5)·상원 심의(Touch Actu 등 군소 매체), 폴란드 중앙은행 동결(11/4), 튀르키예 물가 전망(11/12), Kyiv Independent 폴란드 미사일 낙하(11/22), 일본 지지통신 지지율(11/19), Wisevoter·QNC News·Particle·newsminimalist 등 재가공 사이트, 2023년 Tribune 재게재 기사",
+      "프랑스·영국·이탈리아·네덜란드 국내 정치·경제·사회 최신(48시간 이내) 신뢰 매체 기사는 검색에 노출되지 않아 미포함. 일본 다카이치 내각 지지율·식료품 소비세 인하 법안 표결은 11/11~19자 기사뿐이라 세키 문책결의안 기사에 법안 계류 사실만 반영",
+      "한국 갤럽 조사 기간(11/24~26)은 기사 본문의 '화~목요일' 표기와 게재일(11/27 금)로 환산. 스페인 총선 여론 수치는 로이터 보도(Irish Times 게재)의 추정치로 조사기관은 기사에 없음. 알바니아 시위 관련 사업 연계 인물은 매체별 표현이 달라 '트럼프 일가와 연계된 것으로 보도' 수준으로 기술. 링크 비중: ABC News 4/20, Al Jazeera 3, Euronews 3(25% 이하). 모든 섹션·그룹 note는 빈 문자열"
+    ]
   }
 }

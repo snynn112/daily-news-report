@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-29",
+  "part1": {
+    "status": "partial",
+    "startedAt": "2026-11-29T04:13:00+09:00",
+    "finishedAt": "2026-11-29T04:55:00+09:00",
+    "notes": [
+      "2개 섹션(중국·미국) 8개 그룹, 기사 9건(항목 기준), 빈 그룹 2(중국·미국 사건사고). 3건 미만 그룹: 중국 정치 및 외교 1건, 중국 사회 및 문화 1건, 미국 정치 및 외교 1건, 미국 경제 2건, 미국 사회 및 문화 2건. 채운 그룹: 중국 경제 2건(공업이익, 미국 관세 대응)",
+      "원인: 웹 검색 결과가 제목·주소 위주였고 CNBC·SCMP·Washington Post·The Hill·NBC·US News 등은 열람 시 client_error 또는 robots 차단. 도메인 한정 검색은 PROXY_REJECTED. 본문을 직접 읽은 기사: SBS News(AU), ABC News(AU), Yahoo Finance 2건, CT Mirror, IANS, Al Jazeera, KCRG(Iowa Capital Dispatch 원문 기사를 전재, 링크는 Iowa Capital Dispatch 원문 주소 사용)",
+      "본문 미열람(검색 결과 제목·여러 보도 스니펫으로만 확인, 요약은 제목에 드러난 사실에 한정): CNBC 중국 공업이익 기사(10월 20.1%·1~10월 16.0%는 복수 검색 결과 제목 기준), SBS(Korea) 중국 상무부 관세 반대 기사(People's Daily·China.org.cn·ECNS 원문은 http 리디렉션 루프로 열리지 않아 제외, 국영매체 단독 출처 금지 원칙)",
+      "제외: 11/9~11/13 기사(Congress 연말 일정·Hegseth 탄핵 관련 The Hill·Newsweek·Epoch Times·KOTA, SCOTUSblog 망명 중단 사건 — 48시간 초과), 11/16 중국 신규주택가격(The Standard·Xinhua — 48시간 초과), 11/8 타이위안 화재(Dawn), 11/21 ICE 법원모독 기사(IBTimes), AP 기사를 게재한 ClickOnDetroit(지역 방송 재게재), 단독 출처의 엔비디아 CEO 관련 주장, Benzinga·Investing.com·콘텐츠팜 등 2-2 비허용 출처, 미국 사건사고(검색 결과가 위키 목록·콘텐츠팜뿐)·중국 사건사고(최근 48시간 기사 없음)",
+      "Yahoo Finance 2건은 자체 기자(Schonberger, Werschkul) 기사로 판단해 사용. 링크 쏠림(Yahoo Finance 2/11)은 열람 가능한 최신 기사가 적어 불가피. 모든 섹션·그룹 note는 빈 문자열"
+    ]
+  }
+}

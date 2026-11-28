@@ -1,0 +1,202 @@
+{
+  "date": "2026-11-29",
+  "part": 1,
+  "generatedAt": "2026-11-29T04:50:00+09:00",
+  "sections": [
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "상하이 당서기 천지닝, 중앙기율검사 조사 착수…정치국원 4번째 낙마",
+              "title_orig": "China's top officials are falling. Here's how the purge has unfolded",
+              "summary": "중국 반부패 당국이 정치국원이자 상하이 당서기인 천지닝(62)을 '중대한 기율·법 위반 혐의'로 조사한다고 밝혔다. 그는 시진핑 후계 후보군으로도 거론돼 온 인물로, 지난 1년여 사이 조사 대상이 된 네 번째 정치국원이다. 이에 따라 정치국 현직 위원은 21명으로 줄었고, 전문가들은 2027년 21차 당대회를 앞둔 인선 불안정 가능성을 거론했다. 호주국립대 그레이엄 스미스 교수는 혐의가 믿기 어렵다며 '파벌 투쟁' 가능성을 언급했고, 시 주석의 장악력은 여전하다고 평가했다.",
+              "published": "2026-11-27",
+              "event_date": "2026-11-24",
+              "links": [
+                {
+                  "outlet": "SBS News",
+                  "url": "https://www.sbs.com.au/news/article/xi-jinping-anti-corruption-purge-china-politburo-explained/zhfciqq36",
+                  "title": "China's top officials are falling. Here's how the purge has unfolded"
+                },
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2026-11-29/chen-jining-corruption-probe-ends-possible-xi-jinping-succession/107429840",
+                  "title": "China's politics in 'death watch' as corruption probe ends possible succession plan"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "중국 10월 공업이익 20.1% 증가…AI 하드웨어가 승자 가른다",
+              "title_orig": "China's factories are growing profits again, but the AI boom is picking the winners",
+              "summary": "중국 규모 이상 공업기업의 10월 이익이 전년 동월보다 20.1% 늘어 5개월 만의 최고 증가율을 기록했고, 1~10월 누계로는 16.0% 증가했다. 증가세는 AI 관련 하드웨어 업종이 주도했으며, 업종별 편차가 커 모든 제조업이 고르게 회복하는 것은 아니라는 분석이 함께 나왔다.",
+              "published": "2026-11-27",
+              "figure": "20.1% (2026년 10월, 전년동월비)",
+              "source": "국가통계국",
+              "links": [
+                {
+                  "outlet": "CNBC",
+                  "url": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html",
+                  "title": "China's factories are growing profits again, but the AI boom is picking the winners"
+                }
+              ]
+            },
+            {
+              "title_ko": "중국 상무부, 미국의 추가 관세안에 '강력 반대'…대응 권리 유보",
+              "title_orig": "China Strongly Opposes US Additional Tariffs, Vows to Defend Legitimate Rights",
+              "summary": "미국이 통상법 301조를 근거로 중국과 유럽연합 등 14개 경제권에 추가 관세를 매기겠다고 밝히자 중국 상무부가 강하게 반대하며 정당한 권익을 지키겠다고 밝혔다. 미국 측 구상에서 중국은 20% 기본 관세를 적용받고 협상이 틀어지면 40%까지 오를 수 있는 것으로 전해졌다.",
+              "published": "2026-11-26",
+              "event_date": "2026-11-25",
+              "links": [
+                {
+                  "outlet": "SBS (Korea)",
+                  "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008865600",
+                  "title": "China Strongly Opposes US Additional Tariffs, Vows to Defend Legitimate Rights"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "학령인구 급감…중국, 유아·초중등에서 고교·대학 중심으로 교육 자원 재편",
+              "title_orig": "China to rethink education policy as school enrollment falls: Report",
+              "summary": "국가발전개혁위원회 관계자는 2021~2025년 유치원·초등·중학교 재학생이 약 1,700만 명 줄었다고 밝히고, 이 불균형을 15차 5개년 계획(2026~2030)의 주요 과제로 꼽았다. 고교 증설과 연구형 대학·직업대학 지원을 늘리는 한편, 학교를 폐쇄하기보다 학급 규모 축소나 남는 교사(校舍) 전용을 검토 중이다. 고교 입학 인원은 2029년께, 대학 입학 인원은 2032년께 정점일 것으로 전망됐다.",
+              "published": "2026-11-26",
+              "links": [
+                {
+                  "outlet": "IANS",
+                  "url": "https://ianslive.in/china-to-rethink-education-policy-as-school-enrollment-falls-report--20261126164127",
+                  "title": "China to rethink education policy as school enrollment falls: Report"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "연방판사, 트럼프 정부의 새 출생시민권 제한 행정명령 또 제동",
+              "title_orig": "Judge strikes down Trump's latest restrictions on US birthright citizenship",
+              "summary": "크리스토퍼 쿠퍼 연방지법 판사는 부모가 미국 관할권 밖에 있다는 이유로 일부 미국 출생 아동의 시민권을 부정하려 한 정부 조치를 막았다. 해당 아동은 미국 관할권 아래 있어 헌법상 시민권이 보장된다는 판단이다. 소송을 낸 ACLU는 대통령이 출생시민권이 법임을 받아들여야 한다고 했고, 백악관 대변인은 '또 하나의 활동가 판사 판결'이라고 반박했다. 연방대법원은 6월 최초 명령을 무효화했고 9월에는 메릴랜드 법원이 같은 정책에 가처분을 내린 바 있다.",
+              "published": "2026-11-26",
+              "event_date": "2026-11-25",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/11/26/judge-strikes-down-trumps-latest-restrictions-on-us-birthright-citizenship",
+                  "title": "Judge strikes down Trump's latest restrictions on US birthright citizenship"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "10월 PCE 물가 3.8%·근원 3.3%로 가속…12월 연준 금리 인상 기정사실화",
+              "title_orig": "Fed's favored inflation gauge heats up, solidifying a rate hike in December, with more likely next year",
+              "summary": "연준이 선호하는 근원 PCE 물가가 10월 전년 대비 3.3%로 시장 예상(3.2%)과 9월(3.1%)을 웃돌았고, 전체 PCE는 3.8%로 9월 3.6%보다 높아졌다. 캐피털이코노믹스는 12월 인상이 확실하고 1월 추가 인상도 가능하다고 내다봤고, 월러 이사는 12월 0.25%포인트 인상 뒤 1월에도 같은 폭이 필요하다고 말했다. 윌리엄스 뉴욕연은 총재는 12월 '자이언트 스텝'은 배제했다.",
+              "published": "2026-11-25",
+              "figure": "3.8% (2026년 10월 PCE 전년동월비, 근원 3.3%)",
+              "source": "미 상무부 경제분석국(BEA)",
+              "links": [
+                {
+                  "outlet": "Yahoo Finance",
+                  "url": "https://finance.yahoo.com/economy/policy/article/feds-favored-inflation-gauge-heats-up-solidifying-a-rate-hike-in-december-with-more-likely-next-year-135510084.html",
+                  "title": "Fed's favored inflation gauge heats up, solidifying a rate hike in December, with more likely next year"
+                }
+              ]
+            },
+            {
+              "title_ko": "트럼프 신규 관세, 대법원 IEEPA 관세 무효화 이전 수준으로 복귀",
+              "title_orig": "Trump's new tariffs would put rates right back where they were before the Supreme Court stepped in",
+              "summary": "예일대 예산연구소는 백악관의 새 관세안이 시행되면 미국 평균 법정 관세율이 현재 11.4%에서 내년 초 13.9%로 올라, 대법원이 IEEPA 관세를 무효화하기 직전인 2월(13.8%) 수준으로 돌아간다고 추정했다. 정부는 301조를 활용해 기존 체제를 사실상 되살리는 방식이며, 반도체·자동차·철강·알루미늄 등은 제외된다. 그리어 무역대표부 대표는 '몇 퍼센트포인트 얹는 정도'라고 설명했고, 캐피털이코노믹스는 보기보다 충격이 크지 않지만 물가를 소폭 밀어 올린다고 평가했다.",
+              "published": "2026-11-25",
+              "event_date": "2026-11-25",
+              "figure": "11.4% → 13.9% (평균 법정 관세율, 예일대 예산연구소 추정)",
+              "source": "예일대 예산연구소",
+              "links": [
+                {
+                  "outlet": "Yahoo Finance",
+                  "url": "https://finance.yahoo.com/economy/article/trumps-new-tariffs-would-put-rates-right-back-where-they-were-before-the-supreme-court-stepped-in-213855620.html",
+                  "title": "Trump's new tariffs would put rates right back where they were before the Supreme Court stepped in"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "코네티컷 ICE 규제법 일부 효력정지…마스크 금지·신원표시 조항 제동",
+              "title_orig": "CT looks to next steps after ruling on ICE: 'We're not backing down'",
+              "summary": "버넌 올리버 연방판사는 연방 이민세관단속국(ICE) 요원 활동을 규율하는 코네티컷주 2026년 상원법안 397호의 4개 조항을 막았다. 연방정부가 '명백히 위헌'이라며 소송을 냈고, 판사는 연방 공무원이 연방 권한 범위에서 일할 때 주 법 적용을 받지 않는다는 연방우위 조항을 근거로 들었다. 학교·병원·예배당에서 영장을 요구하는 조항은 유지됐다. 주 의회 지도부는 '물러서지 않겠다'면서도 주가 할 수 있는 일에는 한계가 있다고 말했다.",
+              "published": "2026-11-27",
+              "links": [
+                {
+                  "outlet": "CT Mirror",
+                  "url": "https://ctmirror.org/2026/11/27/ct-after-ruling-ice/",
+                  "title": "CT looks to next steps after ruling on ICE: 'We're not backing down'"
+                }
+              ]
+            },
+            {
+              "title_ko": "아이오와 연방판사, 오인 체포된 과테말라 이민자 석방 명령…ICE 오류 질타",
+              "title_orig": "Iowa judge calls out ICE for mistakes and for routine encounters 'gone awry'",
+              "summary": "아이오와 남부지법 스테퍼니 로즈 수석판사는 10월 28일 다른 사람으로 오인돼 체포·구금된 과테말라 출신 산토스 프레디 페레스 레시노스를 24시간 안에 풀어주라고 명령했다. 판사는 그에게 범죄 경력이 없고 보석 심리도 받지 못했다며, 이민 단속 과정의 오류가 '우려스러울 만큼 계속 늘고 있다'고 지적했다. 소송은 11월 초 ICE와 국토안보부 장관 등을 상대로 제기됐다.",
+              "published": "2026-11-27",
+              "links": [
+                {
+                  "outlet": "Iowa Capital Dispatch",
+                  "url": "https://iowacapitaldispatch.com/2026/11/27/iowa-judge-calls-out-ice-for-mistakes-and-for-routine-encounters-gone-awry/",
+                  "title": "Iowa judge calls out ICE for mistakes and for routine encounters 'gone awry'"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

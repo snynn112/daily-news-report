@@ -1,7 +1,7 @@
 # Daily News Report 작성 지침
 
 이 저장소는 스케줄러 앱(https://workingtorch-scheduler.netlify.app)의 `Daily News Report` 탭이 읽는 리포트 보관함이다.
-매일 새벽 Claude 예약 작업 4개가 이 지침에 따라 리포트를 만들어 올린다. 예약 작업은 이 파일을 먼저 끝까지 읽고 그대로 따른다.
+매일 Claude 예약 작업이 이 지침에 따라 하루 두 번 리포트를 만들어 올린다: **Morning**(새벽 4개 작업, 06:00쯤 완성)과 **Evening**(오후 4개 작업, 17:30 전에 완성, 6절). 예약 작업은 이 파일을 먼저 끝까지 읽고 그대로 따른다.
 
 - 날짜 기준: 한국 시간(Asia/Seoul). `DATE`는 실행 시점의 한국 날짜 `YYYY-MM-DD`.
 - 리포트 제목: `YYYY. MM. DD. Daily News Report` (예: `2026. 11. 22. Daily News Report`)
@@ -216,3 +216,33 @@ row: `{ "name": "소비자물가 상승률(전년동월비)", "value": "2.8%", "
 - 링크 도메인 분포를 세어 한 매체가 25%를 넘지 않는지, 2-2의 '쓰지 않는 출처'가 섞이지 않았는지 확인하고, 걸리면 2-1의 신뢰 매체 기사로 바꾼다.
 - 경제 `dashboard`에 한국·미국·세계 표가 모두 있고, 각 행에 `value`·`period`·`source`·`url`이 있는지 확인한다.
 - `status`는 빈 그룹이 3개 이하이고 모든 섹션이 있으면 `complete`, 그 밖에는 `partial`.
+
+## 6. Evening 리포트 (매일 17:30 전 완성)
+
+Evening은 **그날 Morning 리포트(`reports/DATE.json`) 이후에 새로 생긴 일과 달라진 일만** 다룬다. 섹션·그룹 구성, 그룹별 기사 수 범위, 매체·작성 규칙(2~5절)은 Morning과 똑같다.
+
+| 단계 | 시각(KST) | 담당 | 결과 파일 |
+|---|---|---|---|
+| evening-part1 | 14:31 | 권역 ② 중국, ③ 미국 | `parts/DATE-evening-part1.json` |
+| evening-part2 | 14:59 | 권역 ① 아시아-태평양, ④ 유럽(동유럽, 서유럽) | `parts/DATE-evening-part2.json` |
+| evening-part3 | 15:27 | 권역 ⑤ 중남미, ⑥ 중동, ⑦ 아프리카 | `parts/DATE-evening-part3.json` |
+| evening-part4 | 16:43 | 헤드라인, 경제, 기술과학 + 합치기 | `reports/DATE-evening.json`, `index.json` |
+
+### 6-1. 무엇을 넣나
+- **기준 시각:** Morning 리포트의 `generatedAt`(없으면 DATE 06:00 KST). 그 이후 보도된 기사만 쓴다.
+- **겹침 제외:** 먼저 `reports/DATE.json`을 읽고, 거기 실린 사건과 같은 사건은 넣지 않는다. 같은 기사 주소는 물론, 다른 매체가 같은 사실을 다시 보도한 것도 제외한다.
+- **변화는 넣는다:** Morning에 실린 사건이라도 그 뒤 새 사실이 생겼으면(표결 결과, 사상자 수 변동, 공식 발표, 시장 마감, 체포·사임 등) 넣고, item에 `"update": true`를 붙인다. 이때 `summary` 첫 문장에 아침 이후 무엇이 달라졌는지를 쓴다(예: "오전에 예고된 하원 표결이 오후에 찬성 218표로 가결됐다."). 앱에는 '업데이트' 표시가 붙는다.
+- **새 사건:** Morning 이후 처음 보도된 사건은 그대로 넣는다(`update` 없음).
+- **기사 수:** 그룹별 범위는 Morning과 같다. 다만 겹치는 소식으로 채우지 않는다. 새 소식이 모자라면 그 그룹은 있는 만큼만 넣고(0건이면 `items: []`), 사유는 runs 파일 notes에만 적는다.
+- **경제 dashboard:** 그 시점 최신값으로 다시 작성한다(한국 증시·환율은 당일 마감, 미국은 직전 거래일 종가, 새 발표 지표 반영).
+- **헤드라인:** Evening 각 섹션에서 고른 가장 중요한 새 소식·변화 5~8개.
+
+### 6-2. 파일
+- `parts/DATE-evening-partN.json`: `{ "date": "DATE", "edition": "evening", "part": N, "generatedAt": "", "sections": [], "notes": [] }`
+- `reports/DATE-evening.json`: Morning 최종 파일과 같은 형식에 `"edition": "evening"`, `"since": "Morning generatedAt"`을 더하고, `title`은 `YYYY. MM. DD. Daily News Report · Evening`.
+- `runs/DATE-evening.json`: runs 형식과 같음(part1~part4).
+- `index.json`: `evening` 배열 맨 앞에 DATE 추가(중복 금지), `latestEvening`과 `updated` 갱신. **`dates`·`latest`는 Morning 전용이므로 건드리지 않는다.**
+- 멱등성: `reports/DATE-evening.json`의 `status`가 `complete`면 끝낸다. 자기 단계의 evening part 파일이 있으면 그 단계는 다시 하지 않는다. Morning 파일(`reports/DATE.json`, `parts/DATE-partN.json`, `runs/DATE.json`)은 읽기만 하고 고치지 않는다.
+- 커밋 메시지: `DATE evening-partN`.
+- Morning 리포트가 없으면 전날 Morning·Evening 리포트를 기준으로 겹침을 판단하고, 기준 시각은 DATE 00:00 KST로 한다.
+

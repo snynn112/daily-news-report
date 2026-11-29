@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-29",
+  "part1": {
+    "status": "failed",
+    "startedAt": "",
+    "finishedAt": "",
+    "notes": [
+      "evening-part1 파일 없음 — part4에서 대체 조사"
+    ]
+  },
+  "part2": {
+    "status": "failed",
+    "startedAt": "",
+    "finishedAt": "",
+    "notes": [
+      "evening-part2 파일 없음 — part4에서 대체 조사"
+    ]
+  },
+  "part3": {
+    "status": "failed",
+    "startedAt": "",
+    "finishedAt": "",
+    "notes": [
+      "evening-part3 파일 없음 — part4에서 대체 조사"
+    ]
+  },
+  "part4": {
+    "status": "partial",
+    "startedAt": "2026-11-29T16:44:00+09:00",
+    "finishedAt": "2026-11-29T16:52:48+09:00",
+    "notes": [
+      "(앱 비표시 작업 기록) evening-part1~3 파일이 없어 part4에서 권역을 직접 조사했으나 시간 제약으로 주요 새 소식만 채움 — 빈 그룹 다수.",
+      "29일은 일요일로 한국·미국 증시 휴장: 지표표는 Morning에서 확인한 최신 마감값(한국 11/27, 미국 11/27 조기폐장) 유지, 새 발표 지표 없음. 포털·재게재 출처(Yahoo Finance 러셀2000, BNN Bloomberg 10년물) 행은 제외.",
+      "기술과학: tldr.tech 보관함 열람이 PROVENANCE_REQUIRED로 실패, 웹 검색에서 Morning 이후 WIRED·Ars Technica·The Verge·MIT TR·Reuters 새 기사를 확인하지 못해 빈 그룹.",
+      "제외: 천지닝 관련 ABC 분석, 다카이치 문책결의 후속 분석(새 사실 없음), 에콰도르 지방선거·OPEC+ 회의(결과 미발표), 시그너스 XL 발사(미실시), 다카이치 정치자금 의혹(신화통신 외 신뢰 매체 미확인)."
+    ]
+  }
+}

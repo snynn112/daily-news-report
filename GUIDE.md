@@ -36,7 +36,7 @@ part4 추가 절차:
 | 분야 | 우선 매체 (예시) |
 |---|---|
 | 국제 전반 | Reuters, BBC, The Guardian, The New York Times, The Washington Post, The Wall Street Journal, Financial Times, The Economist, Bloomberg, Al Jazeera, Euronews, NPR, PBS NewsHour, CNN, ABC News, CBS News, NBC News, DW, France 24, Le Monde |
-| 아시아-태평양·중국 | South China Morning Post, Nikkei Asia, NHK, Kyodo, The Japan Times, Caixin, The Straits Times, ABC(호주), The Hindu, Channel NewsAsia |
+| 아시아-태평양·중국 | South China Morning Post, Nikkei Asia, NHK World, Kyodo, The Japan Times, Asahi Shimbun, Yomiuri Shimbun, Mainichi, Nikkei, Caixin, The Straits Times, ABC(호주), The Hindu, Channel NewsAsia |
 | 한국 | Korea JoongAng Daily, The Korea Herald, The Korea Times, KBS, 조선·중앙·동아·한겨레·경향, 한국경제·매일경제, 정부 정책브리핑(korea.kr) |
 | 미국 정치 | The Hill, Axios, NPR, PBS, NYT, Washington Post, 주요 방송사 본사 기사, 여론조사 기관(Gallup, Pew Research, YouGov, Ipsos, Quinnipiac 등) |
 | 중국 내정 | SCMP, Caixin, Reuters, Bloomberg, FT, Nikkei Asia, BBC, 신화·인민일보(당국 발표 확인용, 단독 출처 금지) |
@@ -95,17 +95,18 @@ part4 추가 절차:
 
 ### 3-1. 주요국 국내 상황 심층 조사
 
-미국, 중국, 영국, 독일, 프랑스와 그 밖의 OECD 회원국(일본, 이탈리아, 스페인, 캐나다, 호주, 네덜란드, 폴란드, 멕시코, 칠레, 이스라엘, 튀르키예 등)은 **한국 뉴스를 다루듯 국내 정치·경제·사회문화를 자세히** 조사한다. 따로 섹션을 만들지 않고, 각 나라가 속한 권역 섹션의 그룹에 넣는다(캐나다는 `usa` 섹션, 멕시코·칠레·콜롬비아·코스타리카는 `latam`, 튀르키예는 `eu-east`, 이스라엘은 `middle-east`). 뉴스거리가 있을 때만 넣고, 없는데 억지로 채우지 않는다.
+미국, 중국, **일본**, 영국, 독일, 프랑스와 그 밖의 OECD 회원국(이탈리아, 스페인, 캐나다, 호주, 네덜란드, 폴란드, 멕시코, 칠레, 이스라엘, 튀르키예 등)은 **한국 뉴스를 다루듯 국내 정치·경제·사회문화를 자세히** 조사한다. 따로 섹션을 만들지 않고, 각 나라가 속한 권역 섹션의 그룹에 넣는다(캐나다는 `usa` 섹션, 멕시코·칠레·콜롬비아·코스타리카는 `latam`, 튀르키예는 `eu-east`, 이스라엘은 `middle-east`). 뉴스거리가 있을 때만 넣고, 없는데 억지로 채우지 않는다.
 
 - **정치 및 외교** 그룹에서 국내 정치를 빠뜨리지 않는다.
   - 선거: 대선·총선·지방선거·보궐선거·국민투표 일정과 결과, 후보 등록·경선·후보 토론, 당 대표·지도부 경선
   - 여론: 대통령·총리 국정 지지율, 정당 지지도, 주요 쟁점 여론. 조사 기관명, 조사 기간, 수치를 함께 쓰고, 조사 하나를 대세처럼 단정하지 않는다(가능하면 여러 조사를 비교).
   - 입법·정책 갈등: 법안 발의·상정·표결·거부권, 예산안·부채한도·셧다운, 연정 협상과 붕괴, 불신임, 개각, 위헌 판결·주요 소송, 여야 충돌
   - 중국: 당·정 인사, 중앙위 전체회의·전인대 입법, 반부패 조사, 지방 정책, 홍콩·대만 관련 국내 조치
+  - 일본: 내각·총리 동정과 개각, 국회 법안·예산 심의와 표결, 내각 지지율·정당 지지율(NHK·교도통신·요미우리·아사히·마이니치·닛케이 조사, 기관·기간·수치 명시), 자민당 등 정당 내부 동향·연립 협상, 지방선거·보궐선거, 일본은행 통화정책과 엔화, 물가·임금(춘투)·세제, 방위·외교 정책의 국내 논쟁, 사회 이슈(저출산·이민·재해 대응)
 - **경제** 그룹: 예산·세제·재정 적자, 고용·임금·물가 대책, 부동산, 산업·통상 정책, 파업과 노사 협상, 대형 기업 이슈
 - **사회 및 문화** 그룹: 이민·난민, 교육, 보건·의료, 치안·사법 제도, 시위, 인권, 문화·종교 논쟁
 - 정치 기사는 중립적으로 쓴다. 각 진영의 주장은 누가 한 말인지 밝혀 전하고, 평가나 전망은 출처가 한 것만 옮긴다.
-- 이 나라들의 그룹은 최대 8개까지 쓸 수 있다(3절).
+- 이 나라들의 그룹은 최대 8개까지 쓸 수 있다(3절). **일본**은 아시아-태평양 섹션에서 한국 다음으로 비중 있게 다루고, 뉴스가 있으면 정치 및 외교·경제 그룹에 일본 국내 기사를 빠뜨리지 않는다.
 
 ## 4. 파일 형식
 

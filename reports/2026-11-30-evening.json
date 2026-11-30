@@ -1,0 +1,1685 @@
+{
+  "date": "2026-11-30",
+  "edition": "evening",
+  "title": "2026. 11. 30. Daily News Report · Evening",
+  "since": "2026-11-30T05:35:05+09:00",
+  "generatedAt": "2026-11-30T16:57:00+09:00",
+  "status": "partial",
+  "counts": {
+    "items": 71,
+    "emptyGroups": 8
+  },
+  "notes": [],
+  "sections": [
+    {
+      "id": "headline",
+      "part": "1. 헤드라인",
+      "name": "헤드라인",
+      "groups": [
+        {
+          "name": "오늘의 헤드라인",
+          "items": [
+            {
+              "title_ko": "김정은, 시진핑 초청으로 중국 국빈 방문 예정…북·중 관영매체 동시 발표",
+              "title_orig": "North Korea's Kim Jong Un to visit China at Xi's invitation, state media report",
+              "summary": "북한 조선중앙통신과 중국 신화통신이 30일 김정은 국무위원장이 시진핑 국가주석의 초청으로 곧 중국을 국빈 방문한다고 밝혔다. 방문 일정은 공개되지 않았다. 이재명 대통령은 하루 전 정부가 관련 정보를 갖고 있다며 방문이 바람직하다고 말했고, 로이터는 올해 두 정상의 두 번째 만남이 될 것이며 12월 중순 마이애미 G20 정상회의 이전에 성사되는 일정이라고 전했다.",
+              "published": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "CNBC",
+                  "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+                  "title": "North Korea's Kim Jong Un to visit China at Xi's invitation, state media report"
+                },
+                {
+                  "outlet": "SBS",
+                  "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008869514",
+                  "title": "China Says North Korea's Kim Jong-un to Pay State Visit at Xi Jinping's Invitation"
+                }
+              ]
+            },
+            {
+              "title_ko": "코스피 6.21% 급등한 5,221.17 마감…외국인 약 3조원 순매수, 코스닥 3.89% 상승",
+              "title_orig": "[마감시황] 돌아온 외국인 '3.2조' 베팅…코스피 5221.17 마감",
+              "summary": "코스피가 5,000선을 회복해 5,221.17로 마감했고 코스닥은 736.55로 3.89% 올랐다. 지난 금요일 미 필라델피아 반도체지수 급등과 증안펀드 증액 기대가 겹치며 외국인이 코스피에서 약 3조원(매체별 2.9조~3.2조원)을 순매수했고, 개인과 기관은 순매도했다. 장중 12시 16분 매수 사이드카가 발동됐으며 SK하이닉스는 11.44%, 삼성전자는 7.04% 올랐다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-30",
+              "figure": "코스피 5,221.17(+6.21%), 코스닥 736.55(+3.89%)",
+              "links": [
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261130001050",
+                  "title": "[마감시황] 돌아온 외국인 '3.2조' 베팅…코스피 5221.17 마감"
+                }
+              ]
+            },
+            {
+              "title_ko": "스페인 총선 개표 사실상 마무리…국민당 132석 1위, 복스 52석, 사회당 116석",
+              "title_orig": "Spain's Popular Party wins election, secures majority with far-right Vox",
+              "summary": "아침 출구조사로 전해진 스페인 조기 총선의 개표가 사실상 끝났다. dpa 기준 개표 99.9% 시점에 국민당(PP)이 132석, 극우 복스가 52석, 사회노동당(PSOE)이 116석을 얻어 PP·복스 합계가 184석으로 과반(176석)을 넘었고, 투표율은 약 80%로 2023년보다 13%포인트 높았다. 산체스 총리는 패배를 인정하며 '우리 나라에 슬픈 밤'이라고 했고, 페이호 대표는 복스와 협력 조건을 합의한 뒤 의회 총리 선출을 거쳐야 하며, 연정이 성사되면 프랑코 사후 처음으로 극우 정당이 스페인 정부에 참여한다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-29",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Tagesspiegel (dpa)",
+                  "url": "https://www.tagesspiegel.de/internationales/dpa-premier-sanchez-raumt-niederlage-einrechtes-bundnis-gewinnt-parlamentswahl-in-spanien-16341708.html",
+                  "title": "Premier Sánchez räumt Niederlage ein: Rechtes Bündnis gewinnt Parlamentswahl in Spanien"
+                },
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox",
+                  "title": "Spain's Popular Party wins election, secures majority with far-right Vox"
+                },
+                {
+                  "outlet": "ANSA",
+                  "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/la-spagna-in-massa-al-voto.-esulta-il-pp-vinceremo-le-elezioni-e-feijoo-sara-premier_ad0e153d-a7d0-4876-8e0e-da8e2e5fca05.html",
+                  "title": "La Spagna in massa al voto. Esulta il Pp"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘, 가자 국제안정화군 시범 진입 승인…라파 시범 지역, 주둔군지위협정 서명",
+              "title_orig": "Israel approves pilot entry of foreign force in Gaza for 'disarming Hamas'",
+              "summary": "아침에 전해진 내각의 국제안정화군(ISF) 시범 진입 승인 이후 세부 내용이 나왔다. 알자지라는 시범 지역이 가자 남부 라파이고 파견 부대마다 이스라엘의 별도 승인이 필요하며 벤그비르 국가안보장관만 반대표를 던졌다고 이스라엘 매체를 인용해 전했다. 평화위원회의 믈라데노프 가자 고위대표는 이스라엘의 주둔군지위협정(SOFA) 서명을 '의미 있는 한 걸음'이라 환영하면서도 '앞길은 힘들다'고 했다(타임스오브이스라엘 라이브블로그).",
+              "published": "2026-11-30",
+              "event_date": "2026-11-29",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas",
+                  "title": "Israel approves pilot entry of foreign force in Gaza for 'disarming Hamas'"
+                },
+                {
+                  "outlet": "Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog-november-29-2026/",
+                  "title": "Times of Israel liveblog, November 29, 2026"
+                }
+              ]
+            },
+            {
+              "title_ko": "트럼프, 젤렌스키의 현 전선 휴전 제안 \"진전\"…협상 가속 전망",
+              "title_orig": "Trump Calls Zelenskyy's Cease-Fire Proposal 'Progress' As Ukraine Talks Set To Intensify",
+              "summary": "트럼프 대통령이 29일 백악관에서 RFE/RL 질문에 젤렌스키 대통령의 현 전선 휴전 제안을 '진전'이라고 평가했다. 젤렌스키를 마이애미 G20에 초청하느냐는 물음에는 '두고 보자'고 했고, 소식통들은 백악관이 아직 초청하지 않았다고 전했다. 쿠슈너 특사는 모스크바가 '견고한 안전보장'에 열려 있다고 말했으며, 외교 소식통들은 며칠 안에 협상이 속도를 내고 유럽 당국자들이 워싱턴을 찾을 것이라고 전했다.",
+              "published": "2026-11-30",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "RFE/RL",
+                  "url": "https://www.rferl.org/a/trump-russia-zelenskyy-ceasefire-putin-frontline/33908215.html",
+                  "title": "Trump Calls Zelenskyy's Cease-Fire Proposal 'Progress' As Ukraine Talks Set To Intensify"
+                }
+              ]
+            },
+            {
+              "title_ko": "국제유가 11월 약 20% 하락 눈앞…OPEC+, 이라크 반대로 2027년 정책 합의 못 해",
+              "title_orig": "Oil heads for first monthly loss in five on Middle East exports",
+              "summary": "일요일 OPEC+ 회의가 이라크가 생산능력 평가를 막아 합의 없이 끝난 뒤, 30일 국제유가는 11월 한 달 약 20% 내려 6월 이후 첫 월간 하락을 기록할 전망이다. 걸프 산유국의 원유 수출이 호르무즈 해협 유조선 피습과 사우디 시설 공격에도 하루 약 1,500만 배럴로 유지돼 재고가 늘 것이라는 관측이 하락 배경이다. 활발히 거래되는 브렌트 2월물은 배럴당 90.46달러, 미 WTI는 82.96달러 수준이며, 10월에는 이란 전쟁 확전 우려로 110달러를 넘었다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-30",
+              "figure": "브렌트 2월물 90.46달러, WTI 82.96달러, 11월 약 -20%",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Business Recorder",
+                  "url": "https://www.brecorder.com/news/40451259/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports?v=qjrL97onN6s7ntkhniSj6Qx6",
+                  "title": "Oil heads for first monthly loss in five on Middle East exports"
+                }
+              ]
+            },
+            {
+              "title_ko": "우에다 일은 총재 \"12월 금리인상 판단 포함해 적절히 판단\"…엔화 약세 주시",
+              "title_orig": "日銀・植田総裁、12月利上げに含み「次回会合含め適切に判断」",
+              "summary": "우에다 일본은행 총재는 30일 나고야 강연에서 정책금리를 계속 올려 완화 정도를 조정하겠다고 밝히고, 12월 17~18일 금융정책결정회합을 포함해 회합마다 적절히 판단하겠다고 해 12월 인상 가능성을 열어 뒀다. 현재 정책금리는 약 1.25%이며 신선식품을 뺀 물가 상승률은 2.0~2.5% 수준으로 높아졌다고 설명했다. 최근 엔화 약세가 물가와 기대 인플레이션에 미치는 영향이 과거보다 커졌다며 주시하겠다고도 했다.",
+              "published": "2026-11-30",
+              "figure": "정책금리 약 1.25%",
+              "source": "일본은행 강연문",
+              "links": [
+                {
+                  "outlet": "일본은행",
+                  "url": "https://www.boj.or.jp/en/about/press/koen_2026/data/ko261130a1.pdf",
+                  "title": "Japan's Economy and Monetary Policy"
+                },
+                {
+                  "outlet": "Nikkei",
+                  "url": "https://www.nikkei.com/article/DGXZQOUB292JP0Z21C26A1000000/",
+                  "title": "日銀・植田総裁、12月利上げに含み「次回会合含め適切に判断」"
+                }
+              ]
+            },
+            {
+              "title_ko": "기가바이트, 중국 상하이서 발견된 엔비디아 서버를 말레이시아 고객 출하분으로 추적",
+              "title_orig": "Taiwan's Gigabyte traces banned Nvidia chips reportedly in China to Malaysian customer",
+              "summary": "엔비디아 칩의 중국 유입 의혹과 관련해 새로운 사실이 나왔다. 대만 기가바이트는 11월 30일 기자회견에서, 상하이 데이터센터에서 발견된 것으로 보도된 엔비디아 블랙웰 서버의 일련번호를 추적한 결과 2025년 말 말레이시아 고객에게 출하한 물량으로 확인됐다고 밝혔다. 회사는 해당 장비가 상하이로 갈 수 없었다며 경위는 모른다고 했고, 고객의 계약 위반이 확인되면 즉시 출하를 중단하겠다고 했다. 이 여파로 월요일 오전 기가바이트 주가는 6% 가까이 급락했다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "Free Malaysia Today",
+                  "url": "https://www.freemalaysiatoday.com/category/nation/2026/11/30/gigabyte-traces-ai-servers-found-in-china-to-malaysian-customer",
+                  "title": "Gigabyte traces AI servers found in China to Malaysian customer"
+                },
+                {
+                  "outlet": "Engadget",
+                  "url": "https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/",
+                  "title": "Restricted NVIDIA chips were installed at a Chinese data center linked to Alice Huang"
+                }
+              ],
+              "update": true
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "asia-pacific",
+      "part": "2. 권역별 뉴스",
+      "name": "1) 아시아-태평양",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "일본 임시국회 종반 공방…의원정수 삭감법안 30일 오후 표결, 여당 내 회기 연장론",
+              "title_orig": "定数削減法案が午後採決へ 与党内から会期延長論も 衆院・政治改革特別委",
+              "summary": "여당과 국민민주당이 공동 제출한 중의원 비례대표 31석 감축 법안이 30일 오후 중의원 정치개혁특별위원회에서 표결될 전망이며, 여당은 12월 1일 본회의 통과를 노린다. 다카이치 총리는 정부·여당연락회의에서 회기 안에 법안을 성립시킬 수 있도록 협조를 당부했고, 일본유신회 요시무라 대표는 소비세 감세법안과 정수삭감법안을 이번 국회에서 함께 처리하고 싶다고 말했다. 입헌민주당 미즈오카 대표는 12월 12일 회기말을 앞두고 회기 연장이 필요하다는 견해를 밝히며 소비감세법안의 참의원 표결은 시기상조라고 주장했다.",
+              "published": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "ANN",
+                  "url": "https://news.ksb.co.jp/ann/article/17090641",
+                  "title": "定数削減法案が午後採決へ 与党内から会期延長論も 衆院・政治改革特別委"
+                },
+                {
+                  "outlet": "ANN",
+                  "url": "https://news.ksb.co.jp/ann/article/17091036",
+                  "title": "高市総理 法案の会期内成立に向け協力呼びかけ 政府与党連絡会議"
+                },
+                {
+                  "outlet": "Kanaloco",
+                  "url": "https://www.kanaloco.jp/news/government/article-1324709.html",
+                  "title": "立民代表、会期延長に言及 減税法案審議「窮屈だ」"
+                }
+              ]
+            },
+            {
+              "title_ko": "기하라 관방장관 \"방위비, 소비세 감세 대응 포함해 예산편성 과정에서 검토\"",
+              "title_orig": "木原官房長官\"防衛費は消費税減税含め予算編成過程で検討\"",
+              "summary": "기하라 관방장관은 안보 관련 3문서 개정 논의의 쟁점인 방위비에 대해 필요한 경비를 쌓아 올리는 방식으로 접근하겠다는 생각을 밝혔다. 재원은 식료품 소비세 감세 등에 대한 대응까지 포함해 예산편성 과정에서 검토하겠다고 설명했다.",
+              "published": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261130de83591",
+                  "title": "木原官房長官\"防衛費は消費税減税含め予算編成過程で検討\""
+                }
+              ]
+            },
+            {
+              "title_ko": "청와대 \"이 대통령, 오늘 조작기소 특검 후보 2명 중 1명 임명\"",
+              "title_orig": "Cheong Wa Dae: \"President Lee to Appoint Distorted Indictment Special Prosecutor Today After Comprehensive Review\"",
+              "summary": "청와대가 30일 이재명 대통령이 이날 안에 조작기소 특검 후보 2명 중 1명을 임명한다고 공식 확인했다. 후보는 더불어민주당이 추천한 이임성 변호사와 조국혁신당이 추천한 이정훈 후보로, 이 변호사는 대통령의 경기지사 시절 도 법률자문을 맡아 이해충돌 논란이 있다. 김성완 대변인은 이 후보가 청와대가 아니라 민주당이 추천한 인물이라고 말했다.",
+              "published": "2026-11-30",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "SBS",
+                  "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008869952",
+                  "title": "Cheong Wa Dae: \"President Lee to Appoint Distorted Indictment Special Prosecutor Today After Comprehensive Review\""
+                }
+              ]
+            },
+            {
+              "title_ko": "전국법관대표회의, 조희대 탄핵 추진 논란 속 예정보다 앞당겨 개최",
+              "title_orig": "법관대표회의 오전 회의 종료…오후 1시 30분 속개",
+              "summary": "조희대 대법원장 탄핵 추진을 둘러싼 논란 속에 전국법관대표회의가 30일 오전 고양 사법연수원에서 원래 일정보다 1주 앞당겨 열렸고, 대표 130명 중 111명이 참석했다. 사전 안건에 탄핵 관련 건은 없으나 현장 안건으로 정치권의 사법독립 위협 중단 촉구와 탄핵 추진 중단 요구 등이 제출됐다. 현장 안건은 9명 이상 찬성으로 상정되고 출석 과반(56표)이 찬성해야 통과되며, 회의는 오후 1시 30분 속개됐다.",
+              "published": "2026-11-30",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "한국경제",
+                  "url": "https://www.hankyung.com/article/2026113087907",
+                  "title": "법관대표회의 오전 회의 종료…오후 1시 30분 속개"
+                },
+                {
+                  "outlet": "Korea Times",
+                  "url": "https://www.koreatimes.co.kr/southkorea/20261130/judges-nationwide-to-meet-amid-calls-against-ruling-party-push-to-impeach-chief-justice",
+                  "title": "Judges nationwide to meet amid calls against ruling party push to impeach chief justice"
+                }
+              ]
+            },
+            {
+              "title_ko": "예산안 처리 시한 D-2…여야 소소위 평행선, 민주당 \"12월 2일 처리 목표\"",
+              "title_orig": "예산안 처리 시한 D-2…與 \"기한 내 처리 목표\" vs 野 \"나랏빚 먼저 갚아야\"",
+              "summary": "내년도 예산안 법정 처리 시한(12월 2일)을 이틀 앞두고 30일 오전 여야 소소위 협상에서도 합의된 내용이 거의 없었고, 오후 3시 협의를 다시 열기로 했다. 민주당 박성준 수석대변인은 12월 1일 본회의는 열지 않고 2일 처리를 목표로 한다고 밝혔다. 국민의힘은 미래대응기금 16조 329억 원 전액 삭감과 초과 세수의 국채 상환 우선 사용을 요구하고 있다.",
+              "published": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "MTN",
+                  "url": "https://news.mtn.co.kr/article/2026113014123646074",
+                  "title": "예산안 처리 시한 D-2…與 \"기한 내 처리 목표\" vs 野 \"나랏빚 먼저 갚아야\""
+                }
+              ]
+            },
+            {
+              "title_ko": "한병도 \"장동혁 입에서 '회칼'·'쇠 파이프'…계엄의 언어\" 사과 요구",
+              "title_orig": "한병도 “장동혁 입에서 ‘회칼’ ‘쇠 파이프’…국민 상처 위 계엄의 언어”",
+              "summary": "한병도 민주당 원내대표는 30일 최고위원회의에서 장동혁 국민의힘 대표가 주말 장외집회에서 '회칼', '쇠 파이프', '발포 명령' 등을 언급했다고 주장하며 즉각 사과를 요구했다. 한 원내대표는 이를 폭력 선동이라고 규정하고 12·3 계엄 2주기가 사흘 앞이라는 점을 거론했다. 집회는 조작기소 특검법에 반대하는 자리였으며, 국민의힘 측 입장은 전해지지 않았다.",
+              "published": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "시사저널",
+                  "url": "https://www.sisajournal.com/news/articleView.html?idxno=395673",
+                  "title": "한병도 “장동혁 입에서 ‘회칼’ ‘쇠 파이프’…국민 상처 위 계엄의 언어”"
+                }
+              ]
+            },
+            {
+              "title_ko": "빅토리아주 윌슨 자유당 대표 총리 취임…녹색당·노동당, 공식 야당 지위 다툼",
+              "title_orig": "Victorian election live: Liberal leader Jess Wilson sworn in as premier as Greens, Labor battle for official opposition",
+              "summary": "제스 윌슨 자유당 대표가 30일 마거릿 가드너 주총독 앞에서 선서하고 빅토리아주 제51대 총리에 취임했다. ABC 예측 기준 연합이 58석, 녹색당이 7석 이상, 노동당이 3석이고 20석은 미결이며, 녹색당은 공식 야당 지위를 노린다고 밝혔다. 프레스턴에서는 녹색당 후보가 노동당 후보를 앞섰고, 선관위는 22개 선거구에서 선호표를 재집계하고 있다.",
+              "published": "2026-11-30",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "ABC",
+                  "url": "https://www.abc.net.au/news/2026-11-30/victorian-election-result-jess-wilson-sworn-in-as-premier/107441266",
+                  "title": "Victorian election live: Liberal leader Jess Wilson sworn in as premier as Greens, Labor battle for official opposition"
+                }
+              ]
+            },
+            {
+              "title_ko": "파키스탄 PML-N, 신규 주 신설 논란에 \"적절한 때 입장 밝힐 것\"",
+              "title_orig": "PML-N to give its stance on new units ‘at right time’",
+              "summary": "아즈마 부카리 펀자브주 정보장관(PML-N)은 신규 주(省) 신설에 대한 당 입장을 적절한 때에 밝히겠다며, 셰바즈 샤리프 총리가 모든 정당과 합의를 모으는 중이라고 말했다. 신드주 PPP 소속 장관이 PML-N의 침묵을 비판한 데 대한 답이다. 총리 정치담당 보좌관 라나 사나울라는 국민투표에 찬성하지만 논란 속 투표는 이롭지 않다며 합의를 우선해야 한다고 했다.",
+              "published": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "Dawn",
+                  "url": "https://www.dawn.com/news/2048018/pml-n-to-give-its-stance-on-new-units-at-right-time",
+                  "title": "PML-N to give its stance on new units ‘at right time’"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "우에다 일은 총재 \"12월 금리인상 판단 포함해 적절히 판단\"…엔화 약세 주시",
+              "title_orig": "日銀・植田総裁、12月利上げに含み「次回会合含め適切に判断」",
+              "summary": "우에다 일본은행 총재는 30일 나고야 강연에서 정책금리를 계속 올려 완화 정도를 조정하겠다고 밝히고, 12월 17~18일 금융정책결정회합을 포함해 회합마다 적절히 판단하겠다고 해 12월 인상 가능성을 열어 뒀다. 현재 정책금리는 약 1.25%이며 신선식품을 뺀 물가 상승률은 2.0~2.5% 수준으로 높아졌다고 설명했다. 최근 엔화 약세가 물가와 기대 인플레이션에 미치는 영향이 과거보다 커졌다며 주시하겠다고도 했다.",
+              "published": "2026-11-30",
+              "figure": "정책금리 약 1.25%",
+              "source": "일본은행 강연문",
+              "links": [
+                {
+                  "outlet": "일본은행",
+                  "url": "https://www.boj.or.jp/en/about/press/koen_2026/data/ko261130a1.pdf",
+                  "title": "Japan's Economy and Monetary Policy"
+                },
+                {
+                  "outlet": "Nikkei",
+                  "url": "https://www.nikkei.com/article/DGXZQOUB292JP0Z21C26A1000000/",
+                  "title": "日銀・植田総裁、12月利上げに含み「次回会合含め適切に判断」"
+                }
+              ]
+            },
+            {
+              "title_ko": "닛케이평균 장중 1,300엔 넘게 올라 2주 만에 6만 엔대 회복",
+              "title_orig": "日経平均株価 2週間ぶり6万円台回復 1300円超上昇 AI関連など買い戻し進む",
+              "summary": "30일 도쿄 증시에서 닛케이평균이 장중 1,300엔 넘게 올라 2주 만에 6만 엔대를 회복했다. 지난 27일 미국 증시 상승 흐름을 이어받았고, 엔비디아 젠슨 황 CEO의 복귀 소식이 AI 관련주 되사기를 부추겼다는 시장 관계자의 분석이 나왔다.",
+              "published": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "ANN",
+                  "url": "https://www.qab.co.jp/quebee/video/000551594/",
+                  "title": "日経平均株価 2週間ぶり6万円台回復 1300円超上昇 AI関連など買い戻し進む"
+                },
+                {
+                  "outlet": "Nikkei",
+                  "url": "https://www.nikkei.com/article/DGXZQOUB292GFTZ21C26A1000000/",
+                  "title": "日経平均一時6万円回復 キオクシア連騰、AI慎重論なお"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본 10월 광공업생산 전월 대비 1.6% 하락…2개월 만에 감소",
+              "title_orig": "10月の鉱工業生産指数 前月比-1.6％ 2か月ぶり低下",
+              "summary": "경제산업성이 30일 발표한 일본의 10월 광공업생산지수(2020년=100)는 102.2로 전월보다 1.6% 낮았다. 2개월 만에 하락세로 돌아선 것이다.",
+              "published": "2026-11-30",
+              "figure": "102.2 (2020년=100), 전월 대비 -1.6%",
+              "source": "경제산업성",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261130de83432",
+                  "title": "10月の鉱工業生産指数 前月比-1.6％ 2か月ぶり低下"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "미얀마 군부 공습 사흘간 70명 넘게 사망…지역별 피해 확인",
+              "title_orig": "Air strikes in Myanmar kill more than 70 people, opposition says",
+              "summary": "미얀마 군부 공습으로 사흘간 70명 넘게 숨진 가운데 지역별 피해가 확인됐다. 샨주 페콘에서 11월 28일 21명이 숨지고 30명이 다쳤으며, 라카인주 므라욱우에서 같은 날 최소 24명이, 마궤 신바웅웨에서 11월 26일 교사와 어린이를 포함해 약 20명이 숨졌다. 구조 관계자는 사망자가 더 늘 수 있다고 했고, 카렌니주 임시행정위 관계자는 피난민 캠프 폭격이 전쟁범죄라고 비판했다.",
+              "published": "2026-11-30",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "ABC",
+                  "url": "https://www.abc.net.au/news/2026-11-30/air-strikes-myanmar-kill-more-70-bombs-wedding/107441346",
+                  "title": "Air strikes in Myanmar kill more than 70 people, opposition says"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "알류샨열도 규모 7.5 지진…일본 쓰나미 피해 우려 없어",
+              "title_orig": "アリューシャン列島の地震、日本への津波被害の心配なし 若干の海面変動の可能性",
+              "summary": "30일 낮 12시 8분쯤 북태평양 알류샨열도 랫제도 부근에서 규모 7.5 지진이 발생했다(기상청 발표). 기상청은 일본에서 약간의 해면 변동이 있을 수 있으나 쓰나미 피해 우려는 없다고 밝혔다. 미국 태평양쓰나미경보센터도 한때 주의 정보를 냈다가 미국·캐나다 태평양 연안에는 위협이 없다고 발표했다.",
+              "published": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "ANN",
+                  "url": "https://news.ksb.co.jp/ann/article/17091048",
+                  "title": "アリューシャン列島の地震、日本への津波被害の心配なし 若干の海面変動の可能性"
+                }
+              ]
+            },
+            {
+              "title_ko": "사이타마 야시오 주택 전소…시신 2구 발견, 거주 20대 자매와 연락 두절",
+              "title_orig": "埼玉 八潮の住宅で火事 2人が遺体で見つかる 姉妹と連絡取れず",
+              "summary": "30일 오전 6시쯤 사이타마현 야시오시의 목조주택이 전소됐고, 불탄 자리에서 시신 2구가 발견됐다. 이 집에 사는 20대 자매와 연락이 닿지 않아 경찰이 신원과 화재 원인을 확인하고 있다.",
+              "published": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261130de83555",
+                  "title": "埼玉 八潮の住宅で火事 2人が遺体で見つかる 姉妹と連絡取れず"
+                }
+              ]
+            },
+            {
+              "title_ko": "미에 마쓰사카·이와테 이치노세키 주택 화재서 각 1명 사망",
+              "title_orig": "三重 松阪で住宅火災 1人の遺体見つかる 近隣6棟にも延焼 / 岩手 一関市で住宅火災1人死亡 住人の80代男性か",
+              "summary": "30일 이른 아침 미에현 마쓰사카시 주택이 전소돼 시신 1구가 발견됐고 불은 이웃 6동으로 번졌으며, 경찰은 80대 여성과 연락이 닿지 않는다고 밝혔다. 이와테현 이치노세키시에서는 29일 밤 주택 1동이 전소돼 숨진 1명이 연락이 끊긴 80대 거주 남성으로 보고 신원을 확인 중이다. 두 화재 모두 원인은 밝혀지지 않았다.",
+              "published": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261130de83422",
+                  "title": "三重 松阪で住宅火災 1人の遺体見つかる 近隣6棟にも延焼"
+                },
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261130de83414",
+                  "title": "岩手 一関市で住宅火災1人死亡 住人の80代男性か"
+                }
+              ]
+            },
+            {
+              "title_ko": "전북 부안 서해안고속도로 3중 추돌로 2명 사망",
+              "title_orig": "서해안고속도로서 차량 3대 추돌…2명 사망·2명 부상",
+              "summary": "30일 오전 6시 45분쯤 전북 부안군 동진면 서해안고속도로 상행선에서 갓길에서 후진하던 덤프트럭을 피하려던 K7 승용차가 중앙분리대를 들이받고, 뒤따르던 GV80이 이를 추돌했다. K7 운전자와 동승자(둘 다 60대)가 숨지고 GV80 탑승자 2명이 다쳤다. 경찰은 덤프트럭의 움직임 등 정확한 경위를 조사 중이다.",
+              "published": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202611301449222888",
+                  "title": "서해안고속도로서 차량 3대 추돌…2명 사망·2명 부상"
+                },
+                {
+                  "outlet": "세계일보",
+                  "url": "https://www.segye.com/newsView/20261130511853",
+                  "title": "부안 서해안고속도로서 잇단 사고… 이틀간 3명 사망·8명 부상"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "김정은, 시진핑 초청으로 중국 국빈 방문 예정…북·중 관영매체 동시 발표",
+              "title_orig": "North Korea's Kim Jong Un to visit China at Xi's invitation, state media report",
+              "summary": "북한 조선중앙통신과 중국 신화통신이 30일 김정은 국무위원장이 시진핑 국가주석의 초청으로 곧 중국을 국빈 방문한다고 밝혔다. 방문 일정은 공개되지 않았다. 이재명 대통령은 하루 전 정부가 관련 정보를 갖고 있다며 방문이 바람직하다고 말했고, 로이터는 올해 두 정상의 두 번째 만남이 될 것이며 12월 중순 마이애미 G20 정상회의 이전에 성사되는 일정이라고 전했다.",
+              "published": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "CNBC",
+                  "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+                  "title": "North Korea's Kim Jong Un to visit China at Xi's invitation, state media report"
+                },
+                {
+                  "outlet": "SBS",
+                  "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008869514",
+                  "title": "China Says North Korea's Kim Jong-un to Pay State Visit at Xi Jinping's Invitation"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "중국 11월 제조업 PMI 49.4…두 달째 기준선 아래, 생산은 확장 복귀",
+              "title_orig": "China's manufacturing PMI edges up to 49.4 in November",
+              "summary": "중국 국가통계국이 30일 발표한 11월 공식 제조업 PMI는 49.4로 10월(49.3)보다 0.1포인트 올랐지만 두 달 연속 경기 위축을 뜻하는 50 아래에 머물렀다. 생산지수는 49.8에서 50.5로 올라 확장 구간에 복귀했으나 신규주문지수는 49.4로 제자리였다. 비제조업 PMI는 49.7로 전월과 같았고, 서비스업은 50에서 49.7로 내려갔다.",
+              "published": "2026-11-30",
+              "figure": "제조업 PMI 49.4 (2026년 11월, 전월 49.3)",
+              "source": "중국 국가통계국",
+              "links": [
+                {
+                  "outlet": "Xinhua",
+                  "url": "https://english.news.cn/20261130/1e10788f7b2c41d5b7074293f7ad66a1/c.html",
+                  "title": "China's manufacturing PMI edges up to 49.4 in November"
+                },
+                {
+                  "outlet": "Nikkei Asia",
+                  "url": "https://asia.nikkei.com/economy/china-s-factory-sector-stays-in-reverse-contracts-for-4th-time-in-5-months",
+                  "title": "China's factory sector stays in reverse, contracts for 4th time in 5 months"
+                },
+                {
+                  "outlet": "China Daily",
+                  "url": "https://www.chinadaily.com.cn/a/202611/30/WS6b0cea25e4b03ebf8519f636.html",
+                  "title": "China's manufacturing PMI edges up in Nov"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "홍콩 완푹코트 화재 1주기, 조용한 추모 속 '레드라인' 우려",
+              "title_orig": "One year on, Tai Po fire survivors navigate grief amid muted memorials and fear of 'red lines'",
+              "summary": "168명이 숨진 홍콩 타이포 완푹코트 화재 1주기를 맞아 생존자들이 조용히 치러진 추모 속에서 슬픔을 견디고 있다고 홍콩프리프레스가 30일 전했다. 당국이 앞서 기념일에 '무질서'를 경계하라고 밝힌 뒤라 생존자들 사이에는 언행의 한계선을 넘을까 하는 우려도 있다. 같은 날 홍콩 Now TV 뉴스 책임자가 화재를 '국가안보 사안'으로 규정해 부정적 보도를 막았다가 사과했다는 보도도 나왔다.",
+              "published": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "Hong Kong Free Press",
+                  "url": "https://hongkongfp.com/2026/11/30/one-year-on-tai-po-fire-survivors-navigate-grief-amid-muted-memorials-and-fear-of-red-lines/",
+                  "title": "One year on, Tai Po fire survivors navigate grief amid muted memorials and fear of 'red lines'"
+                },
+                {
+                  "outlet": "Hong Kong Free Press",
+                  "url": "https://hongkongfp.com/2026/11/30/now-tv-news-head-apologises-after-calling-tai-po-fire-a-national-security-matter-and-banning-negative-report/",
+                  "title": "HK TV news chief apologises after calling Tai Po fire a 'national security matter' and banning negative report"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "백악관 '젠슨 황 복직 개입' 옹호…이번 주 의회 청문 앞두고 초당적 비판",
+              "title_orig": "White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill",
+              "summary": "일요일 방송에 출연한 케빈 해싯 백악관 경제 보좌관은 젠슨 황 엔비디아 CEO 복직에 대한 트럼프 대통령의 개입을 옹호하고, 황 CEO와 관계가 알려진 싱가포르 업체 임원을 둘러싼 보안 우려를 축소했다. 첨단 칩의 중국 유입이 사실이라면 단속을 강화해야 한다고도 했다. 짐 하임스 민주당 하원의원은 황 CEO가 해당 임원에게 어떤 정보를 줬는지 따지겠다고 했고, 피트 리케츠 공화당 상원의원은 황 CEO가 '신뢰를 잃었다'고 비판했다. 황 CEO는 화요일 하원 3개 상임위의 비공개 면담, 목요일 상원 은행위 공개 청문에 나선다.",
+              "published": "2026-11-30",
+              "update": true,
+              "event_date": "2026-11-29",
+              "links": [
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/world/20261130/white-house-downplays-security-risk-of-jensen-huangs-affair-as-the-nvidia-ceo-heads-to-capitol-hill",
+                  "title": "White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill"
+                },
+                {
+                  "outlet": "KTVU FOX 2",
+                  "url": "https://www.ktvu.com/news/white-house-defends-trumps-nvidia-intervention-jensen-huang-faces-capitol-hill-hearings",
+                  "title": "White House defends Trump's Nvidia intervention as Jensen Huang faces Capitol Hill hearings"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-east",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (1) 동유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "트럼프, 젤렌스키의 현 전선 휴전 제안 \"진전\"…협상 가속 전망",
+              "title_orig": "Trump Calls Zelenskyy's Cease-Fire Proposal 'Progress' As Ukraine Talks Set To Intensify",
+              "summary": "트럼프 대통령이 29일 백악관에서 RFE/RL 질문에 젤렌스키 대통령의 현 전선 휴전 제안을 '진전'이라고 평가했다. 젤렌스키를 마이애미 G20에 초청하느냐는 물음에는 '두고 보자'고 했고, 소식통들은 백악관이 아직 초청하지 않았다고 전했다. 쿠슈너 특사는 모스크바가 '견고한 안전보장'에 열려 있다고 말했으며, 외교 소식통들은 며칠 안에 협상이 속도를 내고 유럽 당국자들이 워싱턴을 찾을 것이라고 전했다.",
+              "published": "2026-11-30",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "RFE/RL",
+                  "url": "https://www.rferl.org/a/trump-russia-zelenskyy-ceasefire-putin-frontline/33908215.html",
+                  "title": "Trump Calls Zelenskyy's Cease-Fire Proposal 'Progress' As Ukraine Talks Set To Intensify"
+                }
+              ]
+            },
+            {
+              "title_ko": "친러 성향 몰도바 가가우지아, 결선서 EU 가입에 열린 스토이아노글로 수반 선출",
+              "title_orig": "Autonomous, pro-Russian Moldovan region elects leader open to EU accession",
+              "summary": "29일 몰도바 가가우지아 자치지역 수반 결선에서 무소속 알렉산드르 스토이아노글로 전 검찰총장이 약 58%를 얻어 약 41%의 사회당 후보 표도르 가가우즈를 앞섰다(중앙선관위 잠정 집계). 스토이아노글로는 전쟁을 규탄하고 점령지를 우크라이나 영토라고 말했으나 침공을 명시적으로 규탄하지는 않았고, 모스크바와의 관계 복원과 몰도바 중립을 지지한다. 전임 수반 구툴은 2025년 8월 러시아 자금 전달 혐의로 징역 7년을 선고받았다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-29",
+              "links": [
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/autonomous-pro-russian-moldovan-region-elects-leader-open-to-eu-accession/",
+                  "title": "Autonomous, pro-Russian Moldovan region elects leader open to EU accession"
+                }
+              ]
+            },
+            {
+              "title_ko": "라브로프 \"유럽, 3~5년 내 대러 전쟁 준비\" 주장…\"전쟁은 매우 짧을 것\" 경고",
+              "title_orig": "Лавров обвинил Европу в планировании войны с Россией «на горизонте 3–5 лет» и пригрозил, что конфликт будет «очень коротким»",
+              "summary": "라브로프 러시아 외무장관은 30일자 일간 베도모스티 기고에서 유럽이 3~5년 안에 러시아와의 전쟁을 계획하고 있다고 주장했다. 그는 징병제 부활과 군사 이동 회랑 구축을 근거로 들며 뤼터 NATO 사무총장의 '전쟁 대비' 호소를 '완전한 광기'라 불렀고, 러시아가 침략받으면 전쟁은 '매우 짧을 것'이라고 경고했다. 이는 러시아 정부 측 주장이며, 그는 우크라이나 협상에 유럽이 참여하길 원하는 칼라스 EU 외교안보대표와 바더풀 독일 외무장관에게 '자기 일이나 하라'고 했다.",
+              "published": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "The Moscow Times",
+                  "url": "https://ru.themoscowtimes.com/2026/11/30/lavrov-obvinil-evropu-v-planirovanii-voyny-s-rossiey-na-gorizonte-3-5-let-i-a813202",
+                  "title": "Лавров обвинил Европу в планировании войны с Россией «на горизонте 3–5 лет»"
+                }
+              ]
+            },
+            {
+              "title_ko": "젤렌스키 \"지난 한 주 러, 드론·활공폭탄·미사일 3,500발 넘게 공격\"",
+              "title_orig": "Russia attacked Ukraine with over 3,500 drones, bombs, missiles in past week, Zelensky says",
+              "summary": "젤렌스키 대통령은 지난 한 주 러시아가 공격용 드론 1,960여 대, 유도 활공폭탄 1,600발, 미사일 8발을 쐈다고 밝히며 러시아가 추위를 이용해 에너지 기반시설을 노린다고 말했다. 그는 방공 자원 부족과 스타링크 속도 제한이 방어를 어렵게 한다며 추가 지원을 촉구했다. 우크라이나 군 정보국(HUR)은 러시아가 새 에너지 시설 공격과 탄도미사일 비축을 계획한다고 밝혔다.",
+              "published": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/russia-attacked-ukraine-with-over-3-500-drones-bombs-missiles-in-past-week-zelensky-says/",
+                  "title": "Russia attacked Ukraine with over 3,500 drones, bombs, missiles in past week, Zelensky says"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "러시아 법무부, '외국 대리인' 은행 거래·송금자 정보 제출 요구하는 명령 초안",
+              "title_orig": "Russia's Justice Ministry seeks bank records on 'foreign agents' and details on who sends money to their accounts",
+              "summary": "러시아 법무부가 공개 의견수렴에 부친 명령 초안은 은행이 '외국 영향 하 인물'(외국 대리인)의 거래·계좌·예금 정보를 제출하도록 규정한다. 모바일앱·웹·ATM 결제, 현금 인출, 요금을 내는 휴대전화 번호가 포함되고 송금자는 이름·등록주소·현재 위치·계좌·연결 전화번호 등을 내야 한다. 2026년 6월 통과된 법에 따라 은행은 3일 안에 전자 방식으로 제출해야 하며, 시행은 12월 24일로 예상된다.",
+              "published": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "Meduza",
+                  "url": "https://meduza.io/en/news/2026/11/30/russia-s-justice-ministry-seeks-bank-records-on-foreign-agents-and-details-on-who-sends-money-to-their-accounts",
+                  "title": "Russia's Justice Ministry seeks bank records on 'foreign agents' and details on who sends money to their accounts"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "러시아, 우크라이나에 야간 드론 139대 공격…방공 104대 격추·제압, 22곳 피격",
+              "title_orig": "Атака 139 дронів: ППО знешкодила 104, влучання на 22 локаціях",
+              "summary": "우크라이나 공군에 따르면 29일 저녁 6시부터 러시아가 오룔·쿠르스크·크림 등에서 드론 139대(제트추진 샤헤드류 109대 포함)를 발사했다. 오전 7시 30분 기준 104대를 격추·제압했고 22곳에서 피격, 11곳에서 파편 낙하가 기록됐다. 오데사에서는 기반시설과 주거용 건물이 손상됐으나 사상자는 보도되지 않았다.",
+              "published": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "LB.ua",
+                  "url": "https://lb.ua/society/2026/11/30/784727_vnochi_zafiksuvali_vluchannya_22.html",
+                  "title": "Атака 139 дронів: ППО знешкодила 104, влучання на 22 локаціях"
+                },
+                {
+                  "outlet": "OBOZ.UA",
+                  "url": "https://war.obozrevatel.com/ukr/section-war/news-rosiya-atakuvala-ukrayinu-139-dronamy-ukrayinski-voyiny-zbyly-104-z-nykh-ye-naslidky-v-oblastyakh-30-11-2026.html",
+                  "title": "Росія атакувала Україну 139 дронами, українські воїни збили 104 з них"
+                }
+              ]
+            },
+            {
+              "title_ko": "자포리자시 야간 러시아 공격으로 최소 10명 부상…어린이 2명 포함",
+              "title_orig": "10 injured in Russian attack on Zaporizhzhia",
+              "summary": "30일 밤 러시아의 공격으로 자포리자시 셰우첸키우스키·드니프롭스키 구에서 주거용 건물이 파괴되고 최소 10명이 다쳤다. 부상자 중 11세·16세 소년 2명이 포함됐으며, 구조대는 잔해에 깔린 2명을 구조했다. 주 군정 대표 세미킨이 피해를 밝혔고, 사용된 무기는 알려지지 않았다.",
+              "published": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/10-injured-in-russian-attack-on-zaporizhzhia/",
+                  "title": "10 injured in Russian attack on Zaporizhzhia"
+                }
+              ]
+            },
+            {
+              "title_ko": "러시아 페름주 대형 전기모터 공장 화재…2명 부상, 원인 불명",
+              "title_orig": "В Пермском крае загорелся один из крупнейших в России заводов по выпуску электродвигателей для нефтегазовой и атомной промышленности",
+              "summary": "29일 밤 늦게 페름주 리스바의 대형 전기모터 공장에서 불이 나 약 2,000㎡가 탔다. 지역 비상사태부는 121명과 장비 29대를 투입해 약 2시간 반 만에 진화했고 15명이 대피, 2명이 다쳤다고 밝혔다. 원인은 알려지지 않았으며, 텔레그램 매체 Astra는 영상 분석을 근거로 석유가스·원전용 전기모터를 만드는 '엘렉트로탸즈마시-프리보드'로 추정했다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-29",
+              "links": [
+                {
+                  "outlet": "The Moscow Times",
+                  "url": "https://ru.themoscowtimes.com/2026/11/30/v-permskom-krae-zagorelsya-odin-iz-krupneyshih-v-rossii-zavodov-po-vypusku-a813200",
+                  "title": "В Пермском крае загорелся один из крупнейших в России заводов по выпуску электродвигателей"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-west",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (2) 서유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "스페인 총선 개표 사실상 마무리…국민당 132석 1위, 복스 52석, 사회당 116석",
+              "title_orig": "Spain's Popular Party wins election, secures majority with far-right Vox",
+              "summary": "아침 출구조사로 전해진 스페인 조기 총선의 개표가 사실상 끝났다. dpa 기준 개표 99.9% 시점에 국민당(PP)이 132석, 극우 복스가 52석, 사회노동당(PSOE)이 116석을 얻어 PP·복스 합계가 184석으로 과반(176석)을 넘었고, 투표율은 약 80%로 2023년보다 13%포인트 높았다. 산체스 총리는 패배를 인정하며 '우리 나라에 슬픈 밤'이라고 했고, 페이호 대표는 복스와 협력 조건을 합의한 뒤 의회 총리 선출을 거쳐야 하며, 연정이 성사되면 프랑코 사후 처음으로 극우 정당이 스페인 정부에 참여한다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-29",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Tagesspiegel (dpa)",
+                  "url": "https://www.tagesspiegel.de/internationales/dpa-premier-sanchez-raumt-niederlage-einrechtes-bundnis-gewinnt-parlamentswahl-in-spanien-16341708.html",
+                  "title": "Premier Sánchez räumt Niederlage ein: Rechtes Bündnis gewinnt Parlamentswahl in Spanien"
+                },
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox",
+                  "title": "Spain's Popular Party wins election, secures majority with far-right Vox"
+                },
+                {
+                  "outlet": "ANSA",
+                  "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/la-spagna-in-massa-al-voto.-esulta-il-pp-vinceremo-le-elezioni-e-feijoo-sara-premier_ad0e153d-a7d0-4876-8e0e-da8e2e5fca05.html",
+                  "title": "La Spagna in massa al voto. Esulta il Pp"
+                }
+              ]
+            },
+            {
+              "title_ko": "멜로니, 스페인 우파 승리에 \"페이호·아바스칼과 함께 일할 준비\"…이탈리아 정계 반응",
+              "title_orig": "Meloni agli amici Feijóo e Abascal: 'Pronti a lavorare insieme'",
+              "summary": "멜로니 이탈리아 총리는 스페인 총선에서 승리한 국민당 페이호 대표와 복스 아바스칼 대표를 '친구'라 부르며 함께 일할 준비가 돼 있다고 밝혔다. 포르자 이탈리아 소속 타야니 외무장관은 페이호에게 전화해 유럽인민당 전체의 큰 승리라고 평가했고, 레가의 살비니 대표는 X에 산체스 퇴출을 환영하는 글을 올렸다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-29",
+              "links": [
+                {
+                  "outlet": "ANSA",
+                  "url": "https://www.ansa.it/sito/notizie/politica/2026/11/29/meloni-agli-amici-feijoo-e-abascal-pronti-a-lavorare-insieme_50f36b88-76c8-4ad4-9781-6d950d87bfc0.html",
+                  "title": "Meloni agli amici Feijóo e Abascal: 'Pronti a lavorare insieme'"
+                }
+              ]
+            },
+            {
+              "title_ko": "메르츠 독일 총리 로마 방문…교황 알현 뒤 멜로니와 회담, EU 장기예산 이견",
+              "title_orig": "Kanzler in Rom: Katholik Merz zur Audienz beim Papst - und dann bei Meloni",
+              "summary": "메르츠 독일 총리는 30일 로마를 방문해 현지 시각 오전 9시 교황 레오 14세를 비공개로 알현하고 이어 멜로니 총리와 회담할 예정이다. 의제는 우크라이나 전쟁과 2028~2034 EU 장기예산으로, dpa는 메르츠가 초안의 추가 삭감을, 멜로니가 이에 반대하는 입장이어서 12월 브뤼셀 정상회의에서 충돌이 예상된다고 전했다.",
+              "published": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "Handelsblatt (dpa)",
+                  "url": "https://www.handelsblatt.com/politik/international/kanzler-in-rom-katholik-merz-zur-audienz-beim-papst-und-dann-bei-meloni/100273603.html",
+                  "title": "Kanzler in Rom: Katholik Merz zur Audienz beim Papst - und dann bei Meloni"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "영국 노동연금부 사이버 공격으로 온라인 서비스 48시간 넘게 마비",
+              "title_orig": "Department for Work and Pensions deploys extra staff to operate helplines after cyber attack took down online services",
+              "summary": "영국 노동연금부(DWP)는 토요일 '고의적 공격'을 받았다고 확인했으며, 국민연금·유니버설 크레딧·개인독립수당(PIP) 온라인 서비스가 48시간 넘게 중단됐다. 노동연금부는 연금·수당 지급은 정상이고 개인정보 유출 증거는 없다고 밝혔으며, 월요일 긴급 문의에 대응하려고 전화 상담 인력을 늘렸다. 국가사이버안보센터 등이 조사 중이고 총리실은 다른 부처가 표적이 됐다는 증거는 없다고 했다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-28",
+              "links": [
+                {
+                  "outlet": "LBC",
+                  "url": "https://www.lbc.co.uk/article/dwp-cyber-attack-benefits-helpline-5HjdnhQ_2/",
+                  "title": "Department for Work and Pensions deploys extra staff to operate helplines after cyber attack took down online services"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "latam",
+      "part": "2. 권역별 뉴스",
+      "name": "5) 중남미",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "에콰도르 지방선거 예비 개표: 여당 ADN 도지사 다수 확보, 키토·쿠엥카는 코레아계 앞서고 과야킬 초접전",
+              "title_orig": "Noboa gana en varias provincias de Ecuador pero el correísmo conserva ciudades principales",
+              "summary": "아침 이후 지방선거 예비 개표 결과가 나왔다. EFE에 따르면 노보아 대통령의 여당 ADN은 과야스·로하·툰구라우아 도지사직을 확보했고 다른 5개 도에서도 앞서 있지만, 키토(개표 85%에서 파벨 무뇨스 약 39.9%)와 쿠엥카에서는 코레아 전 대통령 계열 후보들이 선두다. 과야킬은 AFP 기준 개표 88%에서 ADN 신티아 비테리 36.29%, 코레아계 피오렐라 이카사 36.05%로 격차가 계속 줄고 있으며, 비테리는 승리를 선언했고 이카사는 공식 결과를 기다리자고 했다. 수치는 모두 선관위(CNE)의 예비 집계다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-29",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/america/agencias/2026/11/30/noboa-gana-en-varias-provincias-de-ecuador-pero-el-correismo-conserva-ciudades-principales/",
+                  "title": "Noboa gana en varias provincias de Ecuador pero el correísmo conserva ciudades principales"
+                },
+                {
+                  "outlet": "Diario Libre",
+                  "url": "https://www.diariolibre.com/mundo/america-latina/2026/11/30/daniel-noboa-y-resultados-de-elecciones-locales-en-ecuador/3735422",
+                  "title": "Daniel Noboa y resultados de elecciones locales en Ecuador"
+                }
+              ]
+            },
+            {
+              "title_ko": "부켈레, 아이티 갱단에 '무기 내려놓고 납치 기술자 넘기라'…불응 시 경고",
+              "title_orig": "Bukele threatens Haitian gang members if they do not surrender",
+              "summary": "나이브 부켈레 엘살바도르 대통령이 29일 SNS에서 아이티 갱단원들에게 무기를 내려놓고, 10월 18일 매복 공격으로 납치된 엘살바도르 기술자 4명을 살려서 넘기라고 요구했다. 그러면 엘살바도르군이 아이티에서 철수하겠다고 했고, 응하지 않으면 '다음에 일어날 일은 아름답지 않을 것'이라고 경고했다. 엘살바도르는 10월 21일부터 약 2,500명을 아이티에 파병했으며, 인권단체와 유엔은 파병이 민간인을 위험에 빠뜨릴 수 있다고 우려한다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-29",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender",
+                  "title": "Bukele threatens Haitian gang members if they do not surrender"
+                }
+              ]
+            },
+            {
+              "title_ko": "콜롬비아 데 라 에스피엘라 대통령 '경호 마피아 끝났다'…수천 건 경호 체계 해제, 페트로 측과 공방",
+              "title_orig": "De la Espriella anuncia retiro de esquemas de seguridad para aquellos que no tienen riesgo",
+              "summary": "아벨라르도 데 라 에스피엘라 콜롬비아 대통령은 보고타의 퇴역 군경 행사에서 위험이 없는 인사들의 경호 체계 수천 건을 해제했고 계속 점검하겠다고 밝혔다. 국가보호단(UNP) 직원의 45%를 퇴역 군경 출신으로 채우겠다는 목표도 말했다. 구스타보 페트로 전 대통령은 앞서 자신의 경호 자원이 줄었다고 주장했으나, 대통령 대변인 밀러 소토는 전직 대통령 경호는 그대로이고 평생 경호가 법으로 보장된다고 반박했다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-29",
+              "links": [
+                {
+                  "outlet": "El Universal",
+                  "url": "https://www.eluniversal.com.co/colombia/2026/11/29/de-la-espriella-anuncia-retiro-de-esquemas-de-seguridad-para-aquellos-que-no-tienen-riesgo/",
+                  "title": "De la Espriella anuncia retiro de esquemas de seguridad para aquellos que no tienen riesgo"
+                }
+              ]
+            },
+            {
+              "title_ko": "아르헨티나 산티이 비서실장 '불리치 합류는 모두가 밀레이 재선에 정렬돼야 한다는 전제'",
+              "title_orig": "Javier Milei y sus medidas, en vivo: el Presidente dijo que la Argentina tuvo un “mes de julio muy malo”",
+              "summary": "디에고 산티이 아르헨티나 비서실장(내각수반)은 패트리시아 불리치가 선거 기반을 넓혀 주지만, 정치 진영 모두가 밀레이 대통령의 재선에 정렬돼 있어야 한다고 조건을 달았다. 불리치는 재선해야 할 것은 '프로젝트'라고 말했고, 자신이 대통령이 되는 구상은 지금은 접어두자고 했다. 이 발언은 라 나시온의 실시간 중계에 실렸다.",
+              "published": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "La Nación",
+                  "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-presidente-dijo-que-la-argentina-tuvo-un-mes-de-julio-muy-malo-nid30112026/",
+                  "title": "Javier Milei y sus medidas, en vivo: el Presidente dijo que la Argentina tuvo un “mes de julio muy malo”"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "아르헨티나 LNG 최종투자결정 30일 서명 예정…507억 달러, 역대 최대 민간 투자",
+              "title_orig": "Argentina LNG: mañana firma la mayor inversión privada de la historia argentina",
+              "summary": "YPF, 이탈리아 에니(ENI), 아부다비 ADNOC 계열 XRG가 30일 대통령궁에서 아르헨티나 LNG 사업의 최종투자결정(FID)에 서명할 예정이며 밀레이 대통령이 참석한다. 총투자액은 507억 5,000만 달러로 24년에 걸쳐 집행되고, 리오네그로주 앞바다에 부유식 액화설비 2기(연 1,200만 톤)를 두며 첫 선적은 2030년 중반으로 잡혀 있다. 지분은 YPF 36%, ENI와 XRG 각 32%이며, YPF는 가동 후 연 약 100억 달러 수출을 기대한다.",
+              "published": "2026-11-29",
+              "event_date": "2026-11-30",
+              "figure": "507억 5,000만 달러 (24년 집행 계획)",
+              "source": "La Nación 보도",
+              "links": [
+                {
+                  "outlet": "La Nación",
+                  "url": "https://www.lanacion.com.ar/economia/argentina-lng-manana-firma-la-mayor-inversion-privada-de-la-historia-argentina-nid29112026/",
+                  "title": "Argentina LNG: mañana firma la mayor inversión privada de la historia argentina"
+                }
+              ]
+            },
+            {
+              "title_ko": "볼리비아 운송노조 디젤값 인상 반발…30일 0시부터 무기한 파업 예고, 정부는 협의 재개",
+              "title_orig": "Transportistas van a una huelga indefinida contra el alza del precio del diésel en Bolivia",
+              "summary": "볼리비아 운송노조는 9개 주에서 30일 0시부터 무기한 파업과 도로 봉쇄에 들어가겠다고 밝혔다. 이들은 디젤 가격을 보조금 폐지 이전 수준(리터당 17.95볼리비아노)으로 되돌리고 가격 산정 공식을 정한 대통령령 5716호를 폐지하라고 요구한다. 로드리고 파스 대통령은 물러서지 않겠다고 했지만, 정부는 월요일 오후 2시(현지) 협의를 다시 열고 디젤 가격 공식을 평가할 용의가 있다고 밝혔다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/america/agencias/2026/11/29/transportistas-van-a-una-huelga-indefinida-contra-el-alza-del-precio-del-diesel-en-bolivia/",
+                  "title": "Transportistas van a una huelga indefinida contra el alza del precio del diésel en Bolivia"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "교황 레오 14세, 페루 북부 엘니뇨 홍수 피해 가족에 위로 메시지",
+              "title_orig": "El papa León XIV expresa solidaridad con las familias afectadas por las inundaciones en el norte de Perú",
+              "summary": "교황청 대사가 29일 피우라·툼베스 대주교에게 전화로 교황 레오 14세의 위로 메시지를 전했다. 페루 북부에는 26일 밤부터 폭우가 이어져 피우라에서 약 2,000가구가 피해를 입었고, 툼베스에서는 이재민 324명이 발생했다. 인데시(INDECI)에 따르면 치라강과 툼베스강이 적색경보 수위를 넘었으며 893개 지구에 비상사태가 선포됐다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-29",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/peru/2026/11/30/el-papa-leon-xiv-expresa-solidaridad-con-las-familias-afectadas-por-las-inundaciones-en-el-norte-de-peru/",
+                  "title": "El papa León XIV expresa solidaridad con las familias afectadas por las inundaciones en el norte de Perú"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "페루 피우라 침수 배수 진행…정부 긴급령 준비, 더 센 비 예고",
+              "title_orig": "Vinelli estima que este lunes se evacuaría el agua de Piura mientras se espera más lluvias intensas",
+              "summary": "마르코 비넬리 페루 농업장관은 비가 더 오지 않으면 피우라 시내 침수가 30일 중 빠질 것으로 내다봤다. 그는 이번 폭우가 '폭우 시기의 시작'일 뿐이라며 더 강한 비를 예고했고, 정부가 배수·경보 체계와 장비를 중앙정부 관리로 옮기는 긴급령을 준비 중이라고 밝혔다. 가장 피해가 큰 곳은 이그나시오 메리노와 엘칠칼이며 금요일 이후 1m 이상의 물을 퍼냈다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-29",
+              "links": [
+                {
+                  "outlet": "El Peruano",
+                  "url": "https://elperuano.pe/noticia/309959-vinelli-estima-que-este-lunes-se-evacuaria-el-agua-de-piura-mientras-se-espera-mas-lluvias-intensas",
+                  "title": "Vinelli estima que este lunes se evacuaría el agua de Piura mientras se espera más lluvias intensas"
+                }
+              ]
+            },
+            {
+              "title_ko": "멕시코 과나후아토 이라푸아토 축구장 인근 총격으로 2명 사망",
+              "title_orig": "Convivían en campos de fútbol de Irapuato y los matan a balazos; suman dos ataques en canchas",
+              "summary": "29일 오후 5시 직전 과나후아토주 이라푸아토의 산 가브리엘 지구 축구장 가장자리에서 어울리던 남성 2명이 차량으로 온 무장 괴한의 총격에 숨졌다. 동기는 알려지지 않았고 범인은 달아났으며 주 검찰이 현장 감식을 했다. 일주일 전에도 이 도시의 다른 축구장에서 경기 후 모여 있던 사람들에게 총격이 있어 1명이 숨졌다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-29",
+              "links": [
+                {
+                  "outlet": "Periódico AM",
+                  "url": "https://www.am.com.mx/irapuato/2026/11/29/convivian-en-campos-de-futbol-de-irapuato-y-los-matan-a-balazos-suman-dos-ataques-en-canchas-1871999.html",
+                  "title": "Convivían en campos de fútbol de Irapuato y los matan a balazos; suman dos ataques en canchas"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "middle-east",
+      "part": "2. 권역별 뉴스",
+      "name": "6) 중동",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "이스라엘 연정 협상: 아이젠코트-초정통파 협상 합의 없이 종료, 베넷 '합의 확인 전 서명 안 해'",
+              "title_orig": "Bennett said to inform Eisenkot he won't sign coalition deal before reviewing Yashar-UTJ agreement",
+              "summary": "아침 이후 연정 구성 협상이 더 복잡해졌다. 아이젠코트의 Yashar와 초정통파 연합(UTJ)의 5시간 협상이 29일 밤 합의 없이 끝났고, 공영 카안은 B'Yachad의 베넷이 이 합의 내용을 확인하기 전에는 연정 합의서에 서명하지 않겠다고 아이젠코트에게 전했다고 보도했다. 아이젠코트는 12월 6일 시한을 맞추기 위해 수요일(12/2)까지 헤르조그 대통령에게 구성 사실을 알리는 것을 목표로 하며, 시한을 넘기면 최대 14일 연장을 요청할 수 있다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-29",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog_entry/bennett-said-to-inform-eisenkot-he-wont-sign-coalition-deal-before-reviewing-yashar-utj-agreement/",
+                  "title": "Bennett said to inform Eisenkot he won't sign coalition deal before reviewing Yashar-UTJ agreement"
+                },
+                {
+                  "outlet": "JTA",
+                  "url": "https://www.jta.org/2026/11/29/israel/eisenkot-pushes-to-meet-dec-6-deadline-to-form-government-as-netanyahu-unity-talks-falter",
+                  "title": "Eisenkot pushes to meet Dec. 6 deadline to form government as Netanyahu unity talks falter"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘, 가자 국제안정화군 시범 진입 승인…라파 시범 지역, 주둔군지위협정 서명",
+              "title_orig": "Israel approves pilot entry of foreign force in Gaza for 'disarming Hamas'",
+              "summary": "아침에 전해진 내각의 국제안정화군(ISF) 시범 진입 승인 이후 세부 내용이 나왔다. 알자지라는 시범 지역이 가자 남부 라파이고 파견 부대마다 이스라엘의 별도 승인이 필요하며 벤그비르 국가안보장관만 반대표를 던졌다고 이스라엘 매체를 인용해 전했다. 평화위원회의 믈라데노프 가자 고위대표는 이스라엘의 주둔군지위협정(SOFA) 서명을 '의미 있는 한 걸음'이라 환영하면서도 '앞길은 힘들다'고 했다(타임스오브이스라엘 라이브블로그).",
+              "published": "2026-11-30",
+              "event_date": "2026-11-29",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas",
+                  "title": "Israel approves pilot entry of foreign force in Gaza for 'disarming Hamas'"
+                },
+                {
+                  "outlet": "Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog-november-29-2026/",
+                  "title": "Times of Israel liveblog, November 29, 2026"
+                }
+              ]
+            },
+            {
+              "title_ko": "가자 평화위원회 '이스라엘이 이행 지연하면 위임권 반납할 수도'",
+              "title_orig": "Board of Peace threatens to quit Gaza role over Israeli delays",
+              "summary": "평화위원회 가자 고위대표 니콜라이 믈라데노프가 이스라엘이 2025년 10월 휴전 합의상 의무를 이행하지 않으면 가자 재건 감독 위임권을 반납할 수 있다고 경고했다고 이스라엘 매체를 인용해 전했다. 그는 지난 24일 네타냐후 총리에게 보낸 메시지에서 새로운 양보가 아니라 이미 한 약속의 이행을 원한다며 인도주의 기준 충족과 새 팔레스타인 행정·치안 기구의 가자 활동 개시를 요구했다. 위원회는 팔레스타인 테크노크라트 행정위 구성 등을 마쳤지만 행정위는 아직 가자에 들어가지 못했다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-29",
+              "links": [
+                {
+                  "outlet": "Arab News",
+                  "url": "https://www.arabnews.com/middle-east/board-of-peace-threatens-to-quit-gaza-role-over-israeli-delays-3014537",
+                  "title": "Board of Peace threatens to quit Gaza role over Israeli delays"
+                }
+              ]
+            },
+            {
+              "title_ko": "이란 외무 '2일 내 호르무즈 재개 제안은 유효…미국과 새 진전 없어'",
+              "title_orig": "Iran's 'two-day proposal' to open Strait of Hormuz on table, Araghchi says",
+              "summary": "아바스 아락치 이란 외무장관은 29일 테헤란 행사에서 미국이 이란의 요구를 받아들이면 2일 안에 호르무즈 해협을 열겠다는 제안이 '테이블 위에 있다'고 말했고, 미국과의 협상에는 새로운 진전이 없다고 했다. 마수드 페제시키안 대통령은 협상으로 풀겠다면서도 굴욕은 받아들이지 않겠다고 했다(타스님 인용). 제안의 구체적 조건은 공개되지 않았다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-29",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says",
+                  "title": "Iran's 'two-day proposal' to open Strait of Hormuz on table, Araghchi says"
+                }
+              ]
+            },
+            {
+              "title_ko": "예멘 대통령 '후티 패배 때까지 작전 지속'…사우디 연합군 24곳 타격, 후티는 제다항 공격 주장",
+              "title_orig": "Yemen president to continue military operations 'until Houthis defeated'",
+              "summary": "아침 이후 사우디-후티 교전이 이어졌다. 라샤드 알알리미 예멘 대통령은 독립기념일 연설에서 후티가 패배하고 국가 권위가 회복될 때까지 군사작전을 계속하겠다고 했고, 사우디 주도 연합군은 일요일 라스이사항을 포함해 24곳을 타격했으며 월요일 자정 직후에도 16곳을 파괴했다고 밝혔다. 후티는 제다항과 동부주 가스시설 2곳을 공격했다고 주장하며 선사들에 사우디 홍해 항구에서 철수하라고 촉구했으나, 사우디는 확인하지 않았고 피해 보고도 없다. 양측의 전과 주장은 독립적으로 검증되지 않았다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-29",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated",
+                  "title": "Yemen president to continue military operations 'until Houthis defeated'"
+                },
+                {
+                  "outlet": "The New Arab",
+                  "url": "https://www.newarab.com/news/saudi-coalition-houthis-trade-strikes-after-evacuation-warnings",
+                  "title": "Saudi coalition, Houthis trade strikes after evacuation warnings"
+                },
+                {
+                  "outlet": "Business Recorder",
+                  "url": "https://www.brecorder.com/news/40451269/yemens-houthis-say-they-attacked-saudi-arabias-jeddah-port",
+                  "title": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "이스라엘, 새 법에 따라 팔레스타인인에 첫 사형 구형 방침",
+              "title_orig": "Israel to seek death penalty for Palestinian in first case under new law",
+              "summary": "이스라엘군은 9월 서안에서 정착민을 총격 살해한 혐의의 카드리 사마라를 군사법정에서 사형 구형 방침으로 기소하겠다고 유족에게 통보했다. 이 법은 3월 크네세트에서 62대 48로 통과됐고 5월 군 명령 개정으로 사형이 필수형이 됐으며, 이스라엘인이 팔레스타인인을 살해한 경우에는 같은 형이 적용되지 않는다. 벤그비르 장관은 '역사적인 날'이라고 했고, 폴커 튀르크 유엔 인권최고대표는 이 법이 깊이 차별적이라고 비판했다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-29",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law",
+                  "title": "Israel to seek death penalty for Palestinian in first case under new law"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘군 참모총장 '정부가 정착민 폭력 대응을 군에 떠넘겨'",
+              "title_orig": "IDF chief says government leaving army to fight settler violence 'alone' — report",
+              "summary": "채널12는 에얄 자미르 참모총장이 금요일 서안 정착민 폭력 급증 관련 회의에서 정부가 군에 이 싸움을 '혼자 하도록 내버려 두고' 있다고 말했다고 전했다. 그는 정치 지도부의 지원이 없어 지침은 많이 내려오지만 현장에서 달라지는 것은 없다고 했다고 한다. 중부군 유다·사마리아 사단장 코비 헬러 준장은 일부 폭도가 조직적으로 돌과 타이어를 미리 준비한다고 말했다. 자미르의 직접 공개 발언이 아니라 채널12 보도를 인용한 내용이다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-27",
+              "links": [
+                {
+                  "outlet": "Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog_entry/idf-chief-says-government-leaving-army-to-fight-settler-violence-alone-report/",
+                  "title": "IDF chief says government leaving army to fight settler violence 'alone' — report"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "이란 혁명수비대 '유조선 3척 호르무즈서 기뢰 접촉' 주장…미 중부사령부는 이란 무인정 격파 발표",
+              "title_orig": "US forces strike Iranian drone attempting to drop sea mines in Strait of Hormuz",
+              "summary": "미 중부사령부(CENTCOM)는 혁명수비대가 기뢰를 설치하려 띄운 이란 무인 수상정을 미군기가 정밀 유도탄으로 설치 전에 파괴했다며 영상을 공개했다. 이란 혁명수비대는 이와 별개로 29일 유조선 3척이 호르무즈 해협에서 기뢰를 건드려 폭발했다고 주장했으며, 이란 해군은 이를 '비인가 항로'와 CENTCOM의 보장 탓이라고 했다. 유조선 피해는 이란 측 주장으로 독립적 확인이 없다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-29",
+              "links": [
+                {
+                  "outlet": "Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog_entry/us-forces-strike-iranian-drone-attempting-to-drop-sea-mines-in-strait-of-hormuz/",
+                  "title": "US forces strike Iranian drone attempting to drop sea mines in Strait of Hormuz"
+                },
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/news/mena/2026/11/30/live-iran-war-saudi-riyadh-houthi-missile/",
+                  "title": "Middle East latest: Houthis claim attacks on Saudi gas facilities and military sites"
+                }
+              ]
+            },
+            {
+              "title_ko": "소말리아 해적이 납치한 UAE 선사 화물선 풀려나…선원 19명 안전",
+              "title_orig": "Somali Pirates Release UAE-Owned Cargo Ship in Gulf of Aden, Crew Safe",
+              "summary": "아침 리포트에서 해적이 통제 중이라고 전한 '마르사 비르고'호가 풀려났다. 소말리아 매체 가로웨온라인은 영국 해상무역작전센터(UKMTO)의 갱신 공지를 인용해 무장 괴한들이 선박을 떠났고 선박이 목적지를 향해 항해를 재개했으며 선원 19명이 모두 안전하다고 전했다. 몸값 지급 여부는 보도에 나오지 않는다.",
+              "published": "2026-11-29",
+              "event_date": "2026-11-29",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Garowe Online",
+                  "url": "https://www.garoweonline.com/en/news/somalia/somali-pirates-release-uae-owned-cargo-ship-in-gulf-of-aden-crew-safe",
+                  "title": "Somali Pirates Release UAE-Owned Cargo Ship in Gulf of Aden, Crew Safe"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "africa",
+      "part": "2. 권역별 뉴스",
+      "name": "7) 아프리카",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "튀니지 스팍스서 생활비·자유 위축 항의 집회…12월 17일까지 전국 순회 예정",
+              "title_orig": "Hundreds of Tunisians rally in Sfax over cost of living, shrinking freedoms",
+              "summary": "29일 튀니지 스팍스에서 수백 명이 튀니지노총(UGTT) 지역지부, 인권연맹(LTDH), 전국언론인노조(SNJT)의 호소로 모여 생활비 부담과 집회·노조 활동 제한, 기자·변호사 등에 대한 '불공정 재판'을 규탄했다. 집회 슬로건은 '또 다른 튀니지는 가능하다'였고, 12월 17일 혁명 기념일까지 전국 순회 집회가 예정돼 있다. 인권단체들은 2021년 카이스 사이에드 대통령의 권력 장악 이후 자유가 후퇴했다고 본다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-29",
+              "links": [
+                {
+                  "outlet": "Africanews",
+                  "url": "https://www.africanews.com/2026/11/30/hundreds-of-tunisians-rally-in-sfax-over-cost-of-living-shrinking-freedoms/",
+                  "title": "Hundreds of Tunisians rally in Sfax over cost of living, shrinking freedoms"
+                }
+              ]
+            },
+            {
+              "title_ko": "남아공 DA의 GNU 이탈 가능성에 분석가들 '곧 떠나긴 어렵다' vs '내년 6월 전 실패'",
+              "title_orig": "'Too important to abandon': DA unlikely to quit GNU despite coalition tensions – analyst",
+              "summary": "아침 리포트에서 전한 민주동맹(DA)의 국민통합정부(GNU) 잔류 재검토를 두고 분석가들의 전망이 나왔다. 웁니사(Unisa)의 디르크 코체 교수는 DA가 GNU 참여로 성장해 왔기 때문에 곧 떠나지는 않을 것이라고 봤고, 독립 분석가 구디너프 마셰고는 GNU가 내년 6월 전에 실패할 실험이라고 전망했다. 기오르딘 힐루이스 DA 대표가 주말에 잔류 문제를 논의하겠다고 하면서 탈퇴설이 퍼졌으며, 이번 기사에 ANC나 DA의 새 공식 발표는 없다.",
+              "published": "2026-11-30",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Citizen",
+                  "url": "https://www.citizen.co.za/news/south-africa/politics/da-unlikely-to-quit-gnu-despite-coalition-tensions/",
+                  "title": "'Too important to abandon': DA unlikely to quit GNU despite coalition tensions – analyst"
+                }
+              ]
+            },
+            {
+              "title_ko": "나이지리아 야권 ADC 캠프, 선관위 모의선거 결과 시트 문제 제기",
+              "title_orig": "ADC-PCC Faults Mock Poll, Says Results Sheets Has No Visible Image Metadata",
+              "summary": "나이지리아 야당 ADC의 대선캠프는 선거관리위원회(INEC)가 11월 28일 실시한 모의선거의 개표결과 공개 시스템(IReV)에 올라온 결과 시트 37,712장을 검토했더니 이미지에 카메라·시간·GPS 메타데이터가 보이지 않았다고 주장했다. ADC 전략소통국장 프랭크 샤이부는 INEC가 변조가 은폐될 수 없음을 입증해야 한다고 말했지만, 메타데이터 부재만으로 변조의 증거가 되는 것은 아니라는 단서도 달았다. 기사에는 INEC의 반론이 없으며 대선 투표일은 2027년 1월 16일이다.",
+              "published": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "ThisDay",
+                  "url": "https://www.thisdaylive.com/2026/11/30/adc-pcc-faults-mock-poll-says-results-sheets-has-no-visible-image-metadata/",
+                  "title": "ADC-PCC Faults Mock Poll, Says Results Sheets Has No Visible Image Metadata"
+                }
+              ]
+            },
+            {
+              "title_ko": "나이지리아 야권, 아칸데의 '티누부 10년 더' 발언 반발",
+              "title_orig": "ADC, APM Condemn Akande's Call for 10 More Years for Tinubu",
+              "summary": "비시 아칸데 전 오순주 주지사가 티누부 대통령이 10년 더 재임해야 한다고 말했다고 보도되자 야권이 반발했다. ADC 캠프 대변인 콜라 올로봉미얀은 헌법이 4년 임기 2회만 허용한다며 '대리 3선'을 받아들이지 않겠다고 했고, 마킨데 캠프 대변인 리처드 이헤디와는 정권 연장 계획이 드러난 것이라고 주장했다. 모두 야권 측 주장이며 기사에 아칸데나 티누부의 입장은 없다.",
+              "published": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "ThisDay",
+                  "url": "https://www.thisdaylive.com/2026/11/30/adc-apm-condemn-akandes-call-for-10-more-years-for-tinubu/",
+                  "title": "ADC, APM Condemn Akande's Call for 10 More Years for Tinubu"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "단고테 정유소 12월 1일 상장 앞두고 휘발유·경유 도매가 인하",
+              "title_orig": "Dangote, others cut petrol prices as refinery lists on NGX tomorrow",
+              "summary": "나이지리아 증시 상장을 하루 앞두고 단고테와 다른 저유소들이 휘발유·경유 가격을 내렸다. 라고스에서 단고테 휘발유는 리터당 1,059나이라에서 1,035나이라로 내렸고, 7개 저유소 경유 평균은 4.57% 하락한 1,564.56나이라가 됐다. 다만 주유소 소매가는 라고스 등에서 여전히 1,200나이라 이상이며, 독립석유마케터협회(IPMAN) 회장은 인하폭이 아직 크지 않다고 했다. 정유소는 12월 1일 나이지리아거래소(NGX) 메인보드에서 거래를 시작한다.",
+              "published": "2026-11-30",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Daily Trust",
+                  "url": "https://dailytrust.com/dangote-others-cut-petrol-prices-as-refinery-lists-on-ngx-tomorrow/",
+                  "title": "Dangote, others cut petrol prices as refinery lists on NGX tomorrow"
+                }
+              ]
+            },
+            {
+              "title_ko": "나이지리아 국세청, 1~11월 세수 38조 8,700억 나이라…연간 목표의 95.5%",
+              "title_orig": "NRS Hits N38.87tn Revenue in 11 Months, Nears 2026 Revenue Target",
+              "summary": "나이지리아 국세청(NRS)은 1월부터 11월 25일까지 38조 8,700억 나이라를 거둬 연간 목표 40조 7,100억 나이라의 95.5%를 달성했다고 밝혔다. 비석유 세수는 21조 3,400억 나이라, 비세금 수입은 10조 4,500억 나이라로 목표를 22% 넘겼다. 자쿠 아데디지 국세청장은 전자인보이스와 세제 개혁이 납세 순응도를 높였다며 목표 달성을 자신했다.",
+              "published": "2026-11-30",
+              "figure": "38조 8,700억 나이라 (1월~11월 25일 누계, 연간 목표 대비 95.5%)",
+              "source": "나이지리아 국세청(NRS)",
+              "links": [
+                {
+                  "outlet": "ThisDay",
+                  "url": "https://www.thisdaylive.com/2026/11/30/nrs-hits-n38-87tn-revenue-in-11-months-nears-2026-revenue-target/",
+                  "title": "NRS Hits N38.87tn Revenue in 11 Months, Nears 2026 Revenue Target"
+                }
+              ]
+            },
+            {
+              "title_ko": "요하네스버그 12월 1일부터 물 요금 인상·2단계 제한…소상공인 우려",
+              "title_orig": "Small businesses spooked by new Joburg water tariffs",
+              "summary": "요하네스버그에서 12월 1일부터 새 물 요금과 2단계 제한이 시행된다. 월 6,000리터 무료 혜택이 있던 가구는 킬로리터당 7.80랜을 내야 하며, 월 10,000리터를 쓰는 가구는 요금이 134.48랜에서 196.72랜으로 오른다. 세차장 등 소상공인은 가격을 10% 이상 올리거나 인력을 줄여야 할 수 있다고 우려하고, 시는 누수 복구를 서두르고 있다고 밝혔다.",
+              "published": "2026-11-30",
+              "event_date": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "TimesLIVE",
+                  "url": "https://www.timeslive.co.za/news/south-africa/2026-11-30-small-businesses-spooked-by-new-joburg-water-tariffs/",
+                  "title": "Small businesses spooked by new Joburg water tariffs"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "콩고민주공화국 에볼라 사망 6,000명 넘어…WHO, 30일 동부서 백신 시험 개시",
+              "title_orig": "Ebola kills over 6,000 in DR Congo's worst-ever outbreak",
+              "summary": "콩고 당국 집계는 확진 12,254명, 사망 6,025명으로 아침 리포트와 같지만, 새로 회복자 3,387명과 치명률 약 50%가 확인됐다. 세계보건기구(WHO)는 실험용 백신 2종이 월요일 동부 콩고에서 시험에 들어간다고 밝혔고, 우간다는 금요일 모더나 mRNA 백신 시험을 시작했다. 분쟁지역 추적이 어려워 실제 사망자가 더 많을 수 있다고 보건·구호 관계자들은 말한다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-28",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Malay Mail",
+                  "url": "https://www.malaymail.com/news/world/2026/11/30/ebola-kills-over-6000-in-dr-congos-worst-ever-outbreak/245275",
+                  "title": "Ebola kills over 6,000 in DR Congo's worst-ever outbreak"
+                }
+              ]
+            },
+            {
+              "title_ko": "감비아 여성들, 플라스틱 폐기물을 생계로 바꾼다",
+              "title_orig": "How Gambian women turn plastic waste into livelihoods",
+              "summary": "감비아 바코테 쓰레기장에서 38세 아미나 케이타는 플라스틱을 모아 하루 500달라시(약 6.65달러)를 번다. 1997년 시작된 여성 이니셔티브에는 현재 1,000명 넘게 참여하고, 한 재활용 업체는 하루 약 30톤을 수거한다. 감비아는 2015년 비닐봉지를 금지했지만 연 2만 2,800톤가량의 플라스틱 폐기물 대부분이 환경으로 샌다고 IMF 2025년 보고서가 추정했으며, 기사는 재활용이 폐기물 수거와 집행을 대체할 수 없다고 짚는다.",
+              "published": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/11/30/how-gambian-women-turn-plastic-waste-into-livelihoods",
+                  "title": "How Gambian women turn plastic waste into livelihoods"
+                }
+              ]
+            },
+            {
+              "title_ko": "줄루 왕, 콰줄루나탈 전통지도자회의 의장 루퍼트 신가 별세 추모",
+              "title_orig": "King Misuzulu pays tribute to Inkosi Rubert Sifiso Shinga",
+              "summary": "남아공 콰줄루나탈주 전통지도자회의 의장을 맡아 온 인코시 루퍼트 시피소 신가가 일요일 63세로 숨졌다. 사인은 공개되지 않았다. 그는 2000년부터 신가 씨족 수장이었고 2022년부터 전통지도자회의 의장이었으며, 미수줄루 줄루 왕실은 '깊은 슬픔'으로 부고를 받았다고 밝혔다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-29",
+              "links": [
+                {
+                  "outlet": "TimesLIVE",
+                  "url": "https://www.timeslive.co.za/news/south-africa/2026-11-30-king-misuzulu-pays-tribute-to-inkosi-rubert-sifiso-shinga/",
+                  "title": "King Misuzulu pays tribute to Inkosi Rubert Sifiso Shinga"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "남아공 세인트루시아서 하마가 러시아 관광객 사망시켜",
+              "title_orig": "Hippo kills Russian tourist in St Lucia attack",
+              "summary": "토요일(11/28) 밤 11시 5분경 남아공 콰줄루나탈주 세인트루시아에서 42세 러시아 여성 관광객이 남편과 숙소로 걷던 중 하마의 공격을 받고 숨졌다. 경찰은 변사 사건 조사에 착수했다. 이시망갈리소 습지공원관리청과 에젬벨로 KZN 야생동물청은 공동성명에서 애도를 표하고 야간 주의를 당부했다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-28",
+              "links": [
+                {
+                  "outlet": "TimesLIVE",
+                  "url": "https://www.timeslive.co.za/news/south-africa/2026-11-30-hippo-kills-russian-tourist-in-st-lucia-attack/",
+                  "title": "Hippo kills Russian tourist in St Lucia attack"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "economy",
+      "part": "3. 경제",
+      "name": "경제",
+      "dashboard": [
+        {
+          "id": "kr",
+          "name": "한국",
+          "en": "KOREA",
+          "tables": [
+            {
+              "name": "주식시장·환율",
+              "rows": [
+                {
+                  "name": "코스피",
+                  "value": "5,221.17",
+                  "change": "+6.21% (+305.49)",
+                  "period": "2026-11-30 종가",
+                  "source": "한국경제",
+                  "url": "https://www.hankyung.com/article/202611309420i"
+                },
+                {
+                  "name": "코스닥",
+                  "value": "736.55",
+                  "change": "+3.89% (+27.56)",
+                  "period": "2026-11-30 종가",
+                  "source": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261130001050"
+                },
+                {
+                  "name": "원/달러 환율",
+                  "value": "1,324.8원",
+                  "change": "-13.1원 (원화 강세, 전일 1,337.9원)",
+                  "period": "2026-11-30 종가 (15:30)",
+                  "source": "서울경제",
+                  "url": "https://www.sedaily.com/article/20120764"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us",
+          "name": "미국",
+          "en": "UNITED STATES",
+          "tables": [
+            {
+              "name": "주식시장",
+              "rows": [
+                {
+                  "name": "S&P 500",
+                  "value": "7,297.49",
+                  "change": "+1.60% (+114.71)",
+                  "period": "2026-11-27 종가 (추수감사절 다음날 조기 폐장)",
+                  "source": "Fox Business",
+                  "url": "https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week"
+                },
+                {
+                  "name": "다우존스 산업평균",
+                  "value": "50,774.94",
+                  "change": "+1.18% (+591.99)",
+                  "period": "2026-11-27 종가 (추수감사절 다음날 조기 폐장)",
+                  "source": "Fox Business",
+                  "url": "https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week"
+                },
+                {
+                  "name": "나스닥 종합",
+                  "value": "24,129.50",
+                  "change": "+2.31% (+543.70)",
+                  "period": "2026-11-27 종가 (추수감사절 다음날 조기 폐장)",
+                  "source": "Fox Business",
+                  "url": "https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week"
+                },
+                {
+                  "name": "러셀 2000",
+                  "value": "2,750.30",
+                  "change": "+1.71% (+46.24)",
+                  "period": "2026-11-27 종가 (추수감사절 다음날 조기 폐장)",
+                  "source": "Fox Business",
+                  "url": "https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week"
+                },
+                {
+                  "name": "VIX",
+                  "value": "23.81",
+                  "change": "-11.16% (-2.99)",
+                  "period": "2026-11-27 종가 (추수감사절 다음날 조기 폐장)",
+                  "source": "Fox Business",
+                  "url": "https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week"
+                },
+                {
+                  "name": "미 국채 10년물 금리",
+                  "value": "4.936%",
+                  "change": "+8.8bp (+1.82%)",
+                  "period": "2026-11-27 종가 (추수감사절 다음날 조기 폐장)",
+                  "source": "Fox Business",
+                  "url": "https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "헤드라인",
+          "note": "",
+          "items": [
+            {
+              "title_ko": "금융당국·금융권, 증안펀드 증액 합의…기존 10.76조원 첫 납입 시작, 증액 규모는 미정",
+              "title_orig": "증안펀드 규모 확대한다…코스피 6%대 급등에 5천피 회복",
+              "summary": "전날까지 '가동 채비'로 보도되던 증안펀드가 30일 금융위원회 긴급 점검회의에서 실제 증액 방침과 납입 개시로 한 단계 진전됐다. 금융회사들은 2020년 조성 이후 처음으로 기존 약정액 10조7,600억원의 납입에 들어갔고, 추가 증액은 산업은행 등을 중심으로 마련하기로 했다. 구체적인 증액 금액은 공개되지 않았으며 시장에서는 20조~40조원 안팎의 기대가 거론된다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-30",
+              "figure": "기존 약정 10.76조원, 시장 기대 증액 20조~40조원",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "한국경제",
+                  "url": "https://www.hankyung.com/article/202611309420i",
+                  "title": "증안펀드 규모 확대한다…코스피 6%대 급등에 5천피 회복"
+                },
+                {
+                  "outlet": "중앙이코노미뉴스",
+                  "url": "https://www.joongangenews.com/news/articleView.html?idxno=567618",
+                  "title": "[마감시황] 코스피 5200선 마감…SK하이닉스 11% 급등"
+                }
+              ]
+            },
+            {
+              "title_ko": "국제유가 11월 약 20% 하락 눈앞…OPEC+, 이라크 반대로 2027년 정책 합의 못 해",
+              "title_orig": "Oil heads for first monthly loss in five on Middle East exports",
+              "summary": "일요일 OPEC+ 회의가 이라크가 생산능력 평가를 막아 합의 없이 끝난 뒤, 30일 국제유가는 11월 한 달 약 20% 내려 6월 이후 첫 월간 하락을 기록할 전망이다. 걸프 산유국의 원유 수출이 호르무즈 해협 유조선 피습과 사우디 시설 공격에도 하루 약 1,500만 배럴로 유지돼 재고가 늘 것이라는 관측이 하락 배경이다. 활발히 거래되는 브렌트 2월물은 배럴당 90.46달러, 미 WTI는 82.96달러 수준이며, 10월에는 이란 전쟁 확전 우려로 110달러를 넘었다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-30",
+              "figure": "브렌트 2월물 90.46달러, WTI 82.96달러, 11월 약 -20%",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Business Recorder",
+                  "url": "https://www.brecorder.com/news/40451259/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports?v=qjrL97onN6s7ntkhniSj6Qx6",
+                  "title": "Oil heads for first monthly loss in five on Middle East exports"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "한국 주식시장",
+          "note": "",
+          "items": [
+            {
+              "title_ko": "코스피 6.21% 급등한 5,221.17 마감…외국인 약 3조원 순매수, 코스닥 3.89% 상승",
+              "title_orig": "[마감시황] 돌아온 외국인 '3.2조' 베팅…코스피 5221.17 마감",
+              "summary": "코스피가 5,000선을 회복해 5,221.17로 마감했고 코스닥은 736.55로 3.89% 올랐다. 지난 금요일 미 필라델피아 반도체지수 급등과 증안펀드 증액 기대가 겹치며 외국인이 코스피에서 약 3조원(매체별 2.9조~3.2조원)을 순매수했고, 개인과 기관은 순매도했다. 장중 12시 16분 매수 사이드카가 발동됐으며 SK하이닉스는 11.44%, 삼성전자는 7.04% 올랐다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-30",
+              "figure": "코스피 5,221.17(+6.21%), 코스닥 736.55(+3.89%)",
+              "links": [
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261130001050",
+                  "title": "[마감시황] 돌아온 외국인 '3.2조' 베팅…코스피 5221.17 마감"
+                }
+              ]
+            },
+            {
+              "title_ko": "원/달러 환율 13.1원 급락한 1,324.8원 마감…증시 급등·월말 수출업체 달러 매도",
+              "title_orig": "코스피 급등에 환율 1324.8원 마감…달러 매수 되돌리며 13원 급락",
+              "summary": "원/달러 환율이 1,335.0원에 개장해 오전 한때 1,340원을 넘었다가 오후 들어 급락하며 1,324.8원에 마감했다. 코스피 급등과 외국인 주식 순매수, 월말 수출업체의 달러 매도가 겹쳤고, 삼성전자 배당 송금을 겨냥해 쌓였던 달러 매수 포지션도 예상보다 약한 송금 수요 탓에 정리됐다. 12월 FOMC와 지연된 배당 송금이 다시 환율을 끌어올릴 변수로 꼽힌다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-30",
+              "figure": "1,324.8원 (-13.1원)",
+              "links": [
+                {
+                  "outlet": "서울경제",
+                  "url": "https://www.sedaily.com/article/20120764",
+                  "title": "코스피 급등에 환율 1324.8원 마감…달러 매수 되돌리며 13원 급락 [김혜란의 FX]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "미국 주식시장",
+          "note": "",
+          "items": [
+            {
+              "title_ko": "미 증시 선물 상승, 연준 12월 금리 인상 가능성 99% 반영…엔비디아 청문회 주시",
+              "title_orig": "Asia shares extend rally, Nvidia remains a risk",
+              "summary": "30일 아시아 시간대에 S&P 500 선물이 0.5%, 나스닥 선물이 0.8% 오르며 지난주 반등세가 이어지고 있다. 시장은 다음 주 연준 회의에서 금리 인상 가능성을 99%로 반영하고 있고, 미 10년물 금리는 4.936%이다. 이번 주 금요일 11월 고용보고서(예상 +9만 명, 실업률 4.1%)와 화요일 비공개 면담·목요일 상원 청문회에 나서는 엔비디아 젠슨 황 CEO 일정이 주요 변수다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-30",
+              "figure": "S&P 500 선물 +0.5%, 나스닥 선물 +0.8%, 12월 인상 확률 99%",
+              "links": [
+                {
+                  "outlet": "Free Malaysia Today",
+                  "url": "https://www.freemalaysiatoday.com/category/business/2026/11/30/asia-shares-extend-rally-nvidia-remains-a-risk",
+                  "title": "Asia shares extend rally, Nvidia remains a risk"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "주요 기업",
+          "note": "",
+          "items": [
+            {
+              "title_ko": "SK하이닉스, 자사주 일일 매수 주문량 35만주→70만주로 2배 확대",
+              "title_orig": "자사주 매수 두 배로 늘린 하이닉스 5%대 강세…삼전도 동반 상승[종목 NOW]",
+              "summary": "SK하이닉스가 27일 장 마감 후 자사주 일일 매수 주문량을 기존 약 35만주에서 70만주로 늘린다고 밝혔다. 정부가 24일부터 상장사 자사주 일일 매수 한도를 완화한 데 따른 조치다. 30일 오전 주가는 5%대 오르며 120만원 안팎을 회복했고, 종가는 11.44% 상승으로 마감했다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-27",
+              "figure": "일일 매수 35만주→70만주, 30일 종가 +11.44%",
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202611300913111533",
+                  "title": "자사주 매수 두 배로 늘린 하이닉스 5%대 강세…삼전도 동반 상승[종목 NOW]"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "tech",
+      "part": "4. 기술과학",
+      "name": "기술과학",
+      "groups": [
+        {
+          "name": "주요 기사",
+          "items": [
+            {
+              "title_ko": "기가바이트, 중국 상하이서 발견된 엔비디아 서버를 말레이시아 고객 출하분으로 추적",
+              "title_orig": "Taiwan's Gigabyte traces banned Nvidia chips reportedly in China to Malaysian customer",
+              "summary": "엔비디아 칩의 중국 유입 의혹과 관련해 새로운 사실이 나왔다. 대만 기가바이트는 11월 30일 기자회견에서, 상하이 데이터센터에서 발견된 것으로 보도된 엔비디아 블랙웰 서버의 일련번호를 추적한 결과 2025년 말 말레이시아 고객에게 출하한 물량으로 확인됐다고 밝혔다. 회사는 해당 장비가 상하이로 갈 수 없었다며 경위는 모른다고 했고, 고객의 계약 위반이 확인되면 즉시 출하를 중단하겠다고 했다. 이 여파로 월요일 오전 기가바이트 주가는 6% 가까이 급락했다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "Free Malaysia Today",
+                  "url": "https://www.freemalaysiatoday.com/category/nation/2026/11/30/gigabyte-traces-ai-servers-found-in-china-to-malaysian-customer",
+                  "title": "Gigabyte traces AI servers found in China to Malaysian customer"
+                },
+                {
+                  "outlet": "Engadget",
+                  "url": "https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/",
+                  "title": "Restricted NVIDIA chips were installed at a Chinese data center linked to Alice Huang"
+                }
+              ],
+              "update": true
+            },
+            {
+              "title_ko": "머스크 \"구글이 스페이스X 컴퓨팅 용량 추가 임대에 관심\"",
+              "title_orig": "Google is seeking more SpaceX computing: Musk",
+              "summary": "일론 머스크는 11월 28일 X 게시물에서 구글이 스페이스X의 컴퓨팅 자원을 더 빌리는 데 관심을 보였다고 밝혔으나 세부 내용은 공개하지 않았다. 구글은 이미 2029년 6월까지 매달 9억 2천만 달러를 내고 엔비디아 GPU 약 11만 개 규모를 쓰는 다년 계약을 맺고 있다. 스페이스X는 앤트로픽과도 컴퓨팅 계약을 맺었고, 이달에는 텍사스·애리조나에 740억 달러 이상을 들여 새 슈퍼컴퓨터 시설을 짓겠다고 밝혔다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-28",
+              "links": [
+                {
+                  "outlet": "Taipei Times",
+                  "url": "https://taipeitimes.com/News/biz/archives/2026/11/30/2003868600",
+                  "title": "Google is seeking more SpaceX computing: Musk"
+                }
+              ]
+            },
+            {
+              "title_ko": "사이그너스 XL 화물선, 팰컨 9으로 발사… 12월 1일 국제우주정거장 도착 예정",
+              "title_orig": "Cygnus XL Cargo Craft Launches Atop Falcon 9 Rocket to Resupply Crew",
+              "update": true,
+              "summary": "전날 예고됐던 노스럽그러먼 사이그너스 XL(NG-25)이 11월 29일 오전 10시 47분(미 동부시간) 스페이스X 팰컨 9에 실려 케이프커내버럴에서 예정대로 발사됐고, 태양전지판도 전개됐다. 약 5,000kg(1만 1천 파운드)의 과학 장비와 보급품을 싣고 있으며, 12월 1일 새벽 2시 35분(동부시간)경 캐나담2 로봇팔로 포획해 유니티 모듈에 결합할 예정이다. 이 우주선은 고(故) 짐 러벨의 이름을 땄고, 이번에는 정거장 궤도 상승(리부스트)에 쓰일 가능성도 거론된다.",
+              "published": "2026-11-29",
+              "event_date": "2026-11-29",
+              "links": [
+                {
+                  "outlet": "NASA",
+                  "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+                  "title": "Cygnus XL Cargo Craft Launches Atop Falcon 9 Rocket to Resupply Crew"
+                },
+                {
+                  "outlet": "Spaceflight Now",
+                  "url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
+                  "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station"
+                }
+              ]
+            },
+            {
+              "title_ko": "파키스탄 첫 우주비행사, 중국 우주정거장 체류 마치고 지구 귀환",
+              "title_orig": "Pakistan's First Astronaut Returns to Earth on Shenzhou-23",
+              "summary": "파키스탄 최초의 우주비행사 무함마드 지샨 알리가 약 5일간 중국 톈궁 우주정거장에 머문 뒤 선저우 23호를 타고 11월 29일(미 동부시간 오후 4시 21분, 베이징 시간 30일 오전 5시 21분) 네이멍구 둥펑 착륙장에 내렸다. 중국 우주비행사 2명이 함께 귀환했으며, 외국인이 중국 우주정거장을 방문한 첫 사례로 기록됐다.",
+              "published": "2026-11-29",
+              "event_date": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "SpacePolicyOnline",
+                  "url": "https://spacepolicyonline.com/news/pakistans-first-astronaut-returns-to-earth-on-shenzhou-23/",
+                  "title": "Pakistan's First Astronaut Returns to Earth on Shenzhou-23"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

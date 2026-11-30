@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-30",
+  "part1": {
+    "status": "partial",
+    "startedAt": "2026-11-30T14:31:43+09:00",
+    "finishedAt": "2026-11-30T14:40:35+09:00",
+    "notes": [
+      "2개 섹션(중국·미국) 8개 그룹, 새 기사 4건 + 업데이트 1건(미국 경제 엔비디아), 빈 그룹 4개(중국 사건사고, 미국 정치·사회·사건사고). 그룹별: 중국 1·1·2·0, 미국 0·1·0·0",
+      "기준: reports/2026-11-30.json(Morning 최종)이 없어 parts/2026-11-30-part1.json(generatedAt 04:28:57 KST)을 겹침 기준으로 사용. 실행 시각 14:31 KST는 미국 동부 11/30 00:31이라 미국은 일요일 저녁~월요일 0시 사이 소식뿐이어서 새 기사 자체가 적음",
+      "조사: 웹 검색(extended) 약 25회 + web-fetch 보조 에이전트 7회. 열람 성공: Xinhua 제조업·비제조업 PMI, China Daily PMI, SBS 김정은 방중 2건, ThePrint(로이터 전재, 링크는 미사용), Korea Times(AP 전재), KTVU, Fox5 DC, ABC This Week 대본, Political Wire, CTV 2건",
+      "본문 미열람(검색 결과 제목·스니펫으로만 확인, 열람 시 robots 차단·client_error·PROVENANCE_REQUIRED): CNBC 김정은 방중(사실은 SBS·로이터 전재본으로 확인), Nikkei Asia PMI(수치는 Xinhua·China Daily로 확인), Kathmandu Post·Manila Times 선저우 23호(제목·스니펫만, 비행 기간·우주비행사 이름 등 세부 미확인이라 요약에 쓰지 않음), HKFP 타이포 화재 1주기 2건(제목 기준, 사망자 168명은 NST·AFP 제목 기준, 당국의 '무질서' 경계 발언은 11/27 NST·Manila Times 제목 기준)",
+      "제외: 증시 부양 후속(SCMP 3376237, 본문 열람 불가·Morning 수록 건의 후속), 슈머-반 홀런 원내대표 경선·의회 복귀·셧다운 시한(Morning 수록, 새 사실 없음; 투표는 12/1 예정), 해싯·매콜 일요 방송 발언 중 일요 오전분(Morning 이전), 사이버먼데이 아도비 전망(예측치·신뢰도 낮은 재게재), 캐나다 C-39·폴리에브르 방미(11/27~28, 이전 보도), 중국 외교부 정례브리핑(11/30분 미확인), 홍콩·상하이 사건사고(11/30자 신규 확인 못함), 미국 날씨·총격·교통 신규 건(11/29 밤~30일 새벽 신뢰 매체 원문 미확인). 미 캐나다 3분기 GDP·중국 Caixin PMI(12/1)는 미발표",
+      "출처 판단: Korea Times는 AP 기사를 싣는 한국 주요 일간지 전재(AP는 도구 차단), KTVU는 FOX Local 자체 지면(AP 취재 인용). 미국 사회·사건사고 등 4개 그룹은 시점상 새 소식이 없어 빈 칸. 링크 최다: Hong Kong Free Press 2/12(17%). 모든 섹션·그룹 note는 빈 문자열",
+      "후속 권장: evening-part4에서 11/30 미국 동부 오전 소식(상원 민주당 원내대표 경선, 사이버먼데이 실적, 캐나다 GDP)과 중국 11/30 오후 소식 확인 시 보강 가능"
+    ]
+  },
+  "part2": {
+    "status": "",
+    "startedAt": "",
+    "finishedAt": "",
+    "notes": []
+  },
+  "part3": {
+    "status": "",
+    "startedAt": "",
+    "finishedAt": "",
+    "notes": []
+  },
+  "part4": {
+    "status": "",
+    "startedAt": "",
+    "finishedAt": "",
+    "notes": []
+  }
+}

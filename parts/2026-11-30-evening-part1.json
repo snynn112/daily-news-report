@@ -1,0 +1,168 @@
+{
+  "date": "2026-11-30",
+  "edition": "evening",
+  "part": 1,
+  "generatedAt": "2026-11-30T14:40:35+09:00",
+  "sections": [
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "김정은, 시진핑 초청으로 중국 국빈 방문 예정…북·중 관영매체 동시 발표",
+              "title_orig": "North Korea's Kim Jong Un to visit China at Xi's invitation, state media report",
+              "summary": "북한 조선중앙통신과 중국 신화통신이 30일 김정은 국무위원장이 시진핑 국가주석의 초청으로 곧 중국을 국빈 방문한다고 밝혔다. 방문 일정은 공개되지 않았다. 이재명 대통령은 하루 전 정부가 관련 정보를 갖고 있다며 방문이 바람직하다고 말했고, 로이터는 올해 두 정상의 두 번째 만남이 될 것이며 12월 중순 마이애미 G20 정상회의 이전에 성사되는 일정이라고 전했다.",
+              "published": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "CNBC",
+                  "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+                  "title": "North Korea's Kim Jong Un to visit China at Xi's invitation, state media report"
+                },
+                {
+                  "outlet": "SBS",
+                  "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008869514",
+                  "title": "China Says North Korea's Kim Jong-un to Pay State Visit at Xi Jinping's Invitation"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "중국 11월 제조업 PMI 49.4…두 달째 기준선 아래, 생산은 확장 복귀",
+              "title_orig": "China's manufacturing PMI edges up to 49.4 in November",
+              "summary": "중국 국가통계국이 30일 발표한 11월 공식 제조업 PMI는 49.4로 10월(49.3)보다 0.1포인트 올랐지만 두 달 연속 경기 위축을 뜻하는 50 아래에 머물렀다. 생산지수는 49.8에서 50.5로 올라 확장 구간에 복귀했으나 신규주문지수는 49.4로 제자리였다. 비제조업 PMI는 49.7로 전월과 같았고, 서비스업은 50에서 49.7로 내려갔다.",
+              "published": "2026-11-30",
+              "figure": "제조업 PMI 49.4 (2026년 11월, 전월 49.3)",
+              "source": "중국 국가통계국",
+              "links": [
+                {
+                  "outlet": "Xinhua",
+                  "url": "https://english.news.cn/20261130/1e10788f7b2c41d5b7074293f7ad66a1/c.html",
+                  "title": "China's manufacturing PMI edges up to 49.4 in November"
+                },
+                {
+                  "outlet": "Nikkei Asia",
+                  "url": "https://asia.nikkei.com/economy/china-s-factory-sector-stays-in-reverse-contracts-for-4th-time-in-5-months",
+                  "title": "China's factory sector stays in reverse, contracts for 4th time in 5 months"
+                },
+                {
+                  "outlet": "China Daily",
+                  "url": "https://www.chinadaily.com.cn/a/202611/30/WS6b0cea25e4b03ebf8519f636.html",
+                  "title": "China's manufacturing PMI edges up in Nov"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "파키스탄 우주비행사 태운 선저우 23호 지구 귀환",
+              "title_orig": "Pakistani astronaut returns to Earth after historic trip to China's space station",
+              "summary": "파키스탄 우주비행사를 태운 중국 유인우주선 선저우 23호가 30일 지구로 돌아왔다. 중국 국영 매체는 우주선이 안전하게 귀환했다고 전했으며, 외신은 파키스탄인이 중국 우주정거장을 다녀온 역사적 비행이라고 평가했다.",
+              "published": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "The Kathmandu Post",
+                  "url": "https://kathmandupost.com/world/2026/11/30/pakistani-astronaut-returns-to-earth-after-historic-trip-to-china-s-space-station",
+                  "title": "Pakistani astronaut returns to Earth after historic trip to China's space station"
+                },
+                {
+                  "outlet": "Manila Times",
+                  "url": "https://manilatimes.net/2026/11/30/world/asia-oceania/china-spacecraft-with-pakistani-astronaut-returns-safely-state-media/2479719",
+                  "title": "China spacecraft with Pakistani astronaut returns safely — state media"
+                }
+              ]
+            },
+            {
+              "title_ko": "홍콩 완푹코트 화재 1주기, 조용한 추모 속 '레드라인' 우려",
+              "title_orig": "One year on, Tai Po fire survivors navigate grief amid muted memorials and fear of 'red lines'",
+              "summary": "168명이 숨진 홍콩 타이포 완푹코트 화재 1주기를 맞아 생존자들이 조용히 치러진 추모 속에서 슬픔을 견디고 있다고 홍콩프리프레스가 30일 전했다. 당국이 앞서 기념일에 '무질서'를 경계하라고 밝힌 뒤라 생존자들 사이에는 언행의 한계선을 넘을까 하는 우려도 있다. 같은 날 홍콩 Now TV 뉴스 책임자가 화재를 '국가안보 사안'으로 규정해 부정적 보도를 막았다가 사과했다는 보도도 나왔다.",
+              "published": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "Hong Kong Free Press",
+                  "url": "https://hongkongfp.com/2026/11/30/one-year-on-tai-po-fire-survivors-navigate-grief-amid-muted-memorials-and-fear-of-red-lines/",
+                  "title": "One year on, Tai Po fire survivors navigate grief amid muted memorials and fear of 'red lines'"
+                },
+                {
+                  "outlet": "Hong Kong Free Press",
+                  "url": "https://hongkongfp.com/2026/11/30/now-tv-news-head-apologises-after-calling-tai-po-fire-a-national-security-matter-and-banning-negative-report/",
+                  "title": "HK TV news chief apologises after calling Tai Po fire a 'national security matter' and banning negative report"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "백악관 '젠슨 황 복직 개입' 옹호…이번 주 의회 청문 앞두고 초당적 비판",
+              "title_orig": "White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill",
+              "summary": "일요일 방송에 출연한 케빈 해싯 백악관 경제 보좌관은 젠슨 황 엔비디아 CEO 복직에 대한 트럼프 대통령의 개입을 옹호하고, 황 CEO와 관계가 알려진 싱가포르 업체 임원을 둘러싼 보안 우려를 축소했다. 첨단 칩의 중국 유입이 사실이라면 단속을 강화해야 한다고도 했다. 짐 하임스 민주당 하원의원은 황 CEO가 해당 임원에게 어떤 정보를 줬는지 따지겠다고 했고, 피트 리케츠 공화당 상원의원은 황 CEO가 '신뢰를 잃었다'고 비판했다. 황 CEO는 화요일 하원 3개 상임위의 비공개 면담, 목요일 상원 은행위 공개 청문에 나선다.",
+              "published": "2026-11-30",
+              "update": true,
+              "event_date": "2026-11-29",
+              "links": [
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/world/20261130/white-house-downplays-security-risk-of-jensen-huangs-affair-as-the-nvidia-ceo-heads-to-capitol-hill",
+                  "title": "White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill"
+                },
+                {
+                  "outlet": "KTVU FOX 2",
+                  "url": "https://www.ktvu.com/news/white-house-defends-trumps-nvidia-intervention-jensen-huang-faces-capitol-hill-hearings",
+                  "title": "White House defends Trump's Nvidia intervention as Jensen Huang faces Capitol Hill hearings"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

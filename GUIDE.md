@@ -23,7 +23,7 @@
 4. 푸시가 충돌하면 `git pull --rebase` 후 한 번 더 푸시한다.
 
 part4 추가 절차:
-- `parts/DATE-part1.json`~`parts/DATE-part3.json` 중 없는 것이 있으면 빠진 권역을 직접 조사해 채운다(그룹당 최소 3건 목표). 시간이 모자라 못 채운 권역은 그룹 `items`를 비워 두고 `status`를 `partial`로 하며, 사유는 `runs/DATE.json`과 리포트 최상위 `notes`에만 적는다.
+- `parts/DATE-part1.json`~`parts/DATE-part3.json` 중 없는 것이 있으면 빠진 권역을 2-6절 검색 예산 안에서 채운다(그룹당 최소 3건 목표, 예산이 없으면 빈 그룹). 시간이 모자라 못 채운 권역은 그룹 `items`를 비워 두고 `status`를 `partial`로 하며, 사유는 `runs/DATE.json`과 리포트 최상위 `notes`에만 적는다.
 - 최종 `reports/DATE.json`을 만들고 `index.json`의 `dates` 맨 앞에 DATE를 추가(중복 금지), `latest`와 `updated`를 갱신한다.
 - 마지막 응답(예약 작업 알림에 표시됨)은 한국어 3줄 이내: 상태, 기사 수, 빈 칸 수.
 
@@ -44,7 +44,7 @@ part4 추가 절차:
 | 중남미 | Reuters, BBC Mundo, El País, MercoPress, Americas Quarterly, Buenos Aires Times, Folha de S.Paulo, O Globo, El Universal, Clarín, La Nación |
 | 중동·아프리카 | Al Jazeera, BBC, Reuters, The National, Times of Israel, Haaretz, Africa News, Daily Maverick, The East African |
 | 경제·시장 | Bloomberg, Reuters, Financial Times, WSJ, CNBC, Nikkei, 각국 정부·중앙은행·통계기관 발표 |
-| 기술과학 | TLDR(우선), WIRED, Ars Technica, The Verge, MIT Technology Review, Nature·Science 뉴스 |
+| 기술과학 | Reuters, Nature·Science 뉴스, MIT Technology Review, TechCrunch, The Register, WIRED·Ars Technica·The Verge(검색 결과로 개별 기사가 열릴 때) |
 
 - **접근이 막힌 매체:** AP News, POLITICO, 연합뉴스는 Claude의 검색·열람 도구에서 차단되어 있다. 웹 검색 `allowed_domains`에 넣지 않는다(검색 요청 전체가 거부됨). 일반 검색 결과에 이들 원문 주소가 직접 나오면 쓰되, **재게재 사이트·캐시·미러로 우회하지 않는다.**
 - 검색은 기본적으로 `allowed_domains` 없이 하고 결과에서 신뢰 매체 기사만 고른다. 특정 매체를 좁혀 찾고 싶으면 접근 가능한 도메인만 `allowed_domains`에 넣는다.
@@ -169,7 +169,7 @@ part4 추가 절차:
 | middle-east | 2. 권역별 뉴스 | 6) 중동 | (같음) |
 | africa | 2. 권역별 뉴스 | 7) 아프리카 | (같음) |
 | economy | 3. 경제 | 경제 | (맨 앞에 `dashboard` 지표표) + 헤드라인 · 한국 주식시장 · 미국 주식시장 · 주요 기업 |
-| tech | 4. 기술과학 | 기술과학 | 주요 기사 (TLDR 우선, WIRED 보완, 5~8개) |
+| tech | 4. 기술과학 | 기술과학 | 주요 기사 (웹 검색으로 찾은 최신 기술 기사 5~8개) |
 
 ### 경제 지표표 (economy 섹션의 `dashboard`)
 

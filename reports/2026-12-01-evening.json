@@ -1,0 +1,1317 @@
+{
+  "date": "2026-12-01",
+  "edition": "evening",
+  "title": "2026. 12. 01. Daily News Report · Evening",
+  "generatedAt": "2026-12-01T16:56:16+09:00",
+  "since": "2026-12-01T06:15:17+09:00",
+  "status": "partial",
+  "counts": {
+    "items": 50,
+    "emptyGroups": 17
+  },
+  "notes": [
+    "Evening part1~3 파일 기준으로 권역 구성, 빈 그룹은 새 소식 부족"
+  ],
+  "sections": [
+    {
+      "id": "headline",
+      "part": "1. 헤드라인",
+      "name": "헤드라인",
+      "groups": [
+        {
+          "name": "오늘의 헤드라인",
+          "items": [
+            {
+              "title_ko": "김정은, 시진핑 초청 국빈방문 위해 중국행…김정은의 첫 공식 국빈방문으로 소개",
+              "title_orig": "Kim Jong Un heads to China for state visit at Xi's invite",
+              "summary": "아침 리포트 시점에는 중국 외교부가 방문을 확인하되 세부 일정은 추후 공개한다고 한 단계였으나, 12월 1일에는 김정은이 시진핑 국가주석의 초청에 따른 국빈방문을 위해 중국으로 향했다는 보도가 나왔다. 타이베이타임스는 이번 만남을 김정은의 첫 공식 국빈방문으로 소개했다.",
+              "published": "2026-12-01",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Japan Times",
+                  "url": "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/kim-jong-un-china-xi-visit/",
+                  "title": "Kim Jong Un heads to China for state visit at Xi’s invite"
+                },
+                {
+                  "outlet": "Taipei Times",
+                  "url": "https://www.taipeitimes.com/News/world/archives/2026/12/01/2003868690",
+                  "title": "Kim to meet Xi in first official state visit"
+                }
+              ]
+            },
+            {
+              "title_ko": "11월 수출 1,216억 달러 사상 최대, 반도체가 처음 절반 넘어",
+              "title_orig": "Korea's November Exports Hit Record as Chips Top Half of Total",
+              "summary": "산업통상부가 12월 1일 발표한 11월 수출은 1,216.4억 달러로 작년 동월의 약 2배이자 월간 역대 최대다. 반도체 수출이 약 630억 달러(264.9% 증가)로 전체의 51.8%를 차지해 처음 절반을 넘었다. 반면 자동차(-2.8%)와 생활용품(-13.2%)은 줄었고, 무역수지는 486억 달러 흑자를 냈다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "figure": "수출 $121.64B (+100.2%), 반도체 $62.98B, 무역흑자 $48.61B",
+              "source": "산업통상부",
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/economy/2026/12/01/koreas-november-exports-hit-record-as-chips-top-half-of",
+                  "title": "Korea's November Exports Hit Record as Chips Top Half of Total"
+                },
+                {
+                  "outlet": "Aju Press",
+                  "url": "https://www.ajupress.com/view/20261201100229277",
+                  "title": "Korea's Nov exports hit record $121.6B on chip surge"
+                }
+              ]
+            },
+            {
+              "title_ko": "코스피 4거래일 연속 상승 5,284.58 마감, 외국인 9,251억원 순매수",
+              "title_orig": "Seoul stocks rise for 4th day on extended tech rally",
+              "summary": "코스피는 1.21% 올라 5,284.58로 마감하며 4거래일 연속 올랐다. 장중 5,393까지 올랐다가 개인과 기관의 차익실현으로 상승폭을 줄였고, 외국인이 9,251억원 순매수한 반면 개인은 약 1.3조원, 기관은 약 4,579억원 순매도했다. 코스닥은 0.66% 내린 731.72로 마쳤고, 증권가는 엔비디아 젠슨 황 청문회를 앞둔 반도체주 변동성을 경계했다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "figure": "코스피 5,284.58(+1.21%), 코스닥 731.72(-0.66%)",
+              "source": "The Korea Herald / 글로벌이코노믹",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10955609",
+                  "title": "Seoul stocks rise for 4th day on extended tech rally"
+                },
+                {
+                  "outlet": "글로벌이코노믹",
+                  "url": "https://www.g-enews.com/article/Securities/2026/12/202612011546488032923c501012_1",
+                  "title": "‘전강후약’ 코스피, 상승폭 축소 5280선 마감…코스닥은 하락 전환"
+                },
+                {
+                  "outlet": "블록미디어",
+                  "url": "https://www.blockmedia.co.kr/archives/1172652",
+                  "title": "[마감시황] 코스피, 5200선 안착…4거래일 연속 상승"
+                }
+              ]
+            },
+            {
+              "title_ko": "뉴욕증시 11/30 마감: AI주 반등에 나스닥 1.45% 상승, 알파벳 7%대 급등",
+              "title_orig": "Wall Street ends up, led by rebounding Alphabet, other AI stocks",
+              "summary": "11월 30일 S&P 500은 0.65% 오른 7,344.73, 나스닥은 1.45% 오른 24,479.21, 다우는 0.10% 오른 50,823.73으로 마감했다. 알파벳이 7% 넘게 뛰고 브로드컴(+4%)과 필라델피아 반도체지수(+2.7%) 등 AI 관련주가 반등을 이끌었다. S&P 500은 11월 한 달간 3.1% 하락했고, 시장은 다음 주 연준 12월 인상을 사실상 반영한 채 금요일 고용보고서를 기다린다.",
+              "published": "2026-12-01",
+              "event_date": "2026-11-30",
+              "figure": "S&P 500 +0.65%, 나스닥 +1.45%, 다우 +0.10%",
+              "source": "Reuters",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Reuters (MarketScreener)",
+                  "url": "https://www.marketscreener.com/news/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks-ce7851ded08aff24",
+                  "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks"
+                },
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261201000015",
+                  "title": "뉴욕증시, AI 반등 지속하며 일제히 상승 마감…나스닥 1.45%↑"
+                }
+              ]
+            },
+            {
+              "title_ko": "비례대표 31석 삭감 법안, 중의원 통과… 자민·유신·국민민주 등 찬성",
+              "title_orig": "比例定数31削減法案 衆議院を通過 自民 維新 国民など賛成",
+              "summary": "아침 리포트에서 본회의 처리가 예상됐던 의원정수 삭감 법안이 12월 1일 중의원 본회의에서 가결돼 참의원으로 넘어갔다. 법안은 중의원 비례대표를 176석에서 145석으로 줄이는 내용으로, 자민당·일본유신회·국민민주당 등이 찬성했고 중도 그룹·참정당·공산당 등 야당 다수는 반대한 것으로 전해졌다. 참의원은 여당이 소수여서 이번 임시국회 중 성립 여부는 불투명하다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261201de84311",
+                  "title": "比例定数31削減法案 衆議院を通過 自民 維新 国民など賛成"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘, 가자 국제안정화군 시범 파병 승인… 트럼프, 평화위원회와 가자 계획 논의",
+              "title_orig": "Israel OKs multinational Gaza stabilization force",
+              "summary": "아침 이후 이스라엘이 가자지구에 대한 다국적 국제안정화군(ISF)의 시범 파병을 승인했다는 보도가 이어졌고, 트럼프 대통령은 평화위원회 관계자들과 만나 가자 계획을 논의했다. 승인은 조건부로 전해졌다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Manila Times",
+                  "url": "https://www.manilatimes.net/2026/12/01/world/americas-emea/israel-oks-multinational-gaza-stabilization-force/2479967",
+                  "title": "Israel OKs multinational Gaza stabilization force"
+                },
+                {
+                  "outlet": "IOL",
+                  "url": "https://iol.co.za/news/world/2026-12-01-trump-meets-board-of-peace-on-gaza-plan/",
+                  "title": "Trump meets 'Board of Peace' on Gaza plan"
+                }
+              ]
+            },
+            {
+              "title_ko": "이란, 미국 해상 봉쇄를 '침략 행위'로 규정… '공격에 쓰이는 모든 지점은 정당한 표적'",
+              "title_orig": "Iran warns \"any point used to attack will be legitimate targets\", calls US naval blockade \"act of aggression\"",
+              "summary": "이란 측이 미국의 해상 봉쇄를 침략 행위라고 규정하고, 자국을 공격하는 데 이용되는 모든 지점이 정당한 표적이 될 것이라고 경고했다. 호르무즈 일대 긴장이 이어지는 가운데 12월 1일 나온 발언이다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "ANI",
+                  "url": "https://aninews.in/news/world/middle-east/iran-warns-any-point-used-to-attack-will-be-legitimate-targets-calls-us-naval-blockade-act-of-aggression20261201033852/",
+                  "title": "Iran warns \"any point used to attack will be legitimate targets\", calls US naval blockade \"act of aggression\""
+                },
+                {
+                  "outlet": "The Tribune (India)",
+                  "url": "https://www.tribuneindia.com/news/aggression/iran-warns-any-point-used-to-attack-will-be-legitimate-targets-calls-us-naval-blockade-act-of-aggression",
+                  "title": "Iran warns \"any point used to attack will be legitimate targets\", calls US naval blockade \"act of aggression\""
+                }
+              ]
+            },
+            {
+              "title_ko": "한국 여야 원내대표, 예산안 처리 시한 앞두고 회동… 진전 없이 오후 재회동",
+              "title_orig": "여야, 예산안 처리 시한 D-1 2+2 회동…\"진전 없어 오후 재회동\"",
+              "summary": "아침 이후 12월 1일 오전 국회에서 여야 원내대표 등이 예산안을 두고 회동했으나 입장차를 좁히지 못했고, 각 당 내부 논의를 거쳐 오후에 다시 만나기로 했다. 최대 쟁점은 162조 원 규모 미래대응기금이다. 더불어민주당 한병도 원내대표는 민주당 단독 수정안 가능성에 대해 아직 드릴 말씀이 없다고만 답했다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "figure": "162조 원 (미래대응기금)",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/politics/assembly/6371766",
+                  "title": "여야, 예산안 처리 시한 D-1 2+2 회동…\"진전 없어 오후 재회동\""
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "asia-pacific",
+      "part": "2. 권역별 뉴스",
+      "name": "1) 아시아-태평양",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "비례대표 31석 삭감 법안, 중의원 통과… 자민·유신·국민민주 등 찬성",
+              "title_orig": "比例定数31削減法案 衆議院を通過 自民 維新 国民など賛成",
+              "summary": "아침 리포트에서 본회의 처리가 예상됐던 의원정수 삭감 법안이 12월 1일 중의원 본회의에서 가결돼 참의원으로 넘어갔다. 법안은 중의원 비례대표를 176석에서 145석으로 줄이는 내용으로, 자민당·일본유신회·국민민주당 등이 찬성했고 중도 그룹·참정당·공산당 등 야당 다수는 반대한 것으로 전해졌다. 참의원은 여당이 소수여서 이번 임시국회 중 성립 여부는 불투명하다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261201de84311",
+                  "title": "比例定数31削減法案 衆議院を通過 自民 維新 国民など賛成"
+                }
+              ]
+            },
+            {
+              "title_ko": "한국 여야 원내대표, 예산안 처리 시한 앞두고 회동… 진전 없이 오후 재회동",
+              "title_orig": "여야, 예산안 처리 시한 D-1 2+2 회동…\"진전 없어 오후 재회동\"",
+              "summary": "아침 이후 12월 1일 오전 국회에서 여야 원내대표 등이 예산안을 두고 회동했으나 입장차를 좁히지 못했고, 각 당 내부 논의를 거쳐 오후에 다시 만나기로 했다. 최대 쟁점은 162조 원 규모 미래대응기금이다. 더불어민주당 한병도 원내대표는 민주당 단독 수정안 가능성에 대해 아직 드릴 말씀이 없다고만 답했다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "figure": "162조 원 (미래대응기금)",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/politics/assembly/6371766",
+                  "title": "여야, 예산안 처리 시한 D-1 2+2 회동…\"진전 없어 오후 재회동\""
+                }
+              ]
+            },
+            {
+              "title_ko": "이재명 대통령 \"기준금리 조정 불가피… 고금리 파장 최소화 대책 마련\"",
+              "title_orig": "李대통령 \"기준금리 조정 불가피, 정부가 민생 어려움 덜어야\"",
+              "summary": "이재명 대통령은 12월 1일 국무회의에서 한국은행이 지난주 기준금리를 3.00%에서 3.25%로 올린 데 대해, 성장률 전망이 크게 오른 만큼 물가 안정을 위한 금리 조정은 불가피하다고 말했다. 이어 고금리가 내수에 미칠 충격을 줄이도록 생활비 부담 완화, 취약차주·소상공인 지원 대책을 주문했고, 예산안 법정 시한을 앞두고 초당적 협조도 당부했다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "figure": "3.00% → 3.25% (한국은행 기준금리)",
+              "links": [
+                {
+                  "outlet": "아시아경제",
+                  "url": "https://view.asiae.co.kr/article/2026120109471111936",
+                  "title": "李대통령 \"기준금리 조정 불가피, 정부가 민생 어려움 덜어야\""
+                },
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612011039364395",
+                  "title": "李대통령 \"고금리 부정적 파장 최소화 대책 적극 강구…경제지표·체감경기 간극 좁혀야\""
+                }
+              ]
+            },
+            {
+              "title_ko": "범여권 법사위원들 \"법관대표회의는 조희대 방탄\"… 탄핵 추진 재확인",
+              "title_orig": "범여권 법사위원들 \"법관대표회의, 누구 수호하나…조희대 방탄·책임 회피 선언\"",
+              "summary": "아침 리포트의 전국법관대표회의 반대 의결 이후, 12월 1일 서영교 법사위원장을 비롯한 민주당·조국혁신당·진보당 소속 법사위원들이 국회에서 기자회견을 열었다. 이들은 법관대표회의 결정을 조희대 대법원장 방탄이자 책임 회피라고 비판하며 탄핵소추안을 준비 중이고 헌법상 권한 행사는 국회의 책무라고 밝혔다. 대법관 자리를 200일 넘게 비워 둔 점도 문제 삼았다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612011217195389",
+                  "title": "범여권 법사위원들 \"법관대표회의, 누구 수호하나…조희대 방탄·책임 회피 선언\""
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "한국 11월 수출 1216억 달러 '역대 최대'… 반도체 265% 증가",
+              "title_orig": "11월 수출 1216억달러 '역대 최대'…반도체 265% 늘어(상보)",
+              "summary": "아침에는 11월 1~20일 잠정치만 나와 있었으나 12월 1일 산업통상부가 11월 전체 수출을 발표했다. 수출은 1,216.4억 달러로 전년 동월 대비 100.2% 늘어 월간 기준 역대 최대였고, 반도체가 629.8억 달러(+264.9%)로 3개월 연속 500억 달러를 넘었다. 수입은 730.3억 달러, 무역수지는 486.1억 달러 흑자다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "figure": "1,216.4억 달러 (2026년 11월, 전년동월비 +100.2%)",
+              "source": "산업통상부",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "아시아경제",
+                  "url": "https://view.asiae.co.kr/article/2026120109213890192",
+                  "title": "11월 수출 1216억달러 '역대 최대'…반도체 265% 늘어(상보)"
+                }
+              ]
+            },
+            {
+              "title_ko": "도쿄증시 닛케이 평균, 오전 종가 6만 454엔… 미국 하이테크주 상승에 매수",
+              "title_orig": "東証、午前終値は6万0454円 米株高で買い、高値警戒も",
+              "summary": "아침 리포트의 11월 30일 종가(6만 70.75엔)에 이어 12월 1일 오전장에서 닛케이 평균은 약세로 출발했다가 상승 전환해 오전 종가 6만 454.41엔(전일 대비 +383.66엔)을 기록했다. 미국 하이테크주 상승에 반도체 관련주 중심의 매수가 우세했지만 약 2주 만에 6만 선을 회복한 데 따른 이익 확정 매도도 섞였다. TOPIX는 오전 종가 3,894.58이었다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "figure": "60,454.41엔 (2026-12-01 오전 종가, +0.64%)",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Daily Sports",
+                  "url": "https://www.daily.co.jp/society/economics/2026/12/01/0021091956.shtml",
+                  "title": "東証、午前終値は6万0454円 米株高で買い、高値警戒も"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본 7~9월 법인기업통계, 설비투자 5.4%↑… AI 수요로 7분기 연속 증가",
+              "title_orig": "法人企業統計、7─9月設備投資5.4％増 ＡＩ需要で7期連続プラス",
+              "summary": "일본 재무성이 12월 1일 발표한 7~9월 법인기업통계에서 금융·보험 제외 전산업 설비투자는 전년 동기 대비 5.4% 늘어 7분기 연속 증가했다. 제조업은 반도체·데이터센터 수요로 7.4% 늘었고 경상이익은 전체 +12.0%였지만 비제조업 경상이익은 7.5% 줄어 23분기 만에 감소했다. 이 자료는 12월 8일 발표될 GDP 2차 속보치에 반영되며, 1차 속보치는 연율 -0.1%였다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "figure": "설비투자 +5.4% (2026년 7~9월, 전년동기비)",
+              "source": "일본 재무성",
+              "links": [
+                {
+                  "outlet": "Newsweek Japan (로이터)",
+                  "url": "https://www.newsweekjapan.jp/articles/-/341843",
+                  "title": "法人企業統計、7─9月設備投資5.4％増 ＡＩ需要で7期連続プラス"
+                },
+                {
+                  "outlet": "The Japan Times",
+                  "url": "https://www.japantimes.co.jp/business/2026/12/01/economy/japan-capex-july-september-up/",
+                  "title": "Japan capex July-September up"
+                }
+              ]
+            },
+            {
+              "title_ko": "인도 11월 제조업 PMI 55.7, 9개월 만의 최고",
+              "title_orig": "Manufacturing PMI rises to 9-month high of 55.7 in Nov on strong orders",
+              "summary": "HSBC 인도 제조업 PMI가 10월 54.7에서 11월 55.7로 올라 9개월 만에 가장 높았다. 신규 주문은 2월 이후 가장 빠르게 늘었고 생산은 6개월 만의 최고 속도, 고용은 4월 이후 가장 빠른 증가세를 보였다. 투입 비용 상승률은 11개월 만에 가장 낮았다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "figure": "55.7 (2026년 11월, 전월 54.7)",
+              "source": "HSBC",
+              "links": [
+                {
+                  "outlet": "Business Standard",
+                  "url": "https://www.business-standard.com/amp/economy/news/india-manufacturing-pmi-november-2026-orders-output-hiring-126120100230_1.html",
+                  "title": "Manufacturing PMI rises to 9-month high of 55.7 in Nov on strong orders"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "신어·유행어 대상은 '리쿠류'… 올해를 상징하는 10개 단어 발표",
+              "title_orig": "『新語・流行語大賞』年間大賞は「りくりゅう」 2026年を象徴する“10語”も発表【受賞者紹介と解説】",
+              "summary": "제43회 일본 신어·유행어 대상 연간 대상에 피겨 페어 미우라 리쿠·기하라 류이치 조의 애칭 '리쿠류'가 뽑혔다. 톱10에는 '소비세 1%', '나프타', 'AI 폭주', '혹서일' 등 올해의 정치·경제·사회 흐름을 담은 말이 올랐다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "오리콘뉴스",
+                  "url": "https://www.oricon.co.jp/news/2496294/full/",
+                  "title": "『新語・流行語大賞』年間大賞は「りくりゅう」 2026年を象徴する“10語”も発表【受賞者紹介と解説】"
+                }
+              ]
+            },
+            {
+              "title_ko": "한국, 출생신고서 '혼인 외 출생자' 구분 폐지… 12월 1일 시행",
+              "title_orig": "67년 만에 '혼외자' 사라진다…\"출생 시점으로 구분\"",
+              "summary": "12월 1일부터 한국 출생신고서에서 '혼인 외 출생자' 표기가 사라지고, 부모의 혼인 여부 대신 혼인 성립 후 200일 이내·혼인 종료 후 300일 이내 같은 출생 시점으로 구분해 기록한다. 낙인과 차별을 부른다는 비판을 받아온 구분이 약 67년 만에 바뀌는 것이다. 지난해 혼인 외 출생은 약 1만 4천 명으로 전체 출생의 5.5%였다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "SBS",
+                  "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870923",
+                  "title": "67년 만에 '혼외자' 사라진다…\"출생 시점으로 구분\""
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "도쿄 바쿠로초역 승강장 밀침 사건, 체포된 중국 국적 유학생 \"키 작은 여성이면 저항 못 할 거라 생각\"",
+              "title_orig": "JR馬喰町駅ホーム突き落とし事件 逮捕の中国籍の留学生「背の低い女性なら抵抗されないと思った」趣旨供述",
+              "summary": "아침 리포트에서 '20대 남성 체포'로만 전해졌던 11월 30일 JR 바쿠로초역 사건에서, 12월 1일 경시청이 체포된 용의자가 중국 국적의 20세 남성이라고 밝혔다. 숨진 피해자는 19세 여성이며, 용의자는 자신보다 키 작은 여성이면 저항하지 않아 선로에 떨어뜨리기 쉽다고 생각했다는 취지로 진술했다. 경시청은 당시 정신 상태 등을 조사 중이다.",
+              "published": "2026-12-01",
+              "event_date": "2026-11-30",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261201de84127",
+                  "title": "JR馬喰町駅ホーム突き落とし事件 逮捕の中国籍の留学生「背の低い女性なら抵抗されないと思った」趣旨供述"
+                }
+              ]
+            },
+            {
+              "title_ko": "지바현경 경사, 서내 보관 권총·실탄 훔친 혐의로 체포… 혐의 부인",
+              "title_orig": "千葉県警 巡査部長が拳銃盗んだか 逮捕 容疑を否認",
+              "summary": "지바현경 인자이서 소속 47세 경사가 서내 보관고에 있던 다른 경찰관 배정 권총 1정과 실탄 5발을 훔친 혐의로 체포됐다. 본인은 기억에 없다며 혐의를 부인하고 있으며, 동기는 수사 중이다.",
+              "published": "2026-12-01",
+              "event_date": "2026-11-29",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261201de84054",
+                  "title": "千葉県警 巡査部長が拳銃盗んだか 逮捕 容疑を否認"
+                }
+              ]
+            },
+            {
+              "title_ko": "필리핀 카타누두아네스주 산사태·홍수로 영아 포함 4명 사망",
+              "title_orig": "Four killed in landslides, floods in Philippines' Catanduanes province",
+              "summary": "필리핀 카타누두아네스주 비가 지역에서 12월 1일 새벽 산에서 무너진 토사가 가옥을 덮쳐 생후 3개월 영아를 포함해 4명이 숨졌다. 당국은 시어라인에 따른 폭우를 원인으로 설명했고, 주 전역의 24시간 강우량은 131.6mm로 적색 경보 상태다. 인근 지자체에서도 홍수·산사태 피해가 보고됐다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "The Star",
+                  "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/01/four-killed-in-landslides-floods-in-philippines039-catanduanes-province",
+                  "title": "Four killed in landslides, floods in Philippines' Catanduanes province"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "김정은, 시진핑 초청 국빈방문 위해 중국행…김정은의 첫 공식 국빈방문으로 소개",
+              "title_orig": "Kim Jong Un heads to China for state visit at Xi's invite",
+              "summary": "아침 리포트 시점에는 중국 외교부가 방문을 확인하되 세부 일정은 추후 공개한다고 한 단계였으나, 12월 1일에는 김정은이 시진핑 국가주석의 초청에 따른 국빈방문을 위해 중국으로 향했다는 보도가 나왔다. 타이베이타임스는 이번 만남을 김정은의 첫 공식 국빈방문으로 소개했다.",
+              "published": "2026-12-01",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Japan Times",
+                  "url": "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/kim-jong-un-china-xi-visit/",
+                  "title": "Kim Jong Un heads to China for state visit at Xi’s invite"
+                },
+                {
+                  "outlet": "Taipei Times",
+                  "url": "https://www.taipeitimes.com/News/world/archives/2026/12/01/2003868690",
+                  "title": "Kim to meet Xi in first official state visit"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "홍콩 항셍지수 12월 첫 거래일 하락 출발…알리바바 3% 약세",
+              "title_orig": "Hang Seng Index opens 261 points lower to start December as Alibaba slides 3%",
+              "summary": "12월 첫 거래일인 1일 홍콩 항셍지수가 261포인트 낮은 22,640 수준에서 출발했고 알리바바는 약 3% 하락했다. 바이오 종목은 시장 흐름과 달리 오름세를 보였다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "figure": "항셍지수 22,640 (2026-12-01 개장, -261포인트)",
+              "source": "Dimsum Daily",
+              "links": [
+                {
+                  "outlet": "Dimsum Daily",
+                  "url": "https://www.dimsumdaily.hk/hang-seng-index-opens-261-points-lower-to-start-december-as-alibaba-slides-3/",
+                  "title": "Hang Seng Index opens 261 points lower to start December as Alibaba slides 3%"
+                },
+                {
+                  "outlet": "The Standard (Hong Kong)",
+                  "url": "https://www.thestandard.com.hk/finance/article/350075/Hong-Kong-shares-kick-start-December-trading-lower",
+                  "title": "Hong Kong shares kick start December trading lower"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "미 사이버먼데이 온라인 매출 최대 156억 달러…인플레이션 속 신형 기기가 견인",
+              "title_orig": "Cyber Monday sales reach up to $15.6 billion in US despite inflation woes, buoyed by new gadgets",
+              "summary": "아침 리포트에서는 어도비가 152억~157억 달러를 전망한 단계였으나, 사이버먼데이 매출이 최대 156억 달러에 이른 것으로 보도됐다. 인플레이션 부담에도 신형 기기 판매가 매출을 끌어올렸다는 설명이다.",
+              "published": "2026-12-01",
+              "event_date": "2026-11-30",
+              "figure": "최대 156억 달러 (2026-11-30 사이버먼데이 미국 온라인 매출)",
+              "source": "어도비(보도 인용)",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "BusinessWorld Online",
+                  "url": "https://bworldonline.com/technology/2026/12/01/797758/cyber-monday-sales-reach-up-to-15-6-billion-in-us-despite-inflation-woes-buoyed-by-new-gadgets/",
+                  "title": "Cyber Monday sales reach up to $15.6 billion in US despite inflation woes, buoyed by new gadgets"
+                },
+                {
+                  "outlet": "New Straits Times",
+                  "url": "https://www.nst.com.my/business/corporate/2026/12/1589714/cyber-monday-sales-reach-us156bil-us-despite-inflation-woes",
+                  "title": "Cyber Monday sales reach up to US$15.6bil in US despite inflation woes"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-east",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (1) 동유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "젤렌스키, 나토 유럽연합군 최고사령관과 안전보장 논의",
+              "title_orig": "Zelenskyy discusses security guarantees with top NATO commander",
+              "summary": "젤렌스키 우크라이나 대통령은 키이우에서 그라인케비치 나토 유럽연합군 최고사령관과 EU 고위 대표들을 만나 구체적인 안전보장 방안을 논의했다고 밝혔다. 우크라이나·미국 협상단이 세부 사항을 확정하면 트럼프 대통령과 새 회담을 열 수 있다고 했으나, 다음 다자 협상은 날짜와 장소가 정해지지 않았다. 그는 러시아가 교량·물류 시설 공습을 계획한다는 정보가 있다고도 경고했다.",
+              "published": "2026-12-01",
+              "event_date": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10955218",
+                  "title": "Zelenskyy discusses security guarantees with top NATO commander"
+                }
+              ]
+            },
+            {
+              "title_ko": "폴란드 정부, 낙태 법안 거부권에 헌법재판소 제소로 대응 방침",
+              "title_orig": "Rząd ma plan, jak poradzić sobie z wetem Karola Nawrockiego. Zwróci się do TK",
+              "summary": "아침 리포트의 낙태 완화 법안 거부권 행사 이후, 하원의장 차르자스티가 헌법 191조에 따라 헌법재판소에 제소하는 신청서를 준비했고 세부 내용을 12월 1일 정오(중유럽시간)에 공개하겠다고 밝혔다. 투스크 총리도 관련 장관들과 후속 대책을 논의할 예정이다. 현행 낙태 규정은 그대로 유지되는 상태다.",
+              "published": "2026-12-01",
+              "event_date": "2026-11-30",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Rzeczpospolita",
+                  "url": "https://www.rp.pl/polityka/art45564761-rzad-ma-plan-jak-poradzic-sobie-z-wetem-karola-nawrockiego-zwroci-sie-do-tk",
+                  "title": "Rząd ma plan, jak poradzić sobie z wetem Karola Nawrockiego. Zwróci się do TK"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "러시아 드론 공습에 키이우 창고·핵심 시설 인근 화재",
+              "title_orig": "Fires reported at warehouse, near critical infrastructure in Kyiv amid Russian drone attack",
+              "summary": "아침 리포트의 하루 5명 사망·57명 부상 집계 이후, 12월 1일 새벽 러시아 드론이 키이우를 공습해 스뱌토신스키구 창고에서 큰 불이 났고 포딜스키구 인프라 시설 부지에 드론 잔해가 떨어졌다. 페체르스키구에서도 화재가 발생했다. 보도 시점까지 사상자 정보는 없었고, 이번 공습은 젤렌스키·그라인케비치 회동 몇 시간 뒤에 일어났다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/fires-reported-at-warehouse-near-critical-infrastructure-in-kyiv-amid-russian-drone-attack/",
+                  "title": "Fires reported at warehouse, near critical infrastructure in Kyiv amid Russian drone attack"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-west",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (2) 서유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "latam",
+      "part": "2. 권역별 뉴스",
+      "name": "5) 중남미",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "칠레 의회, 카스트 정부 라바트 법무장관 탄핵성 소추 부결",
+              "title_orig": "Congreso chileno rechaza juicio político a ministro por rebaja de penas a pederastas",
+              "summary": "칠레 의회가 형량 감경 법률을 문제 삼아 제기된 라바트 법무장관(카스트 정부)에 대한 헌법 소추를 부결시켰다. 라바트 장관은 결과에 '안도하지만 만족스럽지는 않다'며 해당 감경 법을 폐지하는 방안을 추진하겠다고 밝혔고, 야권은 피해자들을 외면한 결정이라고 반발했다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/america/agencias/2026/11/30/congreso-chileno-rechaza-juicio-politico-a-ministro-por-rebaja-de-penas-a-pederastas/",
+                  "title": "Congreso chileno rechaza juicio político a ministro por rebaja de penas a pederastas"
+                },
+                {
+                  "outlet": "La Tercera",
+                  "url": "https://latercera.com/politica/noticia/tras-rechazo-a-ac-en-su-contra-rabat-afirma-que-resultado-le-da-tranquilidad-pero-no-satisfaccion-y-que-buscara-derogar-ley-de-rebaja-de-penas",
+                  "title": "Tras rechazo a AC en su contra: Rabat afirma que resultado le da “tranquilidad, pero no satisfacción” y que ahora buscará derogar ley de rebaja de penas"
+                },
+                {
+                  "outlet": "CNN Chile",
+                  "url": "https://www.cnnchile.com/pais/le-dieron-la-espalda-a-las-victimas-y-los-chilenos-no-lo-olvidaran-oposicion-reacciona-al-rechazo-de-la-acusacion-constitucional-contra-rabat/",
+                  "title": "“Le dieron la espalda a las víctimas” y “los chilenos no lo olvidarán”: Oposición reacciona al rechazo de la acusación constitucional contra Rabat"
+                }
+              ]
+            },
+            {
+              "title_ko": "룰라, 알키민을 신설 공공안보부 장관으로 공식 발표",
+              "title_orig": "Lula anuncia Alckmin para comandar novo Ministério da Segurança Pública",
+              "summary": "아침 이후 룰라 당선인의 4기 내각 구성에서 제라우두 알키민이 새로 만들어질 공공안보부(Ministério da Segurança Pública)를 맡는 것으로 공식 발표됐다. 이 부처는 2027년 출범하는 새 정부에서 가동될 예정이다.",
+              "published": "2026-12-01",
+              "event_date": "2026-11-30",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "O Povo",
+                  "url": "https://www.opovo.com.br/noticias/mundo/2026/12/01/lula-anuncia-alckmin-como-ministro-da-seguranca-publica.html",
+                  "title": "Lula anuncia Alckmin como ministro da Segurança Pública"
+                },
+                {
+                  "outlet": "Gazeta do Povo",
+                  "url": "https://www.gazetadopovo.com.br/republica/lula-confirma-alckmin-como-ministro-da-seguranca-publica/",
+                  "title": "Lula confirma Alckmin como ministro da Segurança Pública"
+                }
+              ]
+            },
+            {
+              "title_ko": "노보아, 지방선거 결과에 '국민 3분의 1 이상이 새로운 에콰도르 선택'",
+              "title_orig": "Noboa sobre los resultados de las elecciones seccionales: “Más de un tercio del país optaron por un nuevo Ecuador, por una transformación”",
+              "summary": "아침 리포트의 지방선거 개표 보도 이후 노보아 대통령이 결과에 대한 입장을 내놨다. 그는 국민의 3분의 1 이상이 여당 ADN이 내세운 변화와 쇄신에 표를 던졌다고 평가하며 ADN의 성과를 강조했다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-29",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Primicias",
+                  "url": "https://www.primicias.ec/politica/daniel-noboa-presidente-ecuador-reacciones-adn-elecciones-seccionales-prefecto-alcalde-138323/",
+                  "title": "'Más de un tercio del país optó por un Nuevo Ecuador', dice Daniel Noboa tras resultados de las elecciones seccionales"
+                },
+                {
+                  "outlet": "El Universo",
+                  "url": "https://www.eluniverso.com/politica/elecciones/noboa-sobre-resultados-de-elecciones-seccionales-mas-de-un-tercio-del-pais-optaron-por-un-nuevo-ecuador-por-una-transformacion-nota/",
+                  "title": "Noboa sobre los resultados de las elecciones seccionales: “Más de un tercio del país optaron por un nuevo Ecuador, por una transformación”"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "콜롬비아 대통령, 조세개혁 처리 위해 법안 보고위원 면담… 임시국회 본회의 상정 전망",
+              "title_orig": "De la Espriella se reunirá con ponentes para destrabar la reforma tributaria",
+              "summary": "데라에스프리에야 콜롬비아 대통령이 막혀 있는 조세개혁안을 풀기 위해 법안 보고위원들을 만날 예정이라고 현지 매체가 전했다. 개혁안은 임시국회(sesiones extras) 기간에 상·하원 본회의에서 다뤄질 것으로 보이며, 정부는 연내 처리를 목표로 하고 있다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "El Universal (Colombia)",
+                  "url": "https://www.eluniversal.com.co/colombia/2026/11/30/de-la-espriella-se-reunira-con-ponentes-para-destrabar-la-reforma-tributaria/",
+                  "title": "De la Espriella se reunirá con ponentes para destrabar la reforma tributaria"
+                },
+                {
+                  "outlet": "La República",
+                  "url": "https://www.larepublica.co/economia/reforma-tributaria-llegaria-a-las-plenarias-de-senado-y-camara-durante-sesiones-extras-4537184",
+                  "title": "Reforma tributaria llegaría a las plenarias de Senado y Cámara durante sesiones extras"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "볼리비아 운수노조 무기한 파업 지속… 정부, 필수 서비스 보호 위해 군 투입",
+              "title_orig": "Huelga nacional y bloqueos en Bolivia: el Gobierno desplegó al Ejército para proteger servicios esenciales",
+              "summary": "비상사태 선포에도 볼리비아 운수노조의 무기한 파업과 도로 봉쇄가 12월 1일에도 이어졌고, 정부는 필수 서비스를 지키기 위해 군을 투입했다. 코차밤바 등지의 운전기사 단체는 파업 유지를 결정했으며 정부와의 대화에 현장 조합원들의 참여를 요구하고 있다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/america/america-latina/2026/12/01/huelga-nacional-y-bloqueos-en-bolivia-el-gobierno-desplego-al-ejercito-para-proteger-servicios-esenciales/",
+                  "title": "Huelga nacional y bloqueos en Bolivia: el Gobierno desplegó al Ejército para proteger servicios esenciales"
+                },
+                {
+                  "outlet": "France 24",
+                  "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261201-caos-en-bolivia-transportistas-desaf%C3%ADan-el-estado-de-excepci%C3%B3n-e-inician-una-huelga-indefinida",
+                  "title": "Caos en Bolivia: transportistas desafían el estado de excepción e inician una huelga indefinida"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "middle-east",
+      "part": "2. 권역별 뉴스",
+      "name": "6) 중동",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "네타냐후, 지지자들에게 크네세트 앞 대규모 시위 촉구… 아랍계 정당이 지원하는 아이젠코트 정부 반대",
+              "title_orig": "'The insanity has to stop': Netanyahu calls on supporters to stage mass protest outside Knesset",
+              "summary": "네타냐후 총리가 지지자들에게 크네세트 앞에서 대규모 집회를 열자고 촉구했다. 아랍계 정당의 지원을 받는 아이젠코트 정부 구성에 반대하는 움직임으로, 현지 매체들이 12월 1일 보도했다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/the-insanity-has-to-stop-netanyahu-calls-on-supporters-to-stage-mass-protest-outside-knesset/",
+                  "title": "'The insanity has to stop': Netanyahu calls on supporters to stage mass protest outside Knesset"
+                },
+                {
+                  "outlet": "Haaretz",
+                  "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-01/ty-article/.premium/netanyahu-calls-knesset-rally-against-arab-backed-eisenkot-govt/000001a2-2f53-d839-a9bf-2f7bb9160000",
+                  "title": "Netanyahu Urges Supporters to Protest Outside Knesset Against Government Backed by Arab Parties - Israel Political News"
+                }
+              ]
+            },
+            {
+              "title_ko": "아이젠코트, 트럼프와 첫 대화 '긴밀히 협력하길 기대'",
+              "title_orig": "Eisenkot speaks with Trump for 1st time, tells US president he looks forward to working closely",
+              "summary": "정부 구성을 추진 중인 가디 아이젠코트가 트럼프 미국 대통령과 처음으로 대화를 나눴다. 아이젠코트는 트럼프 대통령에게 긴밀히 협력하기를 기대한다고 전한 것으로 타임스오브이스라엘 라이브블로그가 보도했다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog-december-1-2026",
+                  "title": "Eisenkot speaks with Trump for 1st time, tells US president he looks forward to working closely"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘, 가자 국제안정화군 시범 파병 승인… 트럼프, 평화위원회와 가자 계획 논의",
+              "title_orig": "Israel OKs multinational Gaza stabilization force",
+              "summary": "아침 이후 이스라엘이 가자지구에 대한 다국적 국제안정화군(ISF)의 시범 파병을 승인했다는 보도가 이어졌고, 트럼프 대통령은 평화위원회 관계자들과 만나 가자 계획을 논의했다. 승인은 조건부로 전해졌다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Manila Times",
+                  "url": "https://www.manilatimes.net/2026/12/01/world/americas-emea/israel-oks-multinational-gaza-stabilization-force/2479967",
+                  "title": "Israel OKs multinational Gaza stabilization force"
+                },
+                {
+                  "outlet": "IOL",
+                  "url": "https://iol.co.za/news/world/2026-12-01-trump-meets-board-of-peace-on-gaza-plan/",
+                  "title": "Trump meets 'Board of Peace' on Gaza plan"
+                }
+              ]
+            },
+            {
+              "title_ko": "이란, 미국 해상 봉쇄를 '침략 행위'로 규정… '공격에 쓰이는 모든 지점은 정당한 표적'",
+              "title_orig": "Iran warns \"any point used to attack will be legitimate targets\", calls US naval blockade \"act of aggression\"",
+              "summary": "이란 측이 미국의 해상 봉쇄를 침략 행위라고 규정하고, 자국을 공격하는 데 이용되는 모든 지점이 정당한 표적이 될 것이라고 경고했다. 호르무즈 일대 긴장이 이어지는 가운데 12월 1일 나온 발언이다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "ANI",
+                  "url": "https://aninews.in/news/world/middle-east/iran-warns-any-point-used-to-attack-will-be-legitimate-targets-calls-us-naval-blockade-act-of-aggression20261201033852/",
+                  "title": "Iran warns \"any point used to attack will be legitimate targets\", calls US naval blockade \"act of aggression\""
+                },
+                {
+                  "outlet": "The Tribune (India)",
+                  "url": "https://www.tribuneindia.com/news/aggression/iran-warns-any-point-used-to-attack-will-be-legitimate-targets-calls-us-naval-blockade-act-of-aggression",
+                  "title": "Iran warns \"any point used to attack will be legitimate targets\", calls US naval blockade \"act of aggression\""
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "africa",
+      "part": "2. 권역별 뉴스",
+      "name": "7) 아프리카",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "세네갈 손코, 국회 해산 시점으로 12월 2일 거론",
+              "title_orig": "In Senegal, Sonko says he would dissolve National Assembly on 2 December",
+              "summary": "세네갈 현지 매체 아프리크는 오스만 손코가 12월 2일 국회 해산을 언급했다고 전했다. 앞서 파예 대통령은 예산을 둘러싼 대치 속에서 의회 해산 가능성을 배제하지 않는다고 밝힌 바 있다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Afreeque",
+                  "url": "https://afreeque.com/en/news/in-senegal-sonko-says-he-would-dissolve-national-assembly-on-2-december",
+                  "title": "In Senegal, Sonko says he would dissolve National Assembly on 2 December"
+                },
+                {
+                  "outlet": "Afreeque",
+                  "url": "https://afreeque.com/en/news/senegal-s-diomaye-faye-does-not-rule-out-dissolving-national-assembly",
+                  "title": "Senegal’s Diomaye Faye does not rule out dissolving National Assembly"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "나이지리아 2026년 3분기 GDP 성장률 4.99%… 서비스업이 주도",
+              "title_orig": "Nigeria’s GDP growth up 4.99% as services remain dominant",
+              "summary": "나이지리아 국가통계국(NBS)이 2026년 3분기 GDP 성장률이 4.99%라고 발표했다. 서비스업이 여전히 성장을 이끄는 중심 부문으로 꼽혔다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "Premium Times",
+                  "url": "https://www.premiumtimesng.com/business/business-news/929079-nigerias-gdp-growth-up-4-99-as-services-remain-dominant.html",
+                  "title": "Nigeria’s GDP growth up 4.99% as services remain dominant"
+                },
+                {
+                  "outlet": "Daily Trust",
+                  "url": "https://dailytrust.com/nigeria-records-4-99-gdp-growth-in-q3-2026-2/",
+                  "title": "Nigeria records 4.99% GDP growth in Q3 2026"
+                }
+              ],
+              "figure": "4.99% (2026년 3분기 GDP 성장률)",
+              "source": "나이지리아 국가통계국(NBS)"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "economy",
+      "part": "3. 경제",
+      "name": "경제",
+      "dashboard": [
+        {
+          "id": "kr",
+          "name": "한국",
+          "en": "KOREA",
+          "tables": [
+            {
+              "name": "주식시장·환율",
+              "rows": [
+                {
+                  "name": "코스피",
+                  "value": "5,284.58",
+                  "change": "+1.21% (+63.41)",
+                  "period": "2026-12-01 종가",
+                  "source": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10955609"
+                },
+                {
+                  "name": "코스닥",
+                  "value": "731.72",
+                  "change": "-0.66% (-4.83)",
+                  "period": "2026-12-01 종가",
+                  "source": "글로벌이코노믹",
+                  "url": "https://www.g-enews.com/article/Securities/2026/12/202612011546488032923c501012_1"
+                },
+                {
+                  "name": "원/달러 환율",
+                  "value": "1,326.1원",
+                  "change": "+1.3원 (+0.10%)",
+                  "period": "2026-12-01 종가 (15:30)",
+                  "source": "뉴스1",
+                  "url": "https://www.news1.kr/finance/market-exr/6372201"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us",
+          "name": "미국",
+          "en": "UNITED STATES",
+          "tables": [
+            {
+              "name": "주식시장",
+              "rows": [
+                {
+                  "name": "S&P 500",
+                  "value": "7,344.73",
+                  "change": "+0.65% (+47.24)",
+                  "period": "2026-11-30 종가",
+                  "source": "Reuters (MarketScreener 게재)",
+                  "url": "https://www.marketscreener.com/news/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks-ce7851ded08aff24"
+                },
+                {
+                  "name": "다우존스 산업평균",
+                  "value": "50,823.73",
+                  "change": "+0.10% (+48.79)",
+                  "period": "2026-11-30 종가",
+                  "source": "Reuters (MarketScreener 게재)",
+                  "url": "https://www.marketscreener.com/news/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks-ce7851ded08aff24"
+                },
+                {
+                  "name": "나스닥 종합",
+                  "value": "24,479.21",
+                  "change": "+1.45% (+349.71)",
+                  "period": "2026-11-30 종가",
+                  "source": "Reuters (MarketScreener 게재)",
+                  "url": "https://www.marketscreener.com/news/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks-ce7851ded08aff24"
+                },
+                {
+                  "name": "러셀 2000",
+                  "value": "2,751.26",
+                  "change": "+0.03%",
+                  "period": "2026-11-30 종가",
+                  "source": "The Company Chronicle (Yahoo Finance 데이터 인용)",
+                  "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-6-percent-nasdaq-1-4-percent-vix-falls-to-22-november-30-2026"
+                },
+                {
+                  "name": "VIX",
+                  "value": "21.96",
+                  "change": "-7.8% (-1.85)",
+                  "period": "2026-11-30 종가",
+                  "source": "The Company Chronicle (Yahoo Finance 데이터 인용)",
+                  "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-6-percent-nasdaq-1-4-percent-vix-falls-to-22-november-30-2026"
+                },
+                {
+                  "name": "미 국채 10년물 금리",
+                  "value": "4.93%",
+                  "change": "-1bp",
+                  "period": "2026-11-30 종가",
+                  "source": "미 재무부 일드커브 (The Company Chronicle 인용)",
+                  "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-6-percent-nasdaq-1-4-percent-vix-falls-to-22-november-30-2026"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "헤드라인",
+          "items": [
+            {
+              "title_ko": "11월 수출 1,216억 달러 사상 최대, 반도체가 처음 절반 넘어",
+              "title_orig": "Korea's November Exports Hit Record as Chips Top Half of Total",
+              "summary": "산업통상부가 12월 1일 발표한 11월 수출은 1,216.4억 달러로 작년 동월의 약 2배이자 월간 역대 최대다. 반도체 수출이 약 630억 달러(264.9% 증가)로 전체의 51.8%를 차지해 처음 절반을 넘었다. 반면 자동차(-2.8%)와 생활용품(-13.2%)은 줄었고, 무역수지는 486억 달러 흑자를 냈다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "figure": "수출 $121.64B (+100.2%), 반도체 $62.98B, 무역흑자 $48.61B",
+              "source": "산업통상부",
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/economy/2026/12/01/koreas-november-exports-hit-record-as-chips-top-half-of",
+                  "title": "Korea's November Exports Hit Record as Chips Top Half of Total"
+                },
+                {
+                  "outlet": "Aju Press",
+                  "url": "https://www.ajupress.com/view/20261201100229277",
+                  "title": "Korea's Nov exports hit record $121.6B on chip surge"
+                }
+              ]
+            },
+            {
+              "title_ko": "아시아장 유가 반등, 미 금리 인상 베팅과 달러 강세 지속",
+              "title_orig": "Stocks Pare Gains as AI Rebound Slows, Oil Gains: Markets Wrap",
+              "summary": "12월 1일 아시아장에서는 중동 공격 재개로 브렌트유가 2% 올라 배럴당 약 92.5달러, WTI는 84.37달러까지 올랐다. 미 10년물 금리는 4.98%로 오르고 달러는 4월 이후 최고 수준 부근에 머물렀다. 시장은 12월 9일 연준 회의에서의 인상을 기대하고 있으며, 금요일 고용보고서가 강하게 나오면 0.5%포인트 인상 베팅이 커질 수 있다는 분석이다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "figure": "브렌트 약 $92.5, WTI $84.37, 미 10년물 4.98%(아시아장)",
+              "source": "Bloomberg",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Bloomberg (swissinfo)",
+                  "url": "https://www.swissinfo.ch/eng/stocks-pare-gains-as-ai-rebound-slows,-oil-gains:-markets-wrap/92464882",
+                  "title": "Stocks Pare Gains as AI Rebound Slows, Oil Gains: Markets Wrap"
+                },
+                {
+                  "outlet": "Bloomberg",
+                  "url": "https://www.bloomberg.com/news/articles/2026-12-01/gold-holds-drop-as-rate-hike-bets-offset-equity-driven-recovery",
+                  "title": "Gold Holds Drop as Rate-Hike Bets Offset Equity-Driven Recovery"
+                }
+              ]
+            },
+            {
+              "title_ko": "정부, 유류 가격상한 손실 정유 5사에 1.07조원 보상",
+              "title_orig": "Korea to pay refiners W1.07tr for losses under fuel price cap",
+              "summary": "정부는 3월 중동 불안으로 도입한 석유제품 최고가격제의 첫 정산으로 SK에너지, GS칼텍스, 에쓰오일, HD현대오일뱅크, 한화토탈에너지스 5사에 1조 700억원가량을 지급한다. 3월 13일~6월 30일 판매분의 손실을 원가 기준으로 보상하며, 예비비 4.2조원 중 남은 금액은 불용 처리된다. 업체는 30일 안에 이의신청할 수 있다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "figure": "1.07조원",
+              "source": "The Korea Herald",
+              "links": [
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10955499",
+                  "title": "Korea to pay refiners W1.07tr for losses under fuel price cap"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "한국 주식시장",
+          "items": [
+            {
+              "title_ko": "코스피 4거래일 연속 상승 5,284.58 마감, 외국인 9,251억원 순매수",
+              "title_orig": "Seoul stocks rise for 4th day on extended tech rally",
+              "summary": "코스피는 1.21% 올라 5,284.58로 마감하며 4거래일 연속 올랐다. 장중 5,393까지 올랐다가 개인과 기관의 차익실현으로 상승폭을 줄였고, 외국인이 9,251억원 순매수한 반면 개인은 약 1.3조원, 기관은 약 4,579억원 순매도했다. 코스닥은 0.66% 내린 731.72로 마쳤고, 증권가는 엔비디아 젠슨 황 청문회를 앞둔 반도체주 변동성을 경계했다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "figure": "코스피 5,284.58(+1.21%), 코스닥 731.72(-0.66%)",
+              "source": "The Korea Herald / 글로벌이코노믹",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10955609",
+                  "title": "Seoul stocks rise for 4th day on extended tech rally"
+                },
+                {
+                  "outlet": "글로벌이코노믹",
+                  "url": "https://www.g-enews.com/article/Securities/2026/12/202612011546488032923c501012_1",
+                  "title": "‘전강후약’ 코스피, 상승폭 축소 5280선 마감…코스닥은 하락 전환"
+                },
+                {
+                  "outlet": "블록미디어",
+                  "url": "https://www.blockmedia.co.kr/archives/1172652",
+                  "title": "[마감시황] 코스피, 5200선 안착…4거래일 연속 상승"
+                }
+              ]
+            },
+            {
+              "title_ko": "미래에셋생명 상한가, 증안펀드 기대·3분기 보고서가 재료",
+              "title_orig": "[특징주] 미래에셋생명, 증안펀드·3분기 실적에 장 후반 '上' 기록",
+              "summary": "미래에셋생명이 12월 1일 장 후반 상한가(+30%)를 기록했다. 증안펀드 가동 기대로 보험주가 전반적으로 강세였고, 11월 30일 공개한 3분기 보고서에서 보험 자본과 그룹 투자 역량을 결합하는 '한국형 버크셔 해서웨이' 구상이 부각됐다. 같은 날 삼성생명(+4.97%)도 올랐다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "figure": "미래에셋생명 +30%(상한가)",
+              "source": "아주경제",
+              "links": [
+                {
+                  "outlet": "아주경제",
+                  "url": "https://www.ajunews.com/view/20261201144447299",
+                  "title": "[특징주] 미래에셋생명, 증안펀드·3분기 실적에 장 후반 '上' 기록"
+                }
+              ]
+            },
+            {
+              "title_ko": "국민연금, 국내 주식 최대 약 80조원 추가 매수 여력 분석",
+              "title_orig": "How much room does NPS have for further stock purchases?",
+              "summary": "코스피가 5,221.17로 11월을 마친 뒤 국민연금의 국내 주식 비중은 약 21%로 낮아져 목표 비중 20.8%와 비슷해졌고, 상한(25.8%)까지는 약 80조원의 추가 매수 여력이 있다는 계산이다. 시티코리아는 코스피가 4,500·4,000·3,500으로 내려가면 각각 17조·39조·62조원을 더 사야 한다고 봤다. 국민연금은 11월 코스피에서 9,120억원어치를 순매수했다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "figure": "추가 매수 여력 약 80조원",
+              "source": "The Korea Herald",
+              "links": [
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10955525",
+                  "title": "How much room does NPS have for further stock purchases?"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "미국 주식시장",
+          "items": [
+            {
+              "title_ko": "뉴욕증시 11/30 마감: AI주 반등에 나스닥 1.45% 상승, 알파벳 7%대 급등",
+              "title_orig": "Wall Street ends up, led by rebounding Alphabet, other AI stocks",
+              "summary": "11월 30일 S&P 500은 0.65% 오른 7,344.73, 나스닥은 1.45% 오른 24,479.21, 다우는 0.10% 오른 50,823.73으로 마감했다. 알파벳이 7% 넘게 뛰고 브로드컴(+4%)과 필라델피아 반도체지수(+2.7%) 등 AI 관련주가 반등을 이끌었다. S&P 500은 11월 한 달간 3.1% 하락했고, 시장은 다음 주 연준 12월 인상을 사실상 반영한 채 금요일 고용보고서를 기다린다.",
+              "published": "2026-12-01",
+              "event_date": "2026-11-30",
+              "figure": "S&P 500 +0.65%, 나스닥 +1.45%, 다우 +0.10%",
+              "source": "Reuters",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Reuters (MarketScreener)",
+                  "url": "https://www.marketscreener.com/news/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks-ce7851ded08aff24",
+                  "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks"
+                },
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261201000015",
+                  "title": "뉴욕증시, AI 반등 지속하며 일제히 상승 마감…나스닥 1.45%↑"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "주요 기업",
+          "items": [
+            {
+              "title_ko": "삼성중공업, LNG운반선·셔틀탱커 5,354억원 수주",
+              "title_orig": "Samsung Heavy wins W535.4b in orders for LNG carrier, tanker",
+              "summary": "삼성중공업이 12월 1일 오세아니아 선주의 LNG운반선 1척과 유럽 선주의 셔틀탱커 1척을 합쳐 5,354억원에 수주했다고 밝혔다. 선주 이름은 공개되지 않았다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "figure": "5,354억원",
+              "source": "The Korea Herald",
+              "links": [
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10955322",
+                  "title": "Samsung Heavy wins W535.4b in orders for LNG carrier, tanker"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "tech",
+      "part": "4. 기술과학",
+      "name": "기술과학",
+      "groups": [
+        {
+          "name": "주요 기사",
+          "items": [
+            {
+              "title_ko": "시그너스 XL 화물선, ISS 로봇팔 포획 위해 접근",
+              "title_orig": "Cygnus XL Cargo Craft Approaching Station for Robotic Capture",
+              "summary": "노스럽그러먼의 시그너스 XL 화물선이 국제우주정거장(ISS)에 접근해 로봇팔 포획을 앞두고 있다고 NASA가 12월 1일 블로그로 알렸다. Space.com은 이 화물선이 약 1만 1천 파운드의 화물을 싣고 12월 1일 이른 시각에 도착한다고 전했다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "NASA",
+                  "url": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-approaching-station-for-robotic-capture-2/",
+                  "title": "Cygnus XL Cargo Craft Approaching Station for Robotic Capture"
+                },
+                {
+                  "outlet": "Space.com",
+                  "url": "https://www.space.com/space-exploration/launches-spacecraft/northrop-grumman-cyngus-xl-25-arrive-iss",
+                  "title": "Private Cygnus XL spacecraft delivering 11,000 pounds of cargo to the ISS early on Dec. 1: Watch it live"
+                }
+              ]
+            },
+            {
+              "title_ko": "AI가 암호를 깨뜨렸다는 소문, 사실은 아니었다",
+              "title_orig": "Phew! AI hasn't broken encryption and thrown the world into chaos",
+              "summary": "AI가 암호화를 깨뜨려 세계가 혼란에 빠졌다는 식의 우려가 확산됐지만 실제로 깨진 것은 없다고 The Register가 정리했다. 다른 매체들도 암호 해독이 확인되지 않았다는 취지로 같은 소동을 다뤘다.",
+              "published": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "The Register",
+                  "url": "https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561",
+                  "title": "Phew! AI hasn't broken encryption and thrown the world into chaos"
+                }
+              ]
+            },
+            {
+              "title_ko": "한국 싱크탱크, 중국 추격 속 메모리 반도체 우위 지킬 방안 모색",
+              "title_orig": "South Korean think tank plots how to preserve memory dominance as Chinese tech catches up",
+              "summary": "한국의 한 싱크탱크가 중국 메모리 기술이 따라오는 상황에서 한국의 메모리 반도체 주도권을 유지할 방안을 논의했다고 The Register가 전했다. 관련 보도들은 한국의 메모리 기술 우위가 1~2년 안에 줄어들 수 있다는 전문가 경고를 함께 전하고 있다.",
+              "published": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "The Register",
+                  "url": "https://www.theregister.com/systems/2026/12/01/south-korean-think-tank-plots-how-to-preserve-memory-dominance-as-chinese-tech-catches-up/5313545",
+                  "title": "South Korean think tank plots how to preserve memory dominance as Chinese tech catches up"
+                }
+              ]
+            },
+            {
+              "title_ko": "AWS, 클라우드 인프라 배포를 쉽게 하는 에이전트 추가",
+              "title_orig": "AWS gives itself kick in the IaaS by adding agents for easier deployments",
+              "summary": "AWS가 인프라 서비스(IaaS)에 AI 에이전트를 추가해 클라우드 배포 작업을 더 쉽게 만들겠다는 움직임을 The Register가 보도했다.",
+              "published": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "The Register",
+                  "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-gives-itself-kick-in-the-iaas-by-adding-agents-for-easier-deployments/5313574",
+                  "title": "AWS gives itself kick in the IaaS by adding agents for easier deployments"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

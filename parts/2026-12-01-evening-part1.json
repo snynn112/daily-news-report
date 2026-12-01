@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-01",
+  "edition": "evening",
+  "part": 1,
+  "generatedAt": "2026-12-01T14:50:00+09:00",
+  "sections": [
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "김정은, 시진핑 초청 국빈방문 위해 중국행…김정은의 첫 공식 국빈방문으로 소개",
+              "title_orig": "Kim Jong Un heads to China for state visit at Xi's invite",
+              "summary": "아침 리포트 시점에는 중국 외교부가 방문을 확인하되 세부 일정은 추후 공개한다고 한 단계였으나, 12월 1일에는 김정은이 시진핑 국가주석의 초청에 따른 국빈방문을 위해 중국으로 향했다는 보도가 나왔다. 타이베이타임스는 이번 만남을 김정은의 첫 공식 국빈방문으로 소개했다.",
+              "published": "2026-12-01",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Japan Times",
+                  "url": "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/kim-jong-un-china-xi-visit/",
+                  "title": "Kim Jong Un heads to China for state visit at Xi’s invite"
+                },
+                {
+                  "outlet": "Taipei Times",
+                  "url": "https://www.taipeitimes.com/News/world/archives/2026/12/01/2003868690",
+                  "title": "Kim to meet Xi in first official state visit"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "홍콩 항셍지수 12월 첫 거래일 하락 출발…알리바바 3% 약세",
+              "title_orig": "Hang Seng Index opens 261 points lower to start December as Alibaba slides 3%",
+              "summary": "12월 첫 거래일인 1일 홍콩 항셍지수가 261포인트 낮은 22,640 수준에서 출발했고 알리바바는 약 3% 하락했다. 바이오 종목은 시장 흐름과 달리 오름세를 보였다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "figure": "항셍지수 22,640 (2026-12-01 개장, -261포인트)",
+              "source": "Dimsum Daily",
+              "links": [
+                {
+                  "outlet": "Dimsum Daily",
+                  "url": "https://www.dimsumdaily.hk/hang-seng-index-opens-261-points-lower-to-start-december-as-alibaba-slides-3/",
+                  "title": "Hang Seng Index opens 261 points lower to start December as Alibaba slides 3%"
+                },
+                {
+                  "outlet": "The Standard (Hong Kong)",
+                  "url": "https://www.thestandard.com.hk/finance/article/350075/Hong-Kong-shares-kick-start-December-trading-lower",
+                  "title": "Hong Kong shares kick start December trading lower"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "미 사이버먼데이 온라인 매출 최대 156억 달러…인플레이션 속 신형 기기가 견인",
+              "title_orig": "Cyber Monday sales reach up to $15.6 billion in US despite inflation woes, buoyed by new gadgets",
+              "summary": "아침 리포트에서는 어도비가 152억~157억 달러를 전망한 단계였으나, 사이버먼데이 매출이 최대 156억 달러에 이른 것으로 보도됐다. 인플레이션 부담에도 신형 기기 판매가 매출을 끌어올렸다는 설명이다.",
+              "published": "2026-12-01",
+              "event_date": "2026-11-30",
+              "figure": "최대 156억 달러 (2026-11-30 사이버먼데이 미국 온라인 매출)",
+              "source": "어도비(보도 인용)",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "BusinessWorld Online",
+                  "url": "https://bworldonline.com/technology/2026/12/01/797758/cyber-monday-sales-reach-up-to-15-6-billion-in-us-despite-inflation-woes-buoyed-by-new-gadgets/",
+                  "title": "Cyber Monday sales reach up to $15.6 billion in US despite inflation woes, buoyed by new gadgets"
+                },
+                {
+                  "outlet": "New Straits Times",
+                  "url": "https://www.nst.com.my/business/corporate/2026/12/1589714/cyber-monday-sales-reach-us156bil-us-despite-inflation-woes",
+                  "title": "Cyber Monday sales reach up to US$15.6bil in US despite inflation woes"
+                }
+              ]
+            },
+            {
+              "title_ko": "뉴욕증시 11월 마지막 거래일 AI주 반등…S&P 500·나스닥은 2008년 이후 최악의 11월",
+              "title_orig": "Stock Market Today, Nov. 30: AI Stocks Rebound, but S&P 500 and Nasdaq Post Worst November Since 2008",
+              "summary": "11월 30일 뉴욕증시에서 AI 관련주가 반등하며 나스닥이 1% 넘게 올랐다. 그래도 S&P 500과 나스닥은 월간으로 하락해 2008년 이후 가장 부진한 11월을 기록했고, 나스닥은 두 달 연속 월간 하락으로 마감했다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "Yahoo Finance",
+                  "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-30-215805349.html",
+                  "title": "Stock Market Today, Nov. 30: AI Stocks Rebound, but S&P 500 and Nasdaq Post Worst November Since 2008"
+                },
+                {
+                  "outlet": "CNBC",
+                  "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
+                  "title": "Nasdaq rises more than 1% Monday, but index posts back-to-back monthly losses"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,742 @@
+{
+  "date": "2026-12-02",
+  "part": 3,
+  "generatedAt": "2026-12-02T05:50:00+09:00",
+  "sections": [
+    {
+      "id": "latam",
+      "part": "2. 권역별 뉴스",
+      "name": "5) 중남미",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "에콰도르 지방선거, 노보아 여당 부진… 과야킬 시장 선거는 초접전",
+              "title_orig": "¿Cómo queda configurado el mapa político de Ecuador tras las elecciones seccionales 2026?",
+              "summary": "11월 29일 치러진 에콰도르 지방선거에서 노보아 대통령 소속 ADN은 23개 도지사 중 7곳을 얻었고, 코레아계가 키토·쿠엥카 등 최소 8개 도청소재지를 차지한 것으로 잠정 집계됐다. 키토에서는 현 시장 파블로 무뇨스가 약 40%로 재선했고, 과야킬은 ADN 후보와 야권 후보가 36%대로 맞서 결과가 확정되지 않았다. 코레아 전 대통령 측은 일부 지역의 재검표를 요구했고, 노보아는 국민 3분의 1 이상이 새 에콰도르를 택했다고 말했다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-29",
+              "figure": "키토 무뇨스 39.87%·ADN 부르바노 21.14%(99.25% 개표), 과야킬 36.29% 대 35.97%(97.96% 개표)",
+              "source": "선거관리위원회(CNE) 잠정 개표",
+              "links": [
+                {
+                  "outlet": "Vistazo",
+                  "url": "https://www.vistazo.com/politica/2026-11-29-en-vivo-resultados-elecciones-seccionales-ecuador-alcades-prefectos-cpccs-oficiales-conteo-votos-cne-IH11343128",
+                  "title": "Resultados elecciones seccionales Ecuador"
+                },
+                {
+                  "outlet": "Metro Ecuador",
+                  "url": "https://www.metroecuador.com.ec/noticias/2026/11/30/resultados-elecciones-ecuador-2026-asi-avanzan-los-resultados-para-la-alcaldia-de-guayaquil-y-la-prefectura-del-guayas/",
+                  "title": "Resultados elecciones Ecuador 2026: así avanzan los resultados para la alcaldía de Guayaquil y la prefectura del Guayas"
+                }
+              ]
+            },
+            {
+              "title_ko": "코스타리카 여당, 자체 2027년 예산안 부결… 헌법적 불확실성",
+              "title_orig": "Partido de Laura Fernández rechaza su propio presupuesto para 2027 y deja a Costa Rica ante una incertidumbre constitucional",
+              "summary": "코스타리카 입법의회가 11월 29일 밤 2027년 예산안을 찬성 15, 반대 38로 부결했다. 찬성표는 모두 국민해방당에서 나왔고 라우라 페르난데스 대통령의 인민주권당 의원들도 반대표를 던졌다. 헌법재판소가 절차 하자를 지적한 뒤 의회가 보완 동의안을 54대 0으로 통과시켰지만 예산 자체는 통과되지 못했고, 의장이 12월 2일까지 어느 안이 유효한지 판단해야 한다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-29",
+              "figure": "찬성 15·반대 38 (약 12.4조 콜론 규모)",
+              "source": "코스타리카 입법의회",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/costa-rica/2026/11/30/partido-de-laura-fernandez-rechaza-su-propio-presupuesto-para-2027-y-deja-a-costa-rica-ante-una-incertidumbre-constitucional/",
+                  "title": "Partido de Laura Fernández rechaza su propio presupuesto para 2027 y deja a Costa Rica ante una incertidumbre constitucional"
+                }
+              ]
+            },
+            {
+              "title_ko": "멕시코 시나인바움, 비례대표 의석 배분 두고 야당 공세 반박",
+              "title_orig": "Sheinbaum acusa a la oposición de buscar más 'pluris' sin respaldo en las urnas; defiende reparto del INE",
+              "summary": "선거관리기구 INE가 2027년 중간선거의 비례대표 하원 200석을 연합이 아닌 정당별로 배분하는 방식을 유지하기로 하자 MC·PAN·PRI가 반발해 INE 시설에서 항의 행동을 벌였다. 시나인바움 대통령은 12월 1일 기자회견에서 이들 정당이 득표 없이 의석을 늘리려 한다며 헌법과 선거법이 정당별 배분을 요구한다고 주장했다. 야당 측 반론은 기사에서 충분히 다뤄지지 않았다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "Excélsior",
+                  "url": "https://www.excelsior.com.mx/nacional/sheinbaum-acusa-oposicion-buscar-mas-pluris-sin-respaldo-urnas-defiende-reparto-ine",
+                  "title": "Sheinbaum acusa a la oposición de buscar más 'pluris' sin respaldo en las urnas; defiende reparto del INE"
+                },
+                {
+                  "outlet": "La Jornada",
+                  "url": "https://www.jornada.com.mx/noticia/2026/12/01/politica/postura-de-pan-pri-y-mc-sobre-pluris-es-patetica-y-viola-la-ley-sheinbaum",
+                  "title": "Postura de PAN, PRI y MC sobre pluris es patética y viola la ley: Sheinbaum"
+                }
+              ]
+            },
+            {
+              "title_ko": "브라질 상원, 룰라에 대법관 후보 지명 서두르라 압박",
+              "title_orig": "Senadores querem que Lula acelere indicação ao STF para votar ainda em 2026",
+              "summary": "2025년 10월 바호주 대법관 퇴임 이후 공석인 연방대법원 자리를 두고, 상원의원들이 새 상원이 개원하는 2027년 2월 전에 표결하려면 이번 주 안에 룰라가 후보를 지명해야 한다고 보고 있다. 앞서 룰라가 지명한 법무총장은 4월 상원에서 찬성 34 대 반대 42로 부결됐고, 상원의장 측은 루이스 펠리피 살로망 STJ 의장을 합의 후보로 거론한다. 정기 회기는 12월 22일 끝나 그 전 표결은 특별회기로만 가능하다.",
+              "published": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "Metrópoles",
+                  "url": "https://www.metropoles.com/brasil/senadores-querem-que-lula-acelere-indicacao-ao-stf-para-votar-ainda-em-2026",
+                  "title": "Senadores querem que Lula acelere indicação ao STF para votar ainda em 2026"
+                }
+              ]
+            },
+            {
+              "title_ko": "미국, 쿠바 공습 검토 보도… 백악관은 확인 안 해",
+              "title_orig": "Trump Reportedly Weighs Strikes on Cuba as WHO Warns U.S. Fuel Blockade Is Devastating Healthcare",
+              "summary": "스페인 일간 ABC는 미군이 101공수사단 병력 수천 명을 동원한 쿠바 공습 방안을 검토했고, 백악관 관계자들이 쿠바에 베네수엘라의 델시 로드리게스 같은 인물을 세우길 원한다고 보도했다. 이는 ABC 보도를 전한 내용으로 미국 정부의 공식 확인이나 입장은 나오지 않았다.",
+              "published": "2026-12-01",
+              "event_date": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "Democracy Now",
+                  "url": "https://www.democracynow.org/2026/12/1/headlines/trump_reportedly_weighs_strikes_on_cuba_as_who_warns_us_fuel_blockade_is_devastating_healthcare",
+                  "title": "Trump Reportedly Weighs Strikes on Cuba as WHO Warns U.S. Fuel Blockade Is Devastating Healthcare"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "아르헨티나 LNG, YPF·ENI·XRG 507억 달러 최종투자결정",
+              "title_orig": "Argentina LNG: YPF, Eni y XRG firmaron una inversión de US$50.750 millones para exportar gas",
+              "summary": "밀레이 대통령이 지켜보는 가운데 YPF·ENI·아랍에미리트 XRG가 약 507억 5천만 달러 규모의 아르헨티나 LNG 사업 최종투자결정에 서명했다. 바카무에르타 가스전에서 가스관과 부유식 LNG 설비 2기를 통해 연 1,200만 톤을 수출하는 계획이며 첫 설비는 2030년 중반 가동이 목표다. 정부와 업체는 20년간 수출 2,500억 달러를 전망하지만 이는 당사자 추산이다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-30",
+              "figure": "507.5억 달러, 연 1,200만 톤(24년 투자)",
+              "source": "YPF·ENI·XRG",
+              "links": [
+                {
+                  "outlet": "Diario Río Negro",
+                  "url": "https://www.rionegro.com.ar/politica/javier-milei-sella-con-ypf-y-eni-la-inversion-final-de-argentina-lng-4819292/",
+                  "title": "Javier Milei sella con YPF y Eni la inversión final de Argentina LNG"
+                },
+                {
+                  "outlet": "La Nación",
+                  "url": "https://www.lanacion.com.ar/economia/milei-celebro-el-historico-acuerdo-argentina-lng-entre-ypf-y-dos-empresas-extranjeras-y-anuncio-que-nid30112026/",
+                  "title": "Milei celebró el histórico acuerdo Argentina LNG entre YPF y dos empresas extranjeras"
+                }
+              ]
+            },
+            {
+              "title_ko": "콜롬비아 정부 '경제 구제법' 의회 심의 본격화… 12월 중 두 차례 표결 목표",
+              "title_orig": "Gobierno de Abelardo de la Espriella empieza a contar las horas para aprobar su Ley de Rescate Económico",
+              "summary": "델라에스프리에야 대통령은 11월 30일 밤 경제위원회 의원들과 세금 조항 이견을 조율했고, 12월 1일 상하원 합동 경제위원회가 소집됐다. 정부는 12월 3~4일 1차 표결과 17~18일 2차 표결을 거쳐 2027년 1월 1일 시행을 원한다. 기초식품 부가세 등이 안에서 빠지면서 세수 공백이 커졌고 대기업 소득세를 1%포인트 올리는 방안이 거론되는 등 내용이 계속 바뀌고 있다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/colombia/2026/12/01/gobierno-de-abelardo-de-la-espriella-empieza-a-contar-las-horas-para-aprobar-su-ley-de-rescate-economico-estas-son-las-fechas-clave-para-tramitar-el-proyecto-en-el-congreso/",
+                  "title": "Gobierno de Abelardo de la Espriella empieza a contar las horas para aprobar su Ley de Rescate Económico"
+                },
+                {
+                  "outlet": "El Tiempo",
+                  "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-se-pronuncia-tras-reunirse-con-congresistas-de-las-comisiones-economicas-por-la-ley-de-rescate-esto-dijo-3605784",
+                  "title": "Presidente Abelardo de la Espriella se pronuncia tras reunirse con congresistas de las comisiones económicas por la ley de rescate"
+                }
+              ]
+            },
+            {
+              "title_ko": "브라질 3분기 GDP, 2021년 이후 첫 역성장 전망… IBGE 12월 2일 발표",
+              "title_orig": "Por que o PIB brasileiro deve cair pela 1ª vez desde 2021",
+              "summary": "브라질 3분기 GDP를 앞두고 전문가 63곳의 전망 중앙값은 전분기 대비 -0.2%로, 성장률이 마이너스가 되면 2021년 이후 처음이다. 1분기 +1.1%, 2분기 +0.5%였고 기준금리 Selic은 연 13.75%로 높은 수준이며 가계 부채도 기록적이라는 분석이 나온다. 중앙은행 경제활동지수 IBC-Br은 3분기 0.9% 감소했고 IBGE의 공식 발표는 12월 2일이다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-02",
+              "figure": "전분기 -0.2%(전망 중앙값, 63개 전망)",
+              "source": "시장 전망 집계",
+              "links": [
+                {
+                  "outlet": "TV Sim Brasil",
+                  "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/01/por-que-pib-deve-cair-pela-primeira-vez",
+                  "title": "Por que o PIB brasileiro deve cair pela 1ª vez desde 2021"
+                },
+                {
+                  "outlet": "InfoMoney",
+                  "url": "https://www.infomoney.com.br/economia/previa-pib-3-trimestre-2026-o-que-esperar/",
+                  "title": "PIB: Economia deve ter primeira queda trimestral desde 2021, com juros altos e dívida"
+                }
+              ]
+            },
+            {
+              "title_ko": "멕시코 경제장관 \"아시아에 현지 입지 필요\"… 대중 무역적자 사상 최대",
+              "title_orig": "México busca ganar presencia comercial en Asia ante el avance del proteccionismo mundial",
+              "summary": "마르셀로 에브라르드 멕시코 경제장관은 기업인들에게 아시아에서 물건을 사기만 할 것이 아니라 현지 입지를 갖춰야 한다고 말했다. 멕시코 중앙은행 자료로 올해 1~9월 대중 무역적자는 948억 7,800만 달러로 같은 기간 기준 사상 최대이고, 멕시코는 올해 1월부터 자유무역협정이 없는 나라 제품에 최대 50% 관세를 부과하고 있다. 11월 23일에는 중국 상무부와 수출 촉진 작업반을 구성하기로 합의했다.",
+              "published": "2026-12-01",
+              "figure": "대중 무역적자 948.78억 달러(2026년 1~9월)",
+              "source": "멕시코 중앙은행",
+              "links": [
+                {
+                  "outlet": "ABC Color",
+                  "url": "https://www.abc.com.py/internacionales/2026/12/01/mexico-busca-ganar-presencia-comercial-en-asia-ante-el-avance-del-proteccionismo-mundial/",
+                  "title": "México busca ganar presencia comercial en Asia ante el avance del proteccionismo mundial"
+                }
+              ]
+            },
+            {
+              "title_ko": "베네수엘라 임시대통령, 경제회복 계획 '베네수엘라 재탄생' 국회에 제시",
+              "title_orig": "Delcy Rodríguez presenta plan Venezuela Renace ante la AN",
+              "summary": "델시 로드리게스 임시대통령은 12월 1일 국회에서 전력망 정상화와 금융시스템 복귀, 생산 회복, 경제 다각화로 이어지는 3단계 계획을 발표했다. 채무는 우호적 합의로 풀겠다며 CAF·IDB·IMF의 지원에 사의를 표했다. 보도한 매체는 로드리게스의 헌법상 임기가 7월 초 만료됐는데도 직무가 이어지고 있다고 지적했다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "TalCual",
+                  "url": "https://talcualdigital.com/uncategorized/delcy-rodriguez-presenta-plan-venezuela-renace-ante-la-an/",
+                  "title": "Delcy Rodríguez presenta plan Venezuela Renace ante la AN"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "WHO 사무총장, 미국의 쿠바 연료 봉쇄 해제 촉구… 쿠바 \"수술 대기 10만 명\"",
+              "title_orig": "International news briefs for Monday, December 1, 2026",
+              "summary": "테드로스 WHO 사무총장은 지난주 아바나에서 디아스카넬 대통령을 만난 뒤 미국의 연료 봉쇄가 쿠바 의료체계를 무너뜨려 아이들의 생명을 위협한다며 봉쇄 해제를 촉구했다. 디아스카넬 대통령은 에너지난과 물자 부족으로 수술을 기다리는 환자가 10만 명이 넘고 그중 어린이가 2만 명 이상이라고 밝혔다. 수치는 쿠바 정부 측 발언이다.",
+              "published": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "Havana Times",
+                  "url": "https://havanatimes.org/news/international-news-briefs-for-monday-december-1-2026/",
+                  "title": "International news briefs for Monday, December 1, 2026"
+                }
+              ]
+            },
+            {
+              "title_ko": "멕시코 시민단체, 교사 파업·치안 불안으로 끊기는 수업 대책 촉구",
+              "title_orig": "Piden a sindicatos y gobierno garantizar clases en México ante protestas e inseguridad en las aulas",
+              "summary": "시민단체 메히카노스 프리메로는 노조와 연방·주 정부에 학년 전체 수업이 중단 없이 이어지도록 보장하라고 요구했다. 오악사카에서는 11월 교사 파업 48시간으로 학생 80만 명 이상이 등교하지 못했고, 미초아칸·게레로·시날로아에서도 치안 문제로 학교가 문을 닫는 일이 이어졌다. 전국 학교의 약 40%는 상수도·전기·화장실 등 기본 시설을 완전히 갖추지 못한 상태라고 단체는 밝혔다.",
+              "published": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/mexico/2026/12/01/piden-a-sindicatos-y-gobierno-garantizar-clases-en-mexico-ante-protestas-e-inseguridad-en-las-aulas/",
+                  "title": "Piden a sindicatos y gobierno garantizar clases en México ante protestas e inseguridad en las aulas"
+                }
+              ]
+            },
+            {
+              "title_ko": "코스타리카 사회단체 '불만의 행진'… 교육·보건·문화 예산 삭감 반대",
+              "title_orig": "Este martes es la \"Marcha del Hartazgo\" contra recortes en educación, salud y cultura",
+              "summary": "코스타리카 사회단체들이 12월 1일 오전 산호세 라 메르세드 공원에서 행진을 시작해 국립공원에서 연좌 시위를 벌였다. 교육·보건·문화·연금·고용·치안 분야 예산 삭감에 반대하는 행사로, 주최 측은 특정 정당이나 이념과 무관하다고 밝혔다. 같은 시기 의회에서는 2027년 예산안이 부결되는 일이 있었다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "crhoy.com",
+                  "url": "https://crhoy.com/nacionales/este-martes-es-la-marcha-del-hartazgo-contra-recortes-en-educacion-salud-y-cultura/",
+                  "title": "Este martes es la \"Marcha del Hartazgo\" contra recortes en educación, salud y cultura"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "브라질 나타우 편의점 앞 총격, 8명 사망",
+              "title_orig": "Ataque a tiros deixa oito mortos e dois feridos em Natal",
+              "summary": "12월 1일 새벽 히우그란지두노르치주 나타우 서부 펠리피 카마랑 지구의 편의점 앞에서 용의자들이 차에서 내려 총을 쏴 8명이 숨지고 2명이 다쳤다. 군경 예비 정보에 따른 집계이며 동기와 희생자 신원은 아직 발표되지 않았다. 주지사 파치마 베제하는 받아들일 수 없는 범죄라며 강경 대응을 예고했다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "O Hoje",
+                  "url": "https://ohoje.com/2026/12/01/ataque-a-tiros-deixa-oito-mortos-e-dois-feridos-em-natal/",
+                  "title": "Ataque a tiros deixa oito mortos e dois feridos em Natal"
+                }
+              ]
+            },
+            {
+              "title_ko": "아이티 총리 \"정부군, 포르토프랭스 갱단 거점 마라나타 장악\"",
+              "title_orig": "Haiti PM says security forces reclaim gang stronghold",
+              "summary": "알릭스 디디에 피스에메 아이티 총리는 11월 30일 갱단 두목 거점 한복판인 포르토프랭스 마라나타 지구를 보안군이 장악했다고 밝히고 작전을 계속하겠다고 했다. 경찰은 갱단의 강한 저항이 있었고 갱단원 여러 명이 숨졌다고 했으나 정확한 사상자 수는 공개되지 않았다. 작전에는 아이티 경찰·군과 유엔 지원 갱 진압군, 새로 도착한 엘살바도르군이 참여한다고 전해졌다. 이는 총리와 경찰의 발표 내용이다.",
+              "published": "2026-12-01",
+              "event_date": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "Jamaica Observer",
+                  "url": "https://www.jamaicaobserver.com/2026/12/01/haiti-pm-says-security-forces-reclaim-gang-stronghold/",
+                  "title": "Haiti PM says security forces reclaim gang stronghold"
+                }
+              ]
+            },
+            {
+              "title_ko": "멕시코 치아파스 규모 6.8 지진… 멕시코시티·과테말라시티에서도 흔들림",
+              "title_orig": "Sismo de magnitud 6.8 sacude el estado de Chiapas, México este lunes 30 de noviembre",
+              "summary": "11월 30일 오전 멕시코 치아파스주 아리아가 북동쪽에서 규모 6.8, 진원 깊이 약 123km의 지진이 발생해 멕시코시티에서 경보가 울리고 과테말라시티도 강하게 흔들렸다. 시나인바움 대통령과 치아파스 주지사, 과테말라 재난당국은 현재까지 피해 보고가 없다고 밝혔다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-30",
+              "figure": "규모 6.8, 진원 깊이 123km",
+              "source": "멕시코 국립지진청(SSN)",
+              "links": [
+                {
+                  "outlet": "Univision",
+                  "url": "https://www.univision.com/noticias/america-latina/sismo-de-magnitud-6-8-sacude-el-estado-de-chiapas-mexico-este-lunes-30-de-noviembre",
+                  "title": "Sismo de magnitud 6.8 sacude el estado de Chiapas, México este lunes 30 de noviembre"
+                }
+              ]
+            },
+            {
+              "title_ko": "미 남부사령부, 카리브해 선박 공습으로 6명 사망 발표… 마약 적재 증거는 제시 안 해",
+              "title_orig": "Pentagon Says It Killed 6 in Caribbean Boat Strike, Provides No Evidence Backing Drug Claims",
+              "summary": "미 남부사령부는 카리브해에서 \"마약테러범\" 6명을 숨지게 한 선박 공습 영상을 공개했지만 마약을 실었다는 증거는 내놓지 않았다. 보도에 따르면 이런 공습의 누적 사망자는 국방부 수치로 최소 246명이며, 지난달 유엔 인권 전문가들은 국제법 위반이자 반인도범죄에 해당할 수 있다고 결론 냈다.",
+              "published": "2026-12-01",
+              "figure": "누적 사망 최소 246명(국방부 수치 기준 보도)",
+              "source": "미 국방부",
+              "links": [
+                {
+                  "outlet": "Democracy Now",
+                  "url": "https://www.democracynow.org/2026/12/1/headlines/pentagon_says_it_killed_6_in_caribbean_boat_strike_provides_no_evidence_backing_drug_claims",
+                  "title": "Pentagon Says It Killed 6 in Caribbean Boat Strike, Provides No Evidence Backing Drug Claims"
+                },
+                {
+                  "outlet": "Havana Times",
+                  "url": "https://havanatimes.org/news/international-news-briefs-for-monday-december-1-2026/",
+                  "title": "International news briefs for Monday, December 1, 2026"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "middle-east",
+      "part": "2. 권역별 뉴스",
+      "name": "6) 중동",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "이스라엘 아이젠코트, 베넷·라피드와 연정 합의… 과반까지 13석 부족",
+              "title_orig": "Israel's Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid",
+              "summary": "총선 후 조각을 위임받은 가디 아이젠코트가 12월 1일 나프탈리 베넷·야이르 라피드의 연합 '브야하드'(12석)와 합의해, 앞서 합의한 이스라엘 베이테이누·민주당을 합쳐 합의 파트너 의석이 48석이 됐다. 과반 61석에는 13석이 모자라 아랍 정당이나 하레디 정당의 지지 또는 기권에 기대는 소수 정부가 예상되며 조각 시한은 12월 6일이다. 네타냐후는 아랍 정당과의 연정은 안 된다고 했고, 아이젠코트는 정부 구성 뒤 합류하라고 맞받았다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid",
+                  "title": "Israel's Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now",
+                  "title": "Eisenkot inks deal with Bennett: Can he form a government now?"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘 크네세트, 검찰총장 권한 약화법 폐기안 1차 독회 통과 53대 35",
+              "title_orig": "Knesset advances bill to repeal law weakening attorney general",
+              "summary": "크네세트가 7월에 통과된 검찰총장 권한 약화법을 폐기하는 법안을 1차 독회에서 찬성 53, 반대 35로 통과시켰다. 폐기 대상 법은 장관들이 검찰총장의 법적 의견을 무시하고 임명·해임 권한을 연정이 쥐게 하는 내용이며 내년 1월 시행될 예정이었다. 법안은 위원회로 돌아가 본회의에서 두 차례 더 독회를 거쳐야 법이 된다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "figure": "찬성 53·반대 35(1차 독회)",
+              "source": "크네세트",
+              "links": [
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog-december-1-2026/",
+                  "title": "Netanyahu tells right-wing Knesset protest that a coalition backed by Arabs would be end of Israel"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘, 가자 국제안정화군 첫 '시범 배치' 승인… 믈라데노프 \"휴전 붕괴 시 대안 없다\"",
+              "title_orig": "Trump 'committed' to Gaza peace plan after Board of Peace talks",
+              "summary": "이스라엘 정부가 11월 29일 가자 국제안정화군(ISF)의 첫 시범 배치 합의에 서명했고, 평화위원회 가자 고위대표 믈라데노프는 11월 30일 유엔 안보리에서 이를 중대한 진전이라고 평가하며 휴전이 무너지면 돌아갈 다른 평화안은 없다고 경고했다. 모로코·코소보·알바니아가 참여에 합의했고 로이터는 외국군이 빠르면 1월에 들어갈 것으로 전했다. 하마스 무장해제 문제와 이스라엘군 철수 순서를 둘러싼 입장 차는 여전하다.",
+              "published": "2026-12-01",
+              "event_date": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/01/trump-committed-to-gaza-peace-plan-after-board-of-peace-talks",
+                  "title": "Trump 'committed' to Gaza peace plan after Board of Peace talks"
+                },
+                {
+                  "outlet": "Arab News",
+                  "url": "https://www.arabnews.com/middle-east/collapse-of-gaza-ceasefire-would-leave-no-peace-plan-to-return-to-board-of-peace-chief-warns-3014641",
+                  "title": "Collapse of Gaza ceasefire would leave no peace plan to return to, Board of Peace chief warns"
+                }
+              ]
+            },
+            {
+              "title_ko": "레바논 내각, 헤즈볼라 폭발물 사건을 사법위원회에 회부… 지지자들 베이루트 도로 봉쇄",
+              "title_orig": "Hezbollah supporters rally in Beirut over detained members in seized-explosives case",
+              "summary": "10월 동부에서 베이루트로 향하던 트럭에서 폭발물 약 0.5톤이 적발된 사건과 관련해 헤즈볼라가 이례적으로 해당 적재물이 자신들의 것이라고 인정했다. 12월 1일 지지자들이 다히예 외곽 교차로를 막고 시위를 벌였고, 레바논 내각은 같은 날 회의에서 사건을 상소가 불가능한 사법위원회에 넘기는 방안을 논의했다. 이 사건은 국가의 무기 독점을 둘러싼 시험대로 평가된다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/hezbollah-supporters-rally-in-beirut-over-detained-members-in-seized-explosives-case/",
+                  "title": "Hezbollah supporters rally in Beirut over detained members in seized-explosives case"
+                },
+                {
+                  "outlet": "Arab News",
+                  "url": "https://www.arabnews.com/middle-east/how-lebanons-hezbollah-explosives-case-became-a-test-of-state-authority-3014816",
+                  "title": "How Lebanon's Hezbollah explosives case became a test of state authority"
+                }
+              ]
+            },
+            {
+              "title_ko": "후티, 사우디 주유소 드론 공격… 예멘 교전으로 37만 명 피란",
+              "title_orig": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+              "summary": "후티가 11월 30일 사우디 남서부 하미스 무샤이트의 주유소를 드론으로 공격했다고 주장했고, 사우디 주도 연합은 제한적 화재만 있었고 민간 인명피해는 없다고 밝혔다. 연합은 11월 29일 라스 이사 항구 등 후티 표적 수십 곳을 타격했다고 했으나, 후티가 주장한 24시간 100건 공습에는 논평하지 않았다. 세계식량계획은 예멘에서 37만 명 넘게 피란했다고 밝혔다.",
+              "published": "2026-12-01",
+              "event_date": "2026-11-30",
+              "figure": "피란 37만 명 이상",
+              "source": "세계식량계획(WFP)",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000",
+                  "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "IIF \"이란 경제 올해 9% 위축 전망\"… 미국 압박이 양보 이끌지는 불확실",
+              "title_orig": "Report casts doubt on US economic pressure forcing Iranian concessions",
+              "summary": "국제금융협회(IIF)는 이란의 2026~27 회계연도 실질 GDP가 9% 줄 것으로 보며, 해상 원유 수출은 9월에 사실상 0으로 떨어졌고 리알은 달러당 300만 리알대로 사상 최저를 기록했다고 전했다. IIF는 양측이 시간이 자기편이라고 믿는 듯해 기본 시나리오를 장기 교착으로 봤다. 이란 반정부 성향 매체 이란인터내셔널은 중앙은행 수치를 인용해 물가상승률이 85.8%라고 보도했다.",
+              "published": "2026-12-01",
+              "figure": "2026~27 회계연도 실질 GDP -9%(전망)",
+              "source": "국제금융협회(IIF)",
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/business/economy/2026/12/01/report-casts-doubt-on-us-economic-pressure-forcing-iranian-concessions/",
+                  "title": "Report casts doubt on US economic pressure forcing Iranian concessions"
+                },
+                {
+                  "outlet": "Iran International",
+                  "url": "https://www.iranintl.com/en/202612012346",
+                  "title": "Iran International, December 1 2026"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "예루살렘서 하레디 시위대, 징집 기피자 체포 항의해 도로·경전철 봉쇄",
+              "title_orig": "Haredi protesters block roads near Old City over arrest of IDF draft dodger",
+              "summary": "12월 1일 저녁 극정통파(하레디) 시위대가 구시가 인근 도로와 경전철 노선을 막고 징집 기피자 체포에 항의했다. 하레디 징집 문제는 총선 뒤 연정 협상의 핵심 쟁점으로, 극정통파 연합의 참여 여부가 아이젠코트 정부 구성에 변수로 거론된다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "The Jerusalem Post",
+                  "url": "https://www.jpost.com/israel-news/article-916786",
+                  "title": "Haredi protesters block roads near Old City over arrest of IDF draft dodger"
+                }
+              ]
+            },
+            {
+              "title_ko": "영국 외무장관 \"가자 구호 방식 근본적 변화 필요\"… 겨울 앞두고 인도주의 위기 경고",
+              "title_orig": "Israeli attacks kill four in Gaza as UK urges entry of more aid",
+              "summary": "에드 밀리밴드 영국 외무장관은 텐트·담요·의료장비 같은 기본 물품이 이스라엘 당국의 결정으로 막히고 있다며 구호 방식의 근본적 변화를 요구했다. 유럽 7개국은 약 1,600만 달러를 내 어린이 700명을 치료차 요르단으로 옮기기로 했고, 네덜란드 개발장관은 의료 후송 대기 환자가 1만 8천 명에 이른다고 말했다. 유엔은 겨울이 오며 가자 상황이 더 나빠질 것이라고 경고했다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/1/israeli-attacks-kill-five-in-gaza-as-uk-urges-entry-of-more-aid",
+                  "title": "Israeli attacks kill four in Gaza as UK urges entry of more aid"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "가자 휴전 중 이스라엘 공격으로 5명 사망… 휴전 이후 누적 1,700명 넘어",
+              "title_orig": "Israeli fire kills five in Gaza despite deal to send in foreign peacekeepers",
+              "summary": "12월 1일 칸유니스와 중부 누세이라트 난민촌 일대에서 이스라엘군의 총격과 공습으로 최소 5명이 숨졌다고 의료진이 전했다. 이스라엘군은 즉각 논평하지 않았다. 가자 보건부는 지난해 10월 휴전 이후 이스라엘 공격으로 1,700명 넘게 숨졌다고 집계한다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "figure": "휴전 이후 누적 1,700명 이상",
+              "source": "가자 보건부",
+              "links": [
+                {
+                  "outlet": "Al-Monitor",
+                  "url": "https://www.al-monitor.com/originals/2026/12/israeli-fire-kills-five-gaza-despite-deal-send-foreign-peacekeepers",
+                  "title": "Israeli fire kills five in Gaza despite deal to send in foreign peacekeepers"
+                }
+              ]
+            },
+            {
+              "title_ko": "후티 미사일, 사우디 국경 내 예멘군 부대 타격… 예멘 군 소식통 \"60명 사망\"",
+              "title_orig": "Houthi strike kills 60 Yemeni soldiers across Saudi border: Yemeni military sources to AFP",
+              "summary": "AFP는 예멘 군 소식통 3명의 말을 인용해 사우디 아시르 인근 알투와일라 마을의 군 부대에 후티 미사일 3발이 떨어져 예멘군 60명이 숨지고 150명 넘게 다쳤다고 전했다. 익명 소식통의 주장이며 사우디 측의 공식 확인은 없다.",
+              "published": "2026-12-01",
+              "event_date": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "Al-Monitor",
+                  "url": "https://www.al-monitor.com/originals/2026/12/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border-yemeni-military",
+                  "title": "Houthi strike kills 60 Yemeni soldiers across Saudi border: Yemeni military sources to AFP"
+                }
+              ]
+            },
+            {
+              "title_ko": "서안 나블루스 인근 급습서 팔레스타인 남성 이스라엘군 총격에 사망",
+              "title_orig": "Israeli troops kill Palestinian in West Bank raid",
+              "summary": "11월 28일 나블루스 남쪽 마다마 마을에서 57세 팔레스타인 남성이 가슴에 실탄을 맞아 숨졌다고 팔레스타인 적신월사가 밝혔다. 마을 의회 의장은 군이 집에서 총을 쐈다고 주장했고, 이스라엘군은 한 남성이 장교의 무기를 빼앗으려 해 발포했다고 설명했다. AFP 집계로 2023년 10월 이후 서안에서 팔레스타인인 1,100명 넘게 숨졌다.",
+              "published": "2026-11-29",
+              "event_date": "2026-11-28",
+              "links": [
+                {
+                  "outlet": "Arab News",
+                  "url": "https://www.arabnews.com/middle-east/israeli-troops-kill-palestinian-in-west-bank-raid-3014441",
+                  "title": "Israeli troops kill Palestinian in West Bank raid"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "africa",
+      "part": "2. 권역별 뉴스",
+      "name": "7) 아프리카",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "세네갈 대통령 파예, 의회 해산 가능성 닫지 않아… 손코는 12월 2일 해산 요구",
+              "title_orig": "Sénégal : Diomaye Faye ne ferme pas la porte à la dissolution et renvoie Pastef devant le juge",
+              "summary": "헌법상 의회 해산이 가능해지는 12월 2일을 앞두고 바시루 디오마예 파예 대통령은 11월 29일 방송 인터뷰에서 해산 여부를 정치적 압력이 아닌 국익으로 판단하겠다며 가능성을 열어 뒀다. 우스만 손코는 12월 2일 해산을 요구해 왔고, 파예는 의회가 부결한 수정예산을 대통령령으로 시행한 것을 두고 이의가 있으면 법원에서 다투라고 했다. 해산하면 헌법에 따라 60~90일 안에 총선이 치러진다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-29",
+              "links": [
+                {
+                  "outlet": "Points Chauds",
+                  "url": "https://pointschauds.info/senegal-diomaye-faye-ne-ferme-pas-la-porte-a-la-dissolution-et-renvoie-pastef-devant-le-juge/",
+                  "title": "Sénégal : Diomaye Faye ne ferme pas la porte à la dissolution et renvoie Pastef devant le juge"
+                },
+                {
+                  "outlet": "Afreeque",
+                  "url": "https://afreeque.com/en/news/in-senegal-sonko-says-he-would-dissolve-national-assembly-on-2-december",
+                  "title": "In Senegal, Sonko says he would dissolve National Assembly on 2 December"
+                }
+              ]
+            },
+            {
+              "title_ko": "DR콩고, 카빌라 명의 '병렬 대통령직' 문서 규탄… 카빌라는 평화협상 지지하며 점령지 방어 선언",
+              "title_orig": "DR Congo and Rwanda Initial a Draft Peace Deal as Kinshasa Condemns Joseph Kabila's Order",
+              "summary": "콩고 정부는 11월 29일 조제프 카빌라 전 대통령 명의로 반군 점령 동부에 대통령직과 주를 두는 문서가 나온 것을 위헌적인 병렬 권력 구축이라며 규탄했다. 신화통신에 따르면 카빌라는 12월 1일 고마 기자회견에서 카타르 중재 평화협상을 지지한다면서도 반군 연합 FRN 통제 지역을 지키라고 병력에 지시했다고 밝혔고, 남키부 루지지 평원에서는 교전이 격화해 수천 명이 피란했다. 이 내용은 반군 측 주장과 현지 보도에 기댄 것이다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "Paral",
+                  "url": "https://paral.news/a/en/2026-12-01/drc-rwanda-draft-peace-deal-kabila-order.html",
+                  "title": "DR Congo and Rwanda Initial a Draft Peace Deal as Kinshasa Condemns Joseph Kabila's Order"
+                },
+                {
+                  "outlet": "Xinhua",
+                  "url": "https://english.news.cn/africa/20261201/2cb3d80dd59a40b78defcf5fb493f828/c.html",
+                  "title": "DR Congo's former president Kabila backs peace process, vows to defend rebel-held territory"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "단고테 정유소, 나이지리아 거래소 상장 첫날 급등… 아프리카 최대 IPO",
+              "title_orig": "Nigeria's Dangote refinery shares jump 30% in record Africa IPO debut",
+              "summary": "단고테 정유소가 12월 1일 나이지리아 거래소에 상장해 약 2조 7,980억 나이라(약 20억 달러)를 조달했고, 주가는 장중 한때 30% 가까이 올랐다가 상승폭이 줄었다. 상장 시 시가총액은 약 480억 달러이며 청약 수요는 약 43억 달러로 일반 시민 참여가 많았다. 알리코 단고테 회장은 목표였던 1천만 주주는 채우지 못했다고 인정했다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "figure": "공모 2조 7,980억 나이라(약 20.5억 달러), 청약 수요 약 43억 달러",
+              "source": "나이지리아 거래소·로이터",
+              "links": [
+                {
+                  "outlet": "CNBC Africa",
+                  "url": "https://www.cnbcafrica.com/2026/dangote-refinery-shares-rise-30-on-nigerian-exchange-after-listing-stockbrokers-say",
+                  "title": "Dangote refinery shares rise 30% on Nigerian Exchange after listing, stockbrokers say"
+                }
+              ]
+            },
+            {
+              "title_ko": "남아공 3분기 GDP 전분기 대비 0.4% 성장… 기술적 침체 우려 해소",
+              "title_orig": "South African rand gains as economy returns to growth in third quarter",
+              "summary": "남아공 통계청은 3분기 GDP가 계절 조정 전분기 대비 0.4% 증가했다고 발표했고 금융 부문이 성장을 이끌었다. 2분기는 -0.1%로 수정돼 두 분기 연속 마이너스는 피했으며 로이터 설문 전망치는 +0.3%였다. 랜드는 달러당 17.33 안팎으로 소폭 올랐고, 한 이코노미스트는 올해 성장률을 1.4% 이상으로 상향 전망했다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "figure": "전분기 대비 +0.4%(2026년 3분기)",
+              "source": "남아공 통계청",
+              "links": [
+                {
+                  "outlet": "CNBC Africa",
+                  "url": "https://www.cnbcafrica.com/2026/south-african-rand-gains-as-economy-returns-to-growth-in-third-quarter",
+                  "title": "South African rand gains as economy returns to growth in third quarter"
+                }
+              ]
+            },
+            {
+              "title_ko": "IMF 대표단 모잠비크 방문… 신규 대출 프로그램 직원급 합의 협상",
+              "title_orig": "IMF delegation to visit Mozambique over new lending programme",
+              "summary": "모잠비크 재무부는 IMF 대표단이 12월 2~15일 방문해 확대신용제도 프로그램의 직원급 합의를 위한 협상을 한다고 밝혔다. 의제는 재정·환율 정책, 부채 지속가능성, 구조개혁이다. 9월 방문은 합의 없이 끝났고 IMF는 추가 개혁이 필요할 수 있다고 시사했다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-02",
+              "links": [
+                {
+                  "outlet": "TimesLIVE",
+                  "url": "https://www.timeslive.co.za/news/africa/2026-12-01-imf-delegation-to-visit-mozambique-over-new-lending-programme/",
+                  "title": "IMF delegation to visit Mozambique over new lending programme"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "세계 에이즈의 날… UNAIDS \"예방 지원 줄며 여러 나라서 HIV 감염 증가\"",
+              "title_orig": "HIV infections rise in several countries as prevention funding falls",
+              "summary": "UNAIDS는 2025년 세계 HIV 감염인이 약 4,100만 명, 신규 감염이 120만 명이며 국제 HIV 지원이 18% 줄었다고 밝혔다. 미국 지원 의존도가 높은 탄자니아(94%)·코트디부아르(90%)·나이지리아(82%)에서 충격이 크고, 마다가스카르의 신규 감염은 2020~2025년 두 배로 늘었다. 예방약 PrEP 이용자는 약 15% 줄어 UNAIDS 집계 이래 처음 감소했다.",
+              "published": "2026-12-01",
+              "figure": "신규 감염 120만 명(2025년), 국제 지원 -18%",
+              "source": "UNAIDS",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/1/hiv-infections-rise-in-several-countries-as-prevention-funding-falls",
+                  "title": "HIV infections rise in several countries as prevention funding falls"
+                }
+              ]
+            },
+            {
+              "title_ko": "DR콩고 에볼라 사망 6,000명 넘어… 역대 두 번째로 치명적",
+              "title_orig": "Ebola outbreak kills more than 6,000 in DR Congo as violence slows response",
+              "summary": "콩고 정부 집계로 에볼라 사망자가 6,025명, 확진자는 12,254명에 이르렀고 5월에 선포된 이번 발병은 2014~2016년 서아프리카 유행 다음으로 치명적이다. 승인된 백신과 치료제가 없는 분디부교 계통이며, 무장단체가 활동하는 동부에 집중돼 폭력이 방역을 늦추고 있다. 아프리카CDC는 대륙 역사상 지리적으로 가장 넓게 퍼진 발병이라고 했다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-28",
+              "figure": "사망 6,025명·확진 12,254명(11월 28일 기준)",
+              "source": "콩고 정부",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/11/30/ebola-outbreak-kills-more-than-6000-in-dr-congo-as-violence-slows-response",
+                  "title": "Ebola outbreak kills more than 6,000 in DR Congo as violence slows response"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak",
+                  "title": "Ebola deaths surpass 6,000 in DR Congo's worst outbreak"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "모리타니 앞바다 이주민 보트 전복, 최소 100명 사망… 집계는 매체마다 달라",
+              "title_orig": "More than 100 migrants die as boat capsizes off Mauritania",
+              "summary": "세네갈에서 스페인 카나리아 제도로 향하던 보트가 모리타니 누아디부 인근에서 전복돼 로이터 기준 최소 100명이 숨졌고 늘 수 있다. 나이지리아 프리미엄타임스는 사망자가 220명을 넘는다고 전했지만 출처를 밝히지 않았고, 탑승자 수도 보도마다 달라 확정 집계는 없다. UNHCR에 따르면 11월 1~12일 카나리아 제도 도착 이주민은 8,200명 넘는다.",
+              "published": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "TimesLIVE",
+                  "url": "https://www.timeslive.co.za/news/africa/2026-12-01-more-than-100-migrants-die-as-boat-capsizes-off-mauritania/",
+                  "title": "More than 100 migrants die as boat capsizes off Mauritania"
+                },
+                {
+                  "outlet": "Premium Times",
+                  "url": "https://www.premiumtimesng.com/foreign/world-foreign/929315-220-people-dead-as-migrant-boat-capsizes-off-mauritania.html",
+                  "title": "220 people dead as migrant boat capsizes off Mauritania"
+                }
+              ]
+            },
+            {
+              "title_ko": "나이지리아 니제르주 마을 3곳 무장 괴한 습격, 주민들 \"40명 이상 사망\"",
+              "title_orig": "More than 40 people killed as gunmen storm villages in Nigeria",
+              "summary": "주민과 마을 지도자들에 따르면 니제르주 보르구 지역 카인지 일대 마을 3곳이 무장 괴한에게 습격당해 40명 이상이 숨졌고 일부는 참수됐다. 수백 명이 실종되고 수천 명이 피란했으며 주택 약 200채가 파괴됐다는 주민 진술이 있다. 당국의 공식 사상자 집계는 기사에 없다.",
+              "published": "2026-12-01",
+              "event_date": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "TimesLIVE",
+                  "url": "https://www.timeslive.co.za/news/africa/2026-12-01-more-than-40-people-killed-as-gunmen-storm-villages-in-nigeria/",
+                  "title": "More than 40 people killed as gunmen storm villages in Nigeria"
+                }
+              ]
+            },
+            {
+              "title_ko": "수단 서코르도판 드론 공격 2건으로 민간인 14명 사망",
+              "title_orig": "Drone attacks kill 14 civilians in Sudan's West Kordofan",
+              "summary": "현지 감시단체 코르도판 관측소와 목격자들은 RSF 장악 지역인 서코르도판에서 11월 29일 드론 공격 2건으로 민간인 14명이 숨졌다고 전했다. 구베이시 인근 차량 공격에서 8명, 쿠와이라트 시장 식당 공격에서 6명이 숨졌다. 관측소와 RSF 측은 군 드론을 지목했고 군 관계자는 민간인을 겨냥하지 않는다고 부인했으며 AFP는 독립 검증이 불가능하다고 밝혔다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-29",
+              "links": [
+                {
+                  "outlet": "Citizen Digital",
+                  "url": "https://citizen.digital/article/drone-attacks-kill-14-civilians-in-sudans-west-kordofan-n394778",
+                  "title": "Drone attacks kill 14 civilians in Sudan's West Kordofan"
+                }
+              ]
+            },
+            {
+              "title_ko": "말리 JNIM, 팀북투 인근 통카 봉쇄… 군은 공습 주장",
+              "title_orig": "Mali: Les jihadistes du Jnim amorcent le blocus de Tonka, près de Tombouctou",
+              "summary": "알카에다 계열 JNIM이 최후통첩 시한이 지난 뒤 팀북투 인근 통카로 가는 길을 막았다. 접근로의 수제 지뢰와 말리군·러시아 아프리카군단 주둔지에 대한 포격이 보고됐고 11월 29일 장터는 열리지 못했다. 말리군은 공습으로 무장대원 여러 명을 무력화했다고 주장했지만 독립 확인은 없으며, 대규모 탈출은 보고되지 않았다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-28",
+              "links": [
+                {
+                  "outlet": "RFI",
+                  "url": "https://fr.allafrica.com/stories/202612010171.html",
+                  "title": "Mali: Les jihadistes du Jnim amorcent le blocus de Tonka, près de Tombouctou"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

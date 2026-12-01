@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-01",
+  "edition": "evening",
+  "part": 3,
+  "generatedAt": "2026-12-01T15:45:00+09:00",
+  "sections": [
+    {
+      "id": "latam",
+      "part": "2. 권역별 뉴스",
+      "name": "5) 중남미",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "칠레 의회, 카스트 정부 라바트 법무장관 탄핵성 소추 부결",
+              "title_orig": "Congreso chileno rechaza juicio político a ministro por rebaja de penas a pederastas",
+              "summary": "칠레 의회가 형량 감경 법률을 문제 삼아 제기된 라바트 법무장관(카스트 정부)에 대한 헌법 소추를 부결시켰다. 라바트 장관은 결과에 '안도하지만 만족스럽지는 않다'며 해당 감경 법을 폐지하는 방안을 추진하겠다고 밝혔고, 야권은 피해자들을 외면한 결정이라고 반발했다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/america/agencias/2026/11/30/congreso-chileno-rechaza-juicio-politico-a-ministro-por-rebaja-de-penas-a-pederastas/",
+                  "title": "Congreso chileno rechaza juicio político a ministro por rebaja de penas a pederastas"
+                },
+                {
+                  "outlet": "La Tercera",
+                  "url": "https://latercera.com/politica/noticia/tras-rechazo-a-ac-en-su-contra-rabat-afirma-que-resultado-le-da-tranquilidad-pero-no-satisfaccion-y-que-buscara-derogar-ley-de-rebaja-de-penas",
+                  "title": "Tras rechazo a AC en su contra: Rabat afirma que resultado le da “tranquilidad, pero no satisfacción” y que ahora buscará derogar ley de rebaja de penas"
+                },
+                {
+                  "outlet": "CNN Chile",
+                  "url": "https://www.cnnchile.com/pais/le-dieron-la-espalda-a-las-victimas-y-los-chilenos-no-lo-olvidaran-oposicion-reacciona-al-rechazo-de-la-acusacion-constitucional-contra-rabat/",
+                  "title": "“Le dieron la espalda a las víctimas” y “los chilenos no lo olvidarán”: Oposición reacciona al rechazo de la acusación constitucional contra Rabat"
+                }
+              ]
+            },
+            {
+              "title_ko": "룰라, 알키민을 신설 공공안보부 장관으로 공식 발표",
+              "title_orig": "Lula anuncia Alckmin para comandar novo Ministério da Segurança Pública",
+              "summary": "아침 이후 룰라 당선인의 4기 내각 구성에서 제라우두 알키민이 새로 만들어질 공공안보부(Ministério da Segurança Pública)를 맡는 것으로 공식 발표됐다. 이 부처는 2027년 출범하는 새 정부에서 가동될 예정이다.",
+              "published": "2026-12-01",
+              "event_date": "2026-11-30",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "O Povo",
+                  "url": "https://www.opovo.com.br/noticias/mundo/2026/12/01/lula-anuncia-alckmin-como-ministro-da-seguranca-publica.html",
+                  "title": "Lula anuncia Alckmin como ministro da Segurança Pública"
+                },
+                {
+                  "outlet": "Gazeta do Povo",
+                  "url": "https://www.gazetadopovo.com.br/republica/lula-confirma-alckmin-como-ministro-da-seguranca-publica/",
+                  "title": "Lula confirma Alckmin como ministro da Segurança Pública"
+                }
+              ]
+            },
+            {
+              "title_ko": "노보아, 지방선거 결과에 '국민 3분의 1 이상이 새로운 에콰도르 선택'",
+              "title_orig": "Noboa sobre los resultados de las elecciones seccionales: “Más de un tercio del país optaron por un nuevo Ecuador, por una transformación”",
+              "summary": "아침 리포트의 지방선거 개표 보도 이후 노보아 대통령이 결과에 대한 입장을 내놨다. 그는 국민의 3분의 1 이상이 여당 ADN이 내세운 변화와 쇄신에 표를 던졌다고 평가하며 ADN의 성과를 강조했다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-29",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Primicias",
+                  "url": "https://www.primicias.ec/politica/daniel-noboa-presidente-ecuador-reacciones-adn-elecciones-seccionales-prefecto-alcalde-138323/",
+                  "title": "'Más de un tercio del país optó por un Nuevo Ecuador', dice Daniel Noboa tras resultados de las elecciones seccionales"
+                },
+                {
+                  "outlet": "El Universo",
+                  "url": "https://www.eluniverso.com/politica/elecciones/noboa-sobre-resultados-de-elecciones-seccionales-mas-de-un-tercio-del-pais-optaron-por-un-nuevo-ecuador-por-una-transformacion-nota/",
+                  "title": "Noboa sobre los resultados de las elecciones seccionales: “Más de un tercio del país optaron por un nuevo Ecuador, por una transformación”"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "콜롬비아 대통령, 조세개혁 처리 위해 법안 보고위원 면담… 임시국회 본회의 상정 전망",
+              "title_orig": "De la Espriella se reunirá con ponentes para destrabar la reforma tributaria",
+              "summary": "데라에스프리에야 콜롬비아 대통령이 막혀 있는 조세개혁안을 풀기 위해 법안 보고위원들을 만날 예정이라고 현지 매체가 전했다. 개혁안은 임시국회(sesiones extras) 기간에 상·하원 본회의에서 다뤄질 것으로 보이며, 정부는 연내 처리를 목표로 하고 있다.",
+              "published": "2026-11-30",
+              "event_date": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "El Universal (Colombia)",
+                  "url": "https://www.eluniversal.com.co/colombia/2026/11/30/de-la-espriella-se-reunira-con-ponentes-para-destrabar-la-reforma-tributaria/",
+                  "title": "De la Espriella se reunirá con ponentes para destrabar la reforma tributaria"
+                },
+                {
+                  "outlet": "La República",
+                  "url": "https://www.larepublica.co/economia/reforma-tributaria-llegaria-a-las-plenarias-de-senado-y-camara-durante-sesiones-extras-4537184",
+                  "title": "Reforma tributaria llegaría a las plenarias de Senado y Cámara durante sesiones extras"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "볼리비아 운수노조 무기한 파업 지속… 정부, 필수 서비스 보호 위해 군 투입",
+              "title_orig": "Huelga nacional y bloqueos en Bolivia: el Gobierno desplegó al Ejército para proteger servicios esenciales",
+              "summary": "비상사태 선포에도 볼리비아 운수노조의 무기한 파업과 도로 봉쇄가 12월 1일에도 이어졌고, 정부는 필수 서비스를 지키기 위해 군을 투입했다. 코차밤바 등지의 운전기사 단체는 파업 유지를 결정했으며 정부와의 대화에 현장 조합원들의 참여를 요구하고 있다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/america/america-latina/2026/12/01/huelga-nacional-y-bloqueos-en-bolivia-el-gobierno-desplego-al-ejercito-para-proteger-servicios-esenciales/",
+                  "title": "Huelga nacional y bloqueos en Bolivia: el Gobierno desplegó al Ejército para proteger servicios esenciales"
+                },
+                {
+                  "outlet": "France 24",
+                  "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261201-caos-en-bolivia-transportistas-desaf%C3%ADan-el-estado-de-excepci%C3%B3n-e-inician-una-huelga-indefinida",
+                  "title": "Caos en Bolivia: transportistas desafían el estado de excepción e inician una huelga indefinida"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "middle-east",
+      "part": "2. 권역별 뉴스",
+      "name": "6) 중동",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "네타냐후, 지지자들에게 크네세트 앞 대규모 시위 촉구… 아랍계 정당이 지원하는 아이젠코트 정부 반대",
+              "title_orig": "'The insanity has to stop': Netanyahu calls on supporters to stage mass protest outside Knesset",
+              "summary": "네타냐후 총리가 지지자들에게 크네세트 앞에서 대규모 집회를 열자고 촉구했다. 아랍계 정당의 지원을 받는 아이젠코트 정부 구성에 반대하는 움직임으로, 현지 매체들이 12월 1일 보도했다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/the-insanity-has-to-stop-netanyahu-calls-on-supporters-to-stage-mass-protest-outside-knesset/",
+                  "title": "'The insanity has to stop': Netanyahu calls on supporters to stage mass protest outside Knesset"
+                },
+                {
+                  "outlet": "Haaretz",
+                  "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-01/ty-article/.premium/netanyahu-calls-knesset-rally-against-arab-backed-eisenkot-govt/000001a2-2f53-d839-a9bf-2f7bb9160000",
+                  "title": "Netanyahu Urges Supporters to Protest Outside Knesset Against Government Backed by Arab Parties - Israel Political News"
+                }
+              ]
+            },
+            {
+              "title_ko": "아이젠코트, 트럼프와 첫 대화 '긴밀히 협력하길 기대'",
+              "title_orig": "Eisenkot speaks with Trump for 1st time, tells US president he looks forward to working closely",
+              "summary": "정부 구성을 추진 중인 가디 아이젠코트가 트럼프 미국 대통령과 처음으로 대화를 나눴다. 아이젠코트는 트럼프 대통령에게 긴밀히 협력하기를 기대한다고 전한 것으로 타임스오브이스라엘 라이브블로그가 보도했다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog-december-1-2026",
+                  "title": "Eisenkot speaks with Trump for 1st time, tells US president he looks forward to working closely"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘, 가자 국제안정화군 시범 파병 승인… 트럼프, 평화위원회와 가자 계획 논의",
+              "title_orig": "Israel OKs multinational Gaza stabilization force",
+              "summary": "아침 이후 이스라엘이 가자지구에 대한 다국적 국제안정화군(ISF)의 시범 파병을 승인했다는 보도가 이어졌고, 트럼프 대통령은 평화위원회 관계자들과 만나 가자 계획을 논의했다. 승인은 조건부로 전해졌다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Manila Times",
+                  "url": "https://www.manilatimes.net/2026/12/01/world/americas-emea/israel-oks-multinational-gaza-stabilization-force/2479967",
+                  "title": "Israel OKs multinational Gaza stabilization force"
+                },
+                {
+                  "outlet": "IOL",
+                  "url": "https://iol.co.za/news/world/2026-12-01-trump-meets-board-of-peace-on-gaza-plan/",
+                  "title": "Trump meets 'Board of Peace' on Gaza plan"
+                }
+              ]
+            },
+            {
+              "title_ko": "이란, 미국 해상 봉쇄를 '침략 행위'로 규정… '공격에 쓰이는 모든 지점은 정당한 표적'",
+              "title_orig": "Iran warns \"any point used to attack will be legitimate targets\", calls US naval blockade \"act of aggression\"",
+              "summary": "이란 측이 미국의 해상 봉쇄를 침략 행위라고 규정하고, 자국을 공격하는 데 이용되는 모든 지점이 정당한 표적이 될 것이라고 경고했다. 호르무즈 일대 긴장이 이어지는 가운데 12월 1일 나온 발언이다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "ANI",
+                  "url": "https://aninews.in/news/world/middle-east/iran-warns-any-point-used-to-attack-will-be-legitimate-targets-calls-us-naval-blockade-act-of-aggression20261201033852/",
+                  "title": "Iran warns \"any point used to attack will be legitimate targets\", calls US naval blockade \"act of aggression\""
+                },
+                {
+                  "outlet": "The Tribune (India)",
+                  "url": "https://www.tribuneindia.com/news/aggression/iran-warns-any-point-used-to-attack-will-be-legitimate-targets-calls-us-naval-blockade-act-of-aggression",
+                  "title": "Iran warns \"any point used to attack will be legitimate targets\", calls US naval blockade \"act of aggression\""
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "africa",
+      "part": "2. 권역별 뉴스",
+      "name": "7) 아프리카",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "세네갈 손코, 국회 해산 시점으로 12월 2일 거론",
+              "title_orig": "In Senegal, Sonko says he would dissolve National Assembly on 2 December",
+              "summary": "세네갈 현지 매체 아프리크는 오스만 손코가 12월 2일 국회 해산을 언급했다고 전했다. 앞서 파예 대통령은 예산을 둘러싼 대치 속에서 의회 해산 가능성을 배제하지 않는다고 밝힌 바 있다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Afreeque",
+                  "url": "https://afreeque.com/en/news/in-senegal-sonko-says-he-would-dissolve-national-assembly-on-2-december",
+                  "title": "In Senegal, Sonko says he would dissolve National Assembly on 2 December"
+                },
+                {
+                  "outlet": "Afreeque",
+                  "url": "https://afreeque.com/en/news/senegal-s-diomaye-faye-does-not-rule-out-dissolving-national-assembly",
+                  "title": "Senegal’s Diomaye Faye does not rule out dissolving National Assembly"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "나이지리아 2026년 3분기 GDP 성장률 4.99%… 서비스업이 주도",
+              "title_orig": "Nigeria’s GDP growth up 4.99% as services remain dominant",
+              "summary": "나이지리아 국가통계국(NBS)이 2026년 3분기 GDP 성장률이 4.99%라고 발표했다. 서비스업이 여전히 성장을 이끄는 중심 부문으로 꼽혔다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "Premium Times",
+                  "url": "https://www.premiumtimesng.com/business/business-news/929079-nigerias-gdp-growth-up-4-99-as-services-remain-dominant.html",
+                  "title": "Nigeria’s GDP growth up 4.99% as services remain dominant"
+                },
+                {
+                  "outlet": "Daily Trust",
+                  "url": "https://dailytrust.com/nigeria-records-4-99-gdp-growth-in-q3-2026-2/",
+                  "title": "Nigeria records 4.99% GDP growth in Q3 2026"
+                }
+              ],
+              "figure": "4.99% (2026년 3분기 GDP 성장률)",
+              "source": "나이지리아 국가통계국(NBS)"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": [
+    "새 기사 6건 + 업데이트 5건, 빈 그룹 6개(중남미 사건사고, 중동 경제·사회·사건사고, 아프리카 사회·사건사고)"
+  ]
+}

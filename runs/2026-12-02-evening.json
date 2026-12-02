@@ -25,10 +25,17 @@
     ]
   },
   "part3": {
-    "status": "",
-    "startedAt": "",
-    "finishedAt": "",
-    "notes": []
+    "status": "partial",
+    "startedAt": "2026-12-02T15:28:00+09:00",
+    "finishedAt": "2026-12-02T15:42:00+09:00",
+    "notes": [
+      "새 기사 7건 + 업데이트 4건(브라질 STF 인준 일정·콜롬비아 구제법 지연·세네갈 해산권·나이지리아 니제르주 피해 확대), 빈 그룹 5개 — 그룹별: 중남미 3·3·0·1, 중동 1·0·0·0, 아프리카 1·1·0·1",
+      "기준: reports/2026-12-02.json(Morning, generatedAt 06:11:33 KST). extended 검색 40회(상한 40회), 보조 에이전트 미사용",
+      "제외(Morning 이전 게시): 칠레 CEP 여론조사 Kast 지지율 21%(Cooperativa 12/1 08:41 현지), 서안 정착민 교회 방화(Al Jazeera 12/1 15:33 UTC·Times of Israel 12/1·ABC 12/2 07:22 AEDT 모두 Morning 21:11 UTC 이전), 이란 아락치 '새 진전 없음'(Bernama 11/30), 코스타리카 예산 부결(Morning 항목, 의장 결정은 12/2 저녁 현지 예정이라 미반영)",
+      "제외(출처 기준): 호르무즈 유조선 피격에 따른 유가 급등 수치는 BigGo·The Factum 등 2-2 외 출처뿐, Houthi 사우디 유조선 공격 CNBC Africa 기사는 8월 기사, Israel 정치 Netanyahu 거국정부 제안은 ANI 열람 실패, 브라질 3분기 GDP는 20:00 KST 발표 예정이라 미반영, 아르헨티나 의회 외 일정 확인 못 함",
+      "출처 주의: 이란 항목 Al Jazeera 주소는 bytewire.news 열람 페이지 본문에서 확인한 주소(직접 열람은 PROVENANCE_REQUIRED로 실패)이며 사실 확인은 Al Jazeera·Reuters 기사를 게재한 Yahoo 페이지(링크 미사용)로 했다. Citi Newsroom은 로이터 기사 게재본. Brasil 247은 성향 매체라 사실관계만 사용. 수아레스 공격은 EFE 기사를 Infobae 가 게재",
+      "확인 못 한 것: 중동 이스라엘 연정·가자·레바논 신규 소식(Morning 이후 새 기사 못 찾음), 중동 경제·사회·사건사고, 아프리카 사회·동·서아프리카 신규 소식, 멕시코·칠레 사회 이슈, 12/2 코스타리카 의회 의장 예산 결정"
+    ]
   },
   "part4": {
     "status": "",

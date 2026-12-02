@@ -38,9 +38,17 @@
     ]
   },
   "part4": {
-    "status": "",
-    "startedAt": "",
-    "finishedAt": "",
-    "notes": []
+    "status": "partial",
+    "startedAt": "2026-12-02T16:44:00+09:00",
+    "finishedAt": "2026-12-02T17:15:00+09:00",
+    "notes": [
+      "최종 63건(업데이트 24건), 빈 그룹 13개 — evening part 파일이 없거나 새 소식이 없는 그룹은 빈 채로 둠(사회 및 문화·중국 사건사고·미국 사건사고·동유럽 경제·서유럽 사회/사건사고·중동 경제/사회/사건사고·아프리카 사회 등), status partial",
+      "기준: reports/2026-12-02.json(Morning, generatedAt 06:11:33 KST). 보조 에이전트 2개(주식시장·경제 / 기술과학), extended 검색 약 59회(상한 60회)",
+      "dashboard: 코스피 5,348.86·코스닥 732.20·원/달러 1,326.2(12/2 15:30 마감), 미국 12/1 종가. 국고채 3년물 12/2 마감값(마감 기사 미확인, 장중 3.762%만 확인)과 러셀 2000 12/1 종가(신뢰 출처 미확인; ad-hoc-news.de는 허용 외 출처)는 행 생략. S&P 500은 Reuters·이투데이 7,404.20 채택(한양경제 7,404.63). 10년물 5.064%(+11bp)는 서울경제·아주경제·이투데이 기준, Morning 표의 11/30 값(4.93%)과 변동폭 차이가 있을 수 있음. VIX 변동 -2.70은 전일 종가 21.96 대비 계산",
+      "출처 주의: 미국 마감·유가·Bloomberg 시황·Nvidia 청문 기사는 Free Malaysia Today(Reuters)·Business Recorder(Reuters)·SWI swissinfo(Bloomberg)·Business Standard(Bloomberg)·Taipei Times(Bloomberg) 게재본. Bloomberg 원문 주소는 열지 않아 링크 제외. 워런 버핏 별세는 CBS 본문 확인(버크셔 발표, 12/1 6:08 PM EST), 사망 원인·시각 미공개",
+      "기술과학 5건(목표 8건 미달): 바이오·에너지·양자·순수과학 분야에서 Morning 이후 새 기사를 못 찾음. Taipei Times Nvidia 기사는 12/2자 지면이라 정확한 게시 시각 미확인. Nature·MIT TR·Space.com·IEEE 홈페이지 열람 실패(재시도 안 함)",
+      "제외: Anthropic 격자암호·Amazon Ergo·CISA(Morning 중복), 한국 재무장관 발언(연합뉴스 기사), 코스피 장중 시황(마감 전), 12/2 미국 개장 전 지표 미반영",
+      "링크 분포: 최다 매체 Korea Herald 6/91건(약 6.6%)로 25% 이내. Gmail 미사용"
+    ]
   }
 }

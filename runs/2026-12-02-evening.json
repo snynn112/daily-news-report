@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-02",
+  "part1": {
+    "status": "partial",
+    "startedAt": "2026-12-02T14:32:00+09:00",
+    "finishedAt": "2026-12-02T14:50:00+09:00",
+    "notes": [
+      "새 기사 3건 + 업데이트 2건(중국 김정은 방중 후속, 미국 엔비디아 황 의회 면담), 빈 그룹 3개(중국 사회·사건사고, 미국 사건사고)… 그룹별: 중국 1·1·0·0, 미국 1·1·1·0",
+      "기준: reports/2026-12-02.json(Morning, generatedAt 06:11:33 KST). extended 검색 15회(상한 15회), 보조 에이전트 미사용",
+      "제외: 중국 다리 달린 로봇 수출통제(The Standard 11/30 21:02 HKT, Morning 이전 게시이므로 증시 항목 본문에서만 언급), RatingDog 11월 제조업 PMI 51.6(12/1 오전 발표, Morning 이전), 대만 국방부 '대규모 PLA 훈련 징후 없음'(Taipei Times 본문 열람 실패), 캐나다 보궐선거·사이버공격(신규 아님·Morning 항목), 중국 사건사고(신규 보도 확인 못 함), Investing.com 계열(finwire 엔비디아 기사)은 2-2 금지 출처라 사용 안 함",
+      "출처 주의: Business Recorder는 로이터 기사 게재본, Boston Globe는 AP 기사(본문은 WSLS 동일 기사로 확인, Globe 본문은 미열람), Free Malaysia Today는 AFP 게재본. 247 Wall St.는 종가 수치 확인용, CNBC 링크는 검색 결과 제목만 확인(본문 열람 실패), CBC도 제목만 확인. 미국 증시 종가 항목은 Morning에 없던 12/1 마감",
+      "미국 동부 새벽 0시대라 대법원 AR-15 변론(12/2 현지 오전) 결과는 반영 못 함(변론 예정으로 서술)"
+    ]
+  },
+  "part2": {
+    "status": "",
+    "startedAt": "",
+    "finishedAt": "",
+    "notes": []
+  },
+  "part3": {
+    "status": "",
+    "startedAt": "",
+    "finishedAt": "",
+    "notes": []
+  },
+  "part4": {
+    "status": "",
+    "startedAt": "",
+    "finishedAt": "",
+    "notes": []
+  }
+}

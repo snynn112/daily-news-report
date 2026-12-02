@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-02",
+  "edition": "evening",
+  "part": 1,
+  "generatedAt": "2026-12-02T14:50:00+09:00",
+  "sections": [
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "김정은 국빈방문 후속…중국 측 발표에 비핵화 언급 없어, 북중 발표 내용에 차이",
+              "title_orig": "Kim tells Xi closer China ties Pyongyang's top priority",
+              "summary": "아침 이후 북중 양측의 회담 발표문이 나오며 세부 내용이 달라졌다. 조선중앙통신은 양국이 주권·안보·발전 이익을 함께 지키기로 했다고 전한 반면, 중국 측 설명은 공동 이익 보호만 언급했고 비핵화 언급은 없었다. 시 주석은 김정은 체제에 대한 지지를 재확인하고 도로·국경 연결 개선을 주문했으며, 분석가들은 12월 중순 G20을 계기로 한 김정은–트럼프 접촉의 토대가 될 수 있다고 본다.",
+              "published": "2026-12-02",
+              "event_date": "2026-12-01",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Aju Press",
+                  "url": "https://www.ajupress.com/view/20261202101208574",
+                  "title": "Kim tells Xi closer China ties Pyongyang's top priority"
+                },
+                {
+                  "outlet": "Radio Free Asia",
+                  "url": "https://www.rfa.org/english/korea/2026/12/02/north-korea-china-xi-kim-jong-un-state-visit/",
+                  "title": "Kim’s rare state visit to China raises prospects of renewed talks with Trump"
+                },
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10956415",
+                  "title": "Kim Jong-un and Xi Jinping meet: In pictures"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "중국·홍콩 증시 3일 상승 마감…국무원 유동성 공급 기대 뒤 추가 부양 대기, 로봇주 급락",
+              "title_orig": "China, HK stocks snap three-day rally as investors await more stimulus",
+              "summary": "12월 1일 중국 CSI300은 0.8%, 상하이종합은 0.6%, 항셍은 0.4% 내리며 사흘 연속 상승을 멈췄다. 투자자들은 국무원의 유동성 공급 약속을 환영했지만 반등을 이어갈 더 폭넓은 부양책을 기다리고 있고, 11월 제조업 확장 속도가 3개월 만에 가장 느렸던 점도 부담이었다. 다리 달린 로봇 수출통제 여파로 유니트리가 8% 떨어진 반면 부동산주는 4% 넘게, 희토류주는 5% 가까이 올랐다.",
+              "published": "2026-12-02",
+              "event_date": "2026-12-01",
+              "figure": "CSI300 -0.8%, 상하이종합 -0.6%, 항셍 -0.4% (2026-12-01 종가)",
+              "source": "로이터 보도 기준",
+              "links": [
+                {
+                  "outlet": "Business Recorder",
+                  "url": "https://www.brecorder.com/news/40451629/china-hk-stocks-snap-three-day-rally-as-investors-await-more-stimulus",
+                  "title": "China, HK stocks snap three-day rally as investors await more stimulus"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "엔비디아 젠슨 황, 의회 12시간 비공개 면담 마쳐…하원 외교위원장 \"고의적 외면\" 비판",
+              "title_orig": "Jensen Huang's testimony showed \"willful blindness\" over national security risks, House Foreign Affairs chair says",
+              "summary": "아침 리포트에서 서면 진술 단계였던 황 CEO가 12월 1일 하원 비공개 면담에 출석해 약 12시간 질의를 받았다. 마스트 하원 외교위원장은 황 CEO가 메가스피드의 사업 구조와 중국 연계, 전 임원 앨리스 황에 대해 반복해 '기억나지 않는다'고 답했다며 '고의적 외면'이라고 비판했다. 무어나르 중국특위 위원장은 황 CEO가 중국공산당에 순진해 보였다고 평했고, 엔비디아는 정부와 투명하게 소통하겠다고 밝혔다.",
+              "published": "2026-12-02",
+              "event_date": "2026-12-01",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "CBS News",
+                  "url": "https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/",
+                  "title": "Jensen Huang's testimony showed \"willful blindness\" over national security risks, House Foreign Affairs chair says"
+                },
+                {
+                  "outlet": "CBC News",
+                  "url": "https://www.cbc.ca/news/world/jensen-huang-nvidia-congress-9.7442890",
+                  "title": "Nvidia's Huang was evasive, denied he shared secrets, say U.S. lawmakers who grilled him"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "뉴욕증시 12월 첫날 상승 마감…기술주 주도, S&P500 7,402",
+              "title_orig": "S&P 500 Closes at 7,402 as Tech Leads December's Opening Rally",
+              "summary": "12월 1일 뉴욕증시는 한 달 전 부진을 딛고 기술주로 자금이 돌아오면서 상승 마감했다. S&P500은 0.79% 오른 7,402.42로 마감했고 나스닥 종합은 1.40%, 다우는 0.19% 올랐다. 시장은 12월 9일 연준 금리 결정을 앞두고 성장·기술주 중심으로 포지션을 잡는 모습이다.",
+              "published": "2026-12-01",
+              "event_date": "2026-12-01",
+              "figure": "S&P 500 7,402.42 (+0.79%), 나스닥 +1.40%, 다우 +0.19% (2026-12-01 종가)",
+              "source": "뉴욕증시 종가",
+              "links": [
+                {
+                  "outlet": "247 Wall St.",
+                  "url": "https://247wallst.com/cards/money-went-back-into-tech-to-start-december-the-nasdaq-adde-gspc-market-bell-01m8spsa1jb0336mm5955st2tv",
+                  "title": "S&P 500 Closes at 7,402 as Tech Leads December's Opening Rally"
+                },
+                {
+                  "outlet": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
+                  "title": "S&P 500 futures edge lower after stocks begin December on a positive note: Live updates"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "연방대법원, 2일 AR-15류 소총 금지법 변론…코네티컷·쿡카운티 사건, 트럼프 행정부는 금지 반대",
+              "title_orig": "Supreme Court weighs assault weapons bans in a major Second Amendment showdown",
+              "summary": "연방대법원이 현지시간 12월 2일 코네티컷주와 일리노이 쿡카운티의 반자동 소총(AR-15류) 금지법이 수정헌법 2조에 위배되는지를 두고 구두변론을 연다. 하급심은 금지를 모두 유지했고, 트럼프 행정부는 송무장관 명의로 AR-15가 합법적 목적으로 흔히 쓰이는 무기라며 금지에 반대한다. 코네티컷은 특별히 위험한 무기는 규제할 수 있다고, 쿡카운티는 지역이 자체 총기 규칙을 정할 수 있어야 한다고 맞서며, 판결은 6월 말 이전에 나올 전망이다.",
+              "published": "2026-12-02",
+              "event_date": "2026-12-02",
+              "links": [
+                {
+                  "outlet": "The Boston Globe",
+                  "url": "https://www.bostonglobe.com/2026/12/02/nation/supreme-court-assault-weapons-ban/",
+                  "title": "Supreme Court weighs assault weapons bans in a major Second Amendment showdown"
+                },
+                {
+                  "outlet": "Free Malaysia Today",
+                  "url": "https://www.freemalaysiatoday.com/category/world/2026/12/02/us-supreme-court-to-hear-challenge-to-ar-15-bans",
+                  "title": "US Supreme Court to hear challenge to AR-15 bans"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

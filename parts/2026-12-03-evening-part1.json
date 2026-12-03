@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-03",
+  "edition": "evening",
+  "part": 1,
+  "generatedAt": "2026-12-03T14:33:31+09:00",
+  "sections": [
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {"name": "정치 및 외교", "items": [], "note": ""},
+        {"name": "경제", "items": [], "note": ""},
+        {"name": "사회 및 문화", "items": [], "note": ""},
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "홍콩 애비 최 살인 재판, 3일 오전 배심원단 평결 심의 착수",
+              "title_orig": "Abby Choi trial: Jury retires to deliberate on day 51",
+              "summary": "아침 이후 재판이 다음 단계로 넘어가, 부판사 브라이언 키스의 설시가 끝난 뒤 배심원 8명이 3일 오전 10시 17분 평결 심의에 들어갔다. 크웡 일가 3명(알렉스·앤서니 부자 형제와 아버지)은 살인 혐의를 부인하고 시신 매장 방해 혐의만 인정했으며, 유효한 평결은 8-0, 7-1, 6-2일 때에 한정된다. 알렉스와 아버지에게는 살인이 무죄일 경우 과실치사 대체 혐의가 적용되고, 평결 시점은 아직 나오지 않았다.",
+              "published": "2026-12-03",
+              "event_date": "2026-12-03",
+              "update": true,
+              "links": [{"outlet": "The Standard (Hong Kong)", "url": "https://www.thestandard.com.hk/news/article/350319/Abby-Choi-trial-Jury-retires-to-deliberate-on-day-51", "title": "Abby Choi trial: Jury retires to deliberate on day 51"}]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "엔비디아 법무총괄, 하원 비공개 면담서 젠슨 황 진술과 엇갈리는 증언…황은 3일 상원 공개 청문회",
+              "title_orig": "Nvidia lawyer contradicted Jensen Huang in interview, GOP chairman says",
+              "summary": "아침 이후 하원 두 위원회가 엔비디아 법무총괄 팀 테터를 비공개로 면담했고, 브라이언 마스트 외교위원장(공화)은 황이 '모른다·기억나지 않는다'고 한 질문에 테터가 분명히 답했다고 전했다. 존 물레나르 중국특별위원장(공화)은 황이 메가스피드의 칩 우회를 몰랐다고 한 진술과 회사 내부 판매금지 명단에 메가스피드가 올라 있던 사실이 조율돼야 한다고 했고, 그레고리 믹스 의원(민주)은 앨리스 황이 엔비디아 취업을 요청했다는 증언이 나왔다고 밝혔다. 황은 미국 동부시간 3일 오전 10시 상원 은행위원회 공개 청문회에 출석할 예정이며, 엔비디아 측은 국가안보 보호장치를 새로 도입했다고 밝혔다.",
+              "published": "2026-12-02",
+              "event_date": "2026-12-02",
+              "update": true,
+              "links": [
+                {"outlet": "CBS News", "url": "https://www.cbsnews.com/news/nvidia-lawyer-tim-teter-contradicted-jensen-huang-interview/", "title": "Nvidia lawyer contradicted Jensen Huang in interview, GOP chairman says"},
+                {"outlet": "PBS NewsHour", "url": "https://www.pbs.org/newshour/politics/watch-live-nvidias-jensen-huang-expected-to-testify-in-senate-hearing-after-alleged-spy-affair", "title": "WATCH LIVE: Nvidia's Jensen Huang expected to testify in Senate hearing after alleged spy affair"}
+              ]
+            },
+            {
+              "title_ko": "카니 총리 C-39 표결 앞두고 자유당 의원 일부 수정 요구…하원 최종표결은 3일 오후",
+              "title_orig": "Liberal MPs privately lobby Carney government for amendments to C-39 before final vote",
+              "summary": "아침 이후 캐나다 하원의 C-39 최종표결이 3일 오후로 잡힌 가운데, 자유당의 패트릭 와일러·윌 그리브스 의원(브리티시컬럼비아)이 환경 보호 장치를 법에 넣어야 한다며 정부에 비공개로 수정을 요구하고 있다고 CP24가 익명 취재원 3명을 인용해 전했다. 두 의원은 표결 입장을 밝히지 않았고, 하원 원내대표실은 수정안이 이미 위원회에서 표결됐다는 점만 언급했다. 카니 총리는 이 법을 정부의 가장 중요한 법안이라 부르며 자유당 전원 찬성을 기대한다고 했고, 보수당은 반대를 선언했다.",
+              "published": "2026-12-02",
+              "event_date": "2026-12-03",
+              "update": true,
+              "links": [{"outlet": "CP24", "url": "https://www.cp24.com/news/canada/2026/12/03/liberal-mps-privately-pushing-for-amendments-to-c-39-as-vote-looms/", "title": "Liberal MPs privately lobby Carney government for amendments to C-39 before final vote"}]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "뉴욕증시 2일 마감: 다우 7거래일 연속 상승, 엔비디아 약세로 나스닥 하락",
+              "title_orig": "Wall Street closes mixed as Dow extends winning streak and Nvidia weighs on Nasdaq",
+              "summary": "2일(현지시간) 다우존스산업평균은 321.99포인트(0.63%) 오른 51,257.32로 마감해 7거래일 연속 올랐다. S&P 500은 2.94포인트(0.04%) 내린 7,401.26, 나스닥 종합은 111.03포인트(0.45%) 내린 24,689.01로 끝났다. 엔비디아는 3일 상원 청문회를 앞두고 매도세가 이어져 지수에 부담이 됐다.",
+              "published": "2026-12-02",
+              "event_date": "2026-12-02",
+              "figure": "다우 51,257.32 (+0.63%), S&P 500 7,401.26 (-0.04%), 나스닥 24,689.01 (-0.45%)",
+              "source": "Economies.com 집계 (2026-12-02 종가)",
+              "links": [
+                {"outlet": "Economies.com", "url": "https://www.economies.com/stocks/united-states-news/wall-street-closes-mixed-as-dow-extends-winning-streak-and-nvidia-weighs-on-nasdaq-50955", "title": "Wall Street closes mixed as Dow extends winning streak and Nvidia weighs on Nasdaq"},
+                {"outlet": "CNBC", "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html", "title": "Stock futures slide after Dow extends gains for a seventh day: Live updates"}
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {"name": "사회 및 문화", "items": [], "note": ""},
+        {"name": "사건사고", "items": [], "note": ""}
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

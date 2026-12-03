@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-03",
+  "edition": "evening",
+  "part": 3,
+  "generatedAt": "2026-12-03T15:33:00+09:00",
+  "sections": [
+    {
+      "id": "latam",
+      "part": "2. 권역별 뉴스",
+      "name": "5) 중남미",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "note": "",
+          "items": [
+            {
+              "title_ko": "코스타리카 의회, 2027 예산안 부결 뒤 갈등 지속…페르난데스 대통령 '사법부 급여' 문제 제기",
+              "title_orig": "Laura Fernández cuestionó los salarios del Poder Judicial en medio de la crisis por el presupuesto de Costa Rica para 2027",
+              "summary": "11월 29일 입법의회가 2027년 국가예산안을 2차 심의에서 반대 38표로 부결시킨 가운데, 로라 페르난데스 대통령은 12월 2일 의회의 결정을 기다리겠으며 의회가 승인하지 않은 안을 서명·공포할 수는 없다고 밝혔다. 쟁점은 사법부 예산 약 5,310억 콜론 가운데 약 300억 콜론으로, 행정부는 감사를 거친 2026년 재무제표와 감사원 인증을 조건으로 내걸고 있으며 대통령은 사법부 법률직 급여가 행정부보다 높다고 주장했다. 야라 히메네스 의회 의장은 헌법·법률상 선택지를 검토 중이다.",
+              "published": "2026-12-02",
+              "event_date": "2026-11-29",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/costa-rica/2026/12/02/laura-fernandez-cuestiono-los-salarios-del-poder-judicial-en-medio-de-la-crisis-por-el-presupuesto-de-costa-rica-para-2027/",
+                  "title": "Laura Fernández cuestionó los salarios del Poder Judicial en medio de la crisis por el presupuesto de Costa Rica para 2027"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "경제",
+          "note": "",
+          "items": [
+            {
+              "title_ko": "브라질 상원, 미국 관세 피해 수출기업 지원용 64.9억 헤알 크레딧 임시조치 통과",
+              "title_orig": "Aprovada antecipação de R$ 6,5 bilhões em crédito a exportadores",
+              "summary": "브라질 상원이 12월 2일 수출보증기금(FGE)에 약 64억 9천만 헤알의 특별 크레딧을 여는 임시조치(MP 1.397/2026)를 수정 없이 승인했다. 2027년 예산에 잡혀 있던 재원을 2026년으로 앞당겨 쓰는 것이며, 이 목적의 전체 한도 135억 헤알은 그대로다. 개발은행(BNDES)에 접수된 신청액은 약 143억 헤알로 이미 공급된 70억 헤알의 두 배가 넘고, 이제 공포 절차만 남았다.",
+              "published": "2026-12-02",
+              "event_date": "2026-12-02",
+              "figure": "약 64.9억 헤알 (2026년 12월 2일 상원 승인)",
+              "source": "상원(Senado Notícias)",
+              "links": [
+                {
+                  "outlet": "Senado Notícias",
+                  "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/aprovada-antecipacao-de-r-6-5-bilhoes-em-credito-a-exportadores",
+                  "title": "Aprovada antecipação de R$ 6,5 bilhões em crédito a exportadores"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "사회 및 문화",
+          "note": "",
+          "items": [
+            {
+              "title_ko": "볼리비아 라파스 중량 운송업계, 정부와 사전 합의 후 파업 해제…디젤 3개월 동결",
+              "title_orig": "Cámara de Transporte de La Paz anuncia preacuerdo con el Gobierno para mantener el diésel a Bs 17,95 durante tres meses",
+              "summary": "아침 기사 이후 라파스 중량 운송업계(Cadetran)가 공공사업부 장관과 만나 디젤 가격을 리터당 17.95볼리비아노로 3개월 유지하는 사전 합의를 발표하고 파업을 풀어 목요일부터 운행을 재개하기로 했다. 업계는 이 기간에 국제 가격과 연동되는 변동 공식을 마련하고, 업계용 디젤 직접 수입 확대와 국제운송 연료 부가세 환급도 추진하기로 했으며 협의는 다음 월요일 이어진다. 전국 운수노조 연합은 금요일 산타크루스에서 열리는 정부 대화에 참석할 예정이다.",
+              "published": "2026-12-02",
+              "event_date": "2026-12-02",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Visión 360",
+                  "url": "https://www.vision360.bo/noticias/2026/12/02/80030-camara-de-transporte-de-la-paz-anuncia-preacuerdo-con-el-gobierno-para-mantener-el-diesel-a-bs-17_95-durante-tres-meses",
+                  "title": "Cámara de Transporte de La Paz anuncia preacuerdo con el Gobierno para mantener el diésel a Bs 17,95 durante tres meses"
+                },
+                {
+                  "outlet": "ABI",
+                  "url": "https://abi.bo/tras-preacuerdo-con-el-gobierno-transporte-pesado-de-la-paz-levanta-el-paro/",
+                  "title": "Tras preacuerdo con el Gobierno, transporte pesado de La Paz levanta el paro"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "사건사고",
+          "note": "",
+          "items": []
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "middle-east",
+      "part": "2. 권역별 뉴스",
+      "name": "6) 중동",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "note": "",
+          "items": [
+            {
+              "title_ko": "베넷, 합동리스트 의존하는 아이젠코트 정부 지지 거부…연정 구성 난항",
+              "title_orig": "Israel's Bennett rejects an Eisenkot government backed by Joint List",
+              "summary": "아침 이후 연정 협약 상대인 나프탈리 베넷이 12월 2일 아랍계 합동리스트(11석)의 지지에 기대는 소수 정부는 지지하지 않겠다고 밝혔다. 그는 합동리스트가 나라의 미래를 정하는 정부의 토대가 될 수 없으며 그런 정부는 곧 무너질 것이라고 말했다. 아이젠코트와 파트너 3곳의 의석은 120석 중 48석인데, 합동리스트·라암·UTJ 기권으로 48대 46 신임을 노리던 구상이 막힌 셈이다. 아이젠코트는 인내와 침착을 당부하며 협상을 이어 가겠다고 했고, 헤르조그 대통령이 정한 구성 시한은 일요일이다.",
+              "published": "2026-12-03",
+              "event_date": "2026-12-02",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties",
+                  "title": "Israel's Bennett rejects an Eisenkot government backed by Joint List"
+                }
+              ]
+            },
+            {
+              "title_ko": "미 중부사령부 \"봉쇄 돌파해 보라\"…이란은 봉쇄 해제 요구하며 돌파 경고",
+              "title_orig": "US challenges Iran over Hormuz blockade: 'I like to see them try'",
+              "summary": "미 중부사령부(CENTCOM) 대변인 팀 호킨스 대위는 미군이 이란의 봉쇄 돌파 시도에 맞설 태세라고 밝혔다. 봉쇄를 어기려던 선박은 돌려보내거나 항행 불능으로 만들었고, 인도적 사유로 통과시킨 선박은 최근 몇 달간 약 115척이라고 설명했다. 이란 군 고위 지휘관들은 봉쇄 돌파 계획이 곧 실행될 것이라고 경고했고, 테헤란은 봉쇄 해제를 실질 협상의 조건으로 내세운다. 한편 월스트리트저널은 케이플러 자료를 인용해 이란이 봉쇄 기간 180여 건의 화물로 약 10억 달러어치 석유를 수출했다고 전했다.",
+              "published": "2026-12-03",
+              "event_date": "2026-12-03",
+              "links": [
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/world/mena/us-challenges-iran-over-hormuz-blockade-i-like-to-see-them-try-1.500769443",
+                  "title": "US challenges Iran over Hormuz blockade: 'I like to see them try'"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘·레바논 군 대표, 다음 주 새 협상 라운드…수개월째 교착",
+              "title_orig": "Israeli and Lebanese military representatives to hold new round of talks next week",
+              "summary": "한 소식통에 따르면 이스라엘과 레바논 군 대표가 다음 주 새 협상 라운드를 갖는다. 협상은 최근 몇 달 동안 교착 상태였고, 이스라엘은 베이루트가 헤즈볼라 무장해제에 충분히 나서지 않는다고 주장하는 반면 레바논은 이스라엘의 군사작전이 그 노력을 해친다고 반박한다.",
+              "published": "2026-12-03",
+              "event_date": "2026-12-03",
+              "links": [
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog-december-03-2026/",
+                  "title": "Times of Israel liveblog, December 3, 2026"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "경제",
+          "note": "",
+          "items": []
+        },
+        {
+          "name": "사회 및 문화",
+          "note": "",
+          "items": []
+        },
+        {
+          "name": "사건사고",
+          "note": "",
+          "items": [
+            {
+              "title_ko": "리야드 사무용 빌딩에 후티 순항미사일 요격 잔해 낙하…4명 부상",
+              "title_orig": "Middle East conflict: US-Iran tensions rise as intercepted Houthi missile debris injures four in Riyadh",
+              "summary": "12월 3일 새벽 1시 59분경 사우디 민방위는 요격된 후티 순항미사일의 잔해가 리야드 중심가 사무용 빌딩에 떨어져 사우디인 2명과 이집트인 2명이 경상에서 중등도 부상을 입었다고 밝혔다. 사우디 주도 연합군은 리야드를 향해 발사된 순항미사일을 방공망이 요격·파괴했다고 발표했다. 후티는 지난 24시간 동안 사우디가 예멘에 공습·미사일 공격 124건을 가했다고 주장했으나 확인되지 않았다.",
+              "published": "2026-12-03",
+              "event_date": "2026-12-03",
+              "links": [
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/world/gulf/saudi/middle-east-conflict-us-iran-tensions-rise-as-intercepted-houthi-missile-debris-injures-four-in-riyadh-1.500769566",
+                  "title": "Middle East conflict: US-Iran tensions rise as intercepted Houthi missile debris injures four in Riyadh"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "africa",
+      "part": "2. 권역별 뉴스",
+      "name": "7) 아프리카",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "note": "",
+          "items": [
+            {
+              "title_ko": "나이지리아 상원, 12월 29일까지 휴회…티누부 대통령 2027 예산안 제출 일정 확정",
+              "title_orig": "Senate fixes date for Tinubu's presentation of 2027 budget",
+              "summary": "나이지리아 상원은 12월 2일 본회의에서 12월 29일까지 본회의를 열지 않는 휴회 동의안을 채택했고, 그날 티누부 대통령이 2027년 세출예산안을 상·하원 합동회의에 제출하기로 했다. 아크파비오 상원의장은 헌법 81조의 요건을 충족하는 일정이라고 설명했으며, 2027년 선거 운동과 지역구 활동으로 정족수 확보가 어렵고 잦은 도로 이동이 위험하다는 점을 휴회 이유로 들었다. 긴급 현안이 생기면 소집될 수 있고 상임위의 감독 활동은 계속된다.",
+              "published": "2026-12-03",
+              "event_date": "2026-12-02",
+              "links": [
+                {
+                  "outlet": "P.M. News",
+                  "url": "https://pmnewsnigeria.com/2026/12/03/senate-fixes-date-for-tinubus-presentation-of-2027-budget/",
+                  "title": "Senate fixes date for Tinubu's presentation of 2027 budget"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "경제",
+          "note": "",
+          "items": [
+            {
+              "title_ko": "서아프리카중앙은행(BCEAO), 기준금리 3% 동결…3분기 물가 1.5%로 상승",
+              "title_orig": "West Africa Central Bank Holds Rate at 3%",
+              "summary": "서아프리카중앙은행(BCEAO)은 12월 2일 다카르에서 열린 통화정책위원회에서 주요 정책금리 3%, 한계대출금리 5%, 지급준비율 3%를 모두 유지했다. 3분기 물가상승률은 전년 대비 1.5%로 2분기(0.4%)보다 높아졌으며 총재는 주로 식품 가격 상승 탓이라고 설명했다. 이 수치는 BCEAO의 목표 범위 1~3% 안에 있다.",
+              "published": "2026-12-03",
+              "event_date": "2026-12-02",
+              "figure": "기준금리 3% (2026년 12월 2일 동결)",
+              "source": "BCEAO",
+              "links": [
+                {
+                  "outlet": "The Rio Times",
+                  "url": "https://www.riotimesonline.com/bceao-holds-key-rate-3-percent-inflation-1-5-december-2026",
+                  "title": "West Africa Central Bank Holds Rate at 3%"
+                },
+                {
+                  "outlet": "Financial Afrik",
+                  "url": "https://www.financialafrik.com/2026/12/02/uemoa-la-bceao-maintient-son-taux-directeur-a-3/",
+                  "title": "UEMOA : la BCEAO maintient son taux directeur à 3%"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "사회 및 문화",
+          "note": "",
+          "items": []
+        },
+        {
+          "name": "사건사고",
+          "note": "",
+          "items": []
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

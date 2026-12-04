@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-04",
+  "edition": "evening",
+  "part": 1,
+  "generatedAt": "2026-12-04T14:45:00+09:00",
+  "sections": [
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "홍콩 애비 최 살인 재판, 전 남편·전 시아버지·전 시동생 살인 유죄 평결…전원 종신형 선고",
+              "title_orig": "Abby Choi murder trial: Ex-husband, former father-in-law and brother-in-law found guilty of murder",
+              "summary": "아침 리포트 이후 이틀에 걸친 배심 평의가 끝나, 홍콩 고등법원 배심은 4일 세 피고인에게 살인 유죄 평결을 내렸다. 시아버지 쿽 카우와 시동생 앤서니 쿽은 만장일치(8-0), 전 남편 알렉스 쿽은 7-1이었으며, 세 사람은 시신 매장 방해 혐의는 앞서 인정했다. 현지 매체에 따르면 브라이언 키스 판사는 이 사건을 단순한 살인을 넘어선 '도살'이라 규탄하고 쿽 카우를 범행 주도자로 지목한 뒤 세 명 모두에게 법정 종신형을 선고했다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Standard (Hong Kong)",
+                  "url": "https://www.thestandard.com.hk/news/article/350450/Abby-Choi-murder-trial-Ex-husband-former-father-in-law-and-brother-in-law-found-guilty-of-murder",
+                  "title": "Abby Choi murder trial: Ex-husband, former father-in-law and brother-in-law found guilty of murder"
+                },
+                {
+                  "outlet": "Dim Sum Daily",
+                  "url": "https://www.dimsumdaily.hk/judge-condemns-abby-choi-killing-as-slaughter-and-sentences-alex-kwong-kwong-kau-and-anthony-kwong-to-life-imprisonment/",
+                  "title": "Judge condemns Abby Choi killing as slaughter and sentences Alex Kwong, Kwong Kau, and Anthony Kwong to life imprisonment"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "캐나다 하원, 주요 프로젝트 승인 촉진 법안 C-39 최종 표결서 통과…상원으로",
+              "title_orig": "Bill C-39 Canada: Carney Liberals pass major projects vote",
+              "summary": "아침 리포트 시점에 표결을 앞두고 있던 C-39가 3일 하원 최종 표결을 통과해 상원으로 넘어가게 됐다. 야당은 전원 반대했지만 마크 카니 총리의 자유당이 근소한 과반 의석으로 법안을 처리했다. 주요 프로젝트의 승인 절차를 앞당기는 이 법안은 통과 과정에서도 논란이 컸다.",
+              "published": "2026-12-03",
+              "event_date": "2026-12-03",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "CTV News",
+                  "url": "https://www.ctvnews.ca/politics/article/liberal-mps-pass-contentious-bill-c-39-legislation-set-to-go-to-senate/",
+                  "title": "Bill C-39 Canada: Carney Liberals pass major projects vote"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": [
+    "새 기사 0건 + 업데이트 2건(홍콩 애비 최 재판 평결·종신형, 캐나다 C-39 하원 통과), 빈 그룹 6개. 그룹별: 중국 0·0·0·1, 미국 1·0·0·0"
+  ]
+}

@@ -1,0 +1,1248 @@
+{
+  "date": "2026-12-04",
+  "edition": "evening",
+  "since": "2026-12-04T06:35:00+09:00",
+  "title": "2026. 12. 04. Daily News Report · Evening",
+  "generatedAt": "2026-12-04T17:10:00+09:00",
+  "status": "partial",
+  "counts": {
+    "items": 41,
+    "emptyGroups": 19
+  },
+  "notes": [
+    "Evening part1~3 + part4(헤드라인·경제·기술과학) 합본. 아프리카 등 일부 그룹 빈 칸"
+  ],
+  "sections": [
+    {
+      "id": "headline",
+      "part": "1. 헤드라인",
+      "name": "헤드라인",
+      "groups": [
+        {
+          "name": "오늘의 헤드라인",
+          "items": [
+            {
+              "title_ko": "오픈AI 매출 정체 보도에 아시아·미 선물 동반 급락",
+              "title_orig": "KOSPI's seven-day rally derailed by OpenAI revenue concerns",
+              "summary": "월스트리트저널이 오픈AI의 11월 말 연환산 매출이 약 500억 달러로 두 달 전과 비슷하고 4분기 내부 목표에 20%가량 못 미친다고 보도하면서 AI 투자 수익성 우려가 번졌다. 회사가 2030년까지 약 7,500억 달러의 컴퓨팅 비용을 감당할 수 있느냐는 의문도 커졌다. 코스피는 5% 넘게 급락했고 닛케이225는 2.70% 하락했으며, 나스닥100 선물도 2% 넘게 밀렸다.",
+              "published": "2026-12-04",
+              "figure": "나스닥100 선물 -2% 이상, 닛케이225 -2.70%",
+              "source": "The Korea Times",
+              "links": [
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/economy/20261204/kospis-seven-day-rally-derailed-by-openai-revenue-concerns",
+                  "title": "KOSPI's seven-day rally derailed by OpenAI revenue concerns"
+                },
+                {
+                  "outlet": "강원도민일보",
+                  "url": "https://www.kado.net/news/articleView.html?idxno=2089284",
+                  "title": "5600선 찍던 코스피, 오픈AI 쇼크에 5% 급락해 5241 마감"
+                }
+              ]
+            },
+            {
+              "title_ko": "인도 중앙은행, 기준금리 50bp 인상해 6.0%…2022년 9월 이후 최대 폭",
+              "title_orig": "RBI hikes repo rate by 50 bps to 6%, retains 'calibrated tightening' stance",
+              "summary": "아침 리포트에서 인상폭 전망이 엇갈렸던 인도 중앙은행(RBI)이 4일 통화정책위원회에서 레포금리를 5.5%에서 6.0%로 50bp 올렸고 정책 기조는 '점진적 긴축'을 유지했다. 비즈니스 투데이는 시장 예상(25bp)을 웃도는 2022년 9월 이후 최대 인상이라고 전했다. 증시는 발표 직후 내렸다가 은행주를 중심으로 반등해 센섹스가 장중 전일보다 0.9%가량 올랐다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "update": true,
+              "figure": "레포금리 6.0% (5.5%에서 +50bp, 2026-12-04 결정)",
+              "source": "인도 중앙은행",
+              "links": [
+                {
+                  "outlet": "Business Standard",
+                  "url": "https://business-standard.com/amp/finance/news/rbi-mpc-december-2026-repo-rate-hike-inflation-growth-gdp-sanjay-malhotra-126120400168_1.html",
+                  "title": "RBI hikes repo rate by 50 bps to 6%, retains 'calibrated tightening' stance"
+                },
+                {
+                  "outlet": "Business Today",
+                  "url": "https://www.businesstoday.in/markets/stocks/story/3-reasons-why-stock-market-rebounded-despite-largest-rbi-rate-hike-since-2022-571206-2026-12-04",
+                  "title": "3 reasons why stock market rebounded despite largest RBI rate hike since 2022"
+                }
+              ]
+            },
+            {
+              "title_ko": "홍콩 애비 최 살인 재판, 전 남편·전 시아버지·전 시동생 살인 유죄 평결…전원 종신형 선고",
+              "title_orig": "Abby Choi murder trial: Ex-husband, former father-in-law and brother-in-law found guilty of murder",
+              "summary": "아침 리포트 이후 이틀에 걸친 배심 평의가 끝나, 홍콩 고등법원 배심은 4일 세 피고인에게 살인 유죄 평결을 내렸다. 시아버지 쿽 카우와 시동생 앤서니 쿽은 만장일치(8-0), 전 남편 알렉스 쿽은 7-1이었으며, 세 사람은 시신 매장 방해 혐의는 앞서 인정했다. 현지 매체에 따르면 브라이언 키스 판사는 이 사건을 단순한 살인을 넘어선 '도살'이라 규탄하고 쿽 카우를 범행 주도자로 지목한 뒤 세 명 모두에게 법정 종신형을 선고했다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Standard (Hong Kong)",
+                  "url": "https://www.thestandard.com.hk/news/article/350450/Abby-Choi-murder-trial-Ex-husband-former-father-in-law-and-brother-in-law-found-guilty-of-murder",
+                  "title": "Abby Choi murder trial: Ex-husband, former father-in-law and brother-in-law found guilty of murder"
+                },
+                {
+                  "outlet": "Dim Sum Daily",
+                  "url": "https://www.dimsumdaily.hk/judge-condemns-abby-choi-killing-as-slaughter-and-sentences-alex-kwong-kwong-kau-and-anthony-kwong-to-life-imprisonment/",
+                  "title": "Judge condemns Abby Choi killing as slaughter and sentences Alex Kwong, Kwong Kau, and Anthony Kwong to life imprisonment"
+                }
+              ]
+            },
+            {
+              "title_ko": "미 중부사령부 \"이란 항구 출입 상선 163척 회항\"… 혁명수비대는 기뢰 유조선 화재 주장",
+              "title_orig": "Live updates: Iran reports more tanker blasts in Hormuz; Saudi Arabia intercepts Houthi missile",
+              "summary": "아침 이후 미 중부사령부(CENTCOM)가 12월 3일 기준 이란 항구를 드나들려던 상선 163척을 돌려보냈다고 밝혔다. 이란 혁명수비대 해군은 유조선 한 척이 이란이 허가하지 않은 항로로 호르무즈 해협을 빠져나가다 기뢰에 부딪혀 불이 났다고 주장했는데 독립적으로 확인되지는 않았다. 뉴욕타임스는 미 당국자를 인용해 이란이 11월 중순 이후 최소 15척의 상선을 공격했다고 보도했고, 미 정부는 상황이 통제되고 있다는 입장이다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828",
+                  "title": "Live updates: Iran reports more tanker blasts in Hormuz; Saudi Arabia intercepts Houthi missile"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz",
+                  "title": "Iran war live: Tehran claims more tankers hitting sea mines in Hormuz"
+                }
+              ]
+            },
+            {
+              "title_ko": "여당, 조희대 대법원장 탄핵안 다음 주 의총 보고 방침…국민의힘은 여야 대표 회담 요청",
+              "title_orig": "與 \"조희대 탄핵안, 다음주 의총에서 보고\"…내용·절차는 미정",
+              "summary": "더불어민주당은 4일 다음 주 의원총회에서 조희대 대법원장 탄핵안의 내용을 보고하겠다고 밝혔지만, 최종 내용과 절차, 발의 시점은 정해지지 않았다고 했다. 법관들의 반발에 대해서는 내용이 국민 눈높이에 맞는지가 문제라고 응수했다. 국민의힘 원내대표는 이재명 대통령에게 이 문제를 논의할 여야 대표 회담을 열자고 요청했다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612041135561888",
+                  "title": "與 \"조희대 탄핵안, 다음주 의총에서 보고\"…내용·절차는 미정"
+                },
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/politics/2026/12/04/chung-urges-lee-to-host-talks-with-party-leaders-on-chief",
+                  "title": "Chung Urges Lee to Host Talks With Party Leaders on Chief Justice Impeachment"
+                }
+              ]
+            },
+            {
+              "title_ko": "캐나다 하원, 주요 프로젝트 승인 촉진 법안 C-39 최종 표결서 통과…상원으로",
+              "title_orig": "Bill C-39 Canada: Carney Liberals pass major projects vote",
+              "summary": "아침 리포트 시점에 표결을 앞두고 있던 C-39가 3일 하원 최종 표결을 통과해 상원으로 넘어가게 됐다. 야당은 전원 반대했지만 마크 카니 총리의 자유당이 근소한 과반 의석으로 법안을 처리했다. 주요 프로젝트의 승인 절차를 앞당기는 이 법안은 통과 과정에서도 논란이 컸다.",
+              "published": "2026-12-03",
+              "event_date": "2026-12-03",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "CTV News",
+                  "url": "https://www.ctvnews.ca/politics/article/liberal-mps-pass-contentious-bill-c-39-legislation-set-to-go-to-senate/",
+                  "title": "Bill C-39 Canada: Carney Liberals pass major projects vote"
+                }
+              ]
+            },
+            {
+              "title_ko": "브라질 연방대법원, 보우소나루 감형 가능 '도시메트리아법' 위헌 심리 시작",
+              "title_orig": "Ministros do STF iniciam julgamento da validade de lei que pode reduzir pena de Bolsonaro",
+              "summary": "브라질 연방대법원(STF)이 12월 4일 가상 전원재판부에서 '도시메트리아법'(Lei da Dosimetria)의 위헌 여부 심리를 시작했다. 2023년 1월 8일 폭동과 쿠데타 시도 유죄자의 형량 계산 방식을 바꾸는 이 법은 의회가 룰라 대통령의 거부권을 뒤집어 통과시켰고, 이를 문제 삼는 소송이 4건 제기돼 있다. 심리는 12월 15일까지 이어지고 주심은 알렉상드리 지 모라이스이며 아직 공개된 표결은 없다. 합헌 판단이 나와도 보우소나루의 27년 3개월 형이 자동으로 줄지는 않고 사건별 개별 심사가 필요하다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "Agenda do Poder",
+                  "url": "https://agendadopoder.com.br/ministros-do-stf-iniciam-julgamento-da-validade-de-lei-que-pode-reduzir-pena-de-bolsonaro/",
+                  "title": "Ministros do STF iniciam julgamento da validade de lei que pode reduzir pena de Bolsonaro"
+                },
+                {
+                  "outlet": "Diario de Pernambuco",
+                  "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11730660-stf-deve-validar-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro-e-de-outros-condenados.html",
+                  "title": "STF deve validar Lei da Dosimetria, que pode reduzir pena de Bolsonaro e de outros condenados"
+                }
+              ]
+            },
+            {
+              "title_ko": "영국 NCSC CTO \"현행 암호에 미공개 문제가 있다\"… 즉각적 위협은 아냐",
+              "title_orig": "CTO at UK cyber-agency: There IS an undisclosed issue with current cryptography, but no immediate threat",
+              "summary": "아침 이후 달라진 점: 영국 국가사이버보안센터(NCSC)의 CTO 올리 화이트하우스가 12월 3일 기자들에게, 현재 쓰이는 암호에 영향을 주는 새로운 발견이 사실이라고 확인했다. 어떤 알고리즘인지는 밝히지 않았고, 즉각적이거나 광범위한 위협은 아니라고 선을 그었다. NCSC는 포스트양자 암호 전환 기한(2031년 1월)을 바꾸지 않았고, 영국 인터넷 트래픽의 약 70%는 이미 PQC로 보호된다고 설명했다.",
+              "published": "2026-12-03",
+              "event_date": "2026-12-03",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Register",
+                  "url": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346",
+                  "title": "CTO at UK cyber-agency: There IS an undisclosed issue with current cryptography, but no immediate threat"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "asia-pacific",
+      "part": "2. 권역별 뉴스",
+      "name": "1) 아시아-태평양",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "여당, 조희대 대법원장 탄핵안 다음 주 의총 보고 방침…국민의힘은 여야 대표 회담 요청",
+              "title_orig": "與 \"조희대 탄핵안, 다음주 의총에서 보고\"…내용·절차는 미정",
+              "summary": "더불어민주당은 4일 다음 주 의원총회에서 조희대 대법원장 탄핵안의 내용을 보고하겠다고 밝혔지만, 최종 내용과 절차, 발의 시점은 정해지지 않았다고 했다. 법관들의 반발에 대해서는 내용이 국민 눈높이에 맞는지가 문제라고 응수했다. 국민의힘 원내대표는 이재명 대통령에게 이 문제를 논의할 여야 대표 회담을 열자고 요청했다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612041135561888",
+                  "title": "與 \"조희대 탄핵안, 다음주 의총에서 보고\"…내용·절차는 미정"
+                },
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/politics/2026/12/04/chung-urges-lee-to-host-talks-with-party-leaders-on-chief",
+                  "title": "Chung Urges Lee to Host Talks With Party Leaders on Chief Justice Impeachment"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본 참의원 자민·립헌, 7일 소비세 감세 특별위원회서 총리 출석 질의 합의",
+              "title_orig": "参院自民・立民 消費税減税法案 首相の出席求め7日質疑で合意",
+              "summary": "아침 이후 4일 낮, 참의원 자민당과 립헌민주당 국회대책위원장이 회담해 7일 특별위원회를 열고 다카이치 총리가 출석한 가운데 소비세 감세 법안을 질의하기로 합의했다. 앞서 NHK는 야당이 소비세 감세 법안과 의원정수 삭감 법안의 병행 심의를 인정하지 않고 있으며 회기 연장 전망이 나온다고 전했다. 이번 회기는 12일에 끝난다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261204de86201",
+                  "title": "参院自民・立民 消費税減税法案 首相の出席求め7日質疑で合意"
+                },
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261204de86032",
+                  "title": "消費税 定数削減 野党は並行審議認めず 会期延長の見方も"
+                }
+              ]
+            },
+            {
+              "title_ko": "여당 '정기국회 끝나면 12월 임시국회 소집해 민생 입법 처리'",
+              "title_orig": "與 \"12월 임시국회 소집해 민생 입법 처리\"",
+              "summary": "더불어민주당 원내대표는 4일 정기국회가 끝나는 대로 12월 임시국회를 소집해 민생 법안을 처리하겠다는 방침을 밝혔다. 기사에는 구체적인 법안 이름이 나오지 않는다. 같은 자리에서 12·3 2주년을 맞아 국민의힘이 공식 사과하지 않았다고 비판했다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "아시아경제",
+                  "url": "https://view.asiae.co.kr/article/2026120410450383037",
+                  "title": "與 \"12월 임시국회 소집해 민생 입법 처리\""
+                }
+              ]
+            },
+            {
+              "title_ko": "이재명 대통령, 무역의 날 연설서 '실용외교로 무역장벽 낮추겠다'",
+              "title_orig": "Lee vows 'pragmatic diplomacy' to further boost exports, lower trade barriers",
+              "summary": "이재명 대통령은 4일 제63회 무역의 날 기념식에서 실용외교로 무역장벽을 낮추고 수출 성과가 가계와 골목상권으로 퍼지게 하겠다고 말했다. 정부 집계로 올해 1~11월 수출은 1조 500억 달러에 이르렀고 한국은 세계 4위 수출국에 가까워졌다고 기사는 전한다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "figure": "1조 500억 달러 (2026년 1~11월 누적 수출)",
+              "source": "산업통상부",
+              "links": [
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10959269",
+                  "title": "Lee vows 'pragmatic diplomacy' to further boost exports, lower trade barriers"
+                }
+              ]
+            },
+            {
+              "title_ko": "주한미군사령관 '중·러 한반도 개입 대응 한미 연합 TF 운용'…합참의장 후보자는 '연합훈련, 안보환경 맞게 조정'",
+              "title_orig": "S. Korea, US form joint team to counter China, Russia intervention in peninsula conflict: USFK commander",
+              "summary": "브런슨 주한미군사령관은 3일 기자회견에서 제3국의 한반도 분쟁 개입에 대응하는 한미 연합 셀을 소개했다. 상설 부대가 아니라 정례 훈련 때 시나리오에 따라 가동하는 임시 조직이며, 전시작전통제권 전환을 서두르는 데는 우려를 표했다. 합참의장 후보자는 4일 한미 연합훈련이 중요하지만 협의를 거쳐 달라진 안보환경에 맞게 조정해야 한다고 답했다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-03",
+              "links": [
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10958926",
+                  "title": "S. Korea, US form joint team to counter China, Russia intervention in peninsula conflict: USFK commander"
+                },
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10959097",
+                  "title": "JCS chief nominee says joint drills with US should reflect changing security landscape"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "코스피·코스닥 장중 급락, 코스닥 매도 사이드카 발동…'오픈AI 성장 둔화' 보도 영향",
+              "title_orig": "오픈AI 성장 둔화 보도에…코스피, 장중 고점 대비 5% 하락",
+              "summary": "7거래일 연속 오르던 코스피는 오전 장중 5,682.55까지 올랐다가 하락 전환해 오후 2시 20분쯤 5,300선까지 밀렸고, 코스닥은 5% 넘게 빠져 14시 13분 매도 사이드카가 발동됐다. 월스트리트저널이 오픈AI 매출이 내부 목표를 약 20% 밑돈다고 보도한 뒤 반도체주 약세가 컸다. 한국경제에 따르면 오후 1시 반쯤 외국인은 코스피에서 약 1조 원을 순매도했다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "figure": "코스피 5,300.85(-3.94%), 코스닥 717.58(-5.10%) (2026-12-04 14시 21~22분 장중)",
+              "source": "한국경제·뉴스핌 보도",
+              "links": [
+                {
+                  "outlet": "한국경제",
+                  "url": "https://www.hankyung.com/article/2026120497796",
+                  "title": "오픈AI 성장 둔화 보도에…코스피, 장중 고점 대비 5% 하락"
+                },
+                {
+                  "outlet": "디지털데일리",
+                  "url": "https://www.ddaily.co.kr/page/view/2026120414260394293",
+                  "title": "5700선 넘보던 코스피, 5300선까지 급락…코스닥 매도 사이드카 발동"
+                },
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261204000774",
+                  "title": "코스닥 급락에 매도 사이드카 발동…코스피도 5300선 붕괴"
+                }
+              ]
+            },
+            {
+              "title_ko": "닛케이평균 6거래일 상승 끝내고 반락…'오픈AI 부진'에 반도체주 전면 약세",
+              "title_orig": "日経平均、一時1600円超安 「オープンAI苦戦」で半導体株全面安",
+              "summary": "아침 이후 도쿄 증시에서 닛케이평균이 반락해 6거래일 연속 상승이 끊겼고, 장중 한때 1,600엔 넘게 떨어졌다. 미국에서 오픈AI의 사업 부진 우려가 불거지며 반도체주가 전면적으로 약세를 보였다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "닛케이",
+                  "url": "https://www.nikkei.com/article/DGXZQOUB03CK8TT01C26A2000000/",
+                  "title": "日経平均、一時1600円超安 「オープンAI苦戦」で半導体株全面安"
+                }
+              ]
+            },
+            {
+              "title_ko": "인도 중앙은행, 기준금리 50bp 인상해 6.0%…2022년 9월 이후 최대 폭",
+              "title_orig": "RBI hikes repo rate by 50 bps to 6%, retains 'calibrated tightening' stance",
+              "summary": "아침 리포트에서 인상폭 전망이 엇갈렸던 인도 중앙은행(RBI)이 4일 통화정책위원회에서 레포금리를 5.5%에서 6.0%로 50bp 올렸고 정책 기조는 '점진적 긴축'을 유지했다. 비즈니스 투데이는 시장 예상(25bp)을 웃도는 2022년 9월 이후 최대 인상이라고 전했다. 증시는 발표 직후 내렸다가 은행주를 중심으로 반등해 센섹스가 장중 전일보다 0.9%가량 올랐다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "update": true,
+              "figure": "레포금리 6.0% (5.5%에서 +50bp, 2026-12-04 결정)",
+              "source": "인도 중앙은행",
+              "links": [
+                {
+                  "outlet": "Business Standard",
+                  "url": "https://business-standard.com/amp/finance/news/rbi-mpc-december-2026-repo-rate-hike-inflation-growth-gdp-sanjay-malhotra-126120400168_1.html",
+                  "title": "RBI hikes repo rate by 50 bps to 6%, retains 'calibrated tightening' stance"
+                },
+                {
+                  "outlet": "Business Today",
+                  "url": "https://www.businesstoday.in/markets/stocks/story/3-reasons-why-stock-market-rebounded-despite-largest-rbi-rate-hike-since-2022-571206-2026-12-04",
+                  "title": "3 reasons why stock market rebounded despite largest RBI rate hike since 2022"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "일본 마에바시 시가지 출몰 곰, 지하수로서 덫으로 유인해 포획 시도",
+              "title_orig": "前橋 市街地のクマ捕獲へ 水路上の土のう取り除きわなに誘導",
+              "summary": "군마현 마에바시시 등은 4일 시가지 지하수로를 막고 있던 모래주머니를 치우고 출구에 둔 덫으로 곰을 유인해 잡을 계획이다. 11월 30일 수로 카메라에 어미곰으로 보이는 한 마리가 찍혔고 3일 덫이 설치됐다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261204de86195",
+                  "title": "前橋 市街地のクマ捕獲へ 水路上の土のう取り除きわなに誘導"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "일본 야마나시현서 생후 6개월 딸 숨지게 한 혐의 39세 아버지 체포",
+              "title_orig": "山梨 韮崎 娘死亡させた疑いで逮捕 父親「育児のストレス」供述",
+              "summary": "야마나시현 니라사키시에서 생후 6개월 딸을 바닥에 내리쳐 숨지게 한 혐의로 39세 아버지가 4일 체포됐다. NHK는 수사관계자를 인용해, 평소 잘 우는 아이여서 육아 스트레스가 쌓였다는 취지로 진술했다고 전했다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261204de86231",
+                  "title": "山梨 韮崎 娘死亡させた疑いで逮捕 父親「育児のストレス」供述"
+                }
+              ]
+            },
+            {
+              "title_ko": "도쿄돔시티 놀이기구 낙하로 작업원 사망…경시청, 업무상 과실치사 혐의 서류송검",
+              "title_orig": "ドームシティ死亡事故で書類送検 作業員に遊具落下、容疑者不詳",
+              "summary": "경시청은 4일 지난 4월 도쿄돔시티 어트랙션즈에서 정기 점검 중 놀이기구가 떨어져 24세 여성 작업원이 숨진 사고를 업무상 과실치사 혐의로 검찰에 송치했다. 다만 책임자를 특정하지 못해 '용의자 불상' 상태의 서류송검이다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "류큐신보",
+                  "url": "https://ryukyushimpo.jp/kyodo/entry-5626616.html",
+                  "title": "ドームシティ死亡事故で書類送検 作業員に遊具落下、容疑者不詳"
+                },
+                {
+                  "outlet": "지지통신",
+                  "url": "https://www.jiji.com/jc/article?k=2026120403744&g=soc&m=rss",
+                  "title": "業過致死容疑で書類送検 容疑者不詳、東京ドームシティ作業員死亡―警視庁"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "홍콩 애비 최 살인 재판, 전 남편·전 시아버지·전 시동생 살인 유죄 평결…전원 종신형 선고",
+              "title_orig": "Abby Choi murder trial: Ex-husband, former father-in-law and brother-in-law found guilty of murder",
+              "summary": "아침 리포트 이후 이틀에 걸친 배심 평의가 끝나, 홍콩 고등법원 배심은 4일 세 피고인에게 살인 유죄 평결을 내렸다. 시아버지 쿽 카우와 시동생 앤서니 쿽은 만장일치(8-0), 전 남편 알렉스 쿽은 7-1이었으며, 세 사람은 시신 매장 방해 혐의는 앞서 인정했다. 현지 매체에 따르면 브라이언 키스 판사는 이 사건을 단순한 살인을 넘어선 '도살'이라 규탄하고 쿽 카우를 범행 주도자로 지목한 뒤 세 명 모두에게 법정 종신형을 선고했다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Standard (Hong Kong)",
+                  "url": "https://www.thestandard.com.hk/news/article/350450/Abby-Choi-murder-trial-Ex-husband-former-father-in-law-and-brother-in-law-found-guilty-of-murder",
+                  "title": "Abby Choi murder trial: Ex-husband, former father-in-law and brother-in-law found guilty of murder"
+                },
+                {
+                  "outlet": "Dim Sum Daily",
+                  "url": "https://www.dimsumdaily.hk/judge-condemns-abby-choi-killing-as-slaughter-and-sentences-alex-kwong-kwong-kau-and-anthony-kwong-to-life-imprisonment/",
+                  "title": "Judge condemns Abby Choi killing as slaughter and sentences Alex Kwong, Kwong Kau, and Anthony Kwong to life imprisonment"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "캐나다 하원, 주요 프로젝트 승인 촉진 법안 C-39 최종 표결서 통과…상원으로",
+              "title_orig": "Bill C-39 Canada: Carney Liberals pass major projects vote",
+              "summary": "아침 리포트 시점에 표결을 앞두고 있던 C-39가 3일 하원 최종 표결을 통과해 상원으로 넘어가게 됐다. 야당은 전원 반대했지만 마크 카니 총리의 자유당이 근소한 과반 의석으로 법안을 처리했다. 주요 프로젝트의 승인 절차를 앞당기는 이 법안은 통과 과정에서도 논란이 컸다.",
+              "published": "2026-12-03",
+              "event_date": "2026-12-03",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "CTV News",
+                  "url": "https://www.ctvnews.ca/politics/article/liberal-mps-pass-contentious-bill-c-39-legislation-set-to-go-to-senate/",
+                  "title": "Bill C-39 Canada: Carney Liberals pass major projects vote"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-east",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (1) 동유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "폴란드 합참의장, NATO 동맹국에 공중방어 강화 촉구 서한",
+              "title_orig": "Polish military chief urges NATO allies to bolster air defenses amid Russian incursions",
+              "summary": "비스와프 쿠쿨라 폴란드군 합참의장이 NATO 동맹국에 보낸 서한에서 최근 러시아의 영공 침범에 맞서려면 방공·감시 능력이 부족하다며 군사 자원을 더 투입하라고 촉구했다. 그는 러시아 미사일의 영공 침범이 서방의 우크라이나 지원 결속을 흔들려는 시도라고 평가했다. 폴란드는 러시아 미사일·드론이 NATO 영공에 닿기 전 우크라이나 상공에서 요격하는 방안을 제안해 왔으나 뤼터 사무총장은 합의가 없다고 밝혔다.",
+              "published": "2026-12-04",
+              "event_date": "2026-11-30",
+              "links": [
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/polish-military-chief-urges-nato-allies-to-bolster-air-defenses-amid-russian-incursions/",
+                  "title": "Polish military chief urges NATO allies to bolster air defenses amid Russian incursions"
+                }
+              ]
+            },
+            {
+              "title_ko": "세르비아 집권당이던 SNS, 12월 27일 대선 보이콧 결정…야권 '학생 명단' 후보 유력",
+              "title_orig": "Vučić's former ruling party to boycott presidential election, clearing way for Student List nominee",
+              "summary": "부치치 전 대통령의 세르비아진보당(SNS)이 12월 27일 대통령 선거에 후보를 내지 않기로 만장일치로 결정했다. 이에 따라 야권 '학생 명단'이 내세운 라도미르 사이치치 베오그라드대 교수가 사실상 유력해졌다. 10월 총선에서는 학생 명단이 250석 중 140석, SNS 연합이 103석을 얻었다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-03",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/04/vucics-former-ruling-party-to-boycott-presidential-election-clearing-way-for-student-list-",
+                  "title": "Vučić's former ruling party to boycott presidential election, clearing way for Student List nominee"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-west",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (2) 서유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "프랑스·영국 주최 파리 회의, 러시아 '그림자 함대' 제재 압박 강화 논의",
+              "title_orig": "Russia's shadow fleet: France and Britain rally the EU and allies to step up pressure on Moscow",
+              "summary": "프랑스와 영국이 4일 파리에서 공동 주최한 장관급 회의에 약 40개국이 참석했고 EU 외교안보대표도 함께했다. 러시아의 석유 수입과 전쟁 자금 조달을 줄이는 것이 목적으로, 그림자 함대는 러시아 해상 원유 수출의 약 3분의 2를 나른다. 프랑스는 22차 EU 대러 제재 패키지의 신속한 채택을 촉구한다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/04/russias-shadow-fleet-france-and-britain-rally-the-eu-and-allies-to-step-up-pressure-on-mos",
+                  "title": "Russia's shadow fleet: France and Britain rally the EU and allies to step up pressure on Moscow"
+                }
+              ]
+            },
+            {
+              "title_ko": "멜로니 이탈리아 총리, 폰데어라이엔과 회동…'EU 2028~2034 예산, 더 균형 있어야'",
+              "title_orig": "Meloni to von der Leyen: EU 2028-2034 budget must be more balanced",
+              "summary": "멜로니 총리는 로마에서 폰데어라이엔 집행위원장과 1시간 넘게 만나, 공정한 몫이 보장되지 않으면 EU 예산 분담금을 더 낼 수 없다는 입장을 밝혔다. 11월 21일 상임의장 수정안은 총 약 1조 7,810억 유로로 집행위 최초안보다 약 10% 줄었지만 이탈리아 정부는 순기여 수지가 200억 유로 넘게 나빠진다고 본다. 11월 26일 특별 정상회의는 합의 없이 끝났고 다음 정상회의는 12월 17~18일 브뤼셀에서 열린다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/04/meloni-to-von-der-leyen-eu-2028-2034-budget-must-be-more-balanced",
+                  "title": "Meloni to von der Leyen: EU 2028-2034 budget must be more balanced"
+                }
+              ]
+            },
+            {
+              "title_ko": "독일, EU 예산 여유분 활용해 2027년 이후 우크라이나 지원 고정 구상",
+              "title_orig": "Germany has a bold plan to lock in EU support for Ukraine. Will it work?",
+              "summary": "독일은 EU 예산의 여유분(지출 상한과 회원국 분담금 상한 사이 격차)으로 우크라이나를 지원하고, 이를 정하는 표결을 만장일치 대신 특정다수결로 바꿔 거부권을 막자고 제안했다. 네덜란드·북유럽·집행위가 지지한다고 전해졌지만 이탈리아가 우려를 냈고 슬로바키아·헝가리·체코·불가리아가 동조했다. 메르츠 총리는 우크라이나 해법 없이는 7개년 예산을 승인하지 않겠다고 했고, 시한은 12월 17~18일 정상회의다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/04/germany-has-a-bold-plan-to-lock-in-eu-support-for-ukraine-but-will-it-work",
+                  "title": "Germany has a bold plan to lock in EU support for Ukraine. Will it work?"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "latam",
+      "part": "2. 권역별 뉴스",
+      "name": "5) 중남미",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "브라질 연방대법원, 보우소나루 감형 가능 '도시메트리아법' 위헌 심리 시작",
+              "title_orig": "Ministros do STF iniciam julgamento da validade de lei que pode reduzir pena de Bolsonaro",
+              "summary": "브라질 연방대법원(STF)이 12월 4일 가상 전원재판부에서 '도시메트리아법'(Lei da Dosimetria)의 위헌 여부 심리를 시작했다. 2023년 1월 8일 폭동과 쿠데타 시도 유죄자의 형량 계산 방식을 바꾸는 이 법은 의회가 룰라 대통령의 거부권을 뒤집어 통과시켰고, 이를 문제 삼는 소송이 4건 제기돼 있다. 심리는 12월 15일까지 이어지고 주심은 알렉상드리 지 모라이스이며 아직 공개된 표결은 없다. 합헌 판단이 나와도 보우소나루의 27년 3개월 형이 자동으로 줄지는 않고 사건별 개별 심사가 필요하다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "Agenda do Poder",
+                  "url": "https://agendadopoder.com.br/ministros-do-stf-iniciam-julgamento-da-validade-de-lei-que-pode-reduzir-pena-de-bolsonaro/",
+                  "title": "Ministros do STF iniciam julgamento da validade de lei que pode reduzir pena de Bolsonaro"
+                },
+                {
+                  "outlet": "Diario de Pernambuco",
+                  "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11730660-stf-deve-validar-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro-e-de-outros-condenados.html",
+                  "title": "STF deve validar Lei da Dosimetria, que pode reduzir pena de Bolsonaro e de outros condenados"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "콜롬비아 '구제법', 합동경제위원회 1차 토론서 대부분 조항 통과",
+              "title_orig": "Comisiones Económicas Conjuntas han aprobado el 80 % de la Ley de Rescate",
+              "summary": "아침 이후 콜롬비아 의회 합동경제위원회가 12월 3일 저녁부터 4일 0시 30분께까지 표결해 데라에스프리엘라 정부 '구제법(Ley de Rescate)' 152개 조항 가운데 130여 개를 1차 토론에서 통과시켰다. 다수안 보고서가 채택되고 나머지 3건의 대안 보고서는 부결됐으며, 주류 소비세 인상 조항은 삭제됐다. 통과된 내용에는 최저임금 3배 이하 근로자 부가 부담금 면제, 해외송금 3% 세금, 온라인 플랫폼 숙박 16% 소비세 신설, 서비스 계약 50% 감축, 대통령의 6개월 국세청(DIAN) 인사 특별권한이 있다. 법안은 12월 중순 상·하원 본회의 2차 토론을 거쳐야 하며 정규 회기가 16일 끝나 17~18일 임시회기가 예상된다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-03",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "El Heraldo",
+                  "url": "https://www.elheraldo.co/politica/2026/12/04/comisiones-economicas-conjuntas-han-aprobado-el-80-de-la-ley-de-rescate/",
+                  "title": "Comisiones Económicas Conjuntas han aprobado el 80 % de la Ley de Rescate"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "middle-east",
+      "part": "2. 권역별 뉴스",
+      "name": "6) 중동",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "레바논 대통령, 사흘째 헤즈볼라 지지 시위 비판… 헤즈볼라 12월 4일 전국 집회 호소",
+              "title_orig": "Lebanese president slams Hezbollah street protests",
+              "summary": "아침 이후 조제프 아운 레바논 대통령이 사흘째 이어진 헤즈볼라 지지 시위를 공개 비판했다. 아운 대통령은 레바논이 특정 공동체나 정당의 것이 아니라며 \"다른 이들의 전쟁을 우리 땅에서 치르는 일\"을 언제까지 봐야 하느냐고 말했다. 시위는 정부가 약 780kg 폭발물 트럭 사건을 사법위원회로 넘기기로 한 데서 비롯됐고, 군은 베이루트 총리실 인근에서 돌과 폭죽을 던진 7명을 체포했다. 헤즈볼라는 12월 4일 금요 정오 예배 뒤 전국 모스크 앞 집회를 지지자들에게 호소했다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-03",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The New Arab",
+                  "url": "https://www.newarab.com/news/lebanese-president-slams-hezbollah-street-protests",
+                  "title": "Lebanese president slams Hezbollah street protests"
+                },
+                {
+                  "outlet": "Xinhua",
+                  "url": "https://english.news.cn/20261204/42ffcfcceb07482b819ff051c8dac606/c.html",
+                  "title": "Lebanese president urges unity as Hezbollah calls for further nationwide rallies"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘 예샤르 내부, 12월 6일 조각 시한 앞두고 통합정부·소수정부 이견",
+              "title_orig": "Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government",
+              "summary": "아침 이후 이스라엘 매체들은 가디 아이젠코트의 정당 예샤르 내부가 헤르조그 대통령이 정한 12월 6일 조각 시한을 앞두고 갈린다고 전했다. 크네세트 의장 마탄 카하네는 소수정부보다 리쿠드와의 통합정부를 선호하고, 소수정부를 지지하지 않을 의원은 사퇴해야 한다는 말이 예샤르 지도부에서 나왔다고 한다. 예샤르와 초정통파 UTJ는 징병 면제 틀에서 접점에 가까워졌지만 UTJ의 최종 승인은 며칠 더 걸릴 것으로 알려졌다. 앞서 12월 3일에는 베넷의 B'Yachad 소속 의원 6명이 베넷과 따로 예샤르와 협상에 나섰다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog-december-04-2026/",
+                  "title": "Netanyahu pushing Trump to approve Iran op that would kill thousands of civilians -- report"
+                },
+                {
+                  "outlet": "The Jerusalem Post",
+                  "url": "http://www.jpost.com/israel-election-2026/2026-12-04/live-updates-917084",
+                  "title": "Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government"
+                },
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog-december-03-2026/",
+                  "title": "Dec. 3: Right-wing provocateurs demonstrate in Bnei Brak against potential UTJ-Yashar coalition deal"
+                }
+              ]
+            },
+            {
+              "title_ko": "NYT 기자 \"네타냐후, 트럼프에 이란 대규모 추가 작전 승인 압박\"",
+              "title_orig": "Netanyahu pushing Trump to approve Iran op that would kill thousands of civilians -- report",
+              "summary": "뉴욕타임스의 조너선 스완 기자가 하버드 케네디스쿨 토론에서 네타냐후 총리와 이스라엘 고위 인사들이 미국 행정부에 이란에 대한 '대규모 전투 작전 한 차례 더'를 압박하고 있다고 말했다. 가장 강경한 안은 이란 에너지·민간 기반시설의 광범위한 파괴로, 스완은 수천 명의 민간인이 숨질 수 있다고 했다. 그는 트럼프 대통령이 아직 저울질 중이며 JD 밴스 부통령은 추가 교전에 반대한다고 전했다. 이는 기자 발언을 옮긴 보도로 백악관이나 이스라엘 정부의 공식 확인은 나오지 않았다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog-december-04-2026/",
+                  "title": "Netanyahu pushing Trump to approve Iran op that would kill thousands of civilians -- report"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "가자 평화위원회, 홍수 속 하마스의 구호 방해 의혹 \"사실이면 용납 불가\"",
+              "title_orig": "Netanyahu pushing Trump to approve Iran op that would kill thousands of civilians -- report",
+              "summary": "아침 이후 미국 주도 가자 전후 관리 기구인 평화위원회(Board of Peace)가 하마스가 홍수로 고통받는 주민을 악용한다는 의혹이 사실이라면 참담하고 용납할 수 없다며 구호품의 방해 없는 반입을 촉구했다. 이스라엘 민정조정국(COGAT)이 공개한 녹음에서 한 가자 주민이 하마스가 배수구를 막아 침수를 연출했다고 말한 것으로 전해졌으나 독립적으로 검증되지는 않았다. 가자는 올겨울에도 홍수 피해를 입었고 재건은 지연되고 있다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog-december-04-2026/",
+                  "title": "Netanyahu pushing Trump to approve Iran op that would kill thousands of civilians -- report"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "사우디, 이틀 연속 후티 순항미사일 요격… 전날 리야드 빌딩 파편으로 4명 부상",
+              "title_orig": "Iran war live: Saudi air defences intercept Houthi missile over Riyadh",
+              "summary": "아침 이후 사우디 주도 연합군이 12월 4일 리야드 방향으로 발사된 후티 순항미사일을 요격했다고 밝혔고, 이는 이틀 연속이다. 전날에는 요격된 미사일 파편이 리야드 도심 올라야 지구의 타와니야 타워를 때려 사우디인 2명과 이집트인 2명이 다쳤다. 후티는 같은 날 리야드 공항, 동서 송유관 펌프장, 샤우끄 발전소 등을 공격했다고 주장했으나 독립적으로 확인되지 않았다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz",
+                  "title": "Iran war live: Saudi air defences intercept Houthi missile over Riyadh"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower",
+                  "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower"
+                }
+              ]
+            },
+            {
+              "title_ko": "미 중부사령부 \"이란 항구 출입 상선 163척 회항\"… 혁명수비대는 기뢰 유조선 화재 주장",
+              "title_orig": "Live updates: Iran reports more tanker blasts in Hormuz; Saudi Arabia intercepts Houthi missile",
+              "summary": "아침 이후 미 중부사령부(CENTCOM)가 12월 3일 기준 이란 항구를 드나들려던 상선 163척을 돌려보냈다고 밝혔다. 이란 혁명수비대 해군은 유조선 한 척이 이란이 허가하지 않은 항로로 호르무즈 해협을 빠져나가다 기뢰에 부딪혀 불이 났다고 주장했는데 독립적으로 확인되지는 않았다. 뉴욕타임스는 미 당국자를 인용해 이란이 11월 중순 이후 최소 15척의 상선을 공격했다고 보도했고, 미 정부는 상황이 통제되고 있다는 입장이다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828",
+                  "title": "Live updates: Iran reports more tanker blasts in Hormuz; Saudi Arabia intercepts Houthi missile"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz",
+                  "title": "Iran war live: Tehran claims more tankers hitting sea mines in Hormuz"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "africa",
+      "part": "2. 권역별 뉴스",
+      "name": "7) 아프리카",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "economy",
+      "part": "3. 경제",
+      "name": "경제",
+      "dashboard": [
+        {
+          "id": "kr",
+          "name": "한국",
+          "en": "KOREA",
+          "tables": [
+            {
+              "name": "주식시장·환율",
+              "rows": [
+                {
+                  "name": "코스피",
+                  "value": "5,241.55",
+                  "change": "-5.01% (-276.72)",
+                  "period": "2026-12-04 종가",
+                  "source": "서울신문",
+                  "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500201"
+                },
+                {
+                  "name": "코스닥",
+                  "value": "711.39",
+                  "change": "-5.92% (-44.74)",
+                  "period": "2026-12-04 종가",
+                  "source": "서울신문",
+                  "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500202"
+                },
+                {
+                  "name": "원/달러 환율",
+                  "value": "1,322.70원",
+                  "change": "+0.11% (+1.4원)",
+                  "period": "2026-12-04 15:30 종가",
+                  "source": "뉴스1",
+                  "url": "https://www.news1.kr/finance/market-exr/6376625"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us",
+          "name": "미국",
+          "en": "UNITED STATES",
+          "tables": [
+            {
+              "name": "주식시장",
+              "rows": [
+                {
+                  "name": "S&P 500",
+                  "value": "7,405.98",
+                  "change": "+0.06% (+4.72)",
+                  "period": "2026-12-03 종가",
+                  "source": "서울신문",
+                  "url": "https://seoul.co.kr/news/economy/securities/2026/12/04/20261204500006"
+                },
+                {
+                  "name": "다우존스",
+                  "value": "51,156.87",
+                  "change": "-0.20% (-100.45)",
+                  "period": "2026-12-03 종가",
+                  "source": "이투데이",
+                  "url": "https://www.etoday.co.kr/news/view/2656717"
+                },
+                {
+                  "name": "나스닥 종합",
+                  "value": "24,773.02",
+                  "change": "+0.34% (+84.01)",
+                  "period": "2026-12-03 종가",
+                  "source": "이투데이",
+                  "url": "https://www.etoday.co.kr/news/view/2656717"
+                },
+                {
+                  "name": "VIX",
+                  "value": "18.60",
+                  "change": "+1.20%",
+                  "period": "2026-12-03 종가",
+                  "source": "서울신문",
+                  "url": "https://seoul.co.kr/news/economy/securities/2026/12/04/20261204500006"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "헤드라인",
+          "items": [
+            {
+              "title_ko": "오픈AI 매출 정체 보도에 아시아·미 선물 동반 급락",
+              "title_orig": "KOSPI's seven-day rally derailed by OpenAI revenue concerns",
+              "summary": "월스트리트저널이 오픈AI의 11월 말 연환산 매출이 약 500억 달러로 두 달 전과 비슷하고 4분기 내부 목표에 20%가량 못 미친다고 보도하면서 AI 투자 수익성 우려가 번졌다. 회사가 2030년까지 약 7,500억 달러의 컴퓨팅 비용을 감당할 수 있느냐는 의문도 커졌다. 코스피는 5% 넘게 급락했고 닛케이225는 2.70% 하락했으며, 나스닥100 선물도 2% 넘게 밀렸다.",
+              "published": "2026-12-04",
+              "figure": "나스닥100 선물 -2% 이상, 닛케이225 -2.70%",
+              "source": "The Korea Times",
+              "links": [
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/economy/20261204/kospis-seven-day-rally-derailed-by-openai-revenue-concerns",
+                  "title": "KOSPI's seven-day rally derailed by OpenAI revenue concerns"
+                },
+                {
+                  "outlet": "강원도민일보",
+                  "url": "https://www.kado.net/news/articleView.html?idxno=2089284",
+                  "title": "5600선 찍던 코스피, 오픈AI 쇼크에 5% 급락해 5241 마감"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "한국 주식시장",
+          "items": [
+            {
+              "title_ko": "코스피 5.01% 급락 마감, 7거래일 상승 끝",
+              "title_orig": "[마감시황]코스피 5,241.55로 5.01% 급락 마감…외국인·개인 동반 매도",
+              "summary": "아침 보도 이후 오후 들어 낙폭이 커져 코스피는 5,241.55에 마감했고 7거래일 상승이 끝났다. 장중 고점 5,682.55와 종가의 차이가 400포인트를 넘는 급반전이었고, 삼성전자(-6.07%)와 SK하이닉스(-6.28%)가 지수를 끌어내렸다. 오후 2시 43분께 매도 사이드카가 발동됐다.",
+              "published": "2026-12-04",
+              "figure": "코스피 5,241.55 (-5.01%), 장중 고점 5,682.55·저점 5,226.87",
+              "source": "서울신문",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "서울신문",
+                  "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500201",
+                  "title": "[마감시황]코스피 5,241.55로 5.01% 급락 마감…외국인·개인 동반 매도"
+                },
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/economy/20261204/kospis-seven-day-rally-derailed-by-openai-revenue-concerns",
+                  "title": "KOSPI's seven-day rally derailed by OpenAI revenue concerns"
+                }
+              ]
+            },
+            {
+              "title_ko": "코스닥 5.92% 급락, 로봇·반도체·2차전지 약세",
+              "title_orig": "[마감시황]코스닥, 5.92% 급락한 711.39 마감…기관 매도에 로봇·반도체·이차전지 약세",
+              "summary": "코스닥은 장 초반 상승하다 하락 전환해 711.39에 마감했다. 기관이 4,328억원을 순매도했고, 하락 종목이 1,404개로 상승 288개를 크게 웃돌았다. 로봇주 약세가 반도체·2차전지로 번졌으며 레인보우로보틱스 -14.09%, 로보티즈 -11.94%였다. 오후 2시 13분께 매도 사이드카가 발동됐다.",
+              "published": "2026-12-04",
+              "figure": "코스닥 711.39 (-5.92%)",
+              "source": "서울신문",
+              "links": [
+                {
+                  "outlet": "서울신문",
+                  "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500202",
+                  "title": "[마감시황]코스닥, 5.92% 급락한 711.39 마감…기관 매도에 로봇·반도체·이차전지 약세"
+                },
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/market/2026/12/04/roller-coaster-kospi-jumps-3-percent-then-plunges-5-percent",
+                  "title": "Roller-Coaster KOSPI Jumps 3%, Then Plunges 5% as Sell Sidecars Hit Both Markets"
+                }
+              ]
+            },
+            {
+              "title_ko": "외국인, 오전 순매수에서 순매도 전환…5거래일 연속 매수 중단",
+              "title_orig": "'전강후약' 코스피, 5% 급락해 5200선 후퇴⋯외인 1조 '팔자'",
+              "summary": "외국인은 오전에 7,000억원 넘게 사들였지만 오후에 매도로 돌아서 코스피에서 약 9,580억원 순매도로 마쳤다. 하루 사이 1조6,000억원 넘게 수급이 뒤집힌 셈이다. 기관은 4,633억원 순매수로 유일한 매수 주체였고 개인은 4,442억원 순매도였다.",
+              "published": "2026-12-04",
+              "figure": "외국인 코스피 약 -9,580억원",
+              "source": "서울경제·아이뉴스24",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/market/2026/12/04/roller-coaster-kospi-jumps-3-percent-then-plunges-5-percent",
+                  "title": "Roller-Coaster KOSPI Jumps 3%, Then Plunges 5% as Sell Sidecars Hit Both Markets"
+                },
+                {
+                  "outlet": "아이뉴스24",
+                  "url": "https://m.inews24.com/v/2034111",
+                  "title": "'전강후약' 코스피, 5% 급락해 5200선 후퇴⋯외인 1조 '팔자'"
+                }
+              ]
+            },
+            {
+              "title_ko": "원/달러 환율 1,322.7원 마감, 장중 1310원대서 반등",
+              "title_orig": "달러·원 환율, 장중 1310원대서 반등…1322.7원 마감(종합)",
+              "summary": "환율은 오전 수출업체 달러 매도 물량에 1,314원대까지 내렸으나, 외국인이 주식을 팔고 코스피가 급락한 오후에 반등해 전일보다 1.4원 오른 1,322.7원에 마감했다. 코스피 급락 속에 원화가 약세로 돌아선 흐름이다.",
+              "published": "2026-12-04",
+              "figure": "1,322.7원 (+1.4원)",
+              "source": "뉴스1",
+              "links": [
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/finance/market-exr/6376625",
+                  "title": "달러·원 환율, 장중 1310원대서 반등…1322.7원 마감(종합)"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "미국 주식시장",
+          "items": [
+            {
+              "title_ko": "뉴욕증시 12/3 혼조 마감, 다우 7거래일 상승 멈춰",
+              "title_orig": "뉴욕증시, AI 보안 위협에 업종별 희비…다우 0.20%↓·나스닥 0.34%↑",
+              "summary": "다우는 100.45포인트 내린 51,156.87로 마쳐 7거래일 연속 상승이 끝났고, S&P500은 7,405.98로 소폭 올랐으며 나스닥은 24,773.02로 0.34% 올랐다. AI·양자컴퓨팅이 기존 암호체계를 위협할 수 있다는 우려가 변동성을 키웠다. 필라델피아 반도체지수는 3.90% 상승했다.",
+              "published": "2026-12-04",
+              "figure": "다우 51,156.87 (-0.20%), S&P500 7,405.98 (+0.06%), 나스닥 24,773.02 (+0.34%)",
+              "source": "더퍼블릭",
+              "links": [
+                {
+                  "outlet": "더퍼블릭",
+                  "url": "https://www.thepublic.kr/news/articleView.html?idxno=329891",
+                  "title": "뉴욕증시, AI 보안 위협에 업종별 희비…다우 0.20%↓·나스닥 0.34%↑"
+                },
+                {
+                  "outlet": "이투데이",
+                  "url": "https://www.etoday.co.kr/news/view/2656717",
+                  "title": "[속보] 뉴욕증시, 혼조로 마감⋯나스닥 0.34%↑ㆍ반도체 3.90%↑"
+                }
+              ]
+            },
+            {
+              "title_ko": "사이버보안주·반도체주 급등, 메타·MS 약세",
+              "title_orig": "[서울데이터랩]미 증시 혼조 마감…반도체 강세에 나스닥·S＆P500 상승, 다우는 하락",
+              "summary": "팔로알토 네트웍스가 14.17% 뛰었고 시스코 +7.51%, AMD +7.14%, 마이크론 +5.78%가 올랐다. 반면 메타 -2.91%, 마이크로소프트 -1.98%, 뱅크오브아메리카 -2.08%, 엔비디아 -0.76%로 대형 기술·금융주는 부진했다. VIX는 18.60으로 1.2% 올랐다.",
+              "published": "2026-12-04",
+              "figure": "팔로알토 +14.17%, 필라델피아 반도체 +3.90%, VIX 18.60",
+              "source": "서울신문",
+              "links": [
+                {
+                  "outlet": "서울신문",
+                  "url": "https://seoul.co.kr/news/economy/securities/2026/12/04/20261204500006",
+                  "title": "[서울데이터랩]미 증시 혼조 마감…반도체 강세에 나스닥·S＆P500 상승, 다우는 하락"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "주요 기업",
+          "items": [
+            {
+              "title_ko": "삼성전자 사상 첫 2000억 달러 수출의 탑, SK하이닉스 700억 달러",
+              "title_orig": "삼성전자, 사상 첫 2000억 달러 수출의 탑…SK하이닉스 700억 달러",
+              "summary": "제63회 무역의 날 행사에서 삼성전자가 한 기업으로는 처음으로 2000억 달러 수출의 탑을 받았다. SK하이닉스는 지난해 350억 달러의 두 배인 700억 달러 탑을 받았다. AI 서버용 HBM 등 고부가 메모리 수요가 수출을 끌어올렸다는 평가다.",
+              "published": "2026-12-04",
+              "figure": "삼성전자 2000억 달러, SK하이닉스 700억 달러",
+              "source": "뉴스핌",
+              "links": [
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261204000400",
+                  "title": "삼성전자, 사상 첫 2000억 달러 수출의 탑…SK하이닉스 700억 달러"
+                }
+              ]
+            },
+            {
+              "title_ko": "삼성전자·SK하이닉스 6%대 급락, 삼성전기 -8.96%",
+              "title_orig": "'전강후약' 코스피, 5% 급락해 5200선 후퇴⋯외인 1조 '팔자'",
+              "summary": "오픈AI 매출 둔화 보도로 반도체 수요 우려가 커지면서 삼성전자는 6.07% 내린 188,800원, SK하이닉스는 6.28% 내린 125만3,000원에 마감했다. 삼성전기는 8.96% 떨어졌고, 시총 상위 10종목 중 삼성바이오로직스(+0.46%)만 올랐다. 두 종목은 아침 장중 강세였으나 오후에 하락 전환했다.",
+              "published": "2026-12-04",
+              "figure": "삼성전자 188,800원 (-6.07%), SK하이닉스 1,253,000원 (-6.28%)",
+              "source": "아이뉴스24",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "아이뉴스24",
+                  "url": "https://m.inews24.com/v/2034111",
+                  "title": "'전강후약' 코스피, 5% 급락해 5200선 후퇴⋯외인 1조 '팔자'"
+                },
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/market/2026/12/04/roller-coaster-kospi-jumps-3-percent-then-plunges-5-percent",
+                  "title": "Roller-Coaster KOSPI Jumps 3%, Then Plunges 5% as Sell Sidecars Hit Both Markets"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "tech",
+      "part": "4. 기술과학",
+      "name": "기술과학",
+      "groups": [
+        {
+          "name": "주요 기사",
+          "items": [
+            {
+              "title_ko": "영국 NCSC CTO \"현행 암호에 미공개 문제가 있다\"… 즉각적 위협은 아냐",
+              "title_orig": "CTO at UK cyber-agency: There IS an undisclosed issue with current cryptography, but no immediate threat",
+              "summary": "아침 이후 달라진 점: 영국 국가사이버보안센터(NCSC)의 CTO 올리 화이트하우스가 12월 3일 기자들에게, 현재 쓰이는 암호에 영향을 주는 새로운 발견이 사실이라고 확인했다. 어떤 알고리즘인지는 밝히지 않았고, 즉각적이거나 광범위한 위협은 아니라고 선을 그었다. NCSC는 포스트양자 암호 전환 기한(2031년 1월)을 바꾸지 않았고, 영국 인터넷 트래픽의 약 70%는 이미 PQC로 보호된다고 설명했다.",
+              "published": "2026-12-03",
+              "event_date": "2026-12-03",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Register",
+                  "url": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346",
+                  "title": "CTO at UK cyber-agency: There IS an undisclosed issue with current cryptography, but no immediate threat"
+                }
+              ]
+            },
+            {
+              "title_ko": "아크로니스 백업 플러그인 결함 실제 공격에 악용… CISA 악용 취약점 목록 등재",
+              "title_orig": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+              "summary": "아크로니스의 cPanel·WHM용 백업 플러그인과 Plesk 확장에 있는 인가 오류(CVE-2026-87887, CVSS 7.5)가 제한적·표적형 공격에 실제로 악용됐다. 공격자는 서버의 민감 정보를 빼낼 수 있어 호스팅 업체가 특히 위험하다. 미 CISA가 12월 3일 이 결함을 악용 취약점(KEV) 목록에 올려 연방 기관은 12월 17일까지 조치해야 하며, 아크로니스는 정식 패치 전까지 1.9.4 사용자에게 1.9.3으로 되돌리라고 권고했다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-03",
+              "links": [
+                {
+                  "outlet": "The Hacker News",
+                  "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+                  "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign"
+                }
+              ]
+            },
+            {
+              "title_ko": "영국 통신망 사업자 RETN, 미 상무부의 사실상 인터넷 차단 명령에 소송",
+              "title_orig": "Network operator RETN sues US government, alleging ban relies on REDACTED and big mistakes",
+              "summary": "영국 네트워크 사업자 RETN이 미 상무부 산업안보국(BIS)의 제재 명령을 막아 달라며 미국 정부를 상대로 소송을 냈다. 이 명령은 RETN의 미국 고객 서비스를 금지하고 미국 통신사와 인터넷 교환점이 RETN 트래픽과 BGP 경로 정보 교환을 거부하도록 해 사실상 인터넷에서 고립시키는 조치다. RETN은 BIS의 결론이 스스로 밝힌 근거와 모순되고 기밀 정보에 의존했다고 주장하며 예비적 금지명령을 요청했다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-03",
+              "links": [
+                {
+                  "outlet": "The Register",
+                  "url": "https://www.theregister.com/networks/2026/12/04/network-operator-retn-sues-us-government-alleging-ban-relies-on-redacted-and-big-mistakes/5314532",
+                  "title": "Network operator RETN sues US government, alleging ban relies on REDACTED and big mistakes"
+                }
+              ]
+            },
+            {
+              "title_ko": "중국 오픈웨이트 모델, 선두 비공개 모델과 격차 약 6개월로 좁혀져",
+              "title_orig": "Chinese open-weight models now about six months behind the leaders",
+              "summary": "AI 연구자 세바스찬 라슈카의 분석에 따르면 문샷 AI의 Kimi K3.1 Pro는 앤스로픽 Fable 5.1이 나온 지 93일 만에 같은 수준에 도달했다. 에포크 AI는 10월 기준 오픈웨이트 최전선이 비공개 최전선보다 6~7개월 뒤처진다고 봤고, 2026년 내내 그 격차는 4~7개월 범위였다. 미국산 오픈웨이트 모델은 올해 비공개 모델에 9~13개월 뒤졌으며, 비용은 중국 모델이 유리하지만 오탐을 감당하기 어려운 보안 업무에는 최상위 모델이 필요하다는 지적이 있다.",
+              "published": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "The Register",
+                  "url": "https://www.theregister.com/ai-and-ml/2026/12/04/chinese-open-weight-models-now-about-six-months-behind-the-leaders/5314471",
+                  "title": "Chinese open-weight models now about six months behind the leaders"
+                }
+              ]
+            },
+            {
+              "title_ko": "아마존, 블루오리진 뉴글렌 120회 발사 계약… 우주 발사 사상 최대 규모",
+              "title_orig": "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn",
+              "summary": "아마존이 자사 위성 인터넷 사업 Amazon Leo의 위성 약 5,000기를 올리기 위해 블루오리진의 뉴글렌 로켓 120회 발사를 구매했다. 금액은 공개되지 않았지만 우주 발사 계약 중 역대 최대로 평가되며, 표준형 50회와 초대형 변형 70회로 구성되고 새 발사는 2029년부터 시작된다. 현재 Amazon Leo는 약 430기를 15차례 임무로 올렸다.",
+              "published": "2026-12-03",
+              "event_date": "2026-12-03",
+              "links": [
+                {
+                  "outlet": "Space.com",
+                  "url": "https://space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origin-powerful-new-glenn",
+                  "title": "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn"
+                }
+              ]
+            },
+            {
+              "title_ko": "슈퍼 엘니뇨, 태평양 연안 야생동물 집단 폐사로 이어져",
+              "title_orig": "'We are very scared right now': Super El Niño linked to mass wildlife deaths across Pacific",
+              "summary": "역대 최강급으로 예보된 엘니뇨 속에서 동태평양 수온이 이상 고온을 보이며 해양 먹이사슬이 무너져 야생동물이 대량 폐사하고 있다. 페루에서는 1~10월 바다사자 1만 마리 이상과 해안 조류 7,000마리가 숨졌고, 캘리포니아 한 해변에서는 9월 이후 바닷새 사체·부상 개체가 약 1,900마리 기록됐다. 과학자들은 앞으로 몇 달간 추가 폐사가 거의 확실하다고 경고한다.",
+              "published": "2026-12-03",
+              "links": [
+                {
+                  "outlet": "Down To Earth",
+                  "url": "https://www.downtoearth.org.in/climate-change/we-are-very-scared-super-el-ni%C3%B1o-linked-to-mass-wildlife-deaths-across-pacific",
+                  "title": "Super El Niño Triggers Mass Wildlife Deaths Across Pacific, Scientists Warn of Escalating Crisis"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

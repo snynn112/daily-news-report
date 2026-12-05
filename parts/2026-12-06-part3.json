@@ -1,0 +1,669 @@
+{
+  "date": "2026-12-06",
+  "part": 3,
+  "generatedAt": "2026-12-06T05:55:00+09:00",
+  "sections": [
+    {
+      "id": "latam",
+      "part": "2. 권역별 뉴스",
+      "name": "5) 중남미",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "베네수엘라 마차도 차량행렬에 투석, 곤살레스는 27개월 만에 귀국",
+              "title_orig": "Atacaron a piedrazos la caravana de María Corina Machado mientras se dirigía a un santuario",
+              "summary": "12월 5일 노벨평화상 수상자 마리아 코리나 마차도의 차량행렬이 과나레 성당으로 향하던 중 친정부 성향 군중의 돌·막대·병 공격을 받아 취재 차량 여러 대가 파손됐고 부상자는 없었다. 마차도는 무사히 미사에 참석해 2027년 7월 대선을 요구했다. 앞서 12월 3일에는 2024년 대선 야권 후보 에드문도 곤살레스가 27개월 망명 끝에 귀국했으며, 보도에 따르면 체포영장은 취소되지 않았다.",
+              "published": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "Perfil",
+                  "url": "https://www.perfil.com/politica/atacaron-a-piedrazos-la-caravana-de-maria-corina-machado-mientras-se-dirigia-a-un-santuario-aghME1m1sBde",
+                  "title": "Atacaron a piedrazos la caravana de María Corina Machado mientras se dirigía a un santuario"
+                },
+                {
+                  "outlet": "MercoPress",
+                  "url": "https://en.mercopress.com/2026/12/03/edmundo-gonzalez-returns-to-venezuela-after-27-months-in-exile-with-arrest-warrant-still-in-place",
+                  "title": "Edmundo González returns to Venezuela after 27 months in exile, with arrest warrant still in place"
+                }
+              ]
+            },
+            {
+              "title_ko": "칠레 카스트 대통령, 예산청과 충돌한 주택장관 해임…취임 후 4번째 각료 퇴진",
+              "title_orig": "Kast destituyó al ministro de Vivienda y Urbanismo, el cuarto de su gabinete desde su llegada a La Moneda",
+              "summary": "카스트 칠레 대통령은 12월 4일 이반 포두헤 주택도시부 장관을 해임했다. 부처 예산 집행률을 두고 예산청과 공개 논쟁을 벌인 직후로, 취임 이후 네 번째 각료 퇴진이다. 야권은 법무장관은 유임한 것과 비교해 '이중잣대'라고 비판하며 내각 개편을 요구했다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/america/america-latina/2026/12/05/kast-destituyo-al-ministro-de-vivienda-y-urbanismo-el-cuarto-de-su-gabinete-desde-su-llega-a-la-moneda/",
+                  "title": "Kast destituyó al ministro de Vivienda y Urbanismo, el cuarto de su gabinete desde su llega a La Moneda"
+                },
+                {
+                  "outlet": "BioBioChile",
+                  "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/04/presidente-kast-remueve-a-ivan-poduje-del-minvu-tras-nueva-polemica-con-la-dipres.shtml",
+                  "title": "Presidente Kast remueve a Iván Poduje del Minvu tras nueva polémica con la Dipres"
+                }
+              ]
+            },
+            {
+              "title_ko": "멕시코 야권, INE 비례의석 배분 규칙에 반발…시민운동당 선거법원 제소",
+              "title_orig": "MC impugna ante el Tribunal Electoral acuerdo de repartición de plurinominales aprobado por el INE",
+              "summary": "멕시코 선거관리기구(INE)가 12월 1일 하원 비례대표 의석을 정당별 득표율로 배분하는 기준을 확정하자, 시민운동당(MC)이 12월 4일 연방선거법원에 제소했다. PAN·PRI 등은 약 60시간 INE 총회장을 점거하다 12월 3일 해제했으며, 야권은 2024년 선거에서 집권 모레나 연합이 과대 대표됐다고 주장하고 정부는 이를 부인한다. 일부 야권 단체는 INE 독립성을 요구하는 전국 행진을 12월 6일에 예고했다.",
+              "published": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/mexico/2026/12/04/mc-impugna-ante-el-tribunal-electoral-acuerdo-de-reparticion-de-plurinominales-aprobado-por-el-ine/",
+                  "title": "MC impugna ante el Tribunal Electoral acuerdo de repartición de plurinominales aprobado por el INE"
+                },
+                {
+                  "outlet": "La Silla Rota",
+                  "url": "https://lasillarota.com/nacion/2026/12/3/ine-pri-pan-y-somos-exigen-sesiones-presenciales-y-siguen-la-toma-540005.html",
+                  "title": "INE: PRI, PAN y Somos exigen sesiones presenciales y siguen la toma"
+                }
+              ]
+            },
+            {
+              "title_ko": "쿠바 상공에 자유선거 촉구 전단 살포…쿠바 정부 '영공 침해' 규탄",
+              "title_orig": "Jet drops leaflets over Havana that call for free elections in Cuba",
+              "summary": "12월 4일 소형 항공기가 아바나 상공에서 자유선거와 언론·종교의 자유를 촉구하는 전단을 뿌렸다. 디아스카넬 대통령은 이를 명백한 영공 침해이자 쿠바 공격 고조의 일부라고 비난했고, 미 국무부는 개입을 부인했다. 기사는 1월 마두로 축출 이후 미국의 쿠바 압박이 강화된 배경도 전한다.",
+              "published": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba",
+                  "title": "Jet drops leaflets over Havana that call for free elections in Cuba"
+                }
+              ]
+            },
+            {
+              "title_ko": "멕시코 '엔혐브레' 작전 체포 공직자 138명…셰인바움 \"정치적 박해 아니다\"",
+              "title_orig": "Sheinbaum eleva a 138 los empleados públicos detenidos en la operación 'Enjambre' y niega persecución política",
+              "summary": "셰인바움 멕시코 대통령은 12월 4일 엔혐브레 작전으로 체포된 공직자·전직 공직자가 138명이라고 밝혔다. 갈취·납치·조직범죄 연루 혐의로, 현직 시장 20여 명이 포함된 것으로 보도됐으나 매체마다 집계가 다르다. 셰인바움은 시민 신고에 따른 수사라며 정치적 박해라는 비판을 부인했다.",
+              "published": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/america/agencias/2026/12/04/sheinbaum-eleva-a-138-los-empleados-publicos-detenidos-en-la-operacion-enjambre-y-niega-persecucion-politica/",
+                  "title": "Sheinbaum eleva a 138 los empleados públicos detenidos en la operación 'Enjambre' y niega persecución política"
+                },
+                {
+                  "outlet": "La Jornada",
+                  "url": "https://www.jornada.com.mx/noticia/2026/12/04/politica/detenciones-de-alcaldes-en-operacion-enjambre-se-han-derivado-por-denuncias-ciudadanas-sheinbaum",
+                  "title": "Detenciones de alcaldes en operación Enjambre se han derivado por denuncias ciudadanas: Sheinbaum"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "OECD 전망: 올해 중남미 페루 3.1% 최고, 칠레 -0.6%로 침체",
+              "title_orig": "La OCDE prevé que Perú sea el país latinoamericano que más crezca este año y que Chile entre en recesión",
+              "summary": "OECD는 12월 4일 경제전망에서 2026년 성장률을 페루 3.1%, 코스타리카 3.0%, 멕시코·콜롬비아 각 2.0%, 브라질 1.8%, 아르헨티나 0.8%, 칠레 -0.6%로 제시했다. 칠레는 2027년 2.3% 성장으로 돌아설 것으로 봤다. 올해 물가 전망은 아르헨티나 33.0%, 콜롬비아 6.0%, 브라질 4.7% 등이다.",
+              "published": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/america/agencias/2026/12/04/la-ocde-preve-que-peru-sea-el-pais-latinoamericano-que-mas-crezca-este-ano-y-que-chile-entre-en-recesion/",
+                  "title": "La OCDE prevé que Perú sea el país latinoamericano que más crezca este año y que Chile entre en recesión"
+                }
+              ]
+            },
+            {
+              "title_ko": "콜롬비아 재정구제법, 경제위 1차 통과…\"중산층에 91% 부담\" 분석",
+              "title_orig": "Aprobada en primer debate Ley de Rescate Fiscal con poder presidencial para recortar el Estado y sin impuestos para remesas, licor ni CDT, entre otros",
+              "summary": "콜롬비아 의회 경제상임위는 약 19시간 토론 끝에 12월 4일 새벽 재정구제법을 1차 통과시켰다. 고소득 개인 소득세 구간 신설, 대기업 부가세, 건강보험 기여금 인상, 디젤 보조금 단계 폐지가 담겼고 대통령에게 6개월 특별 권한을 준다. 하베리아나대 재정관측소는 추가 징수액의 약 91%를 중산층 이하 노동자가 부담한다고 추정했고, 페트로 전 대통령은 SNS에 '노동자 계급에 대한 강도질'이라고 비난했다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "El Tiempo",
+                  "url": "https://www.eltiempo.com/politica/congreso/comisiones-economicas-acogen-la-ponencia-mayoritaria-de-la-ley-de-rescate-fiscal-comienza-discusion-del-articulado-3606764",
+                  "title": "Comisiones económicas acogen la ponencia mayoritaria de la Ley de Rescate Fiscal"
+                },
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/colombia/2026/12/05/ley-de-rescate-economico-concentra-el-91-del-recaudo-en-trabajadores-de-clase-media-segun-analisis-del-observatorio-fiscal/",
+                  "title": "Ley de Rescate Económico concentra el 91% del recaudo en trabajadores de clase media, según análisis del Observatorio Fiscal"
+                }
+              ]
+            },
+            {
+              "title_ko": "칠레 정부, 의회가 붙인 2027 예산 25개 조항 헌법재판소에 제소",
+              "title_orig": "Gobierno recurre al TC para declarar inconstitucionales 25 disposiciones del Presupuesto 2027",
+              "summary": "칠레 카스트 정부는 12월 1일 의회가 2027년 예산안에 추가한 25개 조항이 대통령의 전속 예산권을 침해한다며 헌법재판소에 위헌 심판을 청구했다. 대상에는 연금기금 파생상품 감사, 온라인 도박 과세 금지, 고용보조금 확대 등이 포함된다. 정부도 제소가 해당 조항의 공포를 막지는 못한다고 인정했다.",
+              "published": "2026-12-03",
+              "event_date": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "BioBioChile",
+                  "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/03/gobierno-recurre-al-tc-para-declarar-inconstitucionales-25-disposiciones-del-presupuesto-2027.shtml",
+                  "title": "Gobierno recurre al TC para declarar inconstitucionales 25 disposiciones del Presupuesto 2027"
+                }
+              ]
+            },
+            {
+              "title_ko": "아르헨티나 11월 시장전망조사: 올해 물가 31.1%, 성장률 0.6%로 하향",
+              "title_orig": "A cuánto cerrarán el dólar y la inflación en 2026, según los principales analistas del país",
+              "summary": "아르헨티나 중앙은행이 집계한 11월 시장전망조사(REM)에서 2026년 물가 상승률 전망 중앙값은 31.1%, 성장률은 0.6%로 직전 조사보다 0.1%포인트 낮아졌다. 12월 도매 달러는 평균 1,616페소로 예상됐다. OECD는 같은 날 아르헨티나 올해 성장률을 0.8%, 물가를 33.0%로 전망했다.",
+              "published": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/economia/2026/12/05/a-cuanto-cerraran-el-dolar-y-la-inflacion-en-2026-segun-los-principales-analistas-del-pais/",
+                  "title": "A cuánto cerrarán el dólar y la inflación en 2026, según los principales analistas del país"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "밀레이, 자신이 기자들을 때리는 AI 영상 재공유…언론단체 \"폭력 선동\"",
+              "title_orig": "Milei replica un video hecho con IA en el que golpea a unos periodistas y desata repudio en Argentina",
+              "summary": "밀레이 아르헨티나 대통령은 12월 3일 자신이 캡틴 아메리카 복장으로 기자들을 때리는 AI 영상을 SNS에 다시 올렸다. 원 영상은 여당 청년조직이 만든 것이다. 아르헨티나 언론포럼(Fopea) 등은 풍자 형식이라도 폭력을 부추긴다며 규탄했고 국제기구 제소를 예고했다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-03",
+              "links": [
+                {
+                  "outlet": "Swissinfo",
+                  "url": "https://www.swissinfo.ch/spa/milei-replica-un-video-hecho-con-ia-en-el-que-golpea-a-unos-periodistas-y-desata-repudio-en-argentina/92492106",
+                  "title": "Milei replica un video hecho con IA en el que golpea a unos periodistas y desata repudio en Argentina"
+                }
+              ]
+            },
+            {
+              "title_ko": "브라질 아마존 범죄조직 활동 도시 423곳으로 3년 새 2배",
+              "title_orig": "Report finds illicit groups expanding their reach across Brazilian Amazon",
+              "summary": "브라질공공안전포럼 연례보고서는 범죄조직이 아마존 지역 423개 도시에서 활동하며 3년 만에 두 배가 됐다고 밝혔다. 붉은사령부(CV)는 346개 시, 제1수도사령부(PCC)는 120개 시에서 활동하며 금·목재 불법 채굴로 세력을 넓히고 있다. 보고서는 군사적 대응만으로는 구조를 바꾸지 못하고 민간 피해만 키울 수 있다고 경고했다.",
+              "published": "2026-12-03",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/3/report-finds-illicit-groups-expanding-their-reach-across-brazilian-amazon",
+                  "title": "Report finds illicit groups expanding their reach across Brazilian Amazon"
+                }
+              ]
+            },
+            {
+              "title_ko": "멕시코 푸에블라 7세 여아 우물서 숨진 채 발견…경비원 체포, 시민 행진 예정",
+              "title_orig": "Feminicidio de Valeria en Puebla: Detienen a guardia de seguridad por asesinar a niña de 7 años",
+              "summary": "12월 1일 실종된 7세 여아 발레리아가 푸에블라의 우물에서 폭력 흔적과 함께 발견됐고, 검찰은 12월 4일 경비원 한 명을 체포했다. 주정부는 불처벌 근절을 약속했으며 시민들은 12월 7일 월요일 평화행진을 예고했다.",
+              "published": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "El Financiero",
+                  "url": "https://www.elfinanciero.com.mx/estados/2026/12/04/feminicidio-de-valeria-en-puebla-detienen-a-guardia-de-seguridad-por-asesinar-a-nina-de-7-anos/",
+                  "title": "Feminicidio de Valeria en Puebla: Detienen a guardia de seguridad por asesinar a niña de 7 años"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "콜롬비아 경찰, 칼리 언론사 폭탄 공격 관련 3명 체포",
+              "title_orig": "Colombia arrests three linked to bombing attacks on media outlets",
+              "summary": "콜롬비아 경찰은 11월 RCN, 12월 카라콜 라디오 칼리 지사를 겨냥한 폭탄 공격(사망자 없음)과 관련해 FARC 반군 출신 3명을 체포했다고 12월 4일 밝혔다. 이들은 평화협정을 거부한 이반 모르디스코 계열과 연계된 것으로 알려졌으며, 경찰은 추가 공격 계획 6건을 막았다고 했다. 데 라 에스프리엘라 대통령은 공격자를 법으로 심판하겠다고 말했다.",
+              "published": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets",
+                  "title": "Colombia arrests three linked to bombing attacks on media outlets"
+                }
+              ]
+            },
+            {
+              "title_ko": "멕시코 바하칼리포르니아 폭우·홍수로 최소 3~4명 사망, 1명 실종",
+              "title_orig": "Dejan lluvias cuatro muertos y un desaparecido en Baja California; exige CCE plan pluvial",
+              "summary": "11월 30일부터 이어진 폭우로 티후아나와 로사리토에서 최소 3~4명이 숨지고 1명이 맨홀에 휩쓸려 실종 상태다. 매체별로 사망자 수 집계가 다르다. 티후아나 상공회의소는 우기마다 되풀이되는 침수를 막을 우수 인프라 계획을 요구했다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-02",
+              "links": [
+                {
+                  "outlet": "Noroeste",
+                  "url": "https://www.noroeste.com.mx/nacional/dejan-lluvias-cuatro-muertos-y-un-desaparecido-en-baja-california-exige-cce-plan-pluvial-CM27819685",
+                  "title": "Dejan lluvias cuatro muertos y un desaparecido en Baja California; exige CCE plan pluvial"
+                }
+              ]
+            },
+            {
+              "title_ko": "브라질 나타우 편의점 총격 8명 사망…파벌 간부 알라고아스서 체포",
+              "title_orig": "Chacina em Natal: Polícia Civil do RN prende em Alagoas suspeito apontado como responsável por mortes",
+              "summary": "12월 1일 새벽 나타우 서부 편의점에서 중무장 괴한의 총격으로 8명이 숨지고 2명이 다쳤다. 12월 3일 리우그란지두노르치 민간경찰이 알라고아스에서 전국 범죄파벌 간부로 지목된 34세 남성을 체포했다. 경찰은 그가 직접 가해자라고 밝히지는 않았고 범행 동기도 공개하지 않았다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-01",
+              "links": [
+                {
+                  "outlet": "Jornal Online RN",
+                  "url": "https://www.jolrn.com.br/2026/12/04/chacina-em-natal-policia-civil-do-rn-prende-em-alagoas-suspeito-apontado-como-responsavel-por-mortes-assista/",
+                  "title": "Chacina em Natal: Polícia Civil do RN prende em Alagoas suspeito apontado como responsável por mortes"
+                },
+                {
+                  "outlet": "SBT News",
+                  "url": "https://sbtnews.sbt.com.br/noticia/brasil/chacina-em-natal-o-que-se-sabe-sobre-o-ataque-que-matou-8",
+                  "title": "Chacina em Natal: o que se sabe sobre o ataque que matou 8"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "middle-east",
+      "part": "2. 권역별 뉴스",
+      "name": "6) 중동",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "이스라엘 조각 시한 12월 6일 앞두고 에이젠코트, 하레디 정당 랍비 결정 대기",
+              "title_orig": "December 6 deadline looms for Israel's government: Where do things stand?",
+              "summary": "10월 총선 후 조각을 위임받은 가디 에이젠코트의 위임장이 12월 6일 자정 만료된다. 하레디 정당 UTJ(7석)의 영적 지도자들이 그의 연정 제안을 검토 중이며, 채널12는 합의가 없어도 정부를 구성할 수 있다고 선언할 계획이라고 전했다. 실패하면 헤르조그 대통령이 다른 의원에게 28일을 주고, 그래도 안 되면 의회가 해산돼 재선거를 치른다.",
+              "published": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand",
+                  "title": "December 6 deadline looms for Israel's government: Where do things stand?"
+                },
+                {
+                  "outlet": "Arab News",
+                  "url": "https://arabnews.com/middle-east/israel-ultra-orthodox-leaders-to-meet-on-eisenkot-coalition-proposal-3015369",
+                  "title": "Israel ultra-Orthodox leaders to meet on Eisenkot coalition proposal"
+                }
+              ]
+            },
+            {
+              "title_ko": "베넷 \"소수 정부는 국가 존립 위협\"…공동명단 \"네타냐후 축출 지지\"",
+              "title_orig": "Eisenkot's bloc meets sans Bennett, agrees on next steps to form new gov't 'ASAP'",
+              "summary": "야권 지도자 중 하나인 베넷은 12월 5일 페이스북 글에서 아랍계 정당과 하레디 정당에 의존하는 소수 정부는 이스라엘의 존립을 위태롭게 한다고 주장했다. 앞서 의원 6명이 이탈해 에이젠코트와 독자 협상에 들어갔다. 아랍계 공동명단 대표는 소속 11명 모두가 네타냐후 축출 노력을 지지한다고 밝혔으나 정부 지지 여부는 말하지 않았다.",
+              "published": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "Times of Israel",
+                  "url": "https://www.timesofisrael.com/eisenkots-bloc-meets-sans-bennett-agrees-on-next-steps-to-form-new-govt-asap/",
+                  "title": "Eisenkot's bloc meets sans Bennett, agrees on next steps to form new gov't 'ASAP'"
+                },
+                {
+                  "outlet": "Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog-december-05-2026/",
+                  "title": "Times of Israel liveblog, December 5, 2026"
+                }
+              ]
+            },
+            {
+              "title_ko": "시리아 샤라 \"새 이스라엘 정부와 며칠 안에 안보합의 가능\"",
+              "title_orig": "Syria president says waiting for new Israeli government on security deal",
+              "summary": "아흐메드 알샤라 시리아 대통령은 12월 5일 도하 포럼에서 새 이스라엘 정부가 건설적이면 며칠 안에 안보합의에 이를 수 있다고 말했다. 그는 1974년 철수협정 준수와 2024년 12월 이후 진출한 지역에서의 철수를 조건으로 내걸었다. 이스라엘군은 12월 4일 남부 시리아 접경에서 무장대원 6명을 사살했다고 밝혔다.",
+              "published": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "Arab News",
+                  "url": "https://www.arabnews.com/middle-east/syria-president-says-waiting-for-new-israeli-government-on-security-deal-3015340",
+                  "title": "Syria president says waiting for new Israeli government on security deal"
+                }
+              ]
+            },
+            {
+              "title_ko": "이란 외무 \"핵무기 금지 종교령은 고 하메네이의 것\"…핵 교리 변화 시사",
+              "title_orig": "Iran's Araghchi hints at possible shift in nuclear doctrine and warns of 'very dangerous' situation",
+              "summary": "아바스 아라그치 이란 외무장관은 12월 5일 도하 포럼에서 핵무기 금지 종교령이 고 최고지도자 하메네이의 것이며 새 지도부 아래 핵 태세를 재검토하는 논의가 있다고 인정했다. 그는 상황이 매우 위험하다고 경고했다. 카타르 총리는 미·이란 중재가 합의에 이르지 못했다고 말했다.",
+              "published": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/news/mena/2026/12/05/irans-araghchi-hints-at-possible-shift-in-nuclear-doctrine-and-warns-of-very-dangerous-situation/",
+                  "title": "Iran's Araghchi hints at possible shift in nuclear doctrine and warns of 'very dangerous' situation"
+                }
+              ]
+            },
+            {
+              "title_ko": "가자 국제안정화군 한 달 안팎 진입 전망…평화위 \"이스라엘 지연 유감\"",
+              "title_orig": "International force could enter Gaza in a month, Board of Peace head tells the AP",
+              "summary": "평화위원회 책임자 믈라데노프는 국제안정화군이 30~60일 안에 가자에 들어갈 것이라고 AP에 밝히며 이스라엘 승인 지연에 유감을 표했다. 알자지라에 따르면 그는 이스라엘이 약속을 이행하지 않으면 가자 위임을 반납하겠다고 네타냐후에게 경고했다. 네타냐후는 하마스의 완전한 무장해제가 우선이라는 입장이다.",
+              "published": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "Arab News",
+                  "url": "https://www.arabnews.com/middle-east/international-force-could-enter-gaza-in-a-month-board-of-peace-head-tells-the-ap-3015275",
+                  "title": "International force could enter Gaza in a month, Board of Peace head tells the AP"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/amp/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza",
+                  "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "브렌트유 92달러 안팎으로 하락…호르무즈 통과 물량은 전쟁 전의 52%",
+              "title_orig": "Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption",
+              "summary": "12월 4일 브렌트유는 배럴당 약 92달러, WTI는 약 83.6달러로 소폭 하락했다. 케플러 집계로 호르무즈 통과 물량은 12월 2일까지 7일간 하루 약 900만 배럴로 전쟁 전의 약 52%다. 미국 원유 재고가 늘고 IEA가 전쟁 이후 처음 공급이 수요를 웃돌았다고 밝히며 가격을 눌렀다.",
+              "published": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/",
+                  "title": "Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption"
+                }
+              ]
+            },
+            {
+              "title_ko": "카타르 에너지장관 \"미국산 LNG 700만 톤 구매, 노스필드 증설은 호르무즈로 지연\"",
+              "title_orig": "Hormuz hostilities continue, Houthis attack Saudi Red Sea port",
+              "summary": "사아드 알카비 카타르 에너지장관은 카타르가 미국산 LNG 700만 톤을 사들였고 추가로 700만~1,000만 톤을 살 것으로 예상한다고 밝혔다. 노스필드 남부·서부 증설 공사는 장비가 호르무즈를 통과하지 못해 지연되고 있으며, 노스필드 이스트 생산은 2027년 상반기 시작 예정이다.",
+              "published": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "The New Arab",
+                  "url": "https://www.newarab.com/news/hormuz-hostilities-continue-houthis-attack-saudi-red-sea-port?blockId=block_94141",
+                  "title": "Hormuz hostilities continue, Houthis attack Saudi Red Sea port"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "에이젠코트-UTJ, 토라 학생 징집 면제 기본법 추진…고등법원 통과 가능성 의문",
+              "title_orig": "Yashar-UTJ law would have to significantly boost Haredi enlistment to win over High Court",
+              "summary": "보도에 따르면 에이젠코트 측과 하레디 정당 UTJ가 전일제 예시바 학생의 징집 면제를 기본법에 담는 안을 논의 중이다. 고등법원은 2012년과 2017년 일괄 면제를 위헌으로 판결한 바 있어, 법률 담당 기자는 제재 없는 법은 무효화될 가능성이 크다고 분석했다. 12월 3일 브네이 브락에서는 우파 활동가들이 합의 가능성에 반대하는 시위를 벌였다.",
+              "published": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "Times of Israel",
+                  "url": "https://www.timesofisrael.com/yashar-utj-law-would-have-to-significantly-boost-haredi-enlistment-to-win-over-high-court/",
+                  "title": "Yashar-UTJ law would have to significantly boost Haredi enlistment to win over High Court"
+                }
+              ]
+            },
+            {
+              "title_ko": "가자 대피소 '재난 지역' 선포…폭풍으로 텐트 2만 동 추가 침수",
+              "title_orig": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+              "summary": "유엔 OCHA에 따르면 가자 주민 약 140만 명이 텐트와 임시 대피소에서 지내며, 최근 폭풍으로 2,800곳 넘는 대피소가 파손되고 12월 2일 이후 2만 동 넘는 텐트가 추가로 침수됐다. 가자 겨울비상위원회는 12월 4일 대피소를 재난 지역으로 선포했다. 구테흐스 사무총장은 이스라엘에 구호 장애물 제거를 촉구했다.",
+              "published": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "UN News",
+                  "url": "https://news.un.org/en/story/2026/12/1168930",
+                  "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "후티, 사우디 파라산 부두에 탄도미사일…리야드 타워·아람코 본사 위협",
+              "title_orig": "Red Sea port targeted by Houthis as fighting continues with Saudi coalition",
+              "summary": "사우디 주도 연합은 12월 5일 후티가 지잔 앞 파라산 군도의 부두를 탄도미사일로 타격했으나 제한적 물적 피해만 났다고 밝혔다. 연합은 리야드를 향한 드론도 요격했다고 했다. 후티 군사 대변인은 리야드 알파이살리아 타워와 아람코 본사를 타격하겠다고 위협했다.",
+              "published": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
+                  "title": "Red Sea port targeted by Houthis as fighting continues with Saudi coalition"
+                },
+                {
+                  "outlet": "The New Arab",
+                  "url": "https://www.newarab.com/news/hormuz-hostilities-continue-houthis-attack-saudi-red-sea-port?blockId=block_94141",
+                  "title": "Hormuz hostilities continue, Houthis attack Saudi Red Sea port"
+                }
+              ]
+            },
+            {
+              "title_ko": "오만만서 유조선 피격으로 선원 3명 부상…이란 \"미 F-16은 오인 격추\" 주장",
+              "title_orig": "Hormuz hostilities continue, Houthis attack Saudi Red Sea port",
+              "summary": "선사 발표에 따르면 오만만에서 파나마 선적 유조선이 미상 발사체에 맞아 선원 3명이 다쳤다. 이란군은 호르무즈 인근에서 추락한 미 F-16이 다른 미군기에 오인 격추됐다고 주장했으나, 이는 이란 측 주장이다. 미국은 조종사가 구조됐다고 밝혔다.",
+              "published": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "The New Arab",
+                  "url": "https://www.newarab.com/news/hormuz-hostilities-continue-houthis-attack-saudi-red-sea-port?blockId=block_94141",
+                  "title": "Hormuz hostilities continue, Houthis attack Saudi Red Sea port"
+                },
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/news/mena/2026/12/05/irans-araghchi-hints-at-possible-shift-in-nuclear-doctrine-and-warns-of-very-dangerous-situation/",
+                  "title": "Iran's Araghchi hints at possible shift in nuclear doctrine and warns of 'very dangerous' situation"
+                }
+              ]
+            },
+            {
+              "title_ko": "레바논 헤즈볼라 지지 시위 5일째…살람 총리 \"시위가 아니라 전쟁\"",
+              "title_orig": "Hezbollah protests in Lebanon continue for 5th day as country's PM decries 'warfare'",
+              "summary": "12월 1일 정부가 압수된 헤즈볼라 폭발물 사건을 사법 기관에 넘기기로 한 뒤 시작된 시위가 닷새째 이어졌다. 나와프 살람 총리는 시위대가 폭발물과 화염병을 던졌다며 화요일 이후 병사 60여 명을 포함해 80여 명이 다쳤다고 밝혔다. 헤즈볼라 사무총장은 시위가 무기한 계속될 것이라고 말했다.",
+              "published": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog_entry/hezbollah-protests-in-lebanon-continue-for-5th-day-as-countrys-pm-decries-warfare/",
+                  "title": "Hezbollah protests in Lebanon continue for 5th day as country's PM decries 'warfare'"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘군 아파치, 시리아 접경서 점령지대 진입 시도 무장대원 6명 사살",
+              "title_orig": "Times of Israel liveblog, December 5, 2026",
+              "summary": "이스라엘군은 12월 4일 아파치 헬기가 시리아 국경 부근에서 소총·RPG·폭발물을 든 무장대원 6명을 사살했다고 밝혔다. 군은 이들이 이란의 지시를 받았을 수 있다고 주장했으나 독립적으로 검증되지는 않았다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog-december-05-2026/",
+                  "title": "Times of Israel liveblog, December 5, 2026"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "africa",
+      "part": "2. 권역별 뉴스",
+      "name": "7) 아프리카",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "감비아 대선 투표 마감…바로 대통령 3선 도전, 개표 결과 12월 6일 밤 발표 예정",
+              "title_orig": "Incumbent Barrow seeks third term as Gambia votes for president",
+              "summary": "감비아는 12월 5일 대선을 치렀다. 7명이 출마했고 아다마 바로 대통령이 3선에 도전하며, 주요 도전자는 우사이누 다르보 전 부통령이다. 11월 여론조사는 바로 37.9%, 다르보 24.2%였고 야권이 갈라져 있다. 결과는 12월 6일 밤 나올 예정이다.",
+              "published": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "Internazionale",
+                  "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/05/incumbent-barrow-seeks-third-term-as-gambia-votes-for-president",
+                  "title": "Incumbent Barrow seeks third term as Gambia votes for president"
+                }
+              ]
+            },
+            {
+              "title_ko": "에티오피아 의회, 대통령제 개헌안 승인…아비이 총리 2027년 4월 대통령 취임",
+              "title_orig": "Ethiopia's PM Abiy Ahmed to become president amid constitutional overhaul",
+              "summary": "에티오피아 의회는 12월 3일 의원내각제를 대통령제로 바꾸는 개헌안을 승인했고, 아비이 아흐메드는 2027년 4월 9일 6년 임기 대통령으로 취임한다. 한 차례 연임이 가능하다. 기사는 9월 무장단체 7곳이 연합해 아비이 축출을 내걸었고 북부 티그라이에서 교전이 재개됐다고 전한다.",
+              "published": "2026-12-03",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul",
+                  "title": "Ethiopia's PM Abiy Ahmed to become president amid constitutional overhaul"
+                }
+              ]
+            },
+            {
+              "title_ko": "라마포사 \"연정의 공은 DA에게 있다\"…남아공 국민통합정부 균열",
+              "title_orig": "South Africa's Ramaphosa says ball is in DA's court on future of coalition",
+              "summary": "시릴 라마포사 대통령은 12월 3일 제1야당이자 연정 파트너인 민주동맹(DA)이 연정 이탈을 거론한 데 대해 공은 전적으로 DA 쪽에 있다고 말했다. DA 대표는 연정이 창립 목적에서 벗어나고 있다며 앞으로 몇 달간 선택지를 검토하겠다고 했다. 11월 지방선거 뒤 ANC가 주요 지자체에서 DA를 배제한 것이 갈등 배경이다.",
+              "published": "2026-12-03",
+              "links": [
+                {
+                  "outlet": "CNBC Africa",
+                  "url": "https://www.cnbcafrica.com/2026/south-africas-ramaphosa-says-ball-is-in-das-court-on-future-of-coalition",
+                  "title": "South Africa's Ramaphosa says ball is in DA's court on future of coalition"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "단고테 CEO \"정유 IPO 청약자 목표 1,000만 명에 못 미쳐\"…투자 교육 확대 강조",
+              "title_orig": "Dangote pushes for wider investment education after IPO falls short of 10 million subscriber target",
+              "summary": "알리코 단고테 회장은 단고테 정유 IPO가 목표였던 청약자 1,000만 명에는 못 미쳤다고 밝히며 학교·직장·시장에서 투자 교육을 확대해야 한다고 말했다. 그는 아프리카 54개국 전부에서 청약이 들어왔다고 했다. 현지 보도에 따르면 상장으로 나이지리아 증시 시가총액도 크게 늘었다.",
+              "published": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "Nairametrics",
+                  "url": "https://nairametrics.com/2026/12/04/dangote-pushes-for-wider-investment-education-after-ipo-falls-short-of-10-million-subscriber-target/",
+                  "title": "Dangote pushes for wider investment education after IPO falls short of 10 million subscriber target"
+                }
+              ]
+            },
+            {
+              "title_ko": "가나, 카카오·고무·캐슈 국내 가공 의무화 확대…원자재 산업화 정책",
+              "title_orig": "Can Ghana turn its raw commodities into industrial wealth?",
+              "summary": "가나 내각은 2026/27 시즌부터 카카오 최소 50%를 국내 가공하도록 지시했고, 2027년 예산안은 2030년까지 전량 국내 가공을 목표로 한다. 원고무와 비철 스크랩 수출 제한도 승인됐으며, 마하마 대통령은 캐슈 원물 수출을 3개월 제한하자고 제안했다. 농가 쪽에서는 가공업체가 충분한 물량을 사들일 때까지 제한을 유예하라는 요구가 나온다.",
+              "published": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/4/can-ghana-turn-its-raw-commodities-into-industrial-wealth",
+                  "title": "Can Ghana turn its raw commodities into industrial wealth?"
+                }
+              ]
+            },
+            {
+              "title_ko": "보츠와나 중앙은행 기준금리 5.5% 4연속 동결…물가는 목표 상회",
+              "title_orig": "Botswana central bank maintains key rate on subdued economy",
+              "summary": "보츠와나 중앙은행은 12월 3일 기준금리를 5.5%로 동결했다. 4월 200bp 인상 이후 네 번째 연속 동결이다. 10월 물가는 전년 대비 7.6%로 목표 범위 3~6%를 웃돌며, 중앙은행은 침체된 경기를 동결 이유로 들었다.",
+              "published": "2026-12-03",
+              "links": [
+                {
+                  "outlet": "CNBC Africa",
+                  "url": "https://www.cnbcafrica.com/2026/botswana-central-bank-maintains-key-rate-on-subdued-economy",
+                  "title": "Botswana central bank maintains key rate on subdued economy"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "유엔 총장 \"소말리아·남수단·수단 기근 경고등 빨갛게 켜졌다\"",
+              "title_orig": "Famine warnings 'flashing red' in Somalia, South Sudan and Sudan, UN says",
+              "summary": "안토니우 구테흐스 유엔 사무총장은 12월 2일 소말리아·남수단·수단에서 기근 경고 신호가 켜졌다고 말했다. 수단은 1,900만 명 이상이 급성 식량 불안을 겪고 있고, 세 나라의 인도적 지원 자금은 28억 달러가 부족하다. 엘니뇨가 수확을 위협할 수 있다고도 경고했다.",
+              "published": "2026-12-03",
+              "event_date": "2026-12-02",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/3/famine-signs-flashing-red-in-somalia-south-sudan-and-sudan-un-says",
+                  "title": "Famine warnings 'flashing red' in Somalia, South Sudan and Sudan, UN says"
+                }
+              ]
+            },
+            {
+              "title_ko": "WHO, 콩고민주공화국 에볼라 확진 1만2,550명…신규 백신 임상 시작",
+              "title_orig": "Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo",
+              "summary": "WHO에 따르면 12월 2일 기준 콩고민주공화국의 분디부교 계통 에볼라 확진은 1만2,550명, 확진 사망은 6,209명이다. 접촉자 추적률은 약 81%로 목표에 못 미친다. 이투리주 부니아에서는 옥스퍼드대와 세럼인스티튜트의 새 백신 임상시험이 시작됐다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-02",
+              "links": [
+                {
+                  "outlet": "WHO",
+                  "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+                  "title": "Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "나이지리아 플래토주 바킨라디 무장 공격으로 최소 30명 사망",
+              "title_orig": "Armed men kill at least 30 in village attacks in central Nigeria",
+              "summary": "베롬청년협회에 따르면 12월 3~4일 플래토주 바킨라디 일대 마을 공격으로 최소 30명이 숨지고 가옥 1,000채 이상이 파괴됐으며 수천 명이 피란했다. 당국은 사망자 수를 발표하지 않았고 주정부는 무장 도적떼 소행이라고 했다. 주지사는 보안 강화를 지시했다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria",
+                  "title": "Armed men kill at least 30 in village attacks in central Nigeria"
+                }
+              ]
+            },
+            {
+              "title_ko": "수단 냘라 유엔 직원 숙소 드론 피격…블루나일서 피란민 7명 사망",
+              "title_orig": "Sudan: Drone Strikes Kill Seven Displaced Civilians in Blue Nile and Damage UN Aid Workers' Guest House in South Darfur",
+              "summary": "12월 3일 남다르푸르 주도 냘라에서 드론이 유엔·NGO 직원 숙소를 타격해 건물이 크게 파손됐으나 인명 피해는 없었다. 블루나일주에서는 수단군 드론 공격으로 피란민 7명이 숨졌다고 현지 시민단체가 밝혔다. 유엔 인권사무소는 올해 초 이후 드론 공격으로 민간인 최소 1,630명이 숨졌다고 집계했으며, 양측의 주장은 독립 검증되지 않았다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-03",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan",
+                  "title": "UN chief condemns drone strike on humanitarian site in Sudan"
+                },
+                {
+                  "outlet": "Radio Dabanga (allAfrica)",
+                  "url": "https://allafrica.com/stories/202612050099.html",
+                  "title": "Sudan: Drone Strikes Kill Seven Displaced Civilians in Blue Nile and Damage UN Aid Workers' Guest House in South Darfur"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

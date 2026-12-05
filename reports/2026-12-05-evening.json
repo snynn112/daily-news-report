@@ -1,0 +1,901 @@
+{
+  "date": "2026-12-05",
+  "edition": "evening",
+  "since": "2026-12-05T06:30:00+09:00",
+  "title": "2026. 12. 05. Daily News Report · Evening",
+  "generatedAt": "2026-12-05T16:55:00+09:00",
+  "status": "partial",
+  "counts": {
+    "items": 29,
+    "emptyGroups": 20
+  },
+  "notes": [
+    "Evening 작업 기록은 runs/2026-12-05-evening.json 참고"
+  ],
+  "sections": [
+    {
+      "id": "headline",
+      "part": "1. 헤드라인",
+      "name": "헤드라인",
+      "groups": [
+        {
+          "name": "오늘의 헤드라인",
+          "items": [
+            {
+              "title_ko": "푸젠성 푸딩 고속도로 터널 트럭 화재…22명 사망, 현지 보도는 26명",
+              "title_orig": "China Highway Tunnel Fire Kills 22 in Fujian Province, CCTV Says",
+              "summary": "12월 4일 밤 11시 50분께 푸젠성 푸딩시 선하이고속도로 지컹터널에서 대형 트럭에 불이 나 터널 안에 차량과 운전자들이 갇혔다. 중국중앙TV(CCTV)는 22명이 숨지고 4명이 병원으로 옮겨졌다고 전했고, 일부 매체는 사망자가 26명으로 늘었다고 보도했다. 화재 원인은 아직 밝혀지지 않았으며 당국이 조사에 착수했다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "Bloomberg",
+                  "url": "https://www.bloomberg.com/news/articles/2026-12-05/china-highway-tunnel-fire-kills-22-in-fujian-province-cctv-says",
+                  "title": "China Highway Tunnel Fire Kills 22 in Fujian Province, CCTV Says"
+                },
+                {
+                  "outlet": "South China Morning Post",
+                  "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province",
+                  "title": "22 dead, 4 injured after truck catches fire inside tunnel in China's Fujian province"
+                },
+                {
+                  "outlet": "WAM",
+                  "url": "https://wam.ae/en/article/17k5nv1-killed-east-chinas-highway-tunnel-fire",
+                  "title": "26 killed in east China's highway tunnel fire"
+                }
+              ]
+            },
+            {
+              "title_ko": "미 대법원, 포트후드 총격범 니달 하산 총살형 집행정지 신청 기각",
+              "title_orig": "Supreme Court won't halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
+              "update": true,
+              "summary": "아침 리포트 이후 미 연방대법원이 12월 4일 하산 측의 집행정지 신청을 받아들이지 않아 12월 5일 텍사스 포트후드에서 예정된 총살형 집행의 마지막 법적 걸림돌이 사라졌다. 하산은 2009년 포트후드 총기난사로 군인 13명을 숨지게 해 2013년 군사법원에서 사형을 선고받았으며, 군법정 유죄 판결에 따른 집행은 1961년 이후 처음이다. 변호인단은 ACLU의 지원으로 민간 법원에 인신보호 청원을 내려 했으나, 한 연방판사가 일시 중단했던 집행을 항소법원이 다시 풀어 주었다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "NPR",
+                  "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+                  "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal",
+                  "title": "Nidal Hasan execution to proceed after US Supreme Court denies appeal"
+                },
+                {
+                  "outlet": "The Hill",
+                  "url": "https://thehill.com/regulation/court-battles/6260119-supreme-court-firing-squad-execution-foot-hood-shooter-nidal-hasan/",
+                  "title": "Supreme Court declines to halt firing squad execution of Fort Hood shooter Nidal Hasan"
+                }
+              ]
+            },
+            {
+              "title_ko": "미 증시 AI 매도세 확산…나스닥 2.37%↓, 엔비디아 7%대 급락, 비트코인 5만 달러 밑",
+              "title_orig": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K",
+              "summary": "아침 리포트 이후 장 마감으로 종가가 확정됐다. 12월 4일 뉴욕 증시는 다우 50,760.79(-0.77%), S&P 500 7,297.07(-1.47%), 나스닥 24,186.78(-2.37%)로 마감했다. 월스트리트저널이 오픈AI의 11월 말 연환산 매출이 약 500억 달러로 내부 목표를 20%가량 밑돈다고 보도한 데 이어 엔비디아가 7.8%, AMD가 7% 넘게 떨어졌다. 같은 날 발표된 11월 고용은 6,000개 감소로 시장 예상(9만 개 증가)을 크게 밑돌았지만 불안을 덜어 주지 못했고, 비트코인은 약 2년 만에 5만 달러 아래로 내려갔다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "figure": "S&P 500 7,297.07(-1.47%), 나스닥 24,186.78(-2.37%), 다우 50,760.79(-0.77%) (2026-12-04 종가)",
+              "source": "Yahoo Finance 집계",
+              "links": [
+                {
+                  "outlet": "Yahoo Finance",
+                  "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+                  "title": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K"
+                }
+              ],
+              "update": true
+            },
+            {
+              "title_ko": "러시아, 키이우에 5일 연속 공습…새벽 탄도미사일로 5명 부상",
+              "title_orig": "Russia Pounds Kyiv for Fifth Straight Day as Allies Press Moscow for Peace Talks",
+              "summary": "러시아는 12월 5일 새벽 키이우에 탄도미사일 공격을 가했고, 비탈리 클리치코 시장은 자정 이후 5명이 다치고 4명이 입원했다고 밝혔다. 키이우시 군정은 다르니츠키 구의 비주거용 건물이 피해를 입었다고 전했다. 전날에는 미사일·드론 공격으로 2명이 숨지고 12명이 다쳤으며, 키이우 공격은 이번 주 5일째다. 키이우포스트는 우크라이나·유럽 관리와 EU·NATO 대표가 쿠슈너·위트코프와 화상 협의를 한 뒤 러시아에 협상 일정을 정하라고 요구하는 공동성명을 냈다고 전했다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "Kyiv Post",
+                  "url": "https://www.kyivpost.com/post/92126",
+                  "title": "Russia Pounds Kyiv for Fifth Straight Day as Allies Press Moscow for Peace Talks"
+                },
+                {
+                  "outlet": "Ukrinform",
+                  "url": "https://www.ukrinform.net/rubric-ato/4191897-kyiv-attacked-with-missiles-five-injured.html",
+                  "title": "Kyiv attacked with missiles, five injured"
+                }
+              ]
+            },
+            {
+              "title_ko": "미 F-16 호르무즈 해협 인근서 추락…무인정으로 조종사 구조",
+              "title_orig": "US Air Force F-16 Downed Near Iran, Pilot Rescued by Drone Boat",
+              "summary": "미 공군 F-16 전투기 한 대가 12월 4일 호르무즈 해협 인근에서 추락했고 조종사는 미 무인 보트로 구조됐다. 월스트리트저널이 처음 보도했으며, 이란이 격추했는지 다른 원인인지는 아직 확인되지 않았다. 이란 인터내셔널은 미 군 당국이 적의 사격 여부를 조사 중이라고 전했다. 4월부터 부분 휴전이 이어지고 있으나 미군은 자국 항공기가 표적이 된 뒤 이란 방공망을 여러 차례 타격해 왔다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "Air & Space Forces Magazine",
+                  "url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/",
+                  "title": "US Air Force F-16 Downed Near Iran, Pilot Rescued by Drone Boat"
+                },
+                {
+                  "outlet": "Iran International",
+                  "url": "https://www.iranintl.com/en/202612056578",
+                  "title": "US F-16 crashes near Strait of Hormuz, pilot rescued by drone boat"
+                }
+              ]
+            },
+            {
+              "title_ko": "레바논군 사령관, 헤즈볼라 의원과 회동…시위 대치 베카 계곡으로 확산",
+              "title_orig": "Lebanese army and Hezbollah hold talks as group's unrest spreads east",
+              "summary": "레바논군 로돌프 하이칼 사령관이 헤즈볼라 소속 하산 파들랄라 의원을 군 본부에서 만나 국내 정세를 논의했고, 양측은 시위가 평화적으로 이어져야 하며 보안군을 공격해선 안 된다고 강조했다. 정부가 12월 1일 헤즈볼라를 위한 폭발물 밀수 혐의자 13명 사건을 사법위원회에 넘긴 데 반발한 헤즈볼라 지지자들이 베이루트 도로를 막고 금요일 정부청사 인근에서 투석·폭죽으로 충돌했다. 이번 주 군인 5명이 다쳤고 13명이 체포됐으며, 금요일 저녁에는 라야크~발벡 고속도로 등 동부 베카 계곡 도로도 막혔다. 헤즈볼라 간부 와피크 사파는 '새로운 시위 국면'이라며 무장해제는 없다고 밝혔다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/news/mena/2026/12/05/lebanese-army-and-hezbollah-hold-talks-as-groups-unrest-spreads-east/",
+                  "title": "Lebanese army and Hezbollah hold talks as group's unrest spreads east"
+                }
+              ]
+            },
+            {
+              "title_ko": "트럼프 \"룰라는 좋아하지만 브라질 대선은 공정하지 않았다\"…미 무역대표부는 설탕·항공기 추가 관세 추진",
+              "title_orig": "Trump Likes Lula but Doubts Brazil's Vote",
+              "summary": "도널드 트럼프 미국 대통령은 12월 4일(금) 룰라 브라질 대통령은 좋아하지만 대선은 공정하지 않았다고 말했으나, 브라질 언론에 따르면 근거는 내놓지 않았다. 룰라는 10월 25일 결선에서 약 51.8%를 얻어 플라비우 보우소나루(48.2%)를 약 440만 표 차로 이겼다. 미 무역대표부(USTR)는 11월 25일 브라질산 설탕과 완제 항공기에 추가 관세를 매기는 안을 내놨고 발언 신청은 12월 7일, 청문회는 2027년 1월 14일이다. 12월 14~15일 마이애미 G20에서 두 정상이 만날지는 확정되지 않았다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "The Rio Times",
+                  "url": "https://www.riotimesonline.com/the-big-read-brazil-5-december-2026",
+                  "title": "Trump Likes Lula but Doubts Brazil's Vote"
+                }
+              ]
+            },
+            {
+              "title_ko": "엔비디아, 분기보고서 제출 연기 통지…내부통제 '중대한 약점'과 젠슨 황 관련 조사 공시",
+              "title_orig": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+              "update": true,
+              "summary": "아침 리포트 이후 엔비디아가 증권거래위원회에 분기보고서(10-Q) 지연 제출 통지서를 내고 12월 9일까지 제출하겠다고 밝혔다. 회사는 젠슨 황 CEO와 중국 간첩 혐의를 받는 전 거래처 임원의 관계, 대만발 통제 품목 선적의 미국 규정 준수 여부 등을 조사 중이며, 경영진 기강 문제로 내부통제에 중대한 약점이 있다고 인정했다. 이전 재무제표에 오류는 없다고 했으나 투자자에게 기존 내부통제 결론에 의존하지 말라고 경고했다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+                  "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "asia-pacific",
+      "part": "2. 권역별 뉴스",
+      "name": "1) 아시아-태평양",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "국민의힘 '조희대 대법원장 탄핵 기각되면 민주당 전원 사퇴·정당 해산 약속하라'",
+              "title_orig": "국힘 \"민주, 조희대 탄핵 기각시 전원 의원직 사퇴, 당해산해야\"",
+              "summary": "국민의힘은 12월 5일 논평에서 더불어민주당이 조희대 대법원장 탄핵에 자신 있다면, 기각될 경우 의원 전원 사퇴와 정당 해산으로 책임지겠다고 약속하라고 요구했다. 박성훈 수석대변인은 민주당 전용기 최고위원이 '탄핵이 기각되면 헌재가 문을 닫아야 한다'고 한 발언을 두고 '망언이자 협박'이라고 비판했고, 대법원장 탄핵이 대통령 방탄용이라고 주장했다. 이번 보도에는 탄핵안의 국회 표결 시점이나 헌재 심판 일정은 나오지 않는다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "주간경향",
+                  "url": "https://weekly.khan.co.kr/article/202612051354001/",
+                  "title": "국힘 \"민주, 조희대 탄핵 기각시 전원 의원직 사퇴, 당해산해야\""
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "남호주 주총리 '와이알라 제철소 매각, 크리스마스 전 발표 희망'…총리 면담 후",
+              "title_orig": "SA premier says Whyalla steelworks deal possible before Christmas after PM meeting",
+              "summary": "피터 말리노프스키 남호주 주총리는 시드니에서 앨버니지 총리를 만나 와이알라 제철소 인수 마무리를 논의했다며, 몇 가지 기술적 문제가 남았지만 크리스마스 전에 발표할 수 있기를 바란다고 밝혔다. 최종 입찰자는 인도 진달스틸과 호주 M리소시스이며, 제철소는 2025년 2월부터 법정관리 중이다. 블루스코프의 '최종 제안권'이 변수로 거론돼 최종 발표 시점은 달라질 수 있다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "ABC News (호주)",
+                  "url": "https://www.abc.net.au/news/2026-12-05/whyalla-steelworks-push-for-pre-christmas-sale/107465542",
+                  "title": "SA premier says Whyalla steelworks deal possible before Christmas after PM meeting"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "호주 남동부 40도 폭염 재확산…일요일 극심한 산불 위험, 이후 급냉각",
+              "title_orig": "Worst of summer weather still to come as 40C heat returns to southern states",
+              "summary": "호주 기상당국 전문가 톰 사운더스는 12월 5일 토요일 남호주·노던테리토리·퀸즐랜드 일부가 44도까지 오르고, 6일 일요일에는 애들레이드 교외가 35~39도, 빅토리아 북부가 40도 초반까지 오를 것으로 내다봤다. 일요일 남호주와 빅토리아 북서부 일부는 극심한 산불 위험이 예상되며, 이후 찬 공기가 들어오며 하루 만에 최고 15도 가까이 떨어진다. 이번 주 서호주 마블바는 47.0도, 시드니공항은 12월 4일 41.7도를 기록했다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "ABC News (호주)",
+                  "url": "https://www.abc.net.au/news/2026-12-05/heatwave-weather-intensifies-across-australia/107463152",
+                  "title": "Worst of summer weather still to come as 40C heat returns to southern states"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "경남 거제 캠핑장서 SUV가 어린이 치어 여아 사망",
+              "title_orig": "주말 캠핑장서 참변…SUV에 치인 6살 여아 숨져",
+              "summary": "12월 5일 오전 9시 21분께 경남 거제시의 한 캠핑장에서 SUV가 어린이들을 치어 여아 1명이 심정지 상태로 이송됐다가 숨졌다. 이데일리에 따르면 사망한 아이는 6세이고 다른 어린이 2명도 다쳤으며, 40대 운전자는 음주가 아니고 마약 간이검사도 음성이었다. 경찰은 서행하던 SUV 운전자가 앞의 어린이를 미처 보지 못한 것으로 보고 정확한 경위를 조사 중이다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "이데일리",
+                  "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01912246645675568",
+                  "title": "주말 캠핑장서 참변…SUV에 치인 6살 여아 숨져"
+                }
+              ]
+            },
+            {
+              "title_ko": "호주 태즈메이니아 동해안·플린더스섬 산불 진화 계속, 주민 대피 권고",
+              "title_orig": "Bushfire containment continues on Tasmania's East Coast and Flinders Island",
+              "summary": "태즈메이니아 동해안 트리아부나 북쪽 약 10km의 산불은 12월 3일 발생해 약 1,500헥타르를 태웠고, 화선이 35km에서 20km 남짓으로 줄었다. 샌디플랫츠힐과 그린힐스 주민에게는 대비가 안 됐다면 지금 대피하라는 권고가 나와 있다. 플린더스섬 산불은 약 17,400헥타르가 탔지만 최근 며칠은 크게 번지지 않았고, 현장 지휘관들은 서풍과 돌풍이 진화를 어렵게 한다고 밝혔다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-03",
+              "links": [
+                {
+                  "outlet": "ABC News (호주)",
+                  "url": "https://www.abc.net.au/news/2026-12-05/bushfires-continue-east-coast-flinders-island-tasmania/107465430",
+                  "title": "Bushfire containment continues on Tasmania's East Coast and Flinders Island"
+                }
+              ]
+            },
+            {
+              "title_ko": "아오모리 하치노헤서 무면허 운전 혐의 51세 남성 체포…11월 사망 뺑소니 연관 수사",
+              "title_orig": "無免許運転疑いで逮捕 死亡ひき逃げ事件との関連を捜査 八戸",
+              "summary": "경찰이 12월 5일 아오모리현 하치노헤시에서 무면허로 승용차를 운전한 혐의로 자동차 판매업을 한다는 51세 남성을 체포했다. 이 차량은 11월 21일 하치노헤에서 여성이 숨진 뺑소니 사건에 관련된 차로 보이며, 경찰이 사건과의 관련성을 조사하고 있다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261205de86722",
+                  "title": "無免許運転疑いで逮捕 死亡ひき逃げ事件との関連を捜査 八戸"
+                }
+              ]
+            },
+            {
+              "title_ko": "군마현 다테바야시 주택 화재로 1명 사망…거주 69세 여성과 연락 안 돼",
+              "title_orig": "群馬 館林 2階建て住宅で火事 1人死亡",
+              "summary": "12월 5일 미명 군마현 다테바야시시의 2층 주택에서 불이 나, 불탄 자리에서 1명의 시신이 발견됐다. 이 집에 사는 69세 여성과 연락이 닿지 않고 있어 경찰이 신원 확인과 화재 원인을 조사 중이다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261205de86715",
+                  "title": "群馬 館林 2階建て住宅で火事 1人死亡"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "푸젠성 푸딩 고속도로 터널 트럭 화재…22명 사망, 현지 보도는 26명",
+              "title_orig": "China Highway Tunnel Fire Kills 22 in Fujian Province, CCTV Says",
+              "summary": "12월 4일 밤 11시 50분께 푸젠성 푸딩시 선하이고속도로 지컹터널에서 대형 트럭에 불이 나 터널 안에 차량과 운전자들이 갇혔다. 중국중앙TV(CCTV)는 22명이 숨지고 4명이 병원으로 옮겨졌다고 전했고, 일부 매체는 사망자가 26명으로 늘었다고 보도했다. 화재 원인은 아직 밝혀지지 않았으며 당국이 조사에 착수했다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "Bloomberg",
+                  "url": "https://www.bloomberg.com/news/articles/2026-12-05/china-highway-tunnel-fire-kills-22-in-fujian-province-cctv-says",
+                  "title": "China Highway Tunnel Fire Kills 22 in Fujian Province, CCTV Says"
+                },
+                {
+                  "outlet": "South China Morning Post",
+                  "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province",
+                  "title": "22 dead, 4 injured after truck catches fire inside tunnel in China's Fujian province"
+                },
+                {
+                  "outlet": "WAM",
+                  "url": "https://wam.ae/en/article/17k5nv1-killed-east-chinas-highway-tunnel-fire",
+                  "title": "26 killed in east China's highway tunnel fire"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "미 증시 AI 매도세 확산…나스닥 2.37%↓, 엔비디아 7%대 급락, 비트코인 5만 달러 밑",
+              "title_orig": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K",
+              "summary": "아침 리포트 이후 장 마감으로 종가가 확정됐다. 12월 4일 뉴욕 증시는 다우 50,760.79(-0.77%), S&P 500 7,297.07(-1.47%), 나스닥 24,186.78(-2.37%)로 마감했다. 월스트리트저널이 오픈AI의 11월 말 연환산 매출이 약 500억 달러로 내부 목표를 20%가량 밑돈다고 보도한 데 이어 엔비디아가 7.8%, AMD가 7% 넘게 떨어졌다. 같은 날 발표된 11월 고용은 6,000개 감소로 시장 예상(9만 개 증가)을 크게 밑돌았지만 불안을 덜어 주지 못했고, 비트코인은 약 2년 만에 5만 달러 아래로 내려갔다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "figure": "S&P 500 7,297.07(-1.47%), 나스닥 24,186.78(-2.37%), 다우 50,760.79(-0.77%) (2026-12-04 종가)",
+              "source": "Yahoo Finance 집계",
+              "links": [
+                {
+                  "outlet": "Yahoo Finance",
+                  "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+                  "title": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K"
+                }
+              ],
+              "update": true
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "미 대법원, 포트후드 총격범 니달 하산 총살형 집행정지 신청 기각",
+              "title_orig": "Supreme Court won't halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
+              "update": true,
+              "summary": "아침 리포트 이후 미 연방대법원이 12월 4일 하산 측의 집행정지 신청을 받아들이지 않아 12월 5일 텍사스 포트후드에서 예정된 총살형 집행의 마지막 법적 걸림돌이 사라졌다. 하산은 2009년 포트후드 총기난사로 군인 13명을 숨지게 해 2013년 군사법원에서 사형을 선고받았으며, 군법정 유죄 판결에 따른 집행은 1961년 이후 처음이다. 변호인단은 ACLU의 지원으로 민간 법원에 인신보호 청원을 내려 했으나, 한 연방판사가 일시 중단했던 집행을 항소법원이 다시 풀어 주었다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "NPR",
+                  "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+                  "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal",
+                  "title": "Nidal Hasan execution to proceed after US Supreme Court denies appeal"
+                },
+                {
+                  "outlet": "The Hill",
+                  "url": "https://thehill.com/regulation/court-battles/6260119-supreme-court-firing-squad-execution-foot-hood-shooter-nidal-hasan/",
+                  "title": "Supreme Court declines to halt firing squad execution of Fort Hood shooter Nidal Hasan"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-east",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (1) 동유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "러시아, 키이우에 5일 연속 공습…새벽 탄도미사일로 5명 부상",
+              "title_orig": "Russia Pounds Kyiv for Fifth Straight Day as Allies Press Moscow for Peace Talks",
+              "summary": "러시아는 12월 5일 새벽 키이우에 탄도미사일 공격을 가했고, 비탈리 클리치코 시장은 자정 이후 5명이 다치고 4명이 입원했다고 밝혔다. 키이우시 군정은 다르니츠키 구의 비주거용 건물이 피해를 입었다고 전했다. 전날에는 미사일·드론 공격으로 2명이 숨지고 12명이 다쳤으며, 키이우 공격은 이번 주 5일째다. 키이우포스트는 우크라이나·유럽 관리와 EU·NATO 대표가 쿠슈너·위트코프와 화상 협의를 한 뒤 러시아에 협상 일정을 정하라고 요구하는 공동성명을 냈다고 전했다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "Kyiv Post",
+                  "url": "https://www.kyivpost.com/post/92126",
+                  "title": "Russia Pounds Kyiv for Fifth Straight Day as Allies Press Moscow for Peace Talks"
+                },
+                {
+                  "outlet": "Ukrinform",
+                  "url": "https://www.ukrinform.net/rubric-ato/4191897-kyiv-attacked-with-missiles-five-injured.html",
+                  "title": "Kyiv attacked with missiles, five injured"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-west",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (2) 서유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "유럽 사회임대주택 비중…네덜란드 34.1%로 최고, 리투아니아 0.8%",
+              "title_orig": "Which European countries have the largest share of social rental homes?",
+              "summary": "유로뉴스에 따르면 EU 평균 사회임대주택 비중은 전체 주택의 8%이며, 네덜란드 34.1%, 오스트리아 23.6%, 덴마크 21.3% 순으로 높다. 리투아니아는 0.8%로 가장 낮고 스페인·포르투갈·에스토니아가 1.1%로 뒤를 잇는다. 2010년경 이후 비교 가능한 18개국 중 14개국에서 비중이 줄었다.",
+              "published": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/05/which-european-countries-have-the-largest-share-of-social-rental-homes",
+                  "title": "Which European countries have the largest share of social rental homes?"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "latam",
+      "part": "2. 권역별 뉴스",
+      "name": "5) 중남미",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "트럼프 \"룰라는 좋아하지만 브라질 대선은 공정하지 않았다\"…미 무역대표부는 설탕·항공기 추가 관세 추진",
+              "title_orig": "Trump Likes Lula but Doubts Brazil's Vote",
+              "summary": "도널드 트럼프 미국 대통령은 12월 4일(금) 룰라 브라질 대통령은 좋아하지만 대선은 공정하지 않았다고 말했으나, 브라질 언론에 따르면 근거는 내놓지 않았다. 룰라는 10월 25일 결선에서 약 51.8%를 얻어 플라비우 보우소나루(48.2%)를 약 440만 표 차로 이겼다. 미 무역대표부(USTR)는 11월 25일 브라질산 설탕과 완제 항공기에 추가 관세를 매기는 안을 내놨고 발언 신청은 12월 7일, 청문회는 2027년 1월 14일이다. 12월 14~15일 마이애미 G20에서 두 정상이 만날지는 확정되지 않았다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "The Rio Times",
+                  "url": "https://www.riotimesonline.com/the-big-read-brazil-5-december-2026",
+                  "title": "Trump Likes Lula but Doubts Brazil's Vote"
+                }
+              ]
+            },
+            {
+              "title_ko": "베네수엘라 정치범 가족, 카라카스서 '정치범 없는 성탄' 현수막 시위 예고",
+              "title_orig": "Venezuelan Families Demand Christmas Release",
+              "summary": "베네수엘라 정치범석방위원회(Clippve)와 수감자 가족들은 12월 5일 오전 카라카스 베네수엘라 광장에서 '정치범 없는 성탄'을 요구하는 현수막 행동을 하기로 했다. 단체는 정치범이 400명 넘게 남아 있다고 주장하는데, 포로 페날은 10월 26일 기준 322명으로 집계해 수치 차이가 있다. 델시 로드리게스 임시 대통령은 12월 1일 국회에서 정치적 폭력에 가담한 이들을 사면하겠다고 했지만 대상·시기는 밝히지 않았고 4일까지 사면 포고령은 나오지 않았다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "The Rio Times",
+                  "url": "https://www.riotimesonline.com/venezuela-families-banner-vigil-christmas-prisoners",
+                  "title": "Venezuelan Families Demand Christmas Release"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "middle-east",
+      "part": "2. 권역별 뉴스",
+      "name": "6) 중동",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "레바논군 사령관, 헤즈볼라 의원과 회동…시위 대치 베카 계곡으로 확산",
+              "title_orig": "Lebanese army and Hezbollah hold talks as group's unrest spreads east",
+              "summary": "레바논군 로돌프 하이칼 사령관이 헤즈볼라 소속 하산 파들랄라 의원을 군 본부에서 만나 국내 정세를 논의했고, 양측은 시위가 평화적으로 이어져야 하며 보안군을 공격해선 안 된다고 강조했다. 정부가 12월 1일 헤즈볼라를 위한 폭발물 밀수 혐의자 13명 사건을 사법위원회에 넘긴 데 반발한 헤즈볼라 지지자들이 베이루트 도로를 막고 금요일 정부청사 인근에서 투석·폭죽으로 충돌했다. 이번 주 군인 5명이 다쳤고 13명이 체포됐으며, 금요일 저녁에는 라야크~발벡 고속도로 등 동부 베카 계곡 도로도 막혔다. 헤즈볼라 간부 와피크 사파는 '새로운 시위 국면'이라며 무장해제는 없다고 밝혔다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/news/mena/2026/12/05/lebanese-army-and-hezbollah-hold-talks-as-groups-unrest-spreads-east/",
+                  "title": "Lebanese army and Hezbollah hold talks as group's unrest spreads east"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "미 F-16 호르무즈 해협 인근서 추락…무인정으로 조종사 구조",
+              "title_orig": "US Air Force F-16 Downed Near Iran, Pilot Rescued by Drone Boat",
+              "summary": "미 공군 F-16 전투기 한 대가 12월 4일 호르무즈 해협 인근에서 추락했고 조종사는 미 무인 보트로 구조됐다. 월스트리트저널이 처음 보도했으며, 이란이 격추했는지 다른 원인인지는 아직 확인되지 않았다. 이란 인터내셔널은 미 군 당국이 적의 사격 여부를 조사 중이라고 전했다. 4월부터 부분 휴전이 이어지고 있으나 미군은 자국 항공기가 표적이 된 뒤 이란 방공망을 여러 차례 타격해 왔다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "Air & Space Forces Magazine",
+                  "url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/",
+                  "title": "US Air Force F-16 Downed Near Iran, Pilot Rescued by Drone Boat"
+                },
+                {
+                  "outlet": "Iran International",
+                  "url": "https://www.iranintl.com/en/202612056578",
+                  "title": "US F-16 crashes near Strait of Hormuz, pilot rescued by drone boat"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "africa",
+      "part": "2. 권역별 뉴스",
+      "name": "7) 아프리카",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "단고테그룹, 세 번째 대형 정유소 후보지로 이집트 1순위 검토",
+              "title_orig": "Dangote Group targets Egypt for third mega-refinery – report",
+              "summary": "다우존스 통신은 단고테그룹이 나이지리아 라고스 공장과 비슷한 규모의 세 번째 정유소 후보지로 이집트를 가장 먼저 검토하며 정부와 예비 협의를 시작했다고 익명의 회사 관계자 3명을 인용해 보도했다. 예정 처리 용량은 하루 70만 배럴이고, 모로코도 북아프리카 확장 후보에 올라 있다. 확정된 결정이 아니라 예비 협의 단계의 보도이며, 케냐 라무 정유소는 160억 달러가 들 것으로 추정된다.",
+              "published": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "Premium Times",
+                  "url": "https://www.premiumtimesng.com/business/business-news/930242-dangote-group-targets-egypt-for-third-mega-refinery-report.html",
+                  "title": "Dangote Group targets Egypt for third mega-refinery – report"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "economy",
+      "part": "3. 경제",
+      "name": "경제",
+      "dashboard": [
+        {
+          "id": "kr",
+          "name": "한국",
+          "en": "KOREA",
+          "tables": [
+            {
+              "name": "주식시장·환율",
+              "rows": [
+                {
+                  "name": "코스피",
+                  "value": "5,241.55",
+                  "change": "-5.01% (-276.72)",
+                  "period": "2026-12-04 종가",
+                  "source": "서울신문",
+                  "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500201"
+                },
+                {
+                  "name": "코스닥",
+                  "value": "711.39",
+                  "change": "-5.92% (-44.74)",
+                  "period": "2026-12-04 종가",
+                  "source": "서울신문",
+                  "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500202"
+                },
+                {
+                  "name": "원/달러 환율",
+                  "value": "1,322.70원",
+                  "change": "+0.11% (+1.4원)",
+                  "period": "2026-12-04 15:30 종가",
+                  "source": "뉴스1",
+                  "url": "https://www.news1.kr/finance/market-exr/6376625"
+                },
+                {
+                  "name": "국고채 3년물 금리",
+                  "value": "3.741%",
+                  "change": "-2.5bp",
+                  "period": "2026-12-04 종가",
+                  "source": "스페셜타임스",
+                  "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=494170"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us",
+          "name": "미국",
+          "en": "UNITED STATES",
+          "tables": [
+            {
+              "name": "주식시장",
+              "rows": [
+                {
+                  "name": "S&P 500",
+                  "value": "7,297.07",
+                  "change": "-1.47% (-108.91)",
+                  "period": "2026-12-04 종가",
+                  "source": "이비엔뉴스 (지수 변동폭은 포트폴리오터미널 집계와 일치)",
+                  "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734015"
+                },
+                {
+                  "name": "다우존스",
+                  "value": "50,760.79",
+                  "change": "-0.77% (-396.08)",
+                  "period": "2026-12-04 종가",
+                  "source": "이비엔뉴스",
+                  "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734015"
+                },
+                {
+                  "name": "나스닥 종합",
+                  "value": "24,186.78",
+                  "change": "-2.37% (-586.24)",
+                  "period": "2026-12-04 종가",
+                  "source": "이비엔뉴스",
+                  "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734015"
+                },
+                {
+                  "name": "러셀 2000",
+                  "value": "2,772.90",
+                  "change": "-0.21% (-5.80)",
+                  "period": "2026-12-04 종가",
+                  "source": "ad-hoc-news",
+                  "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/russell-2000-closes-lower-at-2-772-90-as-ai-selloff-hits/70647263"
+                },
+                {
+                  "name": "VIX",
+                  "value": "21.80",
+                  "change": "+18.1% (+3.34)",
+                  "period": "2026-12-04 종가",
+                  "source": "Portfolio Terminal",
+                  "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
+                },
+                {
+                  "name": "미 국채 10년물 금리",
+                  "value": "5.021%",
+                  "change": "-7.1bp",
+                  "period": "2026-12-04 종가",
+                  "source": "이비엔뉴스",
+                  "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734015"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "헤드라인",
+          "items": [
+            {
+              "title_ko": "비트코인, 약 2년 만에 5만 달러 붕괴…AI·양자컴퓨팅 우려와 기술주 매도 겹쳐",
+              "title_orig": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
+              "summary": "12월 4일 비트코인이 5만 달러에 이어 4만 9천 달러 아래로 떨어졌고 라이브 중계 막바지에는 4만 8천 달러대에서 거래됐다. 이번 주 AI·양자컴퓨팅이 암호체계를 위협할 수 있다는 우려가 가격을 약 15% 끌어내린 데다 미 기술주 매도와 연준 금리 인상 전망이 위험자산에 부담을 줬다. 11월 고용 쇼크 직후 잠깐 오른 상승분도 모두 반납했다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "CoinDesk",
+                  "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
+                  "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "한국 주식시장",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "미국 주식시장",
+          "items": [
+            {
+              "title_ko": "뉴욕증시, 엔비디아·오픈AI 악재에 일제히 하락 마감…나스닥 2.37%↓, 10년물 금리 5.02%",
+              "title_orig": "뉴욕증시, 엔비디아·오픈AI 악재에 일제 하락…나스닥 2.37%↓",
+              "summary": "아침 리포트 이후 장 마감으로 종가가 확정됐다. 12월 4일 뉴욕 증시는 나스닥이 2.37% 급락한 24,186.78, S&P 500이 1.47% 내린 7,297.07, 다우가 0.77% 내린 50,760.79로 마감했다. 엔비디아는 분기보고서 제출 지연 소식에 7.81% 떨어졌고 오픈AI 매출 목표 미달 보도로 오라클이 9.44%, 필라델피아 반도체지수가 6.4% 급락했다. 11월 고용이 6,000명 줄어 10년물 국채금리는 5.021%로 내렸다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-04",
+              "figure": "나스닥 -2.37%, S&P 500 -1.47%, 다우 -0.77% (2026-12-04 종가)",
+              "source": "이비엔뉴스",
+              "links": [
+                {
+                  "outlet": "EBN",
+                  "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734015",
+                  "title": "뉴욕증시, 엔비디아·오픈AI 악재에 일제 하락…나스닥 2.37%↓"
+                },
+                {
+                  "outlet": "SBS News",
+                  "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008878914",
+                  "title": "Wall Street Closes Lower Across the Board Amid Nvidia and OpenAI Double Headwinds"
+                }
+              ],
+              "update": true
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "주요 기업",
+          "items": [
+            {
+              "title_ko": "엔비디아, 보고서 제출 지연 통지에 7.8% 급락…내부통제 약점 인정",
+              "title_orig": "Nvidia delays 10-Q filing, flags material weaknesses",
+              "update": true,
+              "summary": "아침 리포트 이후 엔비디아가 SEC에 10-Q 지연 제출 통지서를 냈고, 내부통제에 중대한 약점이 있으며 이사회가 경영진 관련 조사를 진행 중이라고 밝혔다. 이 소식이 번지며 엔비디아 주가는 12월 4일 7.81% 하락했고 AMD(-8.01%)·브로드컴(-7.82%) 등 반도체주도 동반 급락했다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "EBN",
+                  "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734015",
+                  "title": "뉴욕증시, 엔비디아·오픈AI 악재에 일제 하락…나스닥 2.37%↓"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "tech",
+      "part": "4. 기술과학",
+      "name": "기술과학",
+      "groups": [
+        {
+          "name": "주요 기사",
+          "items": [
+            {
+              "title_ko": "엔비디아 SEC 공시, 경영진 책임 인정…황 CEO 조사와 대만 선적 재검토",
+              "title_orig": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+              "summary": "엔비디아가 분기보고서 지연 제출 통지서에서 젠슨 황 CEO와 중국 간첩 혐의 인사의 관계, 칩 밀반입 의혹이 있는 업체 관련 조사, 대만발 통제 품목 선적의 미국 규정 준수 여부 재검토를 공개했다. 회사는 경영진이 보고 대상 관계를 신고하지 않았고 내부고발 핫라인 제보가 적절한 담당자에게 전달되지 않았다며 내부통제 약점의 원인을 경영진의 기강 문제로 꼽았다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+                  "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-05",
+  "edition": "evening",
+  "part": 1,
+  "generatedAt": "2026-12-05T14:50:00+09:00",
+  "sections": [
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "푸젠성 푸딩 고속도로 터널 트럭 화재…22명 사망, 현지 보도는 26명",
+              "title_orig": "China Highway Tunnel Fire Kills 22 in Fujian Province, CCTV Says",
+              "summary": "12월 4일 밤 11시 50분께 푸젠성 푸딩시 선하이고속도로 지컹터널에서 대형 트럭에 불이 나 터널 안에 차량과 운전자들이 갇혔다. 중국중앙TV(CCTV)는 22명이 숨지고 4명이 병원으로 옮겨졌다고 전했고, 일부 매체는 사망자가 26명으로 늘었다고 보도했다. 화재 원인은 아직 밝혀지지 않았으며 당국이 조사에 착수했다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "Bloomberg",
+                  "url": "https://www.bloomberg.com/news/articles/2026-12-05/china-highway-tunnel-fire-kills-22-in-fujian-province-cctv-says",
+                  "title": "China Highway Tunnel Fire Kills 22 in Fujian Province, CCTV Says"
+                },
+                {
+                  "outlet": "South China Morning Post",
+                  "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province",
+                  "title": "22 dead, 4 injured after truck catches fire inside tunnel in China's Fujian province"
+                },
+                {
+                  "outlet": "WAM",
+                  "url": "https://wam.ae/en/article/17k5nv1-killed-east-chinas-highway-tunnel-fire",
+                  "title": "26 killed in east China's highway tunnel fire"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "미 증시 AI 매도세 확산…나스닥 2.37%↓, 엔비디아 7%대 급락, 비트코인 5만 달러 밑",
+              "title_orig": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K",
+              "summary": "12월 4일 뉴욕 증시는 다우 50,760.79(-0.77%), S&P 500 7,297.07(-1.47%), 나스닥 24,186.78(-2.37%)로 마감했다. 월스트리트저널이 오픈AI의 11월 말 연환산 매출이 약 500억 달러로 내부 목표를 20%가량 밑돈다고 보도한 데 이어 엔비디아가 7.8%, AMD가 7% 넘게 떨어졌다. 같은 날 발표된 11월 고용은 6,000개 감소로 시장 예상(9만 개 증가)을 크게 밑돌았지만 불안을 덜어 주지 못했고, 비트코인은 약 2년 만에 5만 달러 아래로 내려갔다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "figure": "S&P 500 7,297.07(-1.47%), 나스닥 24,186.78(-2.37%), 다우 50,760.79(-0.77%) (2026-12-04 종가)",
+              "source": "Yahoo Finance 집계",
+              "links": [
+                {
+                  "outlet": "Yahoo Finance",
+                  "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+                  "title": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "미 대법원, 포트후드 총격범 니달 하산 총살형 집행정지 신청 기각",
+              "title_orig": "Supreme Court won't halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
+              "update": true,
+              "summary": "아침 리포트 이후 미 연방대법원이 12월 4일 하산 측의 집행정지 신청을 받아들이지 않아 12월 5일 텍사스 포트후드에서 예정된 총살형 집행의 마지막 법적 걸림돌이 사라졌다. 하산은 2009년 포트후드 총기난사로 군인 13명을 숨지게 해 2013년 군사법원에서 사형을 선고받았으며, 군법정 유죄 판결에 따른 집행은 1961년 이후 처음이다. 변호인단은 ACLU의 지원으로 민간 법원에 인신보호 청원을 내려 했으나, 한 연방판사가 일시 중단했던 집행을 항소법원이 다시 풀어 주었다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "NPR",
+                  "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+                  "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal",
+                  "title": "Nidal Hasan execution to proceed after US Supreme Court denies appeal"
+                },
+                {
+                  "outlet": "The Hill",
+                  "url": "https://thehill.com/regulation/court-battles/6260119-supreme-court-firing-squad-execution-foot-hood-shooter-nidal-hasan/",
+                  "title": "Supreme Court declines to halt firing squad execution of Fort Hood shooter Nidal Hasan"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

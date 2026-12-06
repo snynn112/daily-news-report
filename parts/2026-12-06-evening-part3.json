@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-06",
+  "edition": "evening",
+  "part": 3,
+  "generatedAt": "2026-12-06T15:29:38+09:00",
+  "sections": [
+    {
+      "id": "latam",
+      "part": "2. 권역별 뉴스",
+      "name": "5) 중남미",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "마차도 차량행렬 공격에 로드리게스 임시대통령 \"양측 모두 정치 폭력 멈춰야\"",
+              "title_orig": "Venezuela government supporters attack Machado convoy",
+              "summary": "아침 이후 보도에서 델시 로드리게스 임시대통령이 \"양측 모두의 평온과 정치 폭력 종식\"을 촉구하면서도 마차도가 종교 장소를 정파적 목적에 쓴다고 비판한 것으로 전해졌다. 공격은 12월 5일 과나레에서 붉은 옷을 입은 친정부 시위대가 돌을 던지며 벌였고, 언론노조는 취재진 차량이 파손됐다고 밝혔으며 부상자는 보고되지 않았다. 마차도는 엑스(X)에서 이를 \"사라져 가는 범죄 정권\"의 모습이라고 주장했다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-05",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "RTÉ",
+                  "url": "https://www.rte.ie/news/world/2026/1206/1601845-venezuela-macado-attack/",
+                  "title": "Venezuela government supporters attack Machado convoy"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "middle-east",
+      "part": "2. 권역별 뉴스",
+      "name": "6) 중동",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "에이젠코트, 시한 당일 연정 선언 또는 2주 연장 요청 갈림길",
+              "title_orig": "Israel's Eisenkot faces deadline in bid to end Netanyahu era",
+              "summary": "조각 시한 당일인 6일 로이터 보도에 따르면 에이젠코트는 이날 밤 정부 구성을 선언하거나 헤르조그 대통령에게 14일 연장을 요청해야 하며, 그가 이끄는 '야샤르'와 변화 블록은 120석 중 47석을 갖고 있다. 광범위한 연정이 어려우면 비상 소수 정부를 취임시킨 뒤 확대하겠다는 구상이고, 그마저 실패하면 재선거로 간다. 신임투표는 단순 과반이면 되며 아랍계 정당(19석)이 소수 정부를 지지할 것으로 널리 예상된다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-06",
+              "figure": "47석(에이젠코트 블록, 전체 120석)",
+              "source": "로이터 보도",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "RTÉ",
+                  "url": "https://www.rte.ie/news/world/2026/1206/1601847-israel-election-deadline/",
+                  "title": "Eisenkot faces deadline in bid to end Netanyahu era"
+                }
+              ]
+            },
+            {
+              "title_ko": "이란 외무 \"미국과의 분쟁 종식 최대 걸림돌은 신뢰 부족\"",
+              "title_orig": "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy",
+              "summary": "압바스 아락치 이란 외무장관은 미국과의 분쟁을 끝내지 못하는 주된 이유가 신뢰 부족이라고 말하고, 미국과 이스라엘이 전쟁을 길게 끌고 가려 한다고 주장했다. 알자지라는 도하포럼에서 한 인터뷰에서 걸프에 새로운 집단안보 체제가 필요하다는 취지의 발언도 소개했다. 이는 이란 측 주장이며 미국·이스라엘의 반응은 이 보도에 담기지 않았다.",
+              "published": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
+                  "title": "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "사우디 연합, 사나·다마르 미사일 발사대 타격…후티 측 \"공습으로 8명 사망\"",
+              "title_orig": "Saudi-led coalition, Houthis exchange strikes amid rising tensions",
+              "summary": "아침 이후 보도에서 사우디 주도 연합은 지잔과 리야드 공격에 쓰인 탄도미사일 발사대 2기를 사나와 다마르에서 타격했고, 파라산 섬 발전소 공격 시도도 저지했다고 밝혔다. 후티 운영 알마시라 방송은 사우디 공습으로 최소 8명이 숨지고 10명이 다쳤다고 주장했으나 독립적으로 확인되지는 않았다. 연합은 일요일에도 리야드 방향으로 날아온 후티 드론을 요격했다고 발표했다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-05",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "CGTN",
+                  "url": "https://news.cgtn.com/news/2026-12-06/Saudi-led-coalition-Houthis-exchange-strikes-amid-rising-tensions-1SEatNY4Dvy/p.html",
+                  "title": "Saudi-led coalition, Houthis exchange strikes amid rising tensions"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "africa",
+      "part": "2. 권역별 뉴스",
+      "name": "7) 아프리카",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "감비아 대선 개표 시작…바로 38.1% 선두, 수도 반줄에서는 득표율 하락",
+              "title_orig": "Barrow Takes Early Lead As Gambia Awaits Results From 53 Constituencies",
+              "summary": "투표 마감 후 개표가 시작돼 53개 선거구 중 4곳이 발표된 시점에 바로 대통령이 7,023표(38.1%)로 선두, 다르보 전 부통령이 4,889표(26.6%), 탈리브 아흐메드 벤수다가 4,512표(24.5%)로 뒤를 이었다. 모두 잠정치다. 반줄 3개 선거구에서는 바로 득표율이 2021년 62.29%에서 38.6%로 떨어지고 투표율도 88.79%에서 69.4%로 낮아졌다는 현지 보도가 나왔다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-05",
+              "figure": "바로 38.1%(4/53개 선거구 개표 시점, 잠정)",
+              "source": "선관위 잠정 개표 보도",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Gambia Journal",
+                  "url": "https://gambiaj.com/news/politics/gambia-decides-2026/barrow-takes-early-lead-as-gambia-awaits-results-from-53-constituencies/",
+                  "title": "Barrow Takes Early Lead As Gambia Awaits Results From 53 Constituencies"
+                },
+                {
+                  "outlet": "Afreeque",
+                  "url": "https://afreeque.com/en/news/gambia-election-barrow-falls-to-38-6-in-banjul",
+                  "title": "Gambia election: Barrow falls to 38.6% in Banjul"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

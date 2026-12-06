@@ -1,0 +1,874 @@
+{
+  "date": "2026-12-06",
+  "edition": "evening",
+  "title": "2026. 12. 06. Daily News Report · Evening",
+  "generatedAt": "2026-12-06T16:51:18+09:00",
+  "since": "2026-12-06T06:06:21+09:00",
+  "status": "partial",
+  "counts": {
+    "items": 29,
+    "emptyGroups": 23
+  },
+  "notes": [],
+  "sections": [
+    {
+      "id": "headline",
+      "part": "1. 헤드라인",
+      "name": "헤드라인",
+      "groups": [
+        {
+          "name": "오늘의 헤드라인",
+          "items": [
+            {
+              "title_ko": "에이젠코트, 시한 당일 연정 선언 또는 2주 연장 요청 갈림길",
+              "title_orig": "Israel's Eisenkot faces deadline in bid to end Netanyahu era",
+              "summary": "조각 시한 당일인 6일 로이터 보도에 따르면 에이젠코트는 이날 밤 정부 구성을 선언하거나 헤르조그 대통령에게 14일 연장을 요청해야 하며, 그가 이끄는 '야샤르'와 변화 블록은 120석 중 47석을 갖고 있다. 광범위한 연정이 어려우면 비상 소수 정부를 취임시킨 뒤 확대하겠다는 구상이고, 그마저 실패하면 재선거로 간다. 신임투표는 단순 과반이면 되며 아랍계 정당(19석)이 소수 정부를 지지할 것으로 널리 예상된다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-06",
+              "figure": "47석(에이젠코트 블록, 전체 120석)",
+              "source": "로이터 보도",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "RTÉ",
+                  "url": "https://www.rte.ie/news/world/2026/1206/1601847-israel-election-deadline/",
+                  "title": "Eisenkot faces deadline in bid to end Netanyahu era"
+                }
+              ]
+            },
+            {
+              "title_ko": "민주당, 조희대 대법원장 탄핵 속도전…9일 의총 거쳐 연내 처리 수순",
+              "title_orig": "민주당, 조희대 탄핵 속도…9일 의총 거쳐 '연내 처리' 수순[대법원장 탄핵 추진]",
+              "summary": "아침 이후 더불어민주당이 12월 9일 의원총회에서 탄핵소추 TF 보고를 받고 발의·처리 시점을 정하기로 했고, 12월 10일부터 임시국회를 여는 방안도 검토 중인 것으로 전해졌다. 화요일 본회의 기준으로 빠르면 12월 중순 표결이 가능하며, 초안에는 12·3 계엄 당시 사법권 수호 실패와 이재명 대통령 선거법 사건 처리 등 사유 6가지가 담겼다. 전국 법관대표회의와 법원장들은 탄핵 추진에 반대하고 있다.",
+              "published": "2026-12-06",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612060856384793",
+                  "title": "민주당, 조희대 탄핵 속도…9일 의총 거쳐 '연내 처리' 수순[대법원장 탄핵 추진]"
+                }
+              ]
+            },
+            {
+              "title_ko": "푸젠 터널 화재, 잠정 원인 발표…견인차 운전자가 불붙은 트레일러 두고 달아나",
+              "title_orig": "Fire breaks out in Chinese traffic tunnel, killing 26",
+              "update": true,
+              "summary": "아침 이후 푸젠성 터널 화재의 잠정 원인이 전해졌다. 터널 출구 약 600m 앞에서 트럭 트레일러 타이어에 불이 붙었는데, 운전자가 운전석만 분리해 빠져나가면서 불타는 트레일러가 터널에 남아 뒤따르던 장거리 버스를 막았고, 포대·플라스틱 화물이 타며 짙은 연기가 퍼졌다. 사망자 26명은 대부분 버스 승객이며 10명이 치료 중이고, 트럭 기사와 버스 기사 등 5명이 구금됐다. 성 정부가 조사팀을 꾸렸고 국무원 안전생산위원회가 사고 처리를 감독하며, 응급관리부는 전국 안전점검을 지시했다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "CP24",
+                  "url": "https://www.cp24.com/news/world/2026/12/06/fire-breaks-out-in-chinese-traffic-tunnel-killing-26/",
+                  "title": "Fire breaks out in Chinese traffic tunnel, killing 26"
+                },
+                {
+                  "outlet": "Latin Times",
+                  "url": "https://www.latintimes.com/china-fujian-tunnel-fire-kills-26-602276",
+                  "title": "26 people died in a Fujian tunnel fire after a burning trailer was left behind a truck, Chinese authorities say"
+                }
+              ]
+            },
+            {
+              "title_ko": "포트후드 총격범 하산, 총살형 집행…미 군 사형 약 60년 만",
+              "title_orig": "Fort Hood shooter Nidal Hasan executed by firing squad",
+              "update": true,
+              "summary": "아침 리포트에서 집행 임박으로 전해진 니달 하산의 사형이 12월 5일 낮 텍사스 포트후드에서 총살형으로 집행됐다. 자원한 병사 14명 가운데 4명이 실탄을 쐈고 오후 1시 17분(현지시간) 사망이 선고됐으며, 피해자·유족 55명과 언론 풀 취재진이 참관했다. 육군 장관 직무대행은 병사들이 전문성과 규율로 임무를 수행했다고 밝혔고, ACLU는 대법원의 집행 허용 결정이 법치에 타격이라고 비판했다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "NBC News",
+                  "url": "https://www.nbcnews.com/politics/national-security/fort-hood-gunman-set-executed-firing-squad-site-2009-mass-shooting-rcna612830",
+                  "title": "Fort Hood gunman Nidal Hasan executed by firing squad at site of 2009 mass shooting"
+                },
+                {
+                  "outlet": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+                  "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people"
+                },
+                {
+                  "outlet": "The Hill",
+                  "url": "https://thehill.com/homenews/administration/6260650-nidal-hasan-executed-fort-hood/",
+                  "title": "Fort Hood shooter Nidal Hasan executed by firing squad"
+                }
+              ]
+            },
+            {
+              "title_ko": "사우디 연합, 사나·다마르 미사일 발사대 타격…후티 측 \"공습으로 8명 사망\"",
+              "title_orig": "Saudi-led coalition, Houthis exchange strikes amid rising tensions",
+              "summary": "아침 이후 보도에서 사우디 주도 연합은 지잔과 리야드 공격에 쓰인 탄도미사일 발사대 2기를 사나와 다마르에서 타격했고, 파라산 섬 발전소 공격 시도도 저지했다고 밝혔다. 후티 운영 알마시라 방송은 사우디 공습으로 최소 8명이 숨지고 10명이 다쳤다고 주장했으나 독립적으로 확인되지는 않았다. 연합은 일요일에도 리야드 방향으로 날아온 후티 드론을 요격했다고 발표했다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-05",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "CGTN",
+                  "url": "https://news.cgtn.com/news/2026-12-06/Saudi-led-coalition-Houthis-exchange-strikes-amid-rising-tensions-1SEatNY4Dvy/p.html",
+                  "title": "Saudi-led coalition, Houthis exchange strikes amid rising tensions"
+                }
+              ]
+            },
+            {
+              "title_ko": "마차도 차량행렬 공격에 로드리게스 임시대통령 \"양측 모두 정치 폭력 멈춰야\"",
+              "title_orig": "Venezuela government supporters attack Machado convoy",
+              "summary": "아침 이후 보도에서 델시 로드리게스 임시대통령이 \"양측 모두의 평온과 정치 폭력 종식\"을 촉구하면서도 마차도가 종교 장소를 정파적 목적에 쓴다고 비판한 것으로 전해졌다. 공격은 12월 5일 과나레에서 붉은 옷을 입은 친정부 시위대가 돌을 던지며 벌였고, 언론노조는 취재진 차량이 파손됐다고 밝혔으며 부상자는 보고되지 않았다. 마차도는 엑스(X)에서 이를 \"사라져 가는 범죄 정권\"의 모습이라고 주장했다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-05",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "RTÉ",
+                  "url": "https://www.rte.ie/news/world/2026/1206/1601845-venezuela-macado-attack/",
+                  "title": "Venezuela government supporters attack Machado convoy"
+                }
+              ]
+            },
+            {
+              "title_ko": "한국 2027년 수출 1조4000억 달러 전망…AI 호황",
+              "title_orig": "South Korea's exports forecast to hit $1.4 trillion in 2027 on AI boom",
+              "summary": "한국무역협회는 2027년 수출이 AI 호황에 힘입어 사상 최대인 1조4000억 달러로 올해보다 18.6% 늘 것으로 내다봤다. 반도체 수출은 36.7% 증가할 것으로 봤고, 올해 수출은 1조1800억 달러로 추정했다. 무역수지 흑자는 3950억 달러에서 5700억 달러로 커질 전망이다.",
+              "published": "2026-12-06",
+              "figure": "1조4000억 달러(2027년 수출 전망, +18.6%)",
+              "source": "한국무역협회",
+              "links": [
+                {
+                  "outlet": "Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10960367",
+                  "title": "South Korea's exports forecast to hit $1.4 trillion in 2027 on AI boom"
+                }
+              ]
+            },
+            {
+              "title_ko": "메타, 호주 청소년 SNS 금지 1년간 16세 미만 계정 153만 개 차단",
+              "title_orig": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
+              "summary": "메타는 일요일 호주의 16세 미만 SNS 금지법 시행 이후 페이스북·인스타그램 계정 153만 6천 개의 접근을 막았다고 밝혔다. 호주 인터넷 규제당국은 여전히 대부분의 청소년이 SNS를 쓰고 있다고 보고 있으며, 메타는 AI 기반 선제 단속과 재가입 차단 강화를 내세웠다. 이 법은 세계 최초이고, 레딧이 호주 최고법원에 이의를 제기하고 있다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "TimesLIVE",
+                  "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-06-meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year/",
+                  "title": "Meta says Australia social media ban hit 1.5-million teen accounts in first year"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "asia-pacific",
+      "part": "2. 권역별 뉴스",
+      "name": "1) 아시아-태평양",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "민주당, 조희대 대법원장 탄핵 속도전…9일 의총 거쳐 연내 처리 수순",
+              "title_orig": "민주당, 조희대 탄핵 속도…9일 의총 거쳐 '연내 처리' 수순[대법원장 탄핵 추진]",
+              "summary": "아침 이후 더불어민주당이 12월 9일 의원총회에서 탄핵소추 TF 보고를 받고 발의·처리 시점을 정하기로 했고, 12월 10일부터 임시국회를 여는 방안도 검토 중인 것으로 전해졌다. 화요일 본회의 기준으로 빠르면 12월 중순 표결이 가능하며, 초안에는 12·3 계엄 당시 사법권 수호 실패와 이재명 대통령 선거법 사건 처리 등 사유 6가지가 담겼다. 전국 법관대표회의와 법원장들은 탄핵 추진에 반대하고 있다.",
+              "published": "2026-12-06",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612060856384793",
+                  "title": "민주당, 조희대 탄핵 속도…9일 의총 거쳐 '연내 처리' 수순[대법원장 탄핵 추진]"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "한국 2027년 수출 1조4000억 달러 전망…AI 호황",
+              "title_orig": "South Korea's exports forecast to hit $1.4 trillion in 2027 on AI boom",
+              "summary": "한국무역협회는 2027년 수출이 AI 호황에 힘입어 사상 최대인 1조4000억 달러로 올해보다 18.6% 늘 것으로 내다봤다. 반도체 수출은 36.7% 증가할 것으로 봤고, 올해 수출은 1조1800억 달러로 추정했다. 무역수지 흑자는 3950억 달러에서 5700억 달러로 커질 전망이다.",
+              "published": "2026-12-06",
+              "figure": "1조4000억 달러(2027년 수출 전망, +18.6%)",
+              "source": "한국무역협회",
+              "links": [
+                {
+                  "outlet": "Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10960367",
+                  "title": "South Korea's exports forecast to hit $1.4 trillion in 2027 on AI boom"
+                }
+              ]
+            },
+            {
+              "title_ko": "5대 은행 중 2곳, 연간 가계대출 증가 목표 초과",
+              "title_orig": "2 of 5 major banks exceed annual household loan growth targets",
+              "summary": "5대 은행의 정책대출 제외 가계대출 잔액은 지난 목요일 기준 651조7800억 원으로 지난해 말보다 7조9000억 원 늘었다. 두 은행은 연간 증가 목표를 넘겼고, 당국이 8월 목표를 7조1100억 원으로 올렸는데도 남은 여력은 약 1조4000억 원에 그친다. 은행들은 내년 한도를 의식해 대출 문턱을 계속 높이고 있다.",
+              "published": "2026-12-06",
+              "figure": "651조7800억 원(5대 은행 가계대출 잔액, 12월 4일 기준)",
+              "links": [
+                {
+                  "outlet": "Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10960320",
+                  "title": "2 of 5 major banks exceed annual household loan growth targets"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "주말 폭우로 전국 피해 속출…서울 하루 강수량 12월 기록 3위",
+              "title_orig": "주말 103.5㎜ 폭우에 전국 피해 속출 / Winter or monsoon? Seoul drenched by unusual December rain",
+              "summary": "토요일(12월 5일) 서울에는 42.5mm의 비가 내려 12월 일 강수량 역대 3위를 기록했고, 수원·대전·청주는 12월 일 강수량 기록을 새로 썼다. 주말 최고 강수량은 경주 황성동 103.5mm였으며, 경남에서 낙뢰로 507가구가 정전됐다가 1~2시간 만에 복구됐고 제주공항에서는 국내선 52편이 결항됐다. 대구 달성에서는 6중 추돌로 14명이 다쳤다. 화요일과 수요일 비가 더 온 뒤 다음 주에는 기온이 영하로 내려갈 전망이다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612061042002101",
+                  "title": "주말 103.5㎜ 폭우에 전국 피해 속출"
+                },
+                {
+                  "outlet": "Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10960307",
+                  "title": "Winter or monsoon? Seoul drenched by unusual December rain"
+                }
+              ]
+            },
+            {
+              "title_ko": "빅토리아주 맬리·윔메라 전면 화기 사용 금지…폭염 다음 주 중반까지",
+              "title_orig": "Total fire bans and 40C blasts: Unrelenting heat dome has southern fire crews on edge",
+              "summary": "아침 이후 호주 빅토리아주 맬리·윔메라 지역에 일요일 전면 화기 사용 금지가 내려졌고, 정체된 내륙 열 시스템이 다음 주 중반까지 이어질 전망이 나왔다. 이 지역은 빅토리아 밀 생산의 약 60%를 맡고 있으며 일요일 최고기온은 40도를 조금 넘을 것으로 예보됐다. 소방당국(CFA) 청장은 불이 나면 진화가 매우 어렵다고 경고했다.",
+              "published": "2026-12-06",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "SBS News",
+                  "url": "https://www.sbs.com.au/news/article/victoria-total-fire-bans-mallee-wimmera-heatwave-cfa-warnings-sunday/yqwh3l3i1",
+                  "title": "Total fire bans and 40C blasts: Unrelenting heat dome has southern fire crews on edge"
+                }
+              ]
+            },
+            {
+              "title_ko": "군마현 마에바시 곰, 지하 수로 탈출…주변서 2명 습격당해 부상",
+              "title_orig": "前橋 クマが地下水路から木の板を突き破り逃げ出す 周辺で2人襲われけが",
+              "summary": "군마현 마에바시시에서 지하 수로에서 확인돼 온 곰이 6일 아침까지 수로 밖으로 달아났고, 주변에서 2명이 곰에게 습격당해 다친 것으로 NHK가 보도했다. 곰은 덫에 걸리지 않은 채 수로 밖으로 빠져나갔고 시 등은 주민들에게 주의를 당부하고 있다.",
+              "published": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261206de86942",
+                  "title": "前橋 クマが地下水路から木の板を突き破り逃げ出す 周辺で2人襲われけが 映像に用水路を移動する様子も"
+                }
+              ]
+            },
+            {
+              "title_ko": "아오모리현 하치노헤시 아파트 등 3동 전소…잔해서 시신 발견",
+              "title_orig": "青森県八戸市でアパートなど3棟全焼 焼け跡から遺体見つかる",
+              "summary": "6일 새벽 아오모리현 하치노헤시에서 불이 나 아파트 1동과 인접 주택 2동이 전소했다. 아파트 잔해에서 시신 1구가 발견됐고, 경찰은 연락이 끊긴 아파트 거주 여성일 가능성을 보고 신원을 확인하고 있다.",
+              "published": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261206de87061",
+                  "title": "青森県八戸市でアパートなど3棟全焼 焼け跡から遺体見つかる"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "푸젠 터널 화재, 잠정 원인 발표…견인차 운전자가 불붙은 트레일러 두고 달아나",
+              "title_orig": "Fire breaks out in Chinese traffic tunnel, killing 26",
+              "update": true,
+              "summary": "아침 이후 푸젠성 터널 화재의 잠정 원인이 전해졌다. 터널 출구 약 600m 앞에서 트럭 트레일러 타이어에 불이 붙었는데, 운전자가 운전석만 분리해 빠져나가면서 불타는 트레일러가 터널에 남아 뒤따르던 장거리 버스를 막았고, 포대·플라스틱 화물이 타며 짙은 연기가 퍼졌다. 사망자 26명은 대부분 버스 승객이며 10명이 치료 중이고, 트럭 기사와 버스 기사 등 5명이 구금됐다. 성 정부가 조사팀을 꾸렸고 국무원 안전생산위원회가 사고 처리를 감독하며, 응급관리부는 전국 안전점검을 지시했다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "CP24",
+                  "url": "https://www.cp24.com/news/world/2026/12/06/fire-breaks-out-in-chinese-traffic-tunnel-killing-26/",
+                  "title": "Fire breaks out in Chinese traffic tunnel, killing 26"
+                },
+                {
+                  "outlet": "Latin Times",
+                  "url": "https://www.latintimes.com/china-fujian-tunnel-fire-kills-26-602276",
+                  "title": "26 people died in a Fujian tunnel fire after a burning trailer was left behind a truck, Chinese authorities say"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "포트후드 총격범 하산, 총살형 집행…미 군 사형 약 60년 만",
+              "title_orig": "Fort Hood shooter Nidal Hasan executed by firing squad",
+              "update": true,
+              "summary": "아침 리포트에서 집행 임박으로 전해진 니달 하산의 사형이 12월 5일 낮 텍사스 포트후드에서 총살형으로 집행됐다. 자원한 병사 14명 가운데 4명이 실탄을 쐈고 오후 1시 17분(현지시간) 사망이 선고됐으며, 피해자·유족 55명과 언론 풀 취재진이 참관했다. 육군 장관 직무대행은 병사들이 전문성과 규율로 임무를 수행했다고 밝혔고, ACLU는 대법원의 집행 허용 결정이 법치에 타격이라고 비판했다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "NBC News",
+                  "url": "https://www.nbcnews.com/politics/national-security/fort-hood-gunman-set-executed-firing-squad-site-2009-mass-shooting-rcna612830",
+                  "title": "Fort Hood gunman Nidal Hasan executed by firing squad at site of 2009 mass shooting"
+                },
+                {
+                  "outlet": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+                  "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people"
+                },
+                {
+                  "outlet": "The Hill",
+                  "url": "https://thehill.com/homenews/administration/6260650-nidal-hasan-executed-fort-hood/",
+                  "title": "Fort Hood shooter Nidal Hasan executed by firing squad"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-east",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (1) 동유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "영국 국방장관, NATO의 우크라이나 상공 러시아 미사일 요격 지지 보도",
+              "title_orig": "UK defense secretary backs NATO intercepting Russian missiles over Ukraine, media reports",
+              "summary": "영국 i Paper 보도에 따르면 영국 국방장관은 NATO 회원국으로 향하는 러시아 미사일을 우크라이나 상공에서 격추하는 방안을 지지하고, 유럽 동맹이 공동 방공을 더 확대해야 한다고 말했다. 11월 20일 러시아 미사일이 폴란드 동부에 떨어진 뒤 폴란드는 2027년 초까지 동부 국경에 비행금지구역을 설정하겠다고 밝혔지만, 뤼터 NATO 사무총장은 32개 회원국 사이에 합의가 없다고 했다. 크렘린은 이런 조치에 '대칭적 대응'을 하겠다고 경고했다.",
+              "published": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/uk-defense-secretary-backs-nato-intercepting-russian-missiles-over-ukraine-media-reports/",
+                  "title": "UK defense secretary backs NATO intercepting Russian missiles over Ukraine, media reports"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "알바니아 검찰, 전 국방·외무장관 쟈카 부패·자금세탁 수사",
+              "title_orig": "Albanian prosecutors probe former defence minister for corruption",
+              "summary": "알바니아 특별반부패·조직범죄검찰(SPAK)은 토요일 2017~2020년 국방장관과 2021~2023년 외무장관을 지낸 올타 쟈카 의원과 남편을 부패·자금세탁 혐의로 수사한다고 밝혔다. 남편은 구금됐고 쟈카는 출국이 금지됐으며, 2019년 NATO 가입 10주년 행사 예산 전용 의혹과 국영 무기회사의 해외 송금 의혹이 대상이다. 두 건의 부패 수익은 합계 약 2억 900만 레크(약 250만 달러)로 추정된다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption",
+                  "title": "Albanian prosecutors probe former defence minister for corruption"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-west",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (2) 서유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "프랑스, 2027년 러시아인 관광비자 절반으로 축소",
+              "title_orig": "France to slash Russian tourist visas by half in 2027",
+              "summary": "장노엘 바로 프랑스 외무장관은 에스토니아 나르바를 방문해 2027년 러시아인 관광비자 발급을 2025년의 절반으로 줄이겠다고 밝혔다. 러시아 외교관이 프랑스에서 다른 솅겐 국가로 이동할 때는 프랑스의 승인을 받아야 한다. 에스토니아는 러시아 정보기관 연계 방화 시도를 이유로 나르바 우정의 다리를 12월 1일부터 최소 6개월 폐쇄했다.",
+              "published": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027",
+                  "title": "France to slash Russian tourist visas by half in 2027"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "포르투갈 아조레스 돌발홍수로 최소 5명 부상, 수십 명 대피",
+              "title_orig": "Flash floods injure at least five, displace dozens in Portugal's Azores",
+              "summary": "12월 5일 밤 쏟아진 폭우로 아조레스 상미겔 섬 라고아 시 등이 침수돼 최소 5명이 다쳤고 약 20명이 주로 저체온증으로 치료받았다. 수십 명이 대피했으며 쓸려 내려온 차량이 임시 둑 구실을 해 수위를 더 높였다. 기상청은 3단계 중 가장 낮은 황색경보를 발령했고 사망 보도는 없다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores",
+                  "title": "Flash floods injure at least five, displace dozens in Portugal's Azores"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "latam",
+      "part": "2. 권역별 뉴스",
+      "name": "5) 중남미",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "마차도 차량행렬 공격에 로드리게스 임시대통령 \"양측 모두 정치 폭력 멈춰야\"",
+              "title_orig": "Venezuela government supporters attack Machado convoy",
+              "summary": "아침 이후 보도에서 델시 로드리게스 임시대통령이 \"양측 모두의 평온과 정치 폭력 종식\"을 촉구하면서도 마차도가 종교 장소를 정파적 목적에 쓴다고 비판한 것으로 전해졌다. 공격은 12월 5일 과나레에서 붉은 옷을 입은 친정부 시위대가 돌을 던지며 벌였고, 언론노조는 취재진 차량이 파손됐다고 밝혔으며 부상자는 보고되지 않았다. 마차도는 엑스(X)에서 이를 \"사라져 가는 범죄 정권\"의 모습이라고 주장했다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-05",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "RTÉ",
+                  "url": "https://www.rte.ie/news/world/2026/1206/1601845-venezuela-macado-attack/",
+                  "title": "Venezuela government supporters attack Machado convoy"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "middle-east",
+      "part": "2. 권역별 뉴스",
+      "name": "6) 중동",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "에이젠코트, 시한 당일 연정 선언 또는 2주 연장 요청 갈림길",
+              "title_orig": "Israel's Eisenkot faces deadline in bid to end Netanyahu era",
+              "summary": "조각 시한 당일인 6일 로이터 보도에 따르면 에이젠코트는 이날 밤 정부 구성을 선언하거나 헤르조그 대통령에게 14일 연장을 요청해야 하며, 그가 이끄는 '야샤르'와 변화 블록은 120석 중 47석을 갖고 있다. 광범위한 연정이 어려우면 비상 소수 정부를 취임시킨 뒤 확대하겠다는 구상이고, 그마저 실패하면 재선거로 간다. 신임투표는 단순 과반이면 되며 아랍계 정당(19석)이 소수 정부를 지지할 것으로 널리 예상된다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-06",
+              "figure": "47석(에이젠코트 블록, 전체 120석)",
+              "source": "로이터 보도",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "RTÉ",
+                  "url": "https://www.rte.ie/news/world/2026/1206/1601847-israel-election-deadline/",
+                  "title": "Eisenkot faces deadline in bid to end Netanyahu era"
+                }
+              ]
+            },
+            {
+              "title_ko": "이란 외무 \"미국과의 분쟁 종식 최대 걸림돌은 신뢰 부족\"",
+              "title_orig": "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy",
+              "summary": "압바스 아락치 이란 외무장관은 미국과의 분쟁을 끝내지 못하는 주된 이유가 신뢰 부족이라고 말하고, 미국과 이스라엘이 전쟁을 길게 끌고 가려 한다고 주장했다. 알자지라는 도하포럼에서 한 인터뷰에서 걸프에 새로운 집단안보 체제가 필요하다는 취지의 발언도 소개했다. 이는 이란 측 주장이며 미국·이스라엘의 반응은 이 보도에 담기지 않았다.",
+              "published": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
+                  "title": "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "사우디 연합, 사나·다마르 미사일 발사대 타격…후티 측 \"공습으로 8명 사망\"",
+              "title_orig": "Saudi-led coalition, Houthis exchange strikes amid rising tensions",
+              "summary": "아침 이후 보도에서 사우디 주도 연합은 지잔과 리야드 공격에 쓰인 탄도미사일 발사대 2기를 사나와 다마르에서 타격했고, 파라산 섬 발전소 공격 시도도 저지했다고 밝혔다. 후티 운영 알마시라 방송은 사우디 공습으로 최소 8명이 숨지고 10명이 다쳤다고 주장했으나 독립적으로 확인되지는 않았다. 연합은 일요일에도 리야드 방향으로 날아온 후티 드론을 요격했다고 발표했다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-05",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "CGTN",
+                  "url": "https://news.cgtn.com/news/2026-12-06/Saudi-led-coalition-Houthis-exchange-strikes-amid-rising-tensions-1SEatNY4Dvy/p.html",
+                  "title": "Saudi-led coalition, Houthis exchange strikes amid rising tensions"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "africa",
+      "part": "2. 권역별 뉴스",
+      "name": "7) 아프리카",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "감비아 대선 개표 시작…바로 38.1% 선두, 수도 반줄에서는 득표율 하락",
+              "title_orig": "Barrow Takes Early Lead As Gambia Awaits Results From 53 Constituencies",
+              "summary": "투표 마감 후 개표가 시작돼 53개 선거구 중 4곳이 발표된 시점에 바로 대통령이 7,023표(38.1%)로 선두, 다르보 전 부통령이 4,889표(26.6%), 탈리브 아흐메드 벤수다가 4,512표(24.5%)로 뒤를 이었다. 모두 잠정치다. 반줄 3개 선거구에서는 바로 득표율이 2021년 62.29%에서 38.6%로 떨어지고 투표율도 88.79%에서 69.4%로 낮아졌다는 현지 보도가 나왔다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-05",
+              "figure": "바로 38.1%(4/53개 선거구 개표 시점, 잠정)",
+              "source": "선관위 잠정 개표 보도",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Gambia Journal",
+                  "url": "https://gambiaj.com/news/politics/gambia-decides-2026/barrow-takes-early-lead-as-gambia-awaits-results-from-53-constituencies/",
+                  "title": "Barrow Takes Early Lead As Gambia Awaits Results From 53 Constituencies"
+                },
+                {
+                  "outlet": "Afreeque",
+                  "url": "https://afreeque.com/en/news/gambia-election-barrow-falls-to-38-6-in-banjul",
+                  "title": "Gambia election: Barrow falls to 38.6% in Banjul"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "economy",
+      "part": "3. 경제",
+      "name": "경제",
+      "dashboard": [
+        {
+          "id": "kr",
+          "name": "한국",
+          "en": "KOREA",
+          "tables": [
+            {
+              "name": "주식시장·환율",
+              "rows": [
+                {
+                  "name": "코스피",
+                  "value": "5,241.55",
+                  "change": "-5.01% (-276.72)",
+                  "period": "2026-12-04 종가 (주말 휴장, 직전 거래일)",
+                  "source": "서울신문",
+                  "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500201"
+                },
+                {
+                  "name": "코스닥",
+                  "value": "711.39",
+                  "change": "-5.92% (-44.74)",
+                  "period": "2026-12-04 종가 (주말 휴장, 직전 거래일)",
+                  "source": "서울신문",
+                  "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500202"
+                },
+                {
+                  "name": "원/달러 환율",
+                  "value": "1,322.70원",
+                  "change": "+0.11% (+1.4원)",
+                  "period": "2026-12-04 15:30 종가 (주말 휴장, 직전 거래일)",
+                  "source": "뉴스1",
+                  "url": "https://www.news1.kr/finance/market-exr/6376625"
+                },
+                {
+                  "name": "국고채 3년물 금리",
+                  "value": "3.741%",
+                  "change": "-2.5bp",
+                  "period": "2026-12-04 종가 (주말 휴장, 직전 거래일)",
+                  "source": "스페셜타임스",
+                  "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=494170"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us",
+          "name": "미국",
+          "en": "UNITED STATES",
+          "tables": [
+            {
+              "name": "주식시장",
+              "rows": [
+                {
+                  "name": "S&P 500",
+                  "value": "7,297.07",
+                  "change": "-1.47% (-108.91)",
+                  "period": "2026-12-04 종가 (주말 휴장, 직전 거래일)",
+                  "source": "이비엔뉴스 (지수 변동폭은 포트폴리오터미널 집계와 일치)",
+                  "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734015"
+                },
+                {
+                  "name": "다우존스",
+                  "value": "50,760.79",
+                  "change": "-0.77% (-396.08)",
+                  "period": "2026-12-04 종가 (주말 휴장, 직전 거래일)",
+                  "source": "이비엔뉴스",
+                  "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734015"
+                },
+                {
+                  "name": "나스닥 종합",
+                  "value": "24,186.78",
+                  "change": "-2.37% (-586.24)",
+                  "period": "2026-12-04 종가 (주말 휴장, 직전 거래일)",
+                  "source": "이비엔뉴스",
+                  "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734015"
+                },
+                {
+                  "name": "러셀 2000",
+                  "value": "2,772.90",
+                  "change": "-0.21% (-5.80)",
+                  "period": "2026-12-04 종가 (주말 휴장, 직전 거래일)",
+                  "source": "ad-hoc-news",
+                  "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/russell-2000-closes-lower-at-2-772-90-as-ai-selloff-hits/70647263"
+                },
+                {
+                  "name": "VIX",
+                  "value": "21.80",
+                  "change": "+18.1% (+3.34)",
+                  "period": "2026-12-04 종가 (주말 휴장, 직전 거래일)",
+                  "source": "Portfolio Terminal",
+                  "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
+                },
+                {
+                  "name": "미 국채 10년물 금리",
+                  "value": "5.021%",
+                  "change": "-7.1bp",
+                  "period": "2026-12-04 종가 (주말 휴장, 직전 거래일)",
+                  "source": "이비엔뉴스",
+                  "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734015"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "헤드라인",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "한국 주식시장",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "미국 주식시장",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "주요 기업",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "tech",
+      "part": "4. 기술과학",
+      "name": "기술과학",
+      "groups": [
+        {
+          "name": "주요 기사",
+          "items": [
+            {
+              "title_ko": "메타, 호주 청소년 SNS 금지 1년간 16세 미만 계정 153만 개 차단",
+              "title_orig": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
+              "summary": "메타는 일요일 호주의 16세 미만 SNS 금지법 시행 이후 페이스북·인스타그램 계정 153만 6천 개의 접근을 막았다고 밝혔다. 호주 인터넷 규제당국은 여전히 대부분의 청소년이 SNS를 쓰고 있다고 보고 있으며, 메타는 AI 기반 선제 단속과 재가입 차단 강화를 내세웠다. 이 법은 세계 최초이고, 레딧이 호주 최고법원에 이의를 제기하고 있다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "TimesLIVE",
+                  "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-06-meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year/",
+                  "title": "Meta says Australia social media ban hit 1.5-million teen accounts in first year"
+                }
+              ]
+            },
+            {
+              "title_ko": "오픈AI·앤트로픽 \"새로 찾은 암호 취약점, 당장의 위협은 아냐\"",
+              "title_orig": "OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'",
+              "summary": "오픈AI와 앤트로픽은 자사 연구진이 일부 인터넷 암호의 수학적 결함을 찾았다며 공동 성명을 냈지만, 연구 방법과 발견 시점은 공개하지 않았다. 미 NSA 등 연방 보안기관은 AI 발전이 기존 암호에 즉각적이고 광범위한 위협은 아니라면서도 인프라 업그레이드를 서두르라고 촉구했다. 아마존·구글·마이크로소프트·애플 등이 양자내성암호 전환 지지를 밝혔고, 이 소식은 가상자산 급락의 한 계기가 됐다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+                  "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'"
+                }
+              ]
+            },
+            {
+              "title_ko": "유튜브, '완전 AI' 음악은 구독 수익 분배에서 제외",
+              "title_orig": "YouTube says it's cutting off 'fully AI' tracks from subscription payouts",
+              "summary": "유튜브는 금요일 인간 음악가 보호 조치를 발표하며 '완전 AI' 음악을 아티스트 구독 수익 분배 대상에서 빼겠다고 밝혔다. AI 음악 자체를 삭제하지는 않고 광고 수익 문제도 다루지 않았다. AI로 목소리를 흉내 낸 곡을 찾아 삭제를 요청하는 도구도 내놓고, 사람이 만든 고품질 음악을 추천에서 계속 우대하겠다고 했다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+                  "title": "YouTube says it's cutting off 'fully AI' tracks from subscription payouts"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

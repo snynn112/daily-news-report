@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-06",
+  "edition": "evening",
+  "part": 1,
+  "generatedAt": "2026-12-06T14:50:00+09:00",
+  "sections": [
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "푸젠 터널 화재, 잠정 원인 발표…견인차 운전자가 불붙은 트레일러 두고 달아나",
+              "title_orig": "Fire breaks out in Chinese traffic tunnel, killing 26",
+              "update": true,
+              "summary": "아침 이후 푸젠성 터널 화재의 잠정 원인이 전해졌다. 터널 출구 약 600m 앞에서 트럭 트레일러 타이어에 불이 붙었는데, 운전자가 운전석만 분리해 빠져나가면서 불타는 트레일러가 터널에 남아 뒤따르던 장거리 버스를 막았고, 포대·플라스틱 화물이 타며 짙은 연기가 퍼졌다. 사망자 26명은 대부분 버스 승객이며 10명이 치료 중이고, 트럭 기사와 버스 기사 등 5명이 구금됐다. 성 정부가 조사팀을 꾸렸고 국무원 안전생산위원회가 사고 처리를 감독하며, 응급관리부는 전국 안전점검을 지시했다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "CP24",
+                  "url": "https://www.cp24.com/news/world/2026/12/06/fire-breaks-out-in-chinese-traffic-tunnel-killing-26/",
+                  "title": "Fire breaks out in Chinese traffic tunnel, killing 26"
+                },
+                {
+                  "outlet": "Latin Times",
+                  "url": "https://www.latintimes.com/china-fujian-tunnel-fire-kills-26-602276",
+                  "title": "26 people died in a Fujian tunnel fire after a burning trailer was left behind a truck, Chinese authorities say"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "포트후드 총격범 하산, 총살형 집행…미 군 사형 약 60년 만",
+              "title_orig": "Fort Hood shooter Nidal Hasan executed by firing squad",
+              "update": true,
+              "summary": "아침 리포트에서 집행 임박으로 전해진 니달 하산의 사형이 12월 5일 낮 텍사스 포트후드에서 총살형으로 집행됐다. 자원한 병사 14명 가운데 4명이 실탄을 쐈고 오후 1시 17분(현지시간) 사망이 선고됐으며, 피해자·유족 55명과 언론 풀 취재진이 참관했다. 육군 장관 직무대행은 병사들이 전문성과 규율로 임무를 수행했다고 밝혔고, ACLU는 대법원의 집행 허용 결정이 법치에 타격이라고 비판했다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "NBC News",
+                  "url": "https://www.nbcnews.com/politics/national-security/fort-hood-gunman-set-executed-firing-squad-site-2009-mass-shooting-rcna612830",
+                  "title": "Fort Hood gunman Nidal Hasan executed by firing squad at site of 2009 mass shooting"
+                },
+                {
+                  "outlet": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+                  "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people"
+                },
+                {
+                  "outlet": "The Hill",
+                  "url": "https://thehill.com/homenews/administration/6260650-nidal-hasan-executed-fort-hood/",
+                  "title": "Fort Hood shooter Nidal Hasan executed by firing squad"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

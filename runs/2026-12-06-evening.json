@@ -46,7 +46,7 @@
       "일요일이라 증시 휴장: 주식시장 조사는 건너뛰고 dashboard 는 Morning 의 2026-12-04 종가를 그대로 쓰고 period 에 '주말 휴장, 직전 거래일'을 덧붙임. economy 기사 그룹 4개 모두 빈 그룹(OPEC+ 검색에서도 06:06 이후 새 소식 없음)",
       "기술과학 3건: 메타 호주 계정 차단(TimesLIVE 게재 Reuters, 12-06 15:57 KST, 새 기사), TechCrunch 암호 취약점 성명(12-05 12:22 PM PST=12-06 05:22 KST)·유튜브 AI 음악 수익 제외(12-05 10:51 AM PST=03:51 KST)는 Morning(06:06) 직전 게시이나 Morning 에 없던 사건이라 포함(기준 시각 경계 사례). 8건 목표에는 미달: 일요일이라 새 기사가 적고 Guardian·Reuters·Variety·GamesBeat·phys.org 등은 열람 실패(PROVENANCE_REQUIRED/client_error)로 링크하지 않음",
       "헤드라인 8건: evening part1~3 업데이트 6건 + 한국무역협회 2027 수출 전망 + 메타 기사. 거시경제·유가 표는 Morning 전용이라 제외",
-      "evening part 파일이 없는 권역·그룹은 직접 조사하지 않고 빈 그룹 처리(status partial). 기사 28건(헤드라인 중복 포함 29), 업데이트 8건·새 기사 13건(헤드라인 제외), 빈 그룹 23개",
+      "evening part 파일이 없는 권역·그룹은 직접 조사하지 않고 빈 그룹 처리(status partial). 기사 21건(헤드라인 8건 중복 포함 29), 업데이트 8건·새 기사 13건(헤드라인 제외), 빈 그룹 23개",
       "검색 합계 extended 15회(주말 상한 30회), 보조 에이전트 미사용. 한 매체 최대 비중 Al Jazeera 4/26. 모든 note 는 빈 문자열"
     ]
   }

@@ -1,0 +1,1232 @@
+{
+  "date": "2026-12-07",
+  "edition": "evening",
+  "title": "2026. 12. 07. Daily News Report · Evening",
+  "generatedAt": "2026-12-07T17:05:00+09:00",
+  "since": "2026-12-07T06:30:00+09:00",
+  "status": "partial",
+  "counts": {
+    "items": 40,
+    "emptyGroups": 20
+  },
+  "notes": [],
+  "sections": [
+    {
+      "id": "headline",
+      "part": "1. 헤드라인",
+      "name": "헤드라인",
+      "groups": [
+        {
+          "name": "오늘의 헤드라인",
+          "items": [
+            {
+              "title_ko": "코스피 5,223.94 마감, 5,300 회복 실패…외국인 순매도·반도체 약세",
+              "title_orig": "코스피 5300 회복 실패…AI 변동성에 삼전닉스 1% 하락 마감 [마켓시그널]",
+              "summary": "장중 시황 이후 마감이 확정돼 코스피는 17.61포인트(0.34%) 내린 5,223.94, 코스닥은 4.12포인트(0.58%) 내린 707.27로 끝났다. 코스피는 5,341로 출발했다가 한때 5,128까지 밀리는 등 등락이 컸고, 외국인이 약 5,890억 원을 순매도했다. 삼성전자(-1.75%)와 SK하이닉스(-1.52%)는 엔비디아 보고서 지연 불확실성 등이 부담이 됐다.",
+              "published": "2026-12-07",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "서울경제",
+                  "url": "https://m.sedaily.com/article/20123681",
+                  "title": "코스피 5300 회복 실패…AI 변동성에 삼전닉스 1% 하락 마감 [마켓시그널]"
+                },
+                {
+                  "outlet": "디지털타임스",
+                  "url": "https://www.dt.co.kr/article/12099326",
+                  "title": "AI 수익성 우려·외인 ‘팔자’에…코스피 5223.94 ‘약보합’ 마감"
+                }
+              ]
+            },
+            {
+              "title_ko": "아이젠코트 소수 정부 신임 투표 며칠 내 실시 전망…리쿠드 \"적들이 뒷받침하는 위험한 정부\"",
+              "title_orig": "Eisenkot tells Israel’s president he has formed government, with confidence vote due within days",
+              "summary": "아침 이후 로이터 보도에 따르면 가디 아이젠코트 야셰르당 대표가 확보한 지지는 47석 안팎의 소수 정부 구도이고, 크네셋 신임 투표는 일주일 안, 이르면 며칠 내 실시될 것으로 전망된다. 아랍계 정당(19석)이 대체로 지지할 것으로 예상되고 초정통파 UTJ와는 연정 협상 중이다. 리쿠드는 이를 \"이스라엘의 적들이 뒷받침하는 위험한 정부\"라며 의원들에게 반대표를 던지라고 촉구했다.",
+              "published": "2026-12-07",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Cyprus Mail",
+                  "url": "https://cyprus-mail.com/2026/12/07/eisenkot-tells-israels-president-he-has-formed-government-with-confidence-vote-due-within-days",
+                  "title": "Eisenkot tells Israel’s president he has formed government, with confidence vote due within days"
+                },
+                {
+                  "outlet": "ANI",
+                  "url": "https://aninews.in/news/world/middle-east/netanyahus-likud-calls-eisenkots-minority-govt-dangerous-urges-lawmakers-to-vote-no20261207023429/",
+                  "title": "Netanyahu's Likud calls Eisenkot's minority govt \"dangerous\", urges lawmakers to \"vote no\""
+                }
+              ]
+            },
+            {
+              "title_ko": "젤렌스키, 영국 깜짝 방문…방공·드론 협정 논의, 7일 버넘 총리 회담",
+              "title_orig": "Zelensky arrives in UK for surprise visit, teases 'important joint decisions' with London",
+              "summary": "젤렌스키 우크라이나 대통령이 6일 영국에 도착해 브라이즈 노턴 공군기지에서 국방장관의 영접을 받았다. 양국은 방공·탄도미사일 방어 강화와 올해 안 서명을 목표로 한 드론 협정을 준비 중이며, 7일에는 버넘 총리와 회담하고 런던 크림 플랫폼 의회 정상회의에 참석할 예정이다. 구체적 합의 내용은 아직 공개되지 않았다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "RFE/RL",
+                  "url": "https://www.rferl.org/a/zelenskyy-crimea-summit-burnham-britain-trump-putin-boss/33914407.html",
+                  "title": "Zelenskyy In UK To Bolster Support After Calling Out Trump On Putin"
+                },
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/zelensky-arrives-in-uk-for-surprise-visit-teases-important-joint-decisions-with-london/",
+                  "title": "Zelensky arrives in UK for surprise visit"
+                },
+                {
+                  "outlet": "RTÉ",
+                  "url": "https://www.rte.ie/news/world/2026/1206/1601876-zelensky-uk-support/",
+                  "title": "Zelensky UK support"
+                }
+              ]
+            },
+            {
+              "title_ko": "LG에너지솔루션, 글로벌 15개 생산시설 중 미국 7곳 재가동…나머지 8곳 점검 중",
+              "title_orig": "LG엔솔, 사이버 공격에 멈췄던 생산시설 7곳 재개…“나머지도 순차 가동”",
+              "summary": "사이버 공격으로 전 생산시설을 멈춘 이 회사가 7일 오후 3시 기준 미국 내 7곳(미시간 2·애리조나 2, GM·혼다·현대차 합작 공장 각 1곳)을 재가동했다. 오창·중국·폴란드·인도네시아·캐나다·오하이오 등 나머지 8곳은 안전 점검 뒤 순차 재개하며 전체 재개 시점은 미정이다. 회사는 공격 감지 약 2시간 30분 만에 시스템을 차단했다며 경위와 피해 범위를 조사 중이다.",
+              "published": "2026-12-07",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "헤럴드경제",
+                  "url": "https://biz.heraldcorp.com/article/10961595",
+                  "title": "LG엔솔, 사이버 공격에 멈췄던 생산시설 7곳 재개…“나머지도 순차 가동”"
+                },
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612071629372838",
+                  "title": "LG에너지솔루션, 생산시설 15곳 중 7곳 재가동…미국 공장 먼저 재개"
+                }
+              ]
+            },
+            {
+              "title_ko": "엔비디아 대만 출하 재검토에 대만 증시 5.1% 급락, TSMC 5.3%↓",
+              "title_orig": "대만 증시 5.1% 급락 마감…엔비디아 수출통제 여파에 TSMC 5.3%↓",
+              "summary": "아침의 엔비디아 보고서 지연·내부통제 문제에 이어 공급망 리스크가 번졌다. 엔비디아가 대만 내 일부 제품 출하의 미국 법규 준수 여부를 재검토 중이라고 밝히자 대만 가권지수는 5.1% 하락 마감했고 TSMC는 5.3%, 미디어텍은 3.3% 내렸다. 미국·대만의 첨단 반도체 중국 밀수출 공동 조사와 대만의 수출통제 확대 검토도 부담이 됐다.",
+              "published": "2026-12-07",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/world/international-economy/6378599",
+                  "title": "대만 증시 5.1% 급락 마감…엔비디아 수출통제 여파에 TSMC 5.3%↓"
+                },
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612071417217330",
+                  "title": "엔비디아 불똥, 대만 증시 덮쳤다…개장 30분 만에 5% 급락"
+                }
+              ]
+            },
+            {
+              "title_ko": "원/달러 1,310원대 중반으로 하락, 7일 주간거래 종가 1,314.4원",
+              "title_orig": "[마감시황] 외국인 매도에 코스피 소폭 하락…반도체 대신 보안·지주주로 순환매",
+              "summary": "아침에 전한 주간 환율 전망 범위(1,320~1,350원) 아래로 내려가, 7일 주간거래 종가는 1,314.4원으로 전일보다 8.3원 낮아졌다. 미국 11월 비농업 고용이 감소해 빅스텝과 내년 추가 긴축 기대가 약해진 데다 연말 거래 한산 속에 수출업체의 달러 매도가 이어졌다. 외국인이 증시에서 5천억 원대를 순매도했는데도 원화는 강세를 보였다.",
+              "published": "2026-12-07",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "메트로신문",
+                  "url": "https://www.metroseoul.co.kr/article/20261207500460",
+                  "title": "[마감시황] 외국인 매도에 코스피 소폭 하락…반도체 대신 보안·지주주로 순환매"
+                }
+              ]
+            },
+            {
+              "title_ko": "미군, 오만만서 봉쇄 회피 시도 유조선 'Fogas' 무력화…호르무즈 협상은 교착",
+              "title_orig": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+              "summary": "미 중부사령부는 12월 6일 이란 항구를 출발해 여러 차례 미군을 피하려던 앙골라 국적 유조선 M/T Fogas를 오만만에서 정밀 유도 무기로 무력화했다고 밝혔다. 선원 부상 보고는 없었다. 미군은 7월 이후 선박 7척을 무력화하고 166척의 항로를 돌려세웠다고 설명했다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+                  "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall"
+                }
+              ]
+            },
+            {
+              "title_ko": "브라질 대법원 다수, 볼소나루 형량 줄일 수 있는 '도시메트리아법' 합헌 의견",
+              "title_orig": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
+              "summary": "브라질 대법관 10명 중 6명이 쿠데타 모의 관련 형량 산정을 낮출 수 있는 '도시메트리아법'이 합헌이라는 의견을 일요일 냈고, 이 법은 자이르 볼소나루 전 대통령의 징역 27년형을 줄이는 데 쓰일 수 있다. 룰라 대통령이 임명한 플라비우 지노 대법관이 결정적인 여섯 번째 표를 던졌으나 법에 \"결함\"이 있다고 지적했다. 나머지 4명의 표결이 남아 있고 최종 기한은 12월 15일이며, 알렉산드르 지 모라이스 대법관은 감형을 사건별로 심사하겠다고 밝혀 실제 감형 폭은 불확실하다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence",
+                  "title": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence"
+                },
+                {
+                  "outlet": "The Japan Times",
+                  "url": "https://www.japantimes.co.jp/news/2026/12/07/world/politics/brazil-court-jair-bolsonaro-sentence/",
+                  "title": "Brazil top court clears way to reduce Jair Bolsonaro’s sentence"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "asia-pacific",
+      "part": "2. 권역별 뉴스",
+      "name": "1) 아시아-태평양",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "세키 문부과학상, 참의원 소비세 특위서 관료 초청 파티 관련 \"보조금 이야기 안 나왔다\"",
+              "title_orig": "関文科相「補助金の話は出ず」 官僚パーティー巡り",
+              "summary": "아침 이후 7일 참의원 소비세 특별위원회가 열렸고, 세키 요시히로 문부과학상은 자신의 정치자금 파티에 관료들을 불러 참석시킨 문제와 관련해 그 자리에서 민간기업이 받는 국가 보조금 이야기는 나오지 않았다는 취지로 답했다. 세키 장관은 앞서 11월 말 참의원 문책결의가 4표 차로 부결된 바 있다. 총리 답변 등 나머지 질의 내용은 이 보도에서 확인되지 않는다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "공동통신(류큐신보 게재)",
+                  "url": "https://ryukyushimpo.jp/kyodo/entry-5629838.html",
+                  "title": "関文科相「補助金の話は出ず」 官僚パーティー巡り"
+                }
+              ]
+            },
+            {
+              "title_ko": "서울중앙지법 단독판사회의 \"재판 독립 흔드는 부당한 탄핵 등 정치적 시도 반대\" 의결",
+              "title_orig": "[속보] 서울중앙지법 \"재판 독립 뿌리째 흔드는 부당한 탄핵 등 정치적 시도 반대\"",
+              "summary": "서울중앙지법 단독판사회의가 7일 오후 약 1시간 15분간 열려 사법권과 재판 독립을 뿌리째 흔드는 부당한 탄핵 등 정치적 시도에 반대한다는 입장을 냈다. 같은 날 오후 4시에는 부장판사회의가 예정돼 있다. 아시아경제는 더불어민주당이 9일 의원총회에서 탄핵소추안을 보고할 계획이라고 전했다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612071450058766",
+                  "title": "[속보] 서울중앙지법 \"재판 독립 뿌리째 흔드는 부당한 탄핵 등 정치적 시도 반대\""
+                },
+                {
+                  "outlet": "경향신문",
+                  "url": "https://www.khan.co.kr/article/202612071453001/",
+                  "title": "서울중앙지법 단독판사회의 입장 발표"
+                },
+                {
+                  "outlet": "아시아경제",
+                  "url": "https://view.asiae.co.kr/article/2026120708304705570",
+                  "title": "법원 판사회의·탄핵소추안 보고 일정"
+                }
+              ]
+            },
+            {
+              "title_ko": "한준호 행안부 장관 후보자, 학력 누락 논란에 \"학벌사회 시선서 자유롭지 못했다\" 사과",
+              "title_orig": "한준호 \"학벌사회 시선서 자유롭지 못했다\"…학력 부풀리기 사과",
+              "summary": "한준호 행정안전부 장관 후보자가 7일 출근길에 학력 누락 논란과 관련해 사과했다. 12월 3일 청문 준비단이 국회에 낸 서류에는 원광보건대 학력이 빠져 있었고, 후보자는 1997년 졸업 뒤 연세대 원주캠퍼스로 편입했다. 후보자는 2011년 방송 인터뷰의 싱가포르 화교·말레이·인도계 비하 발언도 사과했으며, 사퇴 의사를 묻는 질문에는 답하지 않았다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "세계일보",
+                  "url": "https://www.segye.com/newsView/20261207507868",
+                  "title": "한준호 \"학벌사회 시선서 자유롭지 못했다\"…학력 부풀리기 사과"
+                }
+              ]
+            },
+            {
+              "title_ko": "리얼미터 이재명 대통령 지지율 35.3%, 국민의힘 42.7%·민주당 32.2%",
+              "title_orig": "李지지율, 1.0%p 하락 35.3%…국힘 42.7%·민주 32.2% [리얼미터]",
+              "summary": "리얼미터 조사(11월 30일~12월 4일, 표본 2,510명)에서 이재명 대통령 국정 지지율은 35.3%로 1.0%포인트 내렸고 부정 평가는 61.5%였다. 정당 지지도(12월 3~4일)는 국민의힘 42.7%, 민주당 32.2%, 조국혁신당 8.6%로 격차가 오차범위 밖이다. 리얼미터는 하락 요인으로 증시 부진, 금리 상승에 따른 가계 부담, 인사 논란과 여야 갈등을 꼽았다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-04",
+              "figure": "국정 지지율 35.3%(전주 대비 -1.0%p), 국민의힘 42.7%, 민주당 32.2% (리얼미터, 11월 30일~12월 4일 조사)",
+              "source": "리얼미터",
+              "links": [
+                {
+                  "outlet": "세계일보",
+                  "url": "https://www.segye.com/newsView/20261207503588",
+                  "title": "리얼미터 이재명 대통령 지지율 35.3%"
+                },
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612070801071785",
+                  "title": "李지지율, 1.0%p 하락 35.3%…국힘 42.7%·민주 32.2% [리얼미터]"
+                }
+              ]
+            },
+            {
+              "title_ko": "이재명 대통령, 청와대 관저 입주 뒤 첫 출근",
+              "title_orig": "Lee reports to work from residence on Cheong Wa Dae compound for 1st time",
+              "summary": "이재명 대통령이 6일 청와대 관저에 입주한 데 이어 7일 비 내리는 아침 관저에서 같은 경내 집무실로 첫 출근을 했다. SBS는 문재인 전 대통령 퇴임 이후 1,672일 만의 관저 복귀라고 전했다. 이 대통령은 집무실과 관저가 같은 곳이라 일할 시간이 늘어날 것이라고 X에 밝혔다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "Korea Times",
+                  "url": "https://www.koreatimes.co.kr/southkorea/politics/20261207/lee-reports-to-work-from-residence-on-cheong-wa-dae-compound-for-1st-time",
+                  "title": "Lee reports to work from residence on Cheong Wa Dae compound for 1st time"
+                },
+                {
+                  "outlet": "SBS",
+                  "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880722",
+                  "title": "李대통령, 청와대 관저서 첫 출근"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "LG에너지솔루션, 사이버 공격으로 국내외 전 생산 중단…LG그룹 비상",
+              "title_orig": "LG Energy Solution halts global production as cyberattack puts LG Group on alert",
+              "summary": "LG에너지솔루션은 6일 새벽 외부 사이버 공격을 확인하고 네트워크를 차단한 뒤 오창 공장을 포함한 국내외 전 생산을 멈췄다고 7일 공시했다. 재가동 시점은 정해지지 않았고 보안·안전 점검 후 법인별로 단계적으로 재개할 계획이다. 월요일 장중 주가는 최대 5.5% 떨어졌고, LG CNS는 일부 계열사 클라우드 PC에서 침입 징후를 발견했으나 개인·고객정보 유출은 확인되지 않았다고 밝혔다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10961452",
+                  "title": "LG Energy Solution halts global production as cyberattack puts LG Group on alert"
+                },
+                {
+                  "outlet": "세계일보",
+                  "url": "https://www.segye.com/newsView/20261207505778",
+                  "title": "LG엔솔 글로벌 생산 중단"
+                }
+              ]
+            },
+            {
+              "title_ko": "코스피 5,200선 등락, 외국인 순매도…원/달러는 1,310원대 하락",
+              "title_orig": "코스피, 수급 이탈에 '오르락 내리락'…5200선서 등락",
+              "summary": "코스피는 7일 5,341.38로 상승 출발한 뒤 하락 전환해 5,200선에서 등락했고, 오후 1시 50분 기준 5,246.68(+0.10%)이었다. 외국인이 코스피에서 약 6,835억 원어치를 순매도했다. 뉴스핌은 오픈AI 매출 정체 보도와 엔비디아 분기보고서 제출 지연 소식, 지난 4일 미국 반도체주 급락을 원인으로 들었다. 원/달러 환율은 미국 고용 부진에 따른 달러 약세로 오전 1,316원대 안팎으로 내렸다. 마감값은 아직 나오지 않았다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "figure": "코스피 5,246.68(+0.10%), 코스닥 709.93(-0.21%) (2026-12-07 13:50 기준, 장중)",
+              "source": "뉴스핌·글로벌이코노믹",
+              "links": [
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261207000286",
+                  "title": "코스피 수급 이탈 속 5200선 등락"
+                },
+                {
+                  "outlet": "글로벌이코노믹",
+                  "url": "https://www.g-enews.com/article/Economy/2026/12/202612071355573489923c501012_1",
+                  "title": "코스피 장중 시황"
+                },
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/finance/market-exr/6377940",
+                  "title": "환율 1310원대 중반 하락"
+                }
+              ]
+            },
+            {
+              "title_ko": "도쿄증시 닛케이평균, 오전장 5만 9,918엔…한때 6만 엔 회복",
+              "title_orig": "東証、午前終値５万９９１８円",
+              "summary": "아침 이후 7일 도쿄증시 오전장에서 닛케이평균은 직전 거래일보다 26.25엔 내린 5만 9,918.48엔으로 마쳤다. 4일 1,600엔 넘게 급락한 데 따른 저가 매수로 한때 700엔 넘게 올라 6만 엔을 회복했으나 AI 사업 전망 우려로 다시 밀렸다. 대규모 자사주 매입을 발표한 키옥시아홀딩스에는 매수가 몰렸다. 종가는 확인되지 않았다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "figure": "닛케이평균 5만 9,918.48엔(-26.25엔), TOPIX 3,907.94 (2026-12-07 오전 종가)",
+              "source": "공동통신",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Daily Sports Online(공동통신 배포)",
+                  "url": "https://www.daily.co.jp/society/economics/2026/12/07/0021111936.shtml",
+                  "title": "東証、午前終値５万９９１８円"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "전국 비·낙뢰·우박 피해 이어져…제주 항공편 결항, 경남 507가구 정전",
+              "title_orig": "폭우·우박피해 속출 … 기상청 \"추가 강수 대비\"",
+              "summary": "아침 이후 피해 집계가 나왔다. 제주에서는 항공기 52편이 결항하고 183편이 지연됐으며, 경남 창녕·의령·거창에서는 낙뢰로 507가구가 1~2시간 정전됐다. 청도에서는 캠핑카 3대가 불어난 물에 고립돼 3명이 구조됐다. 기상청은 비가 10일 아침까지 이어져 지반이 약해진 곳의 2차 피해를 우려했다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-06",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "세이프타임즈",
+                  "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248292",
+                  "title": "폭우·우박피해 속출 … 기상청 \"추가 강수 대비\""
+                },
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612070906459232",
+                  "title": "비·낙뢰·우박 피해 현황"
+                }
+              ]
+            },
+            {
+              "title_ko": "후쿠오카 자전거 주차장 70세 남성 피살…49세 용의자 강도살인 혐의 재체포",
+              "title_orig": "福岡 駐輪場刺殺事件 強盗殺人の疑いで49歳容疑者を再逮捕",
+              "summary": "후쿠오카시 니시구 역 자전거 주차장에서 70세 남성이 숨진 사건과 관련해, 경찰이 다른 폭행 사건으로 먼저 체포해 둔 49세 남성을 7일 강도살인 혐의로 다시 체포했다. 경찰은 가위로 목 등을 찔러 숨지게 하고 현금을 빼앗은 것으로 보고 있다. 빼앗긴 금액은 보도마다 1만 엔 남짓과 1만 4천 엔으로 엇갈린다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261207de87637",
+                  "title": "福岡 駐輪場刺殺事件 強盗殺人の疑いで49歳容疑者を再逮捕"
+                }
+              ]
+            },
+            {
+              "title_ko": "도쿄 에도가와구 주택 화재, 혼자 살던 87세 남성 숨져",
+              "title_orig": "東京・江戸川区で住宅火災 独り暮らしの87歳男性が死亡",
+              "summary": "6일 오후 5시 조금 넘어 도쿄 에도가와구 마쓰시마의 2층 단독주택에서 불이 나 소방차 등 20대가 출동했고 약 40분 뒤 거의 꺼졌다. 1층 약 20제곱미터가 탔으며, 혼자 살던 87세 남성이 병원으로 옮겨졌으나 숨졌다. 경시청 등이 화재 원인을 조사하고 있다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "KSB(ANN)",
+                  "url": "https://news.ksb.co.jp/ann/article/17110590",
+                  "title": "東京・江戸川区で住宅火災 独り暮らしの87歳男性が死亡"
+                }
+              ]
+            },
+            {
+              "title_ko": "여수 식품가공공장 전소…하남 아파트 화재로 67명 대피",
+              "title_orig": "여수 식품 가공업체 공장 전소…인명피해 없어",
+              "summary": "7일 오전 8시 30분쯤 전남 여수시 오천동 식품가공공장에서 불이 나 연면적 2,052제곱미터 건물이 모두 탔으나 인명피해는 없었다. 소방은 9시 52분 초진했고 해체 작업 중 용접이 원인으로 추정된다. 같은 날 경기 하남 덕풍동 아파트 7층 화재로 주민 67명이 대피하고 2명이 연기를 마셔 병원에 갔다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261207000383",
+                  "title": "여수 식품 가공업체 공장 전소…인명피해 없어"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "트럼프, 연준에 \"작은 인하가 아니라 큰 인하\" 공개 압박…FOMC 앞두고 인상 전망 우세",
+              "title_orig": "Trump Demands Giant Fed Rate Cuts as Warsh Faces Hike",
+              "summary": "트럼프 대통령이 6일(현지) 트루스소셜에 \"미국 금리가 너무 높다\"며 \"작은 인하가 아니라 큰 인하가 필요하다\"고 연준을 공개적으로 압박했다. 연준은 8~9일 올해 마지막 FOMC를 여는데, 시장은 0.25%포인트 인상을 유력하게 보고 있어 대통령의 요구와 정면으로 엇갈린다. 트럼프가 지명한 케빈 워시 의장은 회의 전 발언 자제 기간이라 입장을 내지 않았고, 트럼프도 게시글에서 워시를 직접 거명하지는 않았다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "TheStreet",
+                  "url": "https://www.thestreet.com/fed/trump-fed-rate-cuts-kevin-warsh-interest-rate-hike",
+                  "title": "Trump Demands Giant Fed Rate Cuts as Warsh Faces Hike"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-east",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (1) 동유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "젤렌스키, 영국 깜짝 방문…방공·드론 협정 논의, 7일 버넘 총리 회담",
+              "title_orig": "Zelensky arrives in UK for surprise visit, teases 'important joint decisions' with London",
+              "summary": "젤렌스키 우크라이나 대통령이 6일 영국에 도착해 브라이즈 노턴 공군기지에서 국방장관의 영접을 받았다. 양국은 방공·탄도미사일 방어 강화와 올해 안 서명을 목표로 한 드론 협정을 준비 중이며, 7일에는 버넘 총리와 회담하고 런던 크림 플랫폼 의회 정상회의에 참석할 예정이다. 구체적 합의 내용은 아직 공개되지 않았다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "RFE/RL",
+                  "url": "https://www.rferl.org/a/zelenskyy-crimea-summit-burnham-britain-trump-putin-boss/33914407.html",
+                  "title": "Zelenskyy In UK To Bolster Support After Calling Out Trump On Putin"
+                },
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/zelensky-arrives-in-uk-for-surprise-visit-teases-important-joint-decisions-with-london/",
+                  "title": "Zelensky arrives in UK for surprise visit"
+                },
+                {
+                  "outlet": "RTÉ",
+                  "url": "https://www.rte.ie/news/world/2026/1206/1601876-zelensky-uk-support/",
+                  "title": "Zelensky UK support"
+                }
+              ]
+            },
+            {
+              "title_ko": "유럽, 러시아 평화협상 틀·제재 \"스냅백\" 구상 마련 보도",
+              "title_orig": "Europe outlines framework for Russia peace talks, develops sanctions 'snapback' mechanism, Politico reports",
+              "summary": "폴리티코 보도를 인용한 키이우 인디펜던트에 따르면 유럽 국가안보보좌관들이 미국 특사들과 협의해 영토, 휴전 감시, 안전보장, 유럽 안보의 4개 실무그룹으로 구성된 협상 틀을 정했다. EU는 평화협정 이행에 따라 제재를 단계적으로 풀고 위반 시 즉시 되돌리는 스냅백 방식을 준비하고 있다. 러시아는 다자 형식에 아직 동의하지 않았고 다음 협상 일정도 잡히지 않았다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/",
+                  "title": "Europe outlines framework for Russia peace talks, develops sanctions 'snapback' mechanism, Politico reports"
+                }
+              ]
+            },
+            {
+              "title_ko": "시비하 우크라이나 외무 \"키이우 주재 외국 공관, 철수 계획 없다\"",
+              "title_orig": "No foreign embassies plan to leave Kyiv despite renewed Russian threats, Sybiha says",
+              "summary": "시비하 우크라이나 외무장관은 6일 어떤 외국 공관도 키이우를 떠날 계획이 없다고 밝혔다. 러시아 외무부가 12월 2일 각국에 대사관 철수를 다시 촉구한 가운데, EU는 5일 성명에서 EU 대표부와 회원국 대사관이 계속 운영된다고 했다. 앞선 공격으로 영국·독일 등 여러 나라 외교시설이 피해를 입었다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/no-foreign-embassies-plan-to-leave-kyiv-despite-renewed-russian-threats-sybiha-says/",
+                  "title": "No foreign embassies plan to leave Kyiv despite renewed Russian threats, Sybiha says"
+                }
+              ]
+            },
+            {
+              "title_ko": "우크라이나군 총사령관 \"러 탄도미사일 발사대 최소 13기 파괴·손상\" 주장",
+              "title_orig": "Destroying Russian ballistic missile launchers, disabling oil refineries — Ukraine's top commander details wins on Armed Forces Day",
+              "summary": "드라파티 우크라이나군 총사령관은 국군의 날을 맞아 8월 이후 러시아 탄도미사일 발사대를 최소 13기 파괴하거나 손상시켰고 러시아 정유 능력을 57% 줄였다고 밝혔다. 6일 러시아가 드론 127기를 발사했으며 방공망이 117기를 격추하거나 교란했다고도 했다. 모두 우크라이나군 측 주장이며 독립적으로 검증되지 않았다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/destroying-russian-ballistic-missile-launchers-disabling-oil-refineries-ukraines-top-commander-details-wins-on-armed-forces-day/",
+                  "title": "Destroying Russian ballistic missile launchers, disabling oil refineries"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-west",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (2) 서유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "프랑스 대선 여론조사: 칸 시장 리스나르, 결선서 르펜과 동률 가능",
+              "title_orig": "Conservative mayor of Cannes David Lisnard could tie with Marine Le Pen in French election run-off, poll says",
+              "summary": "투루나 해리스 인터랙티브 조사(M6·RTL·렉스프레스 의뢰)에서 1차 투표는 르펜(국민연합) 31~33%, 멜랑숑 17~18%, 리스나르 16~18% 구도로 추정됐다. 리스나르가 1차에서 멜랑숑을 앞선다는 가정 아래 르펜과의 결선은 50 대 50으로 나왔고, 르펜 대 멜랑숑은 69 대 31로 르펜이 앞섰다. 대선까지 4개월 남짓 남았다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "figure": "1차 르펜 31~33%, 멜랑숑 17~18%, 리스나르 16~18% (Toluna Harris Interactive)",
+              "source": "Toluna Harris Interactive",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/07/conservative-mayor-of-cannes-david-lisnard-could-tie-with-marine-le-pen-in-french-election",
+                  "title": "Conservative mayor of Cannes David Lisnard could tie with Marine Le Pen in French election run-off, poll says"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "SIPRI \"세계 100대 방산기업 2025년 매출 사상 최대 7,660억 달러\"",
+              "title_orig": "Global arms industry revenues reach record high, as 85 of the Top 100 arms companies report growth",
+              "summary": "스톡홀름국제평화연구소(SIPRI)는 2025년 세계 100대 방산기업 매출이 7.7% 늘어 7,660억 달러로 사상 최대를 기록했고 85개사가 성장했다고 7일 밝혔다. 러시아를 뺀 유럽 27개사는 모두 매출이 늘어 합계 13% 증가한 1,820억 달러였다. 미국 기업은 3.6% 늘어 3,520억 달러지만 비중은 46%로 사상 최저다.",
+              "published": "2026-12-07",
+              "figure": "상위 100대 방산기업 2025년 매출 7,660억 달러(+7.7%)",
+              "source": "SIPRI",
+              "links": [
+                {
+                  "outlet": "SIPRI",
+                  "url": "https://www.sipri.org/media/press-release/2026/global-arms-industry-revenues-reach-record-high-85-top-100-arms-companies-report-growth",
+                  "title": "Global arms industry revenues reach record high, as 85 of the Top 100 arms companies report growth"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "latam",
+      "part": "2. 권역별 뉴스",
+      "name": "5) 중남미",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "칠레 카덴 조사: 카스트 지지율 29%·반대 68%, 국민 71% \"1주년에도 성과 없을 것\"",
+              "title_orig": "Encuesta Cadem: chilenos evalúan el 2026 con nota 3,0 y Kast mantiene un 68% de desaprobación",
+              "summary": "칠레 여론조사기관 카덴(Cadem)이 12월 6일 공개한 조사에서 호세 안토니오 카스트 대통령의 지지율은 29%(1%p 상승), 반대는 68%(변동 없음)였다. 응답자들은 2026년 칠레 상황에 평균 3.0점(2025년 3.9점)을 줬고, 70%는 정부가 뚜렷한 계획 없이 상황에 따라 대응한다고 봤다. 61%는 최근 6개월간 범죄가 늘었다고 답했다.",
+              "published": "2026-12-06",
+              "figure": "지지 29%·반대 68% (2026-12-06 공개)",
+              "source": "Cadem",
+              "links": [
+                {
+                  "outlet": "El Dínamo",
+                  "url": "https://www.eldinamo.cl/politica/2026/12/06/encuesta-cadem-chilenos-evaluan-el-2026-con-nota-30-y-kast-mantiene-un-68-de-desaprobacion",
+                  "title": "Encuesta Cadem: chilenos evalúan el 2026 con nota 3,0 y Kast mantiene un 68% de desaprobación"
+                },
+                {
+                  "outlet": "Cooperativa",
+                  "url": "https://www.cooperativa.cl/noticias/pais/poblacion/encuesta-cadem-chilenos-reprueban-la-situacion-del-pais-y-lo-califican/2026-12-06/213700.html",
+                  "title": "Encuesta Cadem: Chilenos reprueban la situación del país y lo califican con nota 3,0 este 2026"
+                }
+              ]
+            },
+            {
+              "title_ko": "칠레 정부 치안 의제 지지부진…30개 법안 중 5개만 확정, 상원 치안위원장 \"완전한 실패\"",
+              "title_orig": "Solo 5 de 30 proyectos despachados: cómo se entrampó la agenda de seguridad del Gobierno de Kast",
+              "summary": "카스트 정부가 8월 국정연설에서 제시한 조직범죄·테러 대응 법안 30개 가운데 법률로 확정된 것은 5개에 그쳐, 크리스마스 전(12월 23일) 처리 목표를 달성하기 어려워졌다. 카림 비안치 상원 치안위원장은 이를 \"완전한 실패\"라고 평가하며 치안부 장관이 의제를 방치했다고 비판했다. 이민 개혁안의 하원 1차 심의 부결과 2027년 예산 갈등 등이 지연 요인으로 꼽혔고, 정부는 치안 법안 9개에 우선 처리 긴급성을 부여했다.",
+              "published": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "BioBioChile",
+                  "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/07/solo-5-de-30-proyectos-despachados-como-se-entrampo-la-agenda-de-seguridad-del-gobierno-de-kast.shtml",
+                  "title": "Solo 5 de 30 proyectos despachados: cómo se entrampó la agenda de seguridad del Gobierno de Kast"
+                }
+              ]
+            },
+            {
+              "title_ko": "베네수엘라 마차도 행렬, 성지 순례 중 돌·막대 공격…로드리게스 임시대통령 \"정치 폭력 멈추자\"",
+              "title_orig": "Delcy Rodríguez pide parar “violencia política” tras agresión a caravana de María Corina Machado durante peregrinación",
+              "summary": "12월 5일 베네수엘라 서부 과나레의 코로모토 성모 성지로 향하던 야권 지도자 마리아 코리나 마차도의 차량 행렬이 여당 지지자로 지목된 무리의 돌과 막대 공격을 받았다고 현지 언론이 전했다. 델시 로드리게스 임시대통령은 \"양쪽 모두 정치 폭력을 멈추고 평온한 시간을 갖자\"고 촉구하면서 마차도가 종교 시설을 정파적으로 이용했다고 비판했다. 마차도는 이를 \"정권의 범죄\"라고 주장했고, 언론노조는 인명 피해는 없었으나 취재 차량이 파손됐다고 밝혔다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "Semana",
+                  "url": "https://semana.com/mundo/articulo/delcy-rodriguez-pide-parar-violencia-politica-tras-agresion-a-caravana-de-maria-corina-machado-durante-peregrinacion/202616",
+                  "title": "Delcy Rodríguez pide parar “violencia política” tras agresión a caravana de María Corina Machado durante peregrinación"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy",
+                  "title": "Stones thrown at Venezuelan opposition leader Machado’s convoy"
+                }
+              ]
+            },
+            {
+              "title_ko": "브라질 대법원 다수, 볼소나루 형량 줄일 수 있는 '도시메트리아법' 합헌 의견",
+              "title_orig": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
+              "summary": "브라질 대법관 10명 중 6명이 쿠데타 모의 관련 형량 산정을 낮출 수 있는 '도시메트리아법'이 합헌이라는 의견을 일요일 냈고, 이 법은 자이르 볼소나루 전 대통령의 징역 27년형을 줄이는 데 쓰일 수 있다. 룰라 대통령이 임명한 플라비우 지노 대법관이 결정적인 여섯 번째 표를 던졌으나 법에 \"결함\"이 있다고 지적했다. 나머지 4명의 표결이 남아 있고 최종 기한은 12월 15일이며, 알렉산드르 지 모라이스 대법관은 감형을 사건별로 심사하겠다고 밝혀 실제 감형 폭은 불확실하다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence",
+                  "title": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence"
+                },
+                {
+                  "outlet": "The Japan Times",
+                  "url": "https://www.japantimes.co.jp/news/2026/12/07/world/politics/brazil-court-jair-bolsonaro-sentence/",
+                  "title": "Brazil top court clears way to reduce Jair Bolsonaro’s sentence"
+                }
+              ]
+            },
+            {
+              "title_ko": "아르헨티나 밀레이 지지율 40.4%로 반등…컨설팅사들 \"2027 재선 가능성 상승\"",
+              "title_orig": "Las consultoras destacan que aumentaron las chances de reelección de Milei",
+              "summary": "AtlasIntel 조사에서 하비에르 밀레이 대통령 지지율이 36.2%에서 40.4%로 올랐고, 예측시장 폴리마켓의 2027년 밀레이 당선 확률은 11월 중순 43.5%에서 48.5%로 높아졌다. 컨설팅사들은 야권 분열을 주요 배경으로 보며, 소비자 신뢰지수는 -25.8에서 -34.3으로 떨어져 정치 이미지와 경제 체감이 엇갈린다고 분석했다.",
+              "published": "2026-12-07",
+              "figure": "지지율 40.4% (AtlasIntel, 직전 36.2%)",
+              "source": "AtlasIntel",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/economia/2026/12/07/las-consultoras-destacan-que-aumentaron-las-chances-de-reeleccion-de-milei/",
+                  "title": "Las consultoras destacan que aumentaron las chances de reelección de Milei"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "아르헨티나 3명 중 1명 빈곤…경기침체로 거시지표와 가계 현실 격차 확대",
+              "title_orig": "Uno de cada tres argentinos es pobre: la recesión agranda la brecha entre las cifras macro y los hogares",
+              "summary": "공식 통계상 아르헨티나 빈곤율은 32.3%이고 가톨릭대(UCA) 사회부채관측소 기준으로는 43%에 이른다. 3분기 기술적 경기침체에 진입했고 물가는 전년 대비 약 33% 올랐으며 실업률은 7.9%, 취업자의 45%는 비공식 부문이다. 에너지·광업은 호황이지만 가계와 제조업은 어렵다는 '두 가지 속도' 경제를 다룬 기사로, 밀레이 정부는 재정균형과 물가 안정이 투자 회복에 필수라고 주장한다.",
+              "published": "2026-12-07",
+              "figure": "빈곤율 32.3%(공식)·43%(UCA)",
+              "source": "INDEC·UCA 사회부채관측소",
+              "links": [
+                {
+                  "outlet": "MercoPress",
+                  "url": "https://es.mercopress.com/2026/12/07/uno-de-cada-tres-argentinos-es-pobre-la-recesion-agranda-la-brecha-entre-las-cifras-macro-y-los-hogares",
+                  "title": "Uno de cada tres argentinos es pobre: la recesión agranda la brecha entre las cifras macro y los hogares"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "middle-east",
+      "part": "2. 권역별 뉴스",
+      "name": "6) 중동",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "아이젠코트 소수 정부 신임 투표 며칠 내 실시 전망…리쿠드 \"적들이 뒷받침하는 위험한 정부\"",
+              "title_orig": "Eisenkot tells Israel’s president he has formed government, with confidence vote due within days",
+              "summary": "아침 이후 로이터 보도에 따르면 가디 아이젠코트 야셰르당 대표가 확보한 지지는 47석 안팎의 소수 정부 구도이고, 크네셋 신임 투표는 일주일 안, 이르면 며칠 내 실시될 것으로 전망된다. 아랍계 정당(19석)이 대체로 지지할 것으로 예상되고 초정통파 UTJ와는 연정 협상 중이다. 리쿠드는 이를 \"이스라엘의 적들이 뒷받침하는 위험한 정부\"라며 의원들에게 반대표를 던지라고 촉구했다.",
+              "published": "2026-12-07",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Cyprus Mail",
+                  "url": "https://cyprus-mail.com/2026/12/07/eisenkot-tells-israels-president-he-has-formed-government-with-confidence-vote-due-within-days",
+                  "title": "Eisenkot tells Israel’s president he has formed government, with confidence vote due within days"
+                },
+                {
+                  "outlet": "ANI",
+                  "url": "https://aninews.in/news/world/middle-east/netanyahus-likud-calls-eisenkots-minority-govt-dangerous-urges-lawmakers-to-vote-no20261207023429/",
+                  "title": "Netanyahu's Likud calls Eisenkot's minority govt \"dangerous\", urges lawmakers to \"vote no\""
+                }
+              ]
+            },
+            {
+              "title_ko": "레바논 헤즈볼라 지지자 시위 엿새째…도로 봉쇄·보안군 충돌, 카심 \"무기한 지속\"",
+              "title_orig": "Roadblocks, clashes mark 6th day of pro-Hezbollah protests in Lebanon",
+              "summary": "정부가 헤즈볼라의 폭발물 반입 사건을 사법당국에 넘기기로 한 데 항의하는 지지자 시위가 베이루트 등지에서 엿새째 이어지며 도로 봉쇄와 보안군과의 충돌이 계속됐다고 아나돌루가 전했다. 나임 카심 헤즈볼라 지도자는 토요일 시위를 \"무기한\" 계속하겠다면서도 레바논군과 충돌할 뜻은 없다고 말했고, 군은 앞서 13명을 체포하고 병사 5명이 다쳤다고 밝혔다. 나와프 살람 총리는 평화적 시위는 허용하되 도로 봉쇄와 공공시설 훼손은 용납하지 않겠다고 했다.",
+              "published": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "Anadolu Agency",
+                  "url": "https://aa.com.tr/en/middle-east/roadblocks-clashes-mark-6th-day-of-pro-hezbollah-protests-in-lebanon/4149981",
+                  "title": "Roadblocks, clashes mark 6th day of pro-Hezbollah protests in Lebanon"
+                },
+                {
+                  "outlet": "Business Recorder",
+                  "url": "https://www.brecorder.com/news/40452266/hezbollah-vows-to-protest-government-decisions-indefinitely",
+                  "title": "Hezbollah vows to protest government decisions ‘indefinitely’"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "미군, 오만만서 봉쇄 회피 시도 유조선 'Fogas' 무력화…호르무즈 협상은 교착",
+              "title_orig": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+              "summary": "미 중부사령부는 12월 6일 이란 항구를 출발해 여러 차례 미군을 피하려던 앙골라 국적 유조선 M/T Fogas를 오만만에서 정밀 유도 무기로 무력화했다고 밝혔다. 선원 부상 보고는 없었다. 미군은 7월 이후 선박 7척을 무력화하고 166척의 항로를 돌려세웠다고 설명했다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+                  "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall"
+                }
+              ]
+            },
+            {
+              "title_ko": "사우디 주도 연합군 \"후티, 파라산섬 발전소 공격\"…인명 피해 없어",
+              "title_orig": "Saudi-led coalition says Houthis hit Farasan Island power plant, no casualties",
+              "summary": "사우디 주도 연합군은 예멘 후티 반군이 사우디 남서부 파라산섬의 발전소를 공격했으며 인명 피해는 없었다고 밝혔다. 아침 보도된 리야드 고층 타워 타격에 이은 공격으로, 사우디·후티 간 적대 행위가 이어지고 있다.",
+              "published": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "The Jerusalem Post",
+                  "url": "https://www.jpost.com/middle-east/article-917331",
+                  "title": "Saudi-led coalition says Houthis hit Farasan Island power plant, no casualties"
+                },
+                {
+                  "outlet": "Khaleej Times",
+                  "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-7-2026",
+                  "title": "Saudi-led coalition says Houthis attacked Farasan power plant"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "africa",
+      "part": "2. 권역별 뉴스",
+      "name": "7) 아프리카",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "에티오피아 신헌법: 의원내각제에서 대통령제로…아비 총리, 2027년 4월 대통령 취임 예정",
+              "title_orig": "Ethiopia: How Ethiopia's Constitutional Overhaul Redraws the Country's Balance of Power",
+              "summary": "RFI 분석에 따르면 에티오피아 새 헌법은 의원내각제를 대통령제로 바꿔 의회가 6년 임기(1회 연임)의 대통령을 선출하게 하며, 아비 아흐메드 총리가 2027년 4월 9일 취임할 예정이다. 헌법 제39조의 연방 구성 지역 분리독립권은 삭제되고 공용어 확대와 토지의 부분 민영화가 허용된다. 개정에 필요한 지역 의회 승인 절차가 티그라이에서 어떻게 충족됐는지는 불분명하며, 전문가는 실제 권력 행사 방식은 크게 달라지지 않을 것으로 본다.",
+              "published": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "allAfrica",
+                  "url": "https://allafrica.com/stories/202612070074.html",
+                  "title": "Ethiopia: How Ethiopia's Constitutional Overhaul Redraws the Country's Balance of Power"
+                }
+              ]
+            },
+            {
+              "title_ko": "HRW \"UAE, 수단 RSF와 싸운 콜롬비아 용병 훈련·지시\" 주장",
+              "title_orig": "Sudan: UAE Trained, Instructed Colombian and RSF Fighters",
+              "summary": "휴먼라이츠워치(HRW)는 RSF 전직 장교 11명과 콜롬비아 용병 7명의 증언을 토대로, UAE 당국이 UAE 내 군기지에서 콜롬비아 용병과 RSF 대원을 훈련하고 암호화 메신저로 작전을 지시했다고 주장했다. 모집을 조율한 인물로는 제재 대상인 콜롬비아 전직 장교가 지목됐다. HRW가 12월 3일 UAE 당국에 조사 결과를 보냈으나 응답이 없었다고 밝혔으며, 다른 정부들에 UAE의 RSF 지원 중단을 요구하도록 촉구했다.",
+              "published": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "Human Rights Watch",
+                  "url": "https://www.hrw.org/news/2026/12/07/sudan-uae-trained-instructed-colombian-and-rsf-fighters",
+                  "title": "Sudan: UAE Trained, Instructed Colombian and RSF Fighters"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "economy",
+      "part": "3. 경제",
+      "name": "경제",
+      "dashboard": [
+        {
+          "id": "kr",
+          "name": "한국",
+          "en": "KOREA",
+          "tables": [
+            {
+              "name": "주식시장·환율",
+              "rows": [
+                {
+                  "name": "코스피",
+                  "value": "5,223.94",
+                  "change": "-0.34% (-17.61)",
+                  "period": "2026-12-07 종가",
+                  "source": "서울경제",
+                  "url": "https://m.sedaily.com/article/20123681"
+                },
+                {
+                  "name": "코스닥",
+                  "value": "707.27",
+                  "change": "-0.58% (-4.12)",
+                  "period": "2026-12-07 종가",
+                  "source": "서울경제",
+                  "url": "https://m.sedaily.com/article/20123681"
+                },
+                {
+                  "name": "원/달러 환율",
+                  "value": "1,314.4원",
+                  "change": "-8.3원",
+                  "period": "2026-12-07 15:30 주간거래 종가",
+                  "source": "메트로신문",
+                  "url": "https://www.metroseoul.co.kr/article/20261207500460"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us",
+          "name": "미국",
+          "en": "UNITED STATES",
+          "tables": [
+            {
+              "name": "주식시장",
+              "rows": [
+                {
+                  "name": "S&P 500",
+                  "value": "7,297.07",
+                  "change": "-1.47% (-108.91)",
+                  "period": "2026-12-04 종가 (직전 거래일)",
+                  "source": "이비엔뉴스 (지수 변동폭은 포트폴리오터미널 집계와 일치)",
+                  "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734015"
+                },
+                {
+                  "name": "다우존스",
+                  "value": "50,760.79",
+                  "change": "-0.77% (-396.08)",
+                  "period": "2026-12-04 종가 (직전 거래일)",
+                  "source": "이비엔뉴스",
+                  "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734015"
+                },
+                {
+                  "name": "나스닥 종합",
+                  "value": "24,186.78",
+                  "change": "-2.37% (-586.24)",
+                  "period": "2026-12-04 종가 (직전 거래일)",
+                  "source": "이비엔뉴스",
+                  "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734015"
+                },
+                {
+                  "name": "러셀 2000",
+                  "value": "2,772.90",
+                  "change": "-0.21% (-5.80)",
+                  "period": "2026-12-04 종가 (직전 거래일)",
+                  "source": "ad-hoc-news",
+                  "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/russell-2000-closes-lower-at-2-772-90-as-ai-selloff-hits/70647263"
+                },
+                {
+                  "name": "VIX",
+                  "value": "21.80",
+                  "change": "+18.1% (+3.34)",
+                  "period": "2026-12-04 종가 (직전 거래일)",
+                  "source": "Portfolio Terminal",
+                  "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
+                },
+                {
+                  "name": "미 국채 10년물 금리",
+                  "value": "5.021%",
+                  "change": "-7.1bp",
+                  "period": "2026-12-04 종가 (직전 거래일)",
+                  "source": "이비엔뉴스",
+                  "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734015"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "헤드라인",
+          "items": [
+            {
+              "title_ko": "원/달러 1,310원대 중반으로 하락, 7일 주간거래 종가 1,314.4원",
+              "title_orig": "[마감시황] 외국인 매도에 코스피 소폭 하락…반도체 대신 보안·지주주로 순환매",
+              "summary": "아침에 전한 주간 환율 전망 범위(1,320~1,350원) 아래로 내려가, 7일 주간거래 종가는 1,314.4원으로 전일보다 8.3원 낮아졌다. 미국 11월 비농업 고용이 감소해 빅스텝과 내년 추가 긴축 기대가 약해진 데다 연말 거래 한산 속에 수출업체의 달러 매도가 이어졌다. 외국인이 증시에서 5천억 원대를 순매도했는데도 원화는 강세를 보였다.",
+              "published": "2026-12-07",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "메트로신문",
+                  "url": "https://www.metroseoul.co.kr/article/20261207500460",
+                  "title": "[마감시황] 외국인 매도에 코스피 소폭 하락…반도체 대신 보안·지주주로 순환매"
+                }
+              ]
+            },
+            {
+              "title_ko": "국제유가 아시아장 보합…중동 충돌 지속에도 브렌트 91달러대",
+              "title_orig": "국제유가, 중동 충돌 지속에도 보합…브렌트유 91달러대",
+              "summary": "아침에 전한 12월 4일 하락세 이후 7일 아시아장 초반 브렌트유(2월물)는 91.7달러 선, WTI는 83달러 선에서 보합을 보였다. 호르무즈·걸프 일대 유조선 피격과 후티의 사우디 공격 등 중동 충돌이 이어지는 가운데, 걸프 산유국의 수출 회복과 내년 공급 과잉 전망이 상단을 누르고 있다.",
+              "published": "2026-12-07",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "글로벌이코노믹",
+                  "url": "https://www.g-enews.com/article/World/2026/12/2026120708243023289a1f309431_1",
+                  "title": "국제유가, 중동 충돌 지속에도 보합…브렌트유 91달러대"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "한국 주식시장",
+          "items": [
+            {
+              "title_ko": "코스피 5,223.94 마감, 5,300 회복 실패…외국인 순매도·반도체 약세",
+              "title_orig": "코스피 5300 회복 실패…AI 변동성에 삼전닉스 1% 하락 마감 [마켓시그널]",
+              "summary": "장중 시황 이후 마감이 확정돼 코스피는 17.61포인트(0.34%) 내린 5,223.94, 코스닥은 4.12포인트(0.58%) 내린 707.27로 끝났다. 코스피는 5,341로 출발했다가 한때 5,128까지 밀리는 등 등락이 컸고, 외국인이 약 5,890억 원을 순매도했다. 삼성전자(-1.75%)와 SK하이닉스(-1.52%)는 엔비디아 보고서 지연 불확실성 등이 부담이 됐다.",
+              "published": "2026-12-07",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "서울경제",
+                  "url": "https://m.sedaily.com/article/20123681",
+                  "title": "코스피 5300 회복 실패…AI 변동성에 삼전닉스 1% 하락 마감 [마켓시그널]"
+                },
+                {
+                  "outlet": "디지털타임스",
+                  "url": "https://www.dt.co.kr/article/12099326",
+                  "title": "AI 수익성 우려·외인 ‘팔자’에…코스피 5223.94 ‘약보합’ 마감"
+                }
+              ]
+            },
+            {
+              "title_ko": "반도체 빠진 자리에 지주사·보안주…롯데지주·HD현대·GS 10%대 급등",
+              "title_orig": "엔비디아 악재 속 코스피 하락...반도체 대신 보안주·지주사 순환매",
+              "summary": "반도체에서 빠진 자금이 지주사와 보안주로 이동했다. 지주사는 지난주 출범한 자본시장 대전환위원회에 따른 주주환원·지배구조 개선 기대로 롯데지주(+14.1%), HD현대(+13.1%), GS(+11.9%) 등이 급등했다. 보안주는 지니언스가 상한가, 포스코DX가 5.9% 올랐고, 업종별로는 금속·운송·통신이 오르고 전기·전자가 내렸다.",
+              "published": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "비즈워치",
+                  "url": "https://news.bizwatch.co.kr/article/market/2026/12/07/0021",
+                  "title": "엔비디아 악재 속 코스피 하락...반도체 대신 보안주·지주사 순환매"
+                },
+                {
+                  "outlet": "메트로신문",
+                  "url": "https://www.metroseoul.co.kr/article/20261207500460",
+                  "title": "[마감시황] 외국인 매도에 코스피 소폭 하락…반도체 대신 보안·지주주로 순환매"
+                }
+              ]
+            },
+            {
+              "title_ko": "삼성SDS 9%대 상승 마감…양자내성암호 전환 앞당기기에 수혜 기대",
+              "title_orig": "앤트로픽·오픈AI, 양자내성암호 전환 내년 상반기로 앞당긴다",
+              "summary": "삼성SDS가 암호체계 교체 수혜 기대로 7일 9%대 올랐다(장중 한때 16% 넘게 상승). 오픈AI와 앤트로픽은 5일 공동성명에서 자체 시스템의 양자내성암호 전환 목표를 2027년 상반기로 앞당긴다고 밝혔고, 증권가는 단기 IT 투자와 중장기 방어용 AI·컴퓨팅 수요 확대를 기대 요인으로 짚었다.",
+              "published": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "비즈워치",
+                  "url": "https://news.bizwatch.co.kr/article/market/2026/12/07/0021",
+                  "title": "엔비디아 악재 속 코스피 하락...반도체 대신 보안주·지주사 순환매"
+                },
+                {
+                  "outlet": "ZDNet Korea",
+                  "url": "https://zdnet.co.kr/view/?no=20261206092005",
+                  "title": "앤트로픽·오픈AI, 양자내성암호 전환 내년 상반기로 앞당긴다"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "미국 주식시장",
+          "items": [
+            {
+              "title_ko": "미국 선물 하락·중화권 약세…AI 수익성·엔비디아 불안에 FOMC 관망",
+              "title_orig": "[中 증시 마감] 엔비디아 리스크에 하락...양자암호 관련주 연일 강세",
+              "summary": "월요일 미국장 개장 전 아시아 시간대에 미 선물은 S&P500·다우가 약 0.4%, 나스닥100이 약 0.5% 내렸다. 지난주 AI 수익성 우려에 엔비디아 내부통제 문제, 11월 고용 감소, 연준 금리 결정 대기가 겹쳤다. 중국 증시는 상하이종합 3,600.62(-0.50%), 선전성분 10,599.24(-0.95%), 차이넥스트 2,301.07(-2.25%)로 마감했다.",
+              "published": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "아주경제",
+                  "url": "https://www.ajunews.com/view/20261207101715796",
+                  "title": "초반 아시아 증시 '갈팡질팡'…AI 우려+FOMC 관망세 속 하락"
+                },
+                {
+                  "outlet": "아주경제",
+                  "url": "https://www.ajunews.com/view/20261207160714266",
+                  "title": "[中 증시 마감] 엔비디아 리스크에 하락...양자암호 관련주 연일 강세"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "주요 기업",
+          "items": [
+            {
+              "title_ko": "LG에너지솔루션, 글로벌 15개 생산시설 중 미국 7곳 재가동…나머지 8곳 점검 중",
+              "title_orig": "LG엔솔, 사이버 공격에 멈췄던 생산시설 7곳 재개…“나머지도 순차 가동”",
+              "summary": "사이버 공격으로 전 생산시설을 멈춘 이 회사가 7일 오후 3시 기준 미국 내 7곳(미시간 2·애리조나 2, GM·혼다·현대차 합작 공장 각 1곳)을 재가동했다. 오창·중국·폴란드·인도네시아·캐나다·오하이오 등 나머지 8곳은 안전 점검 뒤 순차 재개하며 전체 재개 시점은 미정이다. 회사는 공격 감지 약 2시간 30분 만에 시스템을 차단했다며 경위와 피해 범위를 조사 중이다.",
+              "published": "2026-12-07",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "헤럴드경제",
+                  "url": "https://biz.heraldcorp.com/article/10961595",
+                  "title": "LG엔솔, 사이버 공격에 멈췄던 생산시설 7곳 재개…“나머지도 순차 가동”"
+                },
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612071629372838",
+                  "title": "LG에너지솔루션, 생산시설 15곳 중 7곳 재가동…미국 공장 먼저 재개"
+                }
+              ]
+            },
+            {
+              "title_ko": "엔비디아 대만 출하 재검토에 대만 증시 5.1% 급락, TSMC 5.3%↓",
+              "title_orig": "대만 증시 5.1% 급락 마감…엔비디아 수출통제 여파에 TSMC 5.3%↓",
+              "summary": "아침의 엔비디아 보고서 지연·내부통제 문제에 이어 공급망 리스크가 번졌다. 엔비디아가 대만 내 일부 제품 출하의 미국 법규 준수 여부를 재검토 중이라고 밝히자 대만 가권지수는 5.1% 하락 마감했고 TSMC는 5.3%, 미디어텍은 3.3% 내렸다. 미국·대만의 첨단 반도체 중국 밀수출 공동 조사와 대만의 수출통제 확대 검토도 부담이 됐다.",
+              "published": "2026-12-07",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/world/international-economy/6378599",
+                  "title": "대만 증시 5.1% 급락 마감…엔비디아 수출통제 여파에 TSMC 5.3%↓"
+                },
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612071417217330",
+                  "title": "엔비디아 불똥, 대만 증시 덮쳤다…개장 30분 만에 5% 급락"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "tech",
+      "part": "4. 기술과학",
+      "name": "기술과학",
+      "groups": [
+        {
+          "name": "주요 기사",
+          "items": [
+            {
+              "title_ko": "바이브 코딩 스타트업 '애니싱', 기업가치 1억 달러 1년 만에 AI 앱 빌더 서비스 종료",
+              "title_orig": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+              "summary": "샌프란시스코 기반 바이브 코딩 스타트업 애니싱(Anything)이 AI 앱 빌더를 접는다고 사용자에게 알렸다. 12월 11일 앱 편집기가 꺼지고 2027년 1월 4일 호스팅이 끝나며, AI 에이전트 플랫폼 스카이다이브도 같은 날 종료된다. 회사는 사유를 밝히지 않았고 사용자에게 레플릿 이전을 권했다. 2025년 1,100만 달러를 투자받으며 기업가치 1억 달러를 인정받았고, 인도의 경쟁사 로켓도 투자 유치 무산으로 며칠 전 문을 닫았다.",
+              "published": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+                  "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

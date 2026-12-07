@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-07",
+  "edition": "evening",
+  "part": 1,
+  "generatedAt": "2026-12-07T14:33:13+09:00",
+  "sections": [
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "트럼프, 연준에 \"작은 인하가 아니라 큰 인하\" 공개 압박…FOMC 앞두고 인상 전망 우세",
+              "title_orig": "Trump Demands Giant Fed Rate Cuts as Warsh Faces Hike",
+              "summary": "트럼프 대통령이 6일(현지) 트루스소셜에 \"미국 금리가 너무 높다\"며 \"작은 인하가 아니라 큰 인하가 필요하다\"고 연준을 공개적으로 압박했다. 연준은 8~9일 올해 마지막 FOMC를 여는데, 시장은 0.25%포인트 인상을 유력하게 보고 있어 대통령의 요구와 정면으로 엇갈린다. 트럼프가 지명한 케빈 워시 의장은 회의 전 발언 자제 기간이라 입장을 내지 않았고, 트럼프도 게시글에서 워시를 직접 거명하지는 않았다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "TheStreet",
+                  "url": "https://www.thestreet.com/fed/trump-fed-rate-cuts-kevin-warsh-interest-rate-hike",
+                  "title": "Trump Demands Giant Fed Rate Cuts as Warsh Faces Hike"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

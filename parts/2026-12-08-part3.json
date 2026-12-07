@@ -1,0 +1,587 @@
+{
+  "date": "2026-12-08",
+  "part": 3,
+  "generatedAt": "2026-12-08T05:45:00+09:00",
+  "sections": [
+    {
+      "id": "latam",
+      "part": "2. 권역별 뉴스",
+      "name": "5) 중남미",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "룰라 정부, 지출 상한 강화 PEC 등 2차 재정조정안 발표…새 의회 출범 전 처리 추진",
+              "title_orig": "Durigan, Trabuco e Moretti detalham novo ajuste fiscal. Acompanhe",
+              "summary": "12월 7일 두리강 재무장관, 모레티 기획예산장관, 차기 재무장관 지명자 트라부쿠가 헌법개정안(PEC)과 보완법률안 두 건을 의회에 보내겠다고 밝혔다. 인포머니 보도에 따르면 부채가 늘면 실질 지출 증가율을 연 2% 아래로 묶는 규칙이 담겼고, 절감·세입 확충 규모는 보도마다 수치가 다르다. 2027년 2월 출범하는 새 의회에서 야당 PL이 최대 정파가 돼 정부가 그 전에 처리하려 서두르는 것으로 전해졌다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "Metrópoles",
+                  "url": "https://www.metropoles.com/brasil/governo-lula-anuncio-pacote-fiscal-trabuco-durigan",
+                  "title": "Durigan, Trabuco e Moretti detalham novo ajuste fiscal. Acompanhe"
+                },
+                {
+                  "outlet": "InfoMoney",
+                  "url": "https://www.infomoney.com.br/politica/pec-do-ajuste-fiscal-o-que-ja-se-sabe-sobre-os-cortes-e-as-novas-regras-de-lula/",
+                  "title": "PEC do ajuste fiscal: o que já se sabe sobre os cortes e as novas regras de Lula"
+                }
+              ]
+            },
+            {
+              "title_ko": "메르코수르 정상회의서 룰라-밀레이 충돌…역외 개별 무역협상 놓고 블록 분열 우려",
+              "title_orig": "Tensa cumbre en Montevideo: Lula y Milei chocan por el futuro comercial del Mercosur",
+              "summary": "12월 4일 몬테비데오 정상회의에서 룰라 대통령은 다른 회원국이 블록 밖 협상을 계속하면 브라질도 단독 협상에 나서겠다고 경고했다. 밀레이 대통령은 아르헨티나가 협상할 협정에 대한 거부권을 인정하지 않는다고 맞섰다. 우루과이의 오르시 대통령은 12월 7일 \"탈퇴를 생각하는 나라는 없다\"고 말했다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "La Nación (Paraguay)",
+                  "url": "https://www.lanacion.com.py/politica/2026/12/05/tensa-cumbre-en-montevideo-lula-y-milei-chocan-por-el-futuro-comercial-del-mercosur/",
+                  "title": "Tensa cumbre en Montevideo: Lula y Milei chocan por el futuro comercial del Mercosur"
+                },
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/america/america-latina/2026/12/07/orsi-dijo-que-a-nadie-se-le-ocurre-irse-del-mercosur-tras-las-tensiones-de-la-ultima-cumbre-y-reclamo-mas-oxigeno/",
+                  "title": "Orsi dijo que \"a nadie se le ocurre irse\" del Mercosur tras las tensiones de la última cumbre"
+                }
+              ]
+            },
+            {
+              "title_ko": "베네수엘라 로드리게스 직무대행·야권 마차도, 선거일 없는 사전 선거운동 돌입",
+              "title_orig": "Arrancan Delcy Rodríguez y María Corina Machado campaña en Venezuela",
+              "summary": "델시 로드리게스 직무대행은 \"베네수엘라 르나세\" 계획을, 마리아 코리나 마차도는 \"약속의 땅\" 계획을 내세우며 사실상 선거운동에 들어갔다. 양측 모두 석유 생산 확대를 약속했지만 선거 날짜는 아직 정해지지 않았다. 리오타임스에 따르면 미 국무부는 새 대법원과 선관위 구성 뒤 선거를 치르는 순서를 제시했고, 마차도는 2027년 중반 선거를 원한다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-02",
+              "links": [
+                {
+                  "outlet": "MVS Noticias",
+                  "url": "https://mvsnoticias.com/mundo/2026/12/7/arrancan-delcy-rodriguez-y-maria-corina-machado-campana-en-venezuela-755986.html",
+                  "title": "Arrancan Delcy Rodríguez y María Corina Machado campaña en Venezuela"
+                },
+                {
+                  "outlet": "The Rio Times",
+                  "url": "https://www.riotimesonline.com/venezuela-still-has-no-election-date-rodriguez-machado/",
+                  "title": "Venezuela Still Has No Election Date"
+                }
+              ]
+            },
+            {
+              "title_ko": "CIA 국장 \"마두로 체포 팀이 이제 쿠바에 집중\"…아바나 상공 전단 경비행기 사건 직후",
+              "title_orig": "Alerta jefe de la CIA a Cuba con operativo similar al de Maduro",
+              "summary": "EFE 보도에 따르면 존 랫클리프 CIA 국장은 12월 6일 폭스뉴스에서 마두로 체포 작전을 맡았던 인력이 지금은 쿠바에 집중하고 있다고 말했고, 트럼프 대통령도 쿠바가 곧 자유로워질 것이라고 했다. 앞서 12월 4일에는 캐나다 등록 경비행기가 아바나 도심 상공에 자유선거를 촉구하는 전단을 뿌렸다. 쿠바 정부는 영공 침범이라고 규탄했고 미 세관국경보호국은 수사 중이라고 밝혔다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "MVS Noticias",
+                  "url": "https://mvsnoticias.com/mundo/2026/12/7/alerta-jefe-de-la-cia-a-cuba-con-operativo-similar-al-de-maduro-755989.html",
+                  "title": "Alerta jefe de la CIA a Cuba con operativo similar al de Maduro"
+                },
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/cuba/2026/12/07/entre-merengues-y-decimas-cubanos-se-burlan-de-la-defensa-aerea-tras-el-paso-de-una-avioneta-sobre-la-habana/",
+                  "title": "Entre merengues y décimas, cubanos se burlan de la defensa aérea tras el paso de una avioneta sobre La Habana"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "콜롬비아 '경제구제법' 세제개혁, 위원회 1차 통과…건강분담금·주류세 인상, 본회의는 12월 14일",
+              "title_orig": "Aprobada en comisiones la Ley de Rescate Económico: habría alzas en los licores, incluyendo las cervezas, el Acpm, las boletas de conciertos, el Soat para motos pequeñas y los aportes al sistema de salud",
+              "summary": "데 라 에스프리야 정부의 경제구제법이 약 19시간 회의 끝에 합동 경제위원회에서 1차 토론을 통과했다. 연봉이 최저임금의 두 배를 넘는 근로자의 건강분담금이 최대 9%까지 누진 인상되고, 대기업 법인세 추가, 주류·설탕음료·콘서트 입장권 과세, 디젤 보조금 단계적 폐지가 포함됐다. 상하원 본회의는 12월 14일께 열릴 예정이며, 페트로 전 대통령은 \"노동자·중산층에 대한 도둑질\"이라고 비판했다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/colombia/2026/12/04/aprobado-en-comisiones-la-ley-de-rescate-economico-habria-alzas-en-los-licores-incluyendo-las-cervezas-el-acpm-las-boletas-de-conciertos-el-soat-para-motos-pequenas-y-los-aportes-al-sistema-de-salud/",
+                  "title": "Aprobada en comisiones la Ley de Rescate Económico"
+                },
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/colombia/2026/12/05/ley-de-rescate-fiscal-se-definiria-el-lunes-14-de-diciembre-en-la-plenaria-del-congreso-no-veo-sesionando-mas-alla-del-18/",
+                  "title": "Ley de rescate fiscal se definiría el lunes 14 de diciembre en la plenaria del Congreso"
+                }
+              ]
+            },
+            {
+              "title_ko": "멕시코, 2027년 최저임금 10.5% 인상…일 348.12페소, 북부 국경지역은 5% 인상",
+              "title_orig": "Salario mínimo en México aumentará a MXN$348,12 diarios para 2027",
+              "summary": "전국최저임금위원회가 만장일치로 의결하고 셰인바움 대통령이 발표한 안으로, 일반 지역 일당이 315.04페소에서 348.12페소로 오른다. 인상률은 10.5%로 전년의 13%보다 낮으며, 북부 국경 자유구역은 440.87페소에서 462.91페소로 5% 오른다. 2027년 1월 1일부터 적용된다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "Bloomberg Línea",
+                  "url": "https://www.bloomberglinea.com/latinoamerica/mexico/salario-minimo-en-mexico-aumentara-a-mxn34812-diarios-para-2027/",
+                  "title": "Salario mínimo en México aumentará a MXN$348,12 diarios para 2027"
+                }
+              ]
+            },
+            {
+              "title_ko": "아르헨티나 페소, 금융달러 기준 한 달 최대 낙폭…국가위험 984포인트까지 상승",
+              "title_orig": "Medido al dólar financiero, el peso sufrió en 30 días su mayor caída desde la corrida electoral de 2025",
+              "summary": "Ieral 분석에 따르면 9월 말부터 12월 2일까지 아르헨티나 페소는 금융달러 대비 8.2% 떨어져 비교 대상 중남미 6개 통화 가운데 낙폭이 가장 컸다. 국가위험 지수는 7월 403포인트에서 12월 초 984포인트로 뛰었고, 원인으로 미국 금리 상승과 낮은 외환보유액이 거론된다. 12월 2일 금융달러는 1,759페소, 도매환율은 1,618페소였다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-02",
+              "links": [
+                {
+                  "outlet": "La Nación",
+                  "url": "https://www.lanacion.com.ar/economia/medido-al-dolar-financiero-el-peso-sufrio-en-30-dias-su-mayor-caida-desde-la-corrida-electoral-de-nid06122026/",
+                  "title": "Medido al dólar financiero, el peso sufrió en 30 días su mayor caída desde la corrida electoral de 2025"
+                }
+              ]
+            },
+            {
+              "title_ko": "브라질 Focus 보고서, 올해 물가 5.18%·2027년 성장률 0.71%로 조정…12월 9일 Copom 앞두고 연말 Selic 13.75% 전망",
+              "title_orig": "Focus: mercado prevê Selic a 13,75% e eleva projeções para a inflação",
+              "summary": "브라질 중앙은행 주간 Focus 설문에서 시장은 2026년 연말 기준금리 Selic을 13.75%, 2027년을 13.00%로 내다봤다. 2026년 물가(IPCA) 전망은 5.18%로 8주 연속 올랐고, 2027년 성장률 전망은 0.71%로 8주 연속 내려갔다. 통화정책위원회(Copom) 결정은 12월 9일 나온다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "IstoÉ Dinheiro",
+                  "url": "https://istoedinheiro.com.br/boletim-focus-07-dezembro-2026-selic-inflacao-pib",
+                  "title": "Boletim Focus 7 de dezembro de 2026: Selic, inflação e PIB"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "칠레 Cadem 조사: 카스트 대통령 지지 29%·반대 68%, 칠레인이 매긴 2026년 점수는 3.0점",
+              "title_orig": "Cadem: desaprobación de Kast llega a 68% y nota de Chile baja a 3,0 en 2026",
+              "summary": "12월 6일 공개된 Cadem 조사(Plaza Pública 707호)에서 카스트 대통령 국정 지지율은 29%, 반대는 68%였다. 응답자의 70%는 정부가 즉흥적으로 결정한다고 답했고, 칠레에 매긴 올해 점수는 3.0점으로 지난해 3.9점에서 떨어졌다. 올해 가장 중요한 뉴스로는 경제 정체와 실업률 10%(41%)가 꼽혔고, 61%는 최근 6개월 범죄가 늘었다고 답했다. 하나의 조사 결과라는 점을 감안해야 한다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "24horas",
+                  "url": "https://www.24horas.cl/actualidad/politica/cadem-desaprobacion-de-kast-sube-a-68-y-evaluacion-de-chile-cae-a-3-0",
+                  "title": "Cadem: desaprobación de Kast sube a 68% y evaluación de Chile cae a 3,0"
+                }
+              ]
+            },
+            {
+              "title_ko": "과달라하라 국제도서전 제40회 폐막…사상 첫 방문객 100만 명 돌파, 내년 주빈은 부에노스아이레스",
+              "title_orig": "FIL de Guadalajara cierra su 40 edición y llega por primera vez al millón de visitantes",
+              "summary": "세계 최대급 스페인어 도서전인 과달라하라 국제도서전이 12월 6일 40회 행사를 마쳤다. 주최 측 예비 집계로 방문객은 처음으로 100만 명을 넘었고 41개국 작가 900여 명이 참여했다. 내년 행사의 주빈 도시는 부에노스아이레스로 정해졌다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "Crónica",
+                  "url": "https://www.cronica.com.mx/cultura/2026/12/06/fil-de-guadalajara-cierra-su-40-edicion-y-llega-por-primera-vez-al-millon-de-visitantes/",
+                  "title": "FIL de Guadalajara cierra su 40 edición y llega por primera vez al millón de visitantes"
+                }
+              ]
+            },
+            {
+              "title_ko": "아이티 갱단 소탕 작전, 카르푸르 일대 탈환·종합병원 재개…선거는 2027년 7월로 조정",
+              "title_orig": "En Haití, ofensiva contra las pandillas recupera terreno, pero la crisis sigue lejos de terminar",
+              "summary": "12월 3일 아이티와 엘살바도르 합동작전으로 카르푸르 지역과 해안경비대 본부를 확보했고, 아이티 육군은 국립교도소를 되찾았다고 발표했다. 포르토프랭스 종합병원은 2년여 만에 단계적으로 문을 열어 첫날 100여 명을 진료했다. IOM 집계 국내 실향민은 약 150만 명이며, 선거는 치안 조건부로 2027년 7월 18일(1차)로 재조정됐다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-03",
+              "links": [
+                {
+                  "outlet": "Relámpago Informativo",
+                  "url": "https://www.relampagoinformativo.net/internacionales/2026/12/en-haiti-ofensiva-contra-las-pandillas-recupera-terreno-pero-la-crisis-sigue-lejos-de-terminar/",
+                  "title": "En Haití, ofensiva contra las pandillas recupera terreno, pero la crisis sigue lejos de terminar"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "에콰도르 폭우 산사태로 어린이 5명 사망…엘니뇨 경보 이후 폭우 사망 40명",
+              "title_orig": "Mueren cinco niños tras un deslizamiento de tierra durante las tormentas en Ecuador",
+              "summary": "산토도밍고데로스치치라스에서 집이 매몰돼 4개월부터 14세까지 어린이 5명이 숨졌다. 국가위험관리국 보고서(12월 5일 기준)는 8월 말 엘니뇨 적색경보 이후 폭우 관련 사망자가 40명이라고 밝혔다. 마나비주 산비센테에서는 시신이 잇따라 수습되고 실종자가 있으며 에스메랄다스에서는 강이 범람해 대규모 침수가 났다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/america/agencias/2026/12/06/mueren-cinco-ninos-tras-un-deslizamiento-de-tierra-durante-las-tormentas-en-ecuador/",
+                  "title": "Mueren cinco niños tras un deslizamiento de tierra durante las tormentas en Ecuador"
+                },
+                {
+                  "outlet": "Primicias",
+                  "url": "https://www.primicias.ec/sociedad/elnino-ecuador-lluvias-emergencias-inundaciones-afectados-sanvicente-manabi-6diciembre-138757/",
+                  "title": "El Niño en Ecuador: lluvias, emergencias e inundaciones"
+                }
+              ]
+            },
+            {
+              "title_ko": "콜롬비아 카사나레서 ELN 폭발물 매복…군인 2명 사망",
+              "title_orig": "Dos militares asesinados con explosivos en una emboscada del ELN en el este de Colombia",
+              "summary": "카사나레주 아토코로살 농촌 지역에서 폭발물 매복 공격으로 군인 2명이 숨졌다. 육군 제16여단은 ELN 동부 전선의 소행으로 보고 있다고 밝혔다. 데 라 에스프리야 정부 출범 이후에도 무장단체 공격이 이어지고 있다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "El Comercio",
+                  "url": "https://elcomercio.pe/mundo/latinoamerica/dos-militares-asesinados-con-explosivos-en-una-emboscada-del-eln-en-el-este-de-colombia-abelardo-de-la-espriella-ultimas-noticia/",
+                  "title": "Dos militares asesinados con explosivos en una emboscada del ELN en el este de Colombia"
+                }
+              ]
+            },
+            {
+              "title_ko": "마두로 체포 기밀로 폴리마켓 베팅 의혹…미 특수전 부대 상사 뉴욕서 재판 시작",
+              "title_orig": "Comenzó en Nueva York el juicio al sargento acusado de ganar USD 400.000 con apuestas sobre Maduro",
+              "summary": "피고인 개넌 밴다이크(38) 상사는 마두로 체포 작전 관련 기밀 정보를 이용해 예측시장에서 이익을 얻었다는 5개 혐의를 모두 부인하고 있다. 검찰은 그가 13건의 거래로 약 41만 달러의 이익을 얻었다고 주장한다. 12월 7일 배심원 선정이 시작됐고 재판은 2주 미만 걸릴 것으로 예상된다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/estados-unidos/2026/12/07/comenzo-en-nueva-york-el-juicio-al-sargento-acusado-de-ganar-usd-400000-con-apuestas-sobre-maduro/",
+                  "title": "Comenzó en Nueva York el juicio al sargento acusado de ganar USD 400.000 con apuestas sobre Maduro"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "middle-east",
+      "part": "2. 권역별 뉴스",
+      "name": "6) 중동",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "이스라엘 의회, 1주일 내 아이젠코트 정부 신임투표…소수 정부 vs 이탈표 변수",
+              "title_orig": "Ex-general Eisenkot forms Israeli government. What's next?",
+              "summary": "크네세트 의장은 12월 7일 아이젠코트 정부에 대한 신임투표를 일주일 안에 열겠다고 밝혔다. 단순 과반이면 되는데 타임스오브이스라엘은 지지 47석 안팎의 소수 정부라고 전했고, 라암은 찬성, 공동목록은 기권이 예상된다. 정통파 UTJ와 신학생 징집 면제 협상이 변수이며 표결이 무산되면 90일 안에 총선을 치러야 한다. 네타냐후는 표결 전까지 임시 총리다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/amp/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next",
+                  "title": "Ex-general Eisenkot forms Israeli government. What's next?"
+                },
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/eisenkot-announced-he-formed-a-government-what-happens-now/",
+                  "title": "Eisenkot announced he formed a government. What happens now?"
+                }
+              ]
+            },
+            {
+              "title_ko": "이란 원자력청장 \"최고지도자, 미국과 핵 협상 허가 안 해\"…협상 교착",
+              "title_orig": "Iran's Supreme Leader Has Not Authorized Nuclear Talks With US, Says Atomic Energy Chief",
+              "summary": "모하마드 에슬라미 이란원자력청장은 국영TV에서 미국이 협상을 원하지만 최고지도자의 허락이 아직 없다고 말했다. 이란 외무부 대변인은 미국의 해상 봉쇄가 풀려야 협상이 가능하다고 주장하는 반면, 미국은 농축 제한을 요구하고 있다. 국제원자력기구는 약 18개월째 농축우라늄 비축량 정보를 받지 못했다고 밝혔다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "RFE/RL",
+                  "url": "https://rferl.org/a/iran-us-talks-nuclear-program/33915110.html",
+                  "title": "Iran's Supreme Leader Has Not Authorized Nuclear Talks With US, Says Atomic Energy Chief"
+                }
+              ]
+            },
+            {
+              "title_ko": "시리아 샤라 대통령 \"이스라엘 차기 정부가 네타냐후 정책 바로잡길\"…튀르키예 외무 \"불안정 전략 버려야\"",
+              "title_orig": "Syria hopes next Israeli gov't will correct Netanyahu's policies, Ahmed al-Sharaa says",
+              "summary": "샤라 대통령은 도하 포럼에서 이스라엘 차기 총리가 가자·서안·남레바논·남시리아에서의 정책 오류를 바로잡기를 바란다고 말하고, 1974년 철군협정은 지킬 의사가 있다고 했다. 피단 튀르키예 외무장관은 이스라엘 새 정부가 지역 불안정 전략을 버려야 한다고 촉구했다. 모두 당사자 발언이다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "The Jerusalem Post",
+                  "url": "https://www.jpost.com/middle-east/article-917278",
+                  "title": "Syria hopes next Israeli gov't will correct Netanyahu's policies, Ahmed al-Sharaa says"
+                },
+                {
+                  "outlet": "Türkiye Today",
+                  "url": "https://www.turkiyetoday.com/nation/turkiyes-top-diplomat-urges-new-israeli-government-to-drop-instability-strategy-3233991",
+                  "title": "Türkiye's top diplomat urges new Israeli government to drop 'instability' strategy"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘·레바논 군 대표단, 목요일 미 중재 화상회의…헤즈볼라 무장해제 시범사업 점검",
+              "title_orig": "Israel, Lebanon military delegations to meet on Hezbollah disarmament",
+              "summary": "양국 군 대표단은 12월 10일 줌 화상으로 만나 남레바논 헤즈볼라 무장해제 시범사업의 진행 상황을 점검한다. 미 국무부 관계자들은 지속적이고 검증 가능한 진전을 기대한다고 밝혔다. 카츠 이스라엘 국방장관은 레바논군이 배치 지역에서 헤즈볼라를 무장해제하지 못하고 있다고 주장했다.",
+              "published": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "The Jerusalem Post",
+                  "url": "https://www.jpost.com/israel-news/article-917441",
+                  "title": "Israel, Lebanon military delegations to meet on Hezbollah disarmament"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "이란 리알 달러당 약 300만으로 사상 최저…미 재무부 \"이란 경제 고립 성과\"",
+              "title_orig": "US Treasury says progress made in isolating Iran's economy",
+              "summary": "미 재무부는 12월 2일 석유·은행·항공·가상자산을 겨냥한 제재가 효과를 내고 있다고 밝혔고, 베센트 장관은 \"청구서가 돌아오고 있다\"고 말했다. 이란 리알은 달러당 약 300만 리알로 사상 최저 수준이며, 국제통화기금은 이란의 올해 성장률을 마이너스 7.6%로 전망한다. 이란은 해상 봉쇄와 제재 해제 없이는 협상이 어렵다는 입장이다.",
+              "published": "2026-12-02",
+              "event_date": "2026-12-02",
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/news/us/2026/12/02/iran-economy-war/",
+                  "title": "US Treasury says progress made in isolating Iran's economy"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "가자 피란촌 침수 1,569곳…현지 위원회, 재난지역 선포",
+              "title_orig": "Gaza displacement camps declared disaster zones after repeated flooding",
+              "summary": "가자 지역 겨울 비상위원회는 12월 7일 반복된 폭우로 침수된 피란촌을 재난지역으로 선포했다. 위원회 집계로 침수 지점은 901곳에서 1,569곳으로 늘었고 약 3만 7천 가구, 14만여 명이 피해를 봤다. 시민방위대는 구조 요청 3,537건을 접수했으며, 유엔 인도지원조정국(OCHA)은 2,200여 가구에 지원을 전달하고 공동급식소 일부를 재개했다고 밝혔다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/news/mena/2026/12/07/gaza-displacement-camps-declared-disaster-zones-after-repeated-flooding/",
+                  "title": "Gaza displacement camps declared disaster zones after repeated flooding"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "UAE 앞바다 유조선 잇따라 피격…선원 부상, 48시간 새 6척",
+              "title_orig": "Tankers off UAE coast hit by unidentified projectiles, UKMTO says",
+              "summary": "영국 해사무역작전센터(UKMTO)에 따르면 12월 4일 푸자이라 동쪽 해상에서 유조선이 미상 발사체에 맞아 기관실 화재로 선원이 다쳤고, 5일에도 인근 해상의 유조선 두 척이 피격됐다. 공격 주체는 확인되지 않았다. 해상정보업체는 이틀 사이 UAE 앞바다에서 유조선 6척이 공격받았다고 집계했다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "The Jerusalem Post",
+                  "url": "https://www.jpost.com/middle-east/article-917176",
+                  "title": "Tankers off UAE coast hit by unidentified projectiles, UKMTO says"
+                },
+                {
+                  "outlet": "Middle East Eye",
+                  "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-tanker-hit-unknown-projectile-uae-coast-crew-injured",
+                  "title": "UKMTO says tanker hit by unknown projectile off UAE coast, crew injured"
+                }
+              ]
+            },
+            {
+              "title_ko": "사우디 주도 연합 \"결정적 군사 대응\"…후티, 사우디 파라산섬 발전소 공격",
+              "title_orig": "Coalition: Farasan Island Power Generation Plant Attacked by Houthi Militia",
+              "summary": "사우디 주도 연합 대변인은 후티가 사우디 홍해안 파라산섬 발전소를 공격했으나 인명 피해는 없다고 밝혔다. 후티 측은 연합이 7개 주에서 128차례 공습했다고 주장했고, 예멘 정부 측은 후티 대상 공격으로 최소 101명이 숨졌다고 주장했다. 두 수치 모두 독립적으로 검증되지 않았다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "Asharq Al-Awsat",
+                  "url": "https://english.aawsat.com/gulf/5349901-coalition-farasan-island-power-generation-plant-attacked-houthi-militia",
+                  "title": "Coalition: Farasan Island Power Generation Plant Attacked by Houthi Militia"
+                },
+                {
+                  "outlet": "Middle East Eye",
+                  "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-carried-out-128-attacks-seven-governorates-houthis",
+                  "title": "Saudi-led coalition carried out 128 attacks in seven governorates, Houthis say"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘군, 가자시티 공습…최소 2명 사망",
+              "title_orig": "Israeli air strike in Gaza kills at least two Palestinians",
+              "summary": "12월 7일 새벽 가자시티 셰이크 라드완 지역 공습으로 최소 2명이 숨졌다. 이스라엘 공영방송 칸은 표적이 하마스 자발리아 대대 부지휘관이라고 보도했다. 가자 보건부는 2025년 10월 휴전 이후 이스라엘 공격으로 숨진 사람이 최소 1,739명이라고 밝혔다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians",
+                  "title": "Israeli air strike in Gaza kills at least two Palestinians"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "africa",
+      "part": "2. 권역별 뉴스",
+      "name": "7) 아프리카",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "티그라이 세력 \"정부군 19명 사살·드론 42대 격추\" 주장…에티오피아 북부 교전 재개",
+              "title_orig": "Tigray forces claim killing 19 Ethiopian soldiers, downing 42 drones amid renewed fighting",
+              "summary": "티그라이 측 방송은 12월 7일 중부 티그라이에서 정부군 차량 매복으로 19명이 숨졌고 닷새 동안 드론 42대를 격추했다고 주장했다. 모두 독립적으로 검증되지 않았으며 연방정부는 논평하지 않았다. 2022년 프리토리아 평화협정이 흔들리고 에리트레아와의 접경 긴장이 커지고 있다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "Anadolu (A News)",
+                  "url": "https://www.anews.com.tr/world/2026/12/07/tigray-forces-claim-killing-19-ethiopian-soldiers-downing-42-drones-amid-renewed-fighting",
+                  "title": "Tigray forces claim killing 19 Ethiopian soldiers, downing 42 drones amid renewed fighting"
+                }
+              ]
+            },
+            {
+              "title_ko": "라마포사 \"2027년 ANC 대표 3선 불출마…당이 물러나라면 따르겠다\"",
+              "title_orig": "'When they say go, I say yes': Ramaphosa on possible ANC recall",
+              "summary": "라마포사 대통령은 주말 SABC 인터뷰에서 2027년 12월 ANC 전국대회에 다시 출마하지 않겠다고 밝혔다. 두 번의 임기를 마치면 다음 사람에게 넘겨야 한다며, 2029년 임기 만료 전이라도 ANC가 교체를 결정하면 받아들이겠다고 말했다. 본인 발언이며 정확한 방영 시점은 기사에 명시되지 않았다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "The Mercury",
+                  "url": "https://themercury.co.za/news/2026-12-07-when-they-say-go-i-say-yes-ramaphosa-on-possible-anc-recall/",
+                  "title": "'When they say go, I say yes': Ramaphosa on possible ANC recall"
+                }
+              ]
+            },
+            {
+              "title_ko": "나이지리아 티누부 대통령, 플라토주 습격 사망자 늘자 전면 수사·군사작전 지시",
+              "title_orig": "Plateau Killings: Tinubu orders investigation as death toll rises",
+              "summary": "대통령실은 12월 6일 성명에서 티누부 대통령이 전면 수사를 지시하고 육군·경찰·정보기관에 병력 증파와 강도 높은 작전을 명령했다고 밝혔다. 플라토주 주지사는 이동 제한령을 선포했다. 사망자 수는 지방정부 의장이 최소 80명, 청년단체가 98명이라고 주장해 엇갈린다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "Premium Times",
+                  "url": "https://www.premiumtimesng.com/news/headlines/930616-plateau-killings-tinubu-orders-investigation-as-death-toll-rises.html",
+                  "title": "Plateau Killings: Tinubu orders investigation as death toll rises"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "에티오피아, 유로본드 원금 12% 삭감 교환 제안…12월 11일 참여 마감·18일 정산 추진",
+              "title_orig": "Ethiopia Proposes 12% Eurobond Haircut to End Nearly Three-Year Default by Dec. 18",
+              "summary": "에티오피아 재무부는 10억 달러 유로본드를 2029년 만기 8억 8천만 달러 신규 채권으로 바꾸자고 제안했다. 쿠폰은 6.625%에서 6.15%로 낮추고 미지급 이자 약 9,937만 달러는 갚는다는 조건이다. 75% 이상 동의가 필요한데 채권단위원회는 약 45%를 지지했고, 12월 11일 참여 마감 뒤 18일 정산이 목표다.",
+              "published": "2026-11-27",
+              "event_date": "2026-11-25",
+              "links": [
+                {
+                  "outlet": "Ecofin Agency",
+                  "url": "https://www.ecofinagency.com/news-finances/2711-61233-ethiopia-proposes-12-eurobond-haircut-to-end-nearly-three-year-default-by-dec-18",
+                  "title": "Ethiopia Proposes 12% Eurobond Haircut to End Nearly Three-Year Default by Dec. 18"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "라마포사 \"약탈 문화재·조상 유해 반환 추진\"…아프리카 국가 공조 촉구",
+              "title_orig": "Govt committed to restitution of stolen cultural artefacts, ancestral human remains - Ramaphosa",
+              "summary": "라마포사 대통령은 12월 7일 주간 서한에서 식민·아파르트헤이트 시기에 들여온 소장품과 유해를 돌려주겠다고 약속했다. 문화유산 기관이 출처를 재검토 중이며 사설 박물관·대학·수집가의 협조도 요청했다. 유럽으로 반출된 유물에 대해서는 아프리카 국가들이 공동으로 대응하자고 촉구했다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "EWN",
+                  "url": "https://www.ewn.co.za/2026/12/07/govt-committed-to-restitution-of-stolen-cultural-artefacts-ancestral-human-remains-ramaphosa",
+                  "title": "Govt committed to restitution of stolen cultural artefacts, ancestral human remains - Ramaphosa"
+                }
+              ]
+            },
+            {
+              "title_ko": "소말리아 홍수·엘니뇨 속 콜레라 의심 사례 3주간 60% 급증…주간 2,514건",
+              "title_orig": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+              "summary": "세계보건기구는 소말리아의 콜레라·급성 수성 설사 의심 환자가 3주 만에 60% 이상 늘어 주간 2,514건으로 올해 최고를 기록했다고 밝혔다. 바이도아에서는 일주일 새 9명이 숨졌고, 10월 초 이후 홍수로 1만 5천 명 넘게 집을 잃었다. 의료시설은 정상 가동이 약 3분의 1에 그치고 인도적 대응 계획은 36%만 재원이 확보됐다.",
+              "published": "2026-12-04",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "UN News",
+                  "url": "https://news.un.org/en/story/2026/12/1168932",
+                  "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis"
+                }
+              ]
+            },
+            {
+              "title_ko": "세네갈축구협회, CAF 어워즈 투표·결과 공식 이의 제기",
+              "title_orig": "CAF Awards 2026: Senegal lodge formal protest over voting and results",
+              "summary": "세네갈축구협회는 2026 CAF 어워즈의 투표 투명성 등에 대해 공식 이의를 제기했다. 스포츠중재재판소가 세네갈의 아프리카 챔피언 타이틀을 회복시킨 뒤에도 투표가 재개되지 않았고, 후보 6명이 올랐는데도 수상자가 없었다고 문제 삼았다. 사디오 마네의 시상식 참석 과정의 조직 문제도 거론했으며 CAF의 공식 입장은 기사에 나오지 않았다.",
+              "published": "2026-12-06",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "The News Chronicle",
+                  "url": "https://thenews-chronicle.com/senegal-take-caf-to-task-over-2026-awards-demand-explanations/",
+                  "title": "Senegal Take CAF to Task Over 2026 Awards, Demand Explanations"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "나이지리아 플라토주 마을 연쇄 습격, 최소 80~98명 사망…가옥 2천여 채 파괴",
+              "title_orig": "Plateau attacks: 98 killed, 2,000 homes destroyed as imams, children shelter fleeing residents",
+              "summary": "12월 4~5일 플라토주 바르킨 라디 지방정부 지역 여러 마을이 무장 공격을 받았다. 지방정부 의장은 최소 80명 사망을, 청년단체는 98명 사망과 가옥 2천여 채 파괴를 주장했으며 대통령실은 보안요원 5명도 숨졌다고 밝혔다. 사망자 수는 출처마다 다르고 독립적으로 확인되지 않았다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "Premium Times",
+                  "url": "https://www.premiumtimesng.com/news/headlines/930627-plateau-attacks-98-killed-2000-homes-destroyed-as-imams-children-shelter-fleeing-residents.html",
+                  "title": "Plateau attacks: 98 killed, 2,000 homes destroyed as imams, children shelter fleeing residents"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

@@ -11,5 +11,18 @@
       "미국: 셧다운 협상(Reuters·JPost 12/6)은 Morning 이전 보도·같은 사건이라 제외. 캐나다 보궐선거 결과는 현지 투표 마감 전이라 미포함. 연준 압박 건은 Morning 경제 섹션의 FOMC 전망과 별개의 새 사실(트럼프 게시글)이며 TheStreet 단독 링크(Yahoo·StockTwits 재게재, investinglive 제외). 트럼프 게시 시각은 12/6 오전 10시경(미 동부), 보도는 12/7 한국시간 오전",
       "TheStreet는 GUIDE 2-2 제외 목록에 없으나 금융 전문 매체라 단독 출처 점검 필요. 열리지 않은 주소: thehill.com(client_error)"
     ]
+  },
+  "part2": {
+    "status": "partial",
+    "startedAt": "2026-12-07T14:59:00+09:00",
+    "finishedAt": "2026-12-07T15:09:50+09:00",
+    "notes": [
+      "새 기사 15건, 업데이트 3건, 빈 그룹 6개. 아태 5·3·0·4, 동유럽 4·0·0·0, 서유럽 1·1·0·0",
+      "기준: reports/2026-12-07.json(Morning, generatedAt 06:30 KST). 월요일, 보조 에이전트 3개(일본/나머지 아태/유럽), extended 검색 합계 약 92회(일본 에이전트 32회로 한도 2회 초과), 2차 검색 없음",
+      "일본: 참의원 소비세 특위 총리 답변·회기 연장·내각지지율·일본은행·엔화(Nikkei 12시 외환은 robots 차단·제목만 확인)·닛케이 종가는 본문 확인 불가로 미포함. 닛케이 오전장은 Daily Sports Online(공동통신 배포) 단독 출처. 방위비는 새 사실 없음",
+      "한국: 코스피·환율은 장중 기록(13:50 기준)이며 마감값은 evening-part4에서 확인 필요. 리얼미터 조사(12/7 08:01 게시)는 Morning 이후로 판단. 한국갤럽·한국은행 새 소식 없음. 호주 녹색당 공식 야당 분석(ABC)·대만 칩 수출통제(Taipei Times)는 Morning 이전 게시라 제외. 인도·동남아는 신뢰 매체 신규 기사 확인 못함",
+      "유럽: 영국 하원 유럽 파트너십 법안 표결은 신뢰 매체 원문 없어(집계 사이트뿐) 제외. 작센안할트 총리선거(Berliner Zeitung 12/7 06:13 KST)·독일 연금개혁(Handelsblatt)은 Morning 이전 게시라 제외. 미 정부기 모스크바 착륙·IMF 16억 달러 합의(Kyiv Independent)는 06:30 KST 이전 게시라 제외. 서유럽 이탈리아·스페인·ECB·파업·사건사고는 새 사실 없음",
+      "출처 점검: Kyiv Independent 동유럽 3건(RFE/RL·RTÉ와 함께 게재), SIPRI는 기관 원자료, 세이프타임즈는 전문 안전 매체(파이낸셜뉴스 병기). 열리지 않은 주소: nikkei.com 외환 기사, japantimes.co.jp, tokyo-np/chunichi 등 robots 차단, asia.nikkei.com, nate 뉴스, intellinews"
+    ]
   }
 }

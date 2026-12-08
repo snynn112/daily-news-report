@@ -1,0 +1,686 @@
+{
+  "date": "2026-12-09",
+  "part": 3,
+  "generatedAt": "2026-12-09T05:35:52+09:00",
+  "sections": [
+    {
+      "id": "latam",
+      "part": "2. 권역별 뉴스",
+      "name": "5) 중남미",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "룰라 정부, 2027년 최대 1000억 헤알 규모 2차 재정 조정안 발표",
+              "title_orig": "Entenda 2ª fase do ajuste fiscal de Lula, que tem trava mais dura para gastos e corte de emendas",
+              "summary": "브라질 정부가 12월 7일 2027년 기준 최대 1000억 헤알(지출 감축 약 780억, 세수 증대 약 220억) 규모의 2차 재정 조정안을 내놓았다. 부채가 늘면 실질 지출 증가율을 1.8% 미만으로 묶고 의원 수정예산을 30% 줄이며, 은행 CSLL 세율을 20%에서 25%로 올리고 빅테크 대상 부담금을 새로 만든다. 일부 조치는 헌법개정안과 법률안으로 의회 승인이 필요하며, 룰라 대통령은 루이스 카를루스 트라부쿠를 내년 1월부터 재무장관으로 지명했다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "A Gazeta",
+                  "url": "https://www.agazeta.com.br/brasil/entenda-2-fase-do-ajuste-fiscal-de-lula-que-tem-trava-mais-dura-para-gastos-e-corte-de-emendas-1226",
+                  "title": "Entenda 2ª fase do ajuste fiscal de Lula, que tem trava mais dura para gastos e corte de emendas"
+                },
+                {
+                  "outlet": "NC News",
+                  "url": "https://ncnews.com.br/2026/12/08/copom-mantem-selic-pacote-fiscal-trabuco/",
+                  "title": "Pacote fiscal e chegada de Trabuco à Fazenda antecedem última decisão do Copom em 2026"
+                }
+              ]
+            },
+            {
+              "title_ko": "페루 하원, 에스파 외교장관 불신임 12월 10일 표결… 가결 전망",
+              "title_orig": "Censura a Carlos Espá: Cámara de Diputados tendría los votos para removerlo de la Cancillería",
+              "summary": "페루 하원에서 야권이 카를로스 에스파 외교장관 문책 결의안을 12월 10일 표결에 부칠 예정이다. 라 레푸블리카는 발의 3개 블록의 56표에 부엔고비에르노 18표가 합류해 74표가 되면서 가결선 66표를 넘을 것으로 전했다. 야권은 교황 레오 14세 방문 미사 운영 차질과 약 1100만 솔 지출을 문제 삼고 있다.",
+              "published": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "La República",
+                  "url": "https://larepublica.pe/politica/2026/12/08/censura-a-carlos-espa-camara-de-diputados-tendrian-los-votos-para-removerlo-de-la-cancilleria-hnews-155152",
+                  "title": "Censura a Carlos Espá: Cámara de Diputados tendría los votos para removerlo de la Cancillería"
+                }
+              ]
+            },
+            {
+              "title_ko": "멕시코 상원, 고액 의료보험 규제안 표결 지연… 셰인바움 보험사 의견 청취 요청",
+              "title_orig": "Alargan en Senado quitar freno a reforma contra abusos en seguros",
+              "summary": "하원이 만장일치로 통과시킨 고액 의료보험 규제안은 가입자 이동성 보장과 보험료 인상 사유 설명 의무 등을 담고 있다. 셰인바움 대통령이 보험사 의견을 듣겠다며 본회의 논의 연기를 요청했고 상원 위원회 표결은 12월 7일에서 8일로 미뤄졌다. 보험업계는 상원 일부 그룹을 상대로 로비를 벌이고 있다.",
+              "published": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "La Razón de México",
+                  "url": "https://www.razon.com.mx/mexico/2026/12/07/alargan-en-senado-quitar-freno-a-reforma-contra-abusos-en-seguros/",
+                  "title": "Alargan en Senado quitar freno a reforma contra abusos en seguros"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "콜롬비아 11월 물가 6.62%… 중앙은행 목표 크게 웃돌아",
+              "title_orig": "Salario mínimo de 2027: el Dane reveló el dato de inflación de noviembre de 2026",
+              "summary": "콜롬비아 통계청(DANE)은 11월 연간 물가상승률이 6.62%로 전년 같은 달 5.30%보다 1.32%포인트 높아졌다고 발표했다. 중앙은행의 목표 범위 2~4%를 크게 웃돌며 기준금리는 12.25%다. 이 수치는 2027년 최저임금을 두고 노사가 벌일 협상의 기준이 된다.",
+              "published": "2026-12-07",
+              "figure": "6.62% (2026년 11월, 전년동월비)",
+              "source": "콜롬비아 통계청(DANE)",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/colombia/2026/12/07/salario-minimo-de-2027-el-dane-revelo-el-dato-de-inflacion-de-noviembre-de-2026-clave-para-el-aumento-del-sueldo-de-millones-de-trabajadores/",
+                  "title": "Salario mínimo de 2027: el Dane reveló el dato de inflación de noviembre de 2026"
+                }
+              ]
+            },
+            {
+              "title_ko": "멕시코, 2027년 최저임금 10.5% 인상… 기업계는 고용·물가 우려",
+              "title_orig": "Sheinbaum defiende alza al salario mínimo tras advertencia de empresarios: “Seguirá aumentando”",
+              "summary": "셰인바움 대통령은 12월 7일 정례 회견에서 2027년 최저임금을 일반 지역 기준 10.5% 올리겠다고 발표하며 만장일치 합의였다고 설명했다. 일반 지역 일급은 348.12페소가 되고 노동부 장관은 740만 명이 혜택을 본다고 밝혔다. 기업협의회(CCE)와 코파르멕스는 인상을 지지하면서도 실업·비공식 고용·물가와 중소기업 부담을 우려했고, 셰인바움은 물가 상승 없이 올려 왔다며 2030년까지 기초 식료품 바구니 2.5개를 살 수 있게 하겠다고 말했다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "El Financiero",
+                  "url": "https://www.elfinanciero.com.mx/nacional/2026/12/07/salario-minimo-2027-en-cuanto-queda-con-el-aumento-de-105-por-ciento/",
+                  "title": "Salario mínimo 2027: ¿En cuánto queda con el aumento de 10.5%?"
+                },
+                {
+                  "outlet": "Expansión",
+                  "url": "https://politica.expansion.mx/presidencia/2026/12/08/sheinbaum-aumento-salario-minimo-empresarios",
+                  "title": "Sheinbaum defiende alza al salario mínimo tras advertencia de empresarios: “Seguirá aumentando”"
+                }
+              ]
+            },
+            {
+              "title_ko": "멕시코 페소 4거래일 연속 약세… 달러당 19.93페소",
+              "title_orig": "Peso va por su cuarta jornada de pérdidas; precio del dólar hoy 8 de diciembre de 2026",
+              "summary": "12월 8일 멕시코 페소는 달러당 19.9337페소로 전일 19.7820페소보다 0.57% 약해지며 4거래일 연속 하락했다. 작년 4월 이후 가장 낮은 수준이다. 글로벌 달러 강세와 12월 9일 미 연준 금리 결정을 앞둔 경계감이 배경으로 꼽혔고, 멕시코 11월 물가 발표는 12월 10일 예정이다.",
+              "published": "2026-12-08",
+              "figure": "19.9337페소/달러 (2026-12-08, 전일 19.7820)",
+              "source": "Excélsior(Banco Base·Monex 인용)",
+              "links": [
+                {
+                  "outlet": "Excélsior",
+                  "url": "https://www.excelsior.com.mx/finanzas/precio-dolar-hoy-tipo-cambio-bancos-mexico-8-diciembre-2026",
+                  "title": "Peso va por su cuarta jornada de pérdidas; precio del dólar hoy 8 de diciembre de 2026"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "볼리비아 파스 대통령 \"연료 공급·가격은 미해결 과제\"… 운수노조 디젤 보조금 폐지 항의",
+              "title_orig": "Paz reconoce que abastecimiento de combustibles es un 'pendiente' del Gobierno boliviano",
+              "summary": "로드리고 파스 대통령은 12월 7일 취임 1년 점검 회의 뒤 연료 공급과 가격 정책이 \"미해결 과제\"라고 인정했다. 정부가 9월 디젤 보조금을 전면 폐지하자 운수노조가 폐지령 무효화를 요구해 12월 8일 정부와 면담하기로 했고, 농민·협동조합 광부·에보 모랄레스 계열 노조도 시위를 예고했다. 정부는 IMF와의 약속에 따라 2027년부터 보조금을 완전히 없앨 계획이다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/america/agencias/2026/12/08/paz-reconoce-que-abastecimiento-de-combustibles-es-un-pendiente-del-gobierno-boliviano/",
+                  "title": "Paz reconoce que abastecimiento de combustibles es un 'pendiente' del Gobierno boliviano"
+                }
+              ]
+            },
+            {
+              "title_ko": "에콰도르 노조·사회단체, 12월 10일 전국 동원 예고… 노보아 정부 긴급경제법 반발",
+              "title_orig": "Estas son las organizaciones políticas y sociales que anuncian una movilización en Ecuador para el 10 de diciembre",
+              "summary": "에콰도르 노동단체 연합(FUT)이 12월 10일 전국 동원을 예고했고 우니닫 포풀라르와 학생·교사·보건 단체가 합류하기로 했다. 노보아 대통령이 의회에 보낸 긴급경제법이 13·14월급 성격의 데시모와 학교 보너스에 사회보장기구(IESS) 기여금을 물리는 내용이어서 반발이 나온다. 우니닫 포풀라르는 이를 \"강경 긴축 패키지\"라고 비판했고, 의회 경제위원장은 주말에 1차 토론용 보고서를 쓰겠다고 밝혔다.",
+              "published": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "Primicias",
+                  "url": "https://www.primicias.ec/politica/unidad-popular-movilizacion-protesta-fut-ley-urgente-iess-decimos-ecuador-138878/",
+                  "title": "Estas son las organizaciones políticas y sociales que anuncian una movilización en Ecuador para el 10 de diciembre"
+                }
+              ]
+            },
+            {
+              "title_ko": "페루 하원 위원회, 카스티요 사면안 표결 못 하고 산회",
+              "title_orig": "Se cae amnistía a Pedro Castillo: Comisión de Diputados levanta sesión sin votar dictamen por falta de apoyo",
+              "summary": "페루 하원 사법·인권위원회가 2022년 12월~2023년 1월 사태를 대상으로 한 사면안을 지지 부족으로 표결 없이 산회했다. 집단학살·반인도범죄·국가 요원의 중대 인권침해는 사면에서 제외하는 조항이 있었고, 지지한 것은 훈토스 포르 엘 페루와 오브라스 의원 1명뿐이었다. 푸에르사 포풀라르는 반대, 레노바시온 포풀라르는 여섯 가지 이의를 냈으며 사법부·검찰·법무부 의견은 아직 오지 않았다. 카스티요 전 대통령은 11년 5개월 형에 항소 중이다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/peru/2026/12/08/se-cae-amnistia-a-pedro-castillo-comision-de-diputados-levanta-sesion-sin-votar-dictamen-por-falta-de-apoyo/",
+                  "title": "Se cae amnistía a Pedro Castillo: Comisión de Diputados levanta sesión sin votar dictamen por falta de apoyo"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "멕시코 시날로아서 24시간 새 8명 피살… 셰인바움 마사틀란 방문",
+              "title_orig": "Sinaloa suma ocho asesinatos en menos de 24 horas; Sheinbaum visita Mazatlán en medio de la violencia",
+              "summary": "12월 7일부터 8일 새벽 사이 시날로아주에서 8명이 숨졌다. 엘로사리오에서 훼손된 시신 2구가 발견됐고 에스쿠이나파에서는 보건 당국 직원이 사무실 안에서 총격을 받았으며, 연방군은 쿨리아칸 남쪽 활주로에서 경비행기 7대 이상과 탄창을 압수했다. 셰인바움 대통령은 마사틀란을 찾아 순찰차를 전달했고, 앞서 5일에는 콩코르디아에서 공격받은 해군·치안 인력이 연방군 대응으로 공격자 8명을 사살했다고 인포바이가 전했다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "UnoTV",
+                  "url": "https://www.unotv.com/estados/sinaloa/sinaloa-suma-ocho-asesinatos-en-menos-de-24-horas-sheinbaum-visita-mazatlan-en-medio-de-la-violencia/",
+                  "title": "Sinaloa suma ocho asesinatos en menos de 24 horas; Sheinbaum visita Mazatlán en medio de la violencia"
+                },
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/mexico/2026/12/07/sinaloa-registra-nuevos-hechos-violentos-tras-operativos-contra-los-chapitos/",
+                  "title": "Sinaloa registra nuevos hechos violentos tras operativos contra Los Chapitos"
+                }
+              ]
+            },
+            {
+              "title_ko": "콜롬비아 카사나레서 ELN 매복으로 군인 2명 사망… 수력발전소도 폭발물 공격",
+              "title_orig": "Colombia: el ELN mata a dos soldados en Casanare, según el Ejército, y un atentado para la central Alto Tuluá",
+              "summary": "콜롬비아 군은 12월 6일 카사나레주 아토코로살에서 폭발물 매복으로 기병 군인 2명이 숨졌고 ELN 소행으로 본다고 밝혔다. 12월 3일에는 발레델카우카주 알토 투루아 수력발전소(19.9MW) 취수 구역에서 폭발물 공격이 있어 부상자는 없었지만 운영사 셀시아가 가동을 멈췄다. 데라에스피에야 대통령은 \"후퇴도 휴전도 없을 것\"이라며 무장단체에 대한 공세를 강화하고 있다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "Estrella Digital",
+                  "url": "https://www.estrelladigital.es/mundo/colombia-eln-dos-soldados-muertos-casanare-atentado-central-alto-tulua-celsia/20261208083000454773.html",
+                  "title": "Colombia: el ELN mata a dos soldados en Casanare, según el Ejército, y un atentado para la central Alto Tuluá"
+                },
+                {
+                  "outlet": "El Universal",
+                  "url": "https://www.eluniversal.com.co/colombia/2026/12/06/ataque-del-eln-en-casanare-dejo-dos-soldados-muertos/",
+                  "title": "Ataque del ELN en Casanare dejó dos soldados muertos"
+                }
+              ]
+            },
+            {
+              "title_ko": "상파울루주 폭우, 12월 첫 주 6명 사망… 10월 중순 이후 18명",
+              "title_orig": "SP: em sete dias, dezembro já acumula 6 mortes em decorrência das chuvas",
+              "summary": "상파울루주에서 12월 1~7일 폭우로 6명이 숨졌다. 자우·린스·과라라페스·피라수누가·타루망 등에서 급류와 담장 붕괴로 사망자가 나왔고, 피라시카바 SP-147 도로에서 휩쓸린 남성 1명은 수색 중이다. 주 민방위는 10월 15일 이후 비 관련 사망을 18명으로 집계했으며, 12월 7일 0~9시 수도권 소방 출동은 229건이었다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "Metrópoles",
+                  "url": "https://www.metropoles.com/sao-paulo/sp-em-sete-dias-dezembro-ja-acumula-6-mortes-em-decorrencia-das-chuvas",
+                  "title": "SP: em sete dias, dezembro já acumula 6 mortes em decorrência das chuvas"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "middle-east",
+      "part": "2. 권역별 뉴스",
+      "name": "6) 중동",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "이스라엘 아이젠코트, 소수 정부 구성 통보… 크네세트 신임투표 14일까지",
+              "title_orig": "Ex-general Eisenkot forms Israeli government. What's next?",
+              "summary": "예샤르의 가디 아이젠코트 대표가 12월 6일 자정 시한 직전 헤르조그 대통령에게 정부 구성을 알렸다. 예시 아티드·이스라엘 베이테이누·민주당과 잠정 합의했고, 크네세트 신임투표는 12월 14일까지 열려야 한다. 타임스오브이스라엘은 확보 의석이 47석이며 아랍계 정당 19석은 외부에서 지지할 예정이라고 전했다. 네타냐후 총리는 아랍계 정당이 포함된 연정에 반대하는 시위를 촉구했고, 스모트리치 재무장관은 \"적에게 기대는 소수 정부\"라고 비난했다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/amp/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next",
+                  "title": "Ex-general Eisenkot forms Israeli government. What's next?"
+                },
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog-december-7-2026/",
+                  "title": "Liveblog December 7, 2026"
+                }
+              ]
+            },
+            {
+              "title_ko": "미·이란 협상 교착… 트럼프 \"이란은 길의 끝\", 아라그치 7개 조건 제시",
+              "title_orig": "Iran war live: Tehran wants real peace deal, missile downed over Riyadh",
+              "summary": "트럼프 대통령은 이란의 조건이 받아들일 수 없다며 영구적 핵 합의를 원한다고 말했다. 아라그치 이란 외무장관은 동결자금·제재 해제와 해상 봉쇄 종료 등 7개 조건을 미국이 충족하면 이틀 안에 호르무즈 해협을 다시 열 수 있다고 밝혔다. 이란 원자력기구 수장은 최고지도자가 핵 협상을 허가하지 않았다고 말했고, 국제원자력기구는 60% 농축 우라늄 약 440kg을 검증하지 못하고 있다. 유엔 안보리는 이란 핵 문제 회의를 11대 2로 열었으며 이란은 불참했다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+                  "title": "Iran war live: Tehran wants real peace deal, missile downed over Riyadh"
+                }
+              ]
+            },
+            {
+              "title_ko": "레바논 정부-헤즈볼라 대치 격화… 아운 대통령, 폭발물 사건 사법위원회 회부 서명",
+              "title_orig": "Lebanon braces for further unrest as Aoun signs Hezbollah case referral",
+              "summary": "조제프 아운 레바논 대통령이 12월 8일 헤즈볼라 연루 폭발물 밀반입 사건을 상고할 수 없는 사법위원회에 넘기는 법령에 서명했다. 10월 5일 검문소에서 반 톤 이상의 폭발물이 적발됐고 헤즈볼라 대원 13명이 기소됐다. 헤즈볼라는 폭발물이 자기 것이며 이스라엘 대응용이었다고 주장했고 지지자 시위로 보안군 부상자가 나왔는데, 부상자 수는 알자지라가 100명 이상, 더 내셔널이 정부 집계 80명 이상으로 전했다. 나와프 살람 총리는 이번 결정이 합헌이라고 말했다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/news/mena/2026/12/08/lebanon-braces-for-further-unrest-as-aoun-signs-hezbollah-case-referral/",
+                  "title": "Lebanon braces for further unrest as Aoun signs Hezbollah case referral"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-standoff-with-lebanese-government-escalates-as-protests-spread",
+                  "title": "Hezbollah standoff with Lebanese government escalates, as protests spread"
+                }
+              ]
+            },
+            {
+              "title_ko": "시리아 샤라 대통령, 요르단서 압둘라 2세·압바스와 회동",
+              "title_orig": "Syria's Al-Sharaa Meets Abdullah II, Abbas in Jordan",
+              "summary": "시리아의 아흐메드 샤라 대통령이 12월 7일 요르단 사해 지역의 \"전쟁 속 인간성 보존\" 회의 중 압둘라 2세 국왕과 안보·협력을 논의했다. 팔레스타인 자치정부 압바스 수반은 시리아의 주권과 영토 보전을 지지한다고 밝혔다고 시리아 국영 통신 SANA가 전했다. 영국 대변인은 교육 부문에 2500만 파운드를 약속하고 이스라엘의 남부 시리아 침투 중단을 촉구했다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "Asharq Al-Awsat",
+                  "url": "https://english.aawsat.com/arab-world/5350158-syria%E2%80%99s-al-sharaa-meets-abdullah-ii-abbas-jordan",
+                  "title": "Syria's Al-Sharaa Meets Abdullah II, Abbas in Jordan"
+                }
+              ]
+            },
+            {
+              "title_ko": "이라크, 바그다드·쿠르드 자치정부 국경 검문소 공동 점검위 구성",
+              "title_orig": "Baghdad and Erbil form joint committee to inspect Kurdistan border crossings",
+              "summary": "알리 알자이디 이라크 총리가 연방정부와 쿠르드 자치정부 공동위원회에 국경 검문소 점검을 지시했고 위원회는 5일 안에 보고서를 내야 한다. 정부 대변인은 비공식 통로 23곳이 석유 등 밀수에 이용됐다고 밝혔다. 12월 1일 1차 협의에서 4개 의제 중 3개에 이해가 이뤄졌으나 국경 군 배치는 이견이 남아 있고, 아라그치 이란 외무장관이 12월 9일 이라크를 방문할 예정이다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/news/mena/2026/12/08/baghdad-and-erbil-form-joint-committee-to-inspect-kurdistan-border-crossings/",
+                  "title": "Baghdad and Erbil form joint committee to inspect Kurdistan border crossings"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "국제유가 4거래일 연속 하락… 공급과잉 우려가 호르무즈 위험 압도",
+              "title_orig": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+              "summary": "브렌트유는 12월 8일 05:00 GMT 기준 0.3% 내린 배럴당 89.63달러, WTI는 81.26달러로 11월 24일 이후 최저를 기록하며 4거래일 연속 내렸다. OPEC+가 2027년에도 현 생산 할당을 유지한다는 러시아 부총리 발언과 사우디 아람코의 1월 아시아 판매가 인하가 하락 요인으로 꼽혔다. 미 전략비축유 재고는 2억6710만 배럴로 1982년 통계 이래 가장 적다.",
+              "published": "2026-12-08",
+              "figure": "브렌트 89.63달러·WTI 81.26달러 (2026-12-08 05:00 GMT)",
+              "source": "로이터 시황(Business Recorder 게재)",
+              "links": [
+                {
+                  "outlet": "Business Recorder",
+                  "url": "https://www.brecorder.com/news/40452589/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk",
+                  "title": "Oil extends decline as surplus concern outweighs Hormuz shipping risk"
+                }
+              ]
+            },
+            {
+              "title_ko": "미국, 이란 원유 유통망 추가 제재… 베센트 \"연말까지 석유 수입 소멸\"",
+              "title_orig": "US vows Iran won't sell a single drop of oil as it announces new sanctions",
+              "summary": "미 재무부는 러시아인 빅토르 바란스키와 연계된 이란산 원유 유통망과 선박 2척을 제재했다. 베센트 재무장관은 이란이 12월 말까지 석유 수입을 모두 잃을 것이라고 말했다. 이란 해상 원유 수출은 9월 이후 사실상 중단된 상태라는 것이 미국 측 설명이며, 이란 반관영 통신은 11월 물가가 연 91% 올랐고 리알이 달러당 300만 리알로 사상 최저라고 전했다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/news/us/2026/12/08/us-vows-iran-wont-sell-a-single-drop-of-oil-as-it-announces-new-sanctions/",
+                  "title": "US vows Iran won't sell a single drop of oil as it announces new sanctions"
+                }
+              ]
+            },
+            {
+              "title_ko": "이란 의원 \"에너지 부족으로 일자리 100만 개 위험\"… 겨울 가스 부족 우려",
+              "title_orig": "Iran president says economic hardships could trigger fresh protests in Iran",
+              "summary": "이란 의원 타헤리는 에너지 부족으로 일자리 100만 개 이상이 위험하다고 말했다. 가스공사 사장은 겨울철 가스 부족이 하루 4억㎥에 이를 것으로 예상했고, 철강 공장의 가스 공급이 25~40% 제한됐다. 시장분석업체 켑러는 이란이 8월 25일 이후 원유를 선적하지 못했고 12월 중순쯤이면 기존 판매 대금도 끊길 수 있다고 추정했다.",
+              "published": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "Iran International",
+                  "url": "https://www.iranintl.com/en/202612073771",
+                  "title": "Iran president says economic hardships could trigger fresh protests in Iran"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "반복된 침수로 가자 이재민촌 재난 지역 선포",
+              "title_orig": "Gaza displacement camps declared disaster zones after repeated flooding",
+              "summary": "가자 겨울 비상위원회가 이재민 거주 지역을 재난 지역으로 선포했다. 두 번째 폭풍으로 3만7000가구(약 14만4000명)가 피해를 입었고 천막 3만1000개 이상이 손상됐으며, 가자시 당국은 이스라엘군이 배수 펌프 수리를 막고 있다고 주장했다. 구호단체들은 오염수 속에서 호흡기·설사·피부질환과 뇌수막염 의심 사례가 번지고 있다고 밝혔다.",
+              "published": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/news/mena/2026/12/07/gaza-displacement-camps-declared-disaster-zones-after-repeated-flooding/",
+                  "title": "Gaza displacement camps declared disaster zones after repeated flooding"
+                }
+              ]
+            },
+            {
+              "title_ko": "아이젠코트-초정통파 징병 합의 초안 유출… 예시바 학생 영구 면제 포함 논란",
+              "title_orig": "Leaked draft of Eisenkot-Haredi deal: yeshiva students would receive permanent military service exemptions",
+              "summary": "유출된 문서에는 토라 전업 학생이 공부하는 동안 입영을 미루다 법이 정한 나이에 병역을 면제받는 내용이 담겼다. 2개월 안에 공동위원회가 국방복무법 개정안을 제안하고 정부 출범 120일 안에 1독회를 연다는 일정도 적혀 있다. 아이젠코트의 예샤르 측은 \"현재 협상 중인 틀이 아니다\"라며 부인했다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "Ynet",
+                  "url": "https://www.ynetnews.com/article/sjmik5sl7l",
+                  "title": "Leaked draft of Eisenkot-Haredi deal: yeshiva students would receive permanent military service exemptions"
+                }
+              ]
+            },
+            {
+              "title_ko": "이란, 독감 유행·난방가스 부족에 12월 9일 정부 기관 휴무",
+              "title_orig": "Iran Closes Govt Offices Citing Flu Outbreak, Shortage of Heating Gas",
+              "summary": "이란 정부는 독감 유행 확산을 막고 난방가스 공급을 유지하겠다며 12월 9일 수요일 정부 기관을 하루 쉬게 한다고 정부 대변인 파티메 모하제라니가 밝혔다. 최근 몇 주간 수백 명이 독감으로 입원했다는 이란 언론 보도가 있다. 가스 소비를 20% 줄이지 못하면 테헤란을 포함한 30개 주 가운데 최소 11개 주에서 난방가스가 제한될 수 있다고 경고했다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "Asharq Al-Awsat",
+                  "url": "https://english.aawsat.com/world/5350448-iran-closes-govt-offices-citing-flu-outbreak-shortage-heating-gas",
+                  "title": "Iran Closes Govt Offices Citing Flu Outbreak, Shortage of Heating Gas"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "후티, 리야드로 탄도미사일 발사… 사우디 연합군 요격",
+              "title_orig": "Saudi-Led Coalition Says It Downed Houthi Ballistic Missile Fired at Riyadh",
+              "summary": "사우디 주도 연합군 대변인은 12월 7일 늦게 후티 무장단체가 쏜 탄도미사일을 방공망이 요격해 파괴했다고 밝혔다. 리야드에서는 공습 경보가 울렸다 해제된 뒤 폭발음이 들렸고 이번 요격에 따른 피해는 전해지지 않았다. 사우디 당국은 전날 후티 드론이 리야드 파이살리아 타워를 공격해 제한적 피해가 났다고 밝혔으며, 후티 측 보건부 대변인은 사우디 공습으로 사나 시장 등에서 5명이 숨졌다고 주장했다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "The Defense Post",
+                  "url": "https://thedefensepost.com/2026/12/08/saudi-coalition-downed-houthi-missile/",
+                  "title": "Saudi-Led Coalition Says It Downed Houthi Ballistic Missile Fired at Riyadh"
+                }
+              ]
+            },
+            {
+              "title_ko": "가자 공습 이어져… 하마스 군사 수장 사망 발표 이어 가자시티서 최소 2명 사망",
+              "title_orig": "Israeli air strike in Gaza kills at least two Palestinians",
+              "summary": "12월 7일 새벽 가자시티 셰이크 라드완 지구 공습으로 최소 2명이 숨지고 여러 명이 중상을 입었으며, 이스라엘 공영방송 칸은 군이 하마스 자발리아 대대 부사령관을 겨냥했다고 보도했다. 이틀 전인 6일에는 이스라엘군과 신베트가 가자시티 공습으로 하마스 군사조직 수장을 살해했다고 발표했다. 가자 보건부는 2025년 10월 휴전 이후 이스라엘 공격으로 최소 1739명이 사망했다고 집계했다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians",
+                  "title": "Israeli air strike in Gaza kills at least two Palestinians"
+                },
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/israel-says-it-killed-latest-chief-of-hamas-military-wing-in-gaza-city-strike/",
+                  "title": "Israel says it killed latest chief of Hamas military wing in Gaza City strike"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "africa",
+      "part": "2. 권역별 뉴스",
+      "name": "7) 아프리카",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "수단 부르한 \"RSF와 화해 없다\"… 무장해제·UAE 지원 중단 요구",
+              "title_orig": "Sudan's Burhan demands RSF disarm, UAE end support",
+              "summary": "수단 군 수장 부르한 주권위원회 의장은 12월 7일 하르툼 연설에서 신속지원군(RSF)이 항복·무장해제하거나 군사적으로 패배해야 전쟁이 끝난다고 말했다. 군은 다르푸르와 코르도판으로 진격할 계획이며, 국제 중재자에게는 RSF 집결과 아랍에미리트의 RSF 지원 중단을 종전 조건으로 제시했다. UAE는 지원 의혹을 부인해 왔다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "Radio Tamazuj",
+                  "url": "https://www.radiotamazuj.org/en/news/article/sudans-burhan-demands-rsf-disarm-uae-end-support",
+                  "title": "Sudan's Burhan demands RSF disarm, UAE end support"
+                },
+                {
+                  "outlet": "Sudan Tribune",
+                  "url": "https://sudantribune.com/article/322117",
+                  "title": "Sudan's army chief rules out reconciliation with RSF, demands surrender"
+                }
+              ]
+            },
+            {
+              "title_ko": "소말리아 바이도아 사흘째 교전… 연방군-전 남서주 대통령 세력, 사망자 추정 엇갈려",
+              "title_orig": "Dozens reported killed in clashes in Somalia's Baidoa",
+              "summary": "12월 6일 시작된 교전에서 3월 연방군에 축출된 압디아지즈 라프타가렌 지지 세력과 연방군·남서주 병력이 남서주 사실상 수도 바이도아를 놓고 싸우고 있다. 사망자 추정은 20명에서 80명 가까이까지 엇갈리며 모두 독립적으로 검증되지 않았다. 라프타가렌 측은 \"중대한 성과\"를 주장했고 연방정부는 공식 입장을 내지 않았으며, 선거제 전환을 추진하는 하산 셰이크 대통령에 반발하는 주들이 있다는 배경이 있다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia",
+                  "title": "Dozens reported killed in second day of clashes in Somalia"
+                }
+              ]
+            },
+            {
+              "title_ko": "DR콩고 동부 교전 우비라 접근… 난민 부룬디로 유입",
+              "title_orig": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
+              "summary": "조지프 카빌라 전 대통령이 10월 12일 고마에서 출범시킨 FRN과 정부군의 교전이 우비라 인근으로 번지고 있다. FRN은 우비라 북쪽 약 65km의 루분기를 장악했고 국제구조위원회(IRC)는 월요일 이후 최소 1725명이 부룬디로 넘어갔다고 밝혔다. 정부는 FRN이 AFC-M23의 연속이라고 유엔 안보리에 알렸고, 군은 FRN 드론 공격으로 민간인 12명 이상이 숨졌다고 주장하나 FRN은 부인한다.",
+              "published": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira",
+                  "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "남아공 AGOA 퇴출 눈앞… 2027년 1월 1일 발효, 수출 타격 우려",
+              "title_orig": "Clinton opened the door to AGOA. Trump has shut it. What does South Africa stand to lose?",
+              "summary": "트럼프 대통령은 10월 28일 서한으로 남아공과 르완다를 아프리카성장기회법(AGOA) 혜택에서 제외한다고 통보했고 조치는 2027년 1월 1일 발효한다. 남아공의 AGOA 수출은 2024년 약 40억 달러에서 2025년 17억 달러로 줄었고, 서케이프주는 미국 무역에 직접 연결된 일자리가 1만1914개라고 보도됐다. 남아공 정부는 \"AGOA가 양국 관계의 전부는 아니다\"라는 입장이다.",
+              "published": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "explain.co.za",
+                  "url": "https://explain.co.za/2026/12/07/clinton-opened-the-door-to-agoa-trump-has-shut-it-what-does-south-africa-stand-to-lose/",
+                  "title": "Clinton opened the door to AGOA. Trump has shut it. What does South Africa stand to lose?"
+                },
+                {
+                  "outlet": "Mail & Guardian",
+                  "url": "https://mg.co.za/news/south-africa/2026-11-03-sa-challenges-trump-s-agoa-decision/",
+                  "title": "SA challenges Trump's AGOA decision"
+                }
+              ]
+            },
+            {
+              "title_ko": "케냐 투르카나 원유 첫 트럭 몸바사 도착… 12월 2일 상업 생산 개시",
+              "title_orig": "First trucks carrying Kenya's crude oil from Turkana arrive in Mombasa",
+              "summary": "루토 대통령이 12월 2일 투르카나 아모싱 1 유전에서 상업 생산을 시작했고, 첫 원유 수송 트럭이 사흘 만에 몸바사에 도착했다. 생산량은 처음 하루 약 2만 배럴에서 5만 배럴로 늘릴 계획이며 첫 수출은 2027년 3월을 목표로 한다. 유전은 걸프에너지의 자회사 아우론이 운영한다.",
+              "published": "2026-12-05",
+              "event_date": "2026-12-02",
+              "links": [
+                {
+                  "outlet": "The Star (Kenya)",
+                  "url": "https://www.the-star.co.ke/news/2026-12-05-first-trucks-carrying-kenyas-crude-oil-from-turkana-arrive-in-mombasa",
+                  "title": "First trucks carrying Kenya's crude oil from Turkana arrive in Mombasa"
+                }
+              ]
+            },
+            {
+              "title_ko": "나이지리아 오안도, 2038억 나이라 주주배정 증자 시작",
+              "title_orig": "Oando rights issue: new ₦203.8bn offer opens, shares at ₦50",
+              "summary": "나이지리아 에너지 기업 오안도가 12월 7일 2038억 나이라 규모의 주주배정 증자를 시작했다. 2주당 1주, 주당 50나이라 조건으로 최대 약 40.8억 주를 발행하며 나이지리아와 요하네스버그 증시에서 동시에 진행되고 청약은 2027년 1월 15일 마감한다. 조달 자금은 OML 60~63 광구 개발과 부채 상환, 운전자금에 쓰인다고 회사는 밝혔다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "Daily News Egypt",
+                  "url": "https://africa.dailynewsegypt.com/oando-rights-issue-203bn/",
+                  "title": "Oando rights issue: new ₦203.8bn offer opens, shares at ₦50"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "나이지리아 에볼라 종식 선언… DR콩고는 확진 1만2천 명 넘어",
+              "title_orig": "Government declares Nigeria Ebola-free after 42 days without infection",
+              "summary": "나이지리아 보건장관은 12월 7일 42일간의 감시 기간이 끝났다며 에볼라 종식을 선언했다. 미 질병통제예방센터(CDC)는 12월 5일 기준 확진 12,789명·사망 6,336명으로 집계했고 이 가운데 DR콩고가 12,758명·6,332명이다. 세계보건기구 사무총장은 동부 반군 교전 때문에 DR콩고 억제가 \"거의 불가능\"하다고 말했다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection",
+                  "title": "Government declares Nigeria Ebola-free after 42 days without infection"
+                },
+                {
+                  "outlet": "CDC",
+                  "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
+                  "title": "Ebola Situation Summary"
+                }
+              ]
+            },
+            {
+              "title_ko": "에티오피아 티그라이 식량위기 심화… 가뭄·작황 실패·재발한 교전",
+              "title_orig": "Drought, crop failures and renewed fighting deepen Tigray's food crisis",
+              "summary": "9월 합동평가는 티그라이에서 390만 명이 긴급 식량 지원이 필요하고 가축 약 353만 마리가 위험하다고 추정했다. 동티그라이 약 90만 명 가운데 80만 명 이상이 지원이 필요하다는 현지 보도도 있다. 기근 선포는 없고 기근조기경보시스템(FEWS NET)은 일부 지역을 IPC 3~4단계로 분류했으며, 아비 총리는 11월 26일 엘니뇨의 전국적 영향이 미미하다고 말했다.",
+              "published": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "Addis Standard",
+                  "url": "https://addisstandard.com/drought-crop-failures-and-renewed-fighting-deepen-tigrays-food-crisis/",
+                  "title": "Drought, crop failures and renewed fighting deepen Tigray's food crisis"
+                }
+              ]
+            },
+            {
+              "title_ko": "나이지리아 법원, 탐사언론인 소욤보·오주쿠 보석 허가… 조건부",
+              "title_orig": "Court grants Soyombo, Ojukwu bail with 'stringent' conditions",
+              "summary": "아부자 연방고등법원은 12월 8일 사이버스토킹 혐의로 기소된 탐사언론인 피사요 소욤보와 대니얼 오주쿠에게 각 1000만 나이라와 보증인 2명을 조건으로 보석을 허가했다. 여권을 제출해야 하고 재판이 끝날 때까지 기자회견과 소셜미디어 공개 발언이 금지되며, 다음 기일은 2027년 2월 23일이다. 검찰이 이의를 철회한 것은 연방 법무장관 개입 이후라고 ICIR은 전했다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "ICIR",
+                  "url": "https://www.icirnigeria.org/court-grants-fisayo-soyombo-daniel-ojukwus-bail-application-with-stringent-conditions/",
+                  "title": "Court grants Soyombo, Ojukwu bail with 'stringent' conditions"
+                }
+              ]
+            },
+            {
+              "title_ko": "짐바브웨, 영국 소재 조상 유해 12구 송환",
+              "title_orig": "Zimbabwe brings home remains of 12 ancestors held in British institutions",
+              "summary": "짐바브웨 정부는 12월 7일 영국 기관이 보관하던 조상 유해 12구가 돌아왔다고 밝혔고, 카젬베 카젬베 장관은 이를 \"중요한 이정표\"라고 평가했다. 유해의 신원과 출신 공동체는 아직 확인되지 않았으며 문서고와 문화재도 함께 돌아왔다. 기록 확인을 거쳐 재매장 의례를 치를 예정이지만 일정은 정해지지 않았다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "3News",
+                  "url": "https://3news.com/news/world/zimbabwe-ancestors-remains-returned-from-uk",
+                  "title": "Zimbabwe brings home remains of 12 ancestors held in British institutions"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "나이지리아 플래토주 마을 연쇄 공격, 사망 최소 80~98명",
+              "title_orig": "Death toll in central Nigeria village attacks rises to 98",
+              "summary": "12월 3~4일 나이지리아 중부 플래토주 바르킨 라디 지역 마을들이 연쇄 공격을 받았다. 지방 당국은 최소 80명이 숨졌다고 했고, 베롬족 청년단체 회장은 최소 98명 사망·11명 실종, 주택 2000채 이상 파괴를 주장했다. 공격 배후와 동기는 아직 분명하지 않으며, 플래토 주지사는 오후 5시 이후 오토바이 운행 제한과 휘발유 통 판매 금지를 발표했다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98",
+                  "title": "Death toll in central Nigeria village attacks rises to 98"
+                }
+              ]
+            },
+            {
+              "title_ko": "남아공 전 대표팀 미드필더 탄도 음곰메니 피살체로 발견",
+              "title_orig": "SA soccer mourns murder of former Bafana Bafana midfielder Thando Mngomeni",
+              "summary": "남아공 전 국가대표 미드필더 탄도 음곰메니(43)가 12월 6일 밤 달리기를 하러 나간 뒤 7일 요하네스버그 말리붕게 드라이브 인근 개울에서 숨진 채 발견됐다. 경찰은 사인을 확정하지 않았고 부검을 기다리고 있으며, 용의자를 특정했으나 신원은 밝히지 않았다. 맥켄지 체육장관이 애도를 표했다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "Daily Maverick",
+                  "url": "https://www.dailymaverick.co.za/article/2026-12-08-sa-soccer-mourns-murder-of-former-bafana-bafana-midfielder-thando-mngomeni/",
+                  "title": "SA soccer mourns murder of former Bafana Bafana midfielder Thando Mngomeni"
+                },
+                {
+                  "outlet": "Mail & Guardian",
+                  "url": "https://mg.co.za/news/south-africa/2026-12-07-former-bafana-bafana-midfielder-thando-mngomeni-found-murdered-in-johannesburg/",
+                  "title": "Former Bafana Bafana midfielder Thando Mngomeni found murdered in Johannesburg"
+                }
+              ]
+            },
+            {
+              "title_ko": "HRW \"말리군, 풀라니족 민간인 5명 살해·시신 훼손\"",
+              "title_orig": "Mali: Military Killed, Mutilated Civilians on Ethnic Basis",
+              "summary": "국제인권단체 휴먼라이츠워치(HRW)는 11월 5일 코울리코로주 다바에서 말리군이 풀라니족 민간인 5명(55~85세 목축민 4명과 16세 소년)을 포박·연행해 살해했다고 주장했다. 시신이 훼손됐고 가옥 방화·약탈 증언도 있다고 한다. 말리 국방부는 11월 26일 질의에 답하지 않았으며, HRW는 아프리카인권위원회에 규탄을 요구했다.",
+              "published": "2026-12-08",
+              "event_date": "2026-11-05",
+              "links": [
+                {
+                  "outlet": "Human Rights Watch",
+                  "url": "https://www.hrw.org/news/2026/12/08/mali-military-killed-mutilated-civilians-on-ethnic-basis",
+                  "title": "Mali: Military Killed, Mutilated Civilians on Ethnic Basis"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

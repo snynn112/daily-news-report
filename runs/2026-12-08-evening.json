@@ -38,5 +38,19 @@
       "출처 주의: 브라질 형사책임 연령 PEC는 02:38 BRT 기사로 표결 결과 미반영, 쿠바 트럼프 발언은 CiberCuba(AI 보조 작성 후 편집자 검토 표기)와 RPP 제목 기준(RPP 본문 미열람), 호르무즈 기뢰 피격은 이란 혁명수비대 발표를 국영 매체가 전한 것으로 3척(AJ)·4척(Khaleej 제목)으로 엇갈려 '3~4척'으로 표기, 후티·예멘 정부군 100여 명 사살은 정부군 주장, 아람코 판매가 기록은 로이터 기록 기준(Baird). 이스라엘·중동 증시와 이란 리알은 새 수치 확인 못함",
       "열리지 않은 주소(재시도 안 함): middleeastmonitor·afreeque·moneyweb·theafricareport·intellinews(감비아)·upi·debate.com.mx·businesstechafrica·press.un.org. Al Jazeera 링크 4건/전체 19개 링크(약 21%)로 25% 이내(호르무즈·나이지리아 건은 AJ 링크 제외). 나이지리아 에볼라 사실은 AJ 본문으로 확인했으나 링크는 CBC·Arab News. 모든 섹션·그룹 note는 빈 문자열"
     ]
+  },
+  "part4": {
+    "status": "partial",
+    "startedAt": "2026-12-08T16:43:00+09:00",
+    "finishedAt": "2026-12-08T16:58:00+09:00",
+    "notes": [
+      "새 기사·업데이트 합계 65건(헤드라인 7은 다른 섹션 기사 재사용), 업데이트 24건, 빈 그룹 13개(evening part1~3 파일에 해당 기사가 없는 권역 그룹 — 조사하지 않고 비워 둠). status partial",
+      "기준: reports/2026-12-08.json(Morning, generatedAt 06:25 KST). 화요일. 보조 에이전트 2개(주식시장 표·경제 기사 / 기술과학) 검색 약 46회 + 본 작업 3회 + 열람 보조 없음. tldr.tech 미사용",
+      "지표표: 한국 코스피 5,328.41(+2.00%)·코스닥 729.53(+3.15%)·환율 1,320.2원(15:30 주간거래 종가)은 서울신문 마감시황(한국거래소 집계) 기준, 서울데이터랩 696.09는 장중 수치라 제외. 국고채 3년물 3.659%는 12/8 마감 호가 기사가 없어 오전 시세(period에 장중 표기)",
+      "미국 12/7 종가: S&P 7,222.54·다우 50,420.61·나스닥 23,826.04는 이투데이·뉴스핌 확인(Reuters 속보치 7,222.56·50,431.01·23,827.35와 소수 차이, 확정치 채택). 10년물 5.012% 뉴스핌. 러셀 2000 2,725.26·VIX 23.26은 The Market Breakdown 단독(Company Chronicle 동일값). VIX 직전 종가는 21.67로 계산(지시 참고값 21.80과 불일치), 러셀 변화 포인트는 2,772.90 기준",
+      "Reuters 기사는 live.euronext.com 재게재본뿐이라 링크하지 않고 사실만 한국 매체 기사로 교차 확인. 외국인 순매도는 서울신문·이투데이 약 1조 50억 원 vs 뉴스핌 9,432억 원(요약엔 약 1조 원). 브렌트 89.89·WTI 81.59(12/7 정산)는 뉴스핌 확인, 별도 표 없음",
+      "기술과학: Reuters 원문(WHI IPO 취소, 엔비디아·OpenAI·MS 에이전트 컨소시엄)은 재게재·차단 매체뿐이라 제외, HashiCorp 침해는 Register 쏠림으로 제외. 팀뷰어(12/7 19:02 UTC)·익스체인지(12/7 17:03 UTC)는 Morning 직전 게시이나 Morning 미수록 확인해 새 사건으로 포함. MIT TR 건은 The Download 뉴스레터 페이지 링크",
+      "열리지 않은 주소: greenwichtime, CNBC live, invezz, nacionale, swingfolio, stockmarketwatch, Digitimes. 링크 77개 중 한 매체 최대 4개(NHK·Kyiv Independent, 약 5%)"
+    ]
   }
 }

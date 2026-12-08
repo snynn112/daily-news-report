@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-08",
+  "edition": "evening",
+  "part": 1,
+  "generatedAt": "2026-12-08T14:50:00+09:00",
+  "sections": [
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "항셍지수 0.2% 상승 출발, 본토는 보합…월가 기술주 급락 여파",
+              "title_orig": "Hang Seng Index up as mainland markets open flat",
+              "summary": "12월 8일(화) 오전 홍콩 항셍지수는 46포인트(0.21%) 오른 22,398에 개장해 장 초반 최대 142포인트까지 올랐다. 본토에서는 상하이종합지수가 3,600선에서 거의 움직이지 않았고 선전성분지수는 0.08% 내렸다. 전날 월가 기술주 급락의 여파로 아시아 증시는 엇갈린 출발을 보였다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-08",
+              "figure": "항셍 22,398 (+0.21%), 상하이종합 약 3,600 (보합) — 2026-12-08 오전 10:44 홍콩시간",
+              "source": "RTHK",
+              "links": [
+                {
+                  "outlet": "RTHK",
+                  "url": "https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/en/component/k2/1880694-20261208.htm?spTabChangeable=0",
+                  "title": "Hang Seng Index up as mainland markets open flat"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "상원, 셧다운 방지 법안 첫 표결 연기…이란 봉쇄·전쟁 자금 제한 이견",
+              "title_orig": "Iran Blockade Fight Stalls Senate Bill to Avert Shutdown",
+              "summary": "아침 이후 상원이 월요일 오후로 잡혔던 셧다운 방지 법안의 첫 표결을 미뤘다. 공화당 존 허스티드 의원이 튠 다수당 원내대표와 슈머 소수당 원내대표가 새 일정에 합의할 때까지 연기하자는 만장일치 동의를 얻었다. 쟁점은 소진된 무기 비축분은 지원하되 대이란 공세 작전은 제한하는 타협안으로, 해군 봉쇄가 '공세'에 해당하는지를 두고 여야가 맞서고 있으며 정부 자금 시한은 금요일 자정이다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-07",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Alhurra",
+                  "url": "https://alhurra.com/en/59958",
+                  "title": "Iran Blockade Fight Stalls Senate Bill to Avert Shutdown"
+                }
+              ]
+            },
+            {
+              "title_ko": "캐나다 보궐선거 개표: 자유당이 브랜트퍼드·생이아생트 의석 탈환",
+              "title_orig": "Byelection results: Liberals flip two seats. Live updates.",
+              "summary": "아침 이후 개표 결과, 6곳 중 자유당이 2008년부터 보수당이 지켜 온 온타리오 브랜트퍼드–브랜트사우스와 퀘벡 블록 퀘베쿠아 지역구 생이아생트–바고–액턴을 뺏어 온 것으로 CTV 등이 전했다. 스카버러 노스는 자유당이 지켰고, 서스캐처원 요크턴–멜빌은 보수당이 약 70%를 얻어 앞섰다(개표 중 집계). 브랜트퍼드는 포일리에브르 보수당 대표가 후보를 직접 지명해 비판을 받았던 곳이다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-07",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "CP24",
+                  "url": "https://www.cp24.com/news/canada/2026/12/08/liberals-flip-longtime-conservative-ontario-riding-ctv-news-projects-live-updates-here/",
+                  "title": "Byelection results: Liberals flip two seats. Live updates."
+                },
+                {
+                  "outlet": "CBC News",
+                  "url": "https://www.cbc.ca/news/politics/livestory/federal-byelection-results-december-7-2026-9.7445608",
+                  "title": "NDP flips Montreal seat, Liberals flip Brantford, Ont., in major upsets"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "테슬라·스페이스X, 합병 협상 중단…테슬라 10% 급락, 뉴욕증시 AI 우려에 하락",
+              "title_orig": "Tesla and SpaceX end talks over merger that would've resulted in largest deal ever",
+              "summary": "테슬라와 스페이스X가 기업가치 등 조건에 합의하지 못했다며 합병 협상을 중단했고, 12월 7일(월) 테슬라 주가는 약 10% 급락했다. 같은 날 뉴욕증시는 엔비디아(-5.7%)와 AI 성장 우려로 약세였으며 S&P 500이 1.0%, 나스닥이 1.5%, 다우가 0.7% 내렸다. 직전 금요일 시가총액은 테슬라 약 1조 4,500억 달러, 스페이스X 약 1조 7,500억 달러로, 성사됐다면 사상 최대 합병이 될 뻔했다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-07",
+              "figure": "S&P 500 -1.0%, 나스닥 -1.5%, 다우 -0.7%, 테슬라 -10% (2026-12-07 종가)",
+              "source": "Reuters",
+              "links": [
+                {
+                  "outlet": "NBC News",
+                  "url": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248",
+                  "title": "Tesla and SpaceX end talks over merger that would've resulted in largest deal ever"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

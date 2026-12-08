@@ -1,0 +1,569 @@
+{
+  "date": "2026-12-09",
+  "part": 2,
+  "generatedAt": "2026-12-09T05:00:45+09:00",
+  "sections": [
+    {
+      "id": "asia-pacific",
+      "part": "2. 권역별 뉴스",
+      "name": "1) 아시아-태평양",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "다카이치 총리, 정치자금 파티 논란 세키 문부과학상 파면 계획 부인",
+              "title_orig": "Takaichi Denies Plans to Dismiss Embattled Education Minister",
+              "summary": "다카이치 총리는 12월 7일 참의원 위원회에서 정치자금 파티 논란에 휩싸인 세키 요시히로 문부과학상을 파면할 계획이 \"지금은 없다\"며 설명 책임을 다하라고 밝혔다. 세키 장관은 파티에 관료를 불렀지만 행정 사무를 설명하게 했을 뿐 보조금 이야기는 하지 않았다고 주장했다. 장관 문책결의안은 11월 말 참의원에서 부결됐다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "nippon.com",
+                  "url": "https://www.nippon.com/en/articles/-/58517",
+                  "title": "Takaichi Denies Plans to Dismiss Embattled Education Minister"
+                }
+              ]
+            },
+            {
+              "title_ko": "다카이치 내각 지지율 9.4%p 급락…'정치와 돈' 논란",
+              "title_orig": "Takaichi cabinet approval drops 9.4 points amid 'politics and money' controversy",
+              "summary": "JNN(TBS 계열) 12월 5~6일 전화조사에서 다카이치 내각 지지율은 55.5%로 전월(64.9%)보다 9.4%p 떨어졌고, 부지지율은 40.8%로 출범 후 가장 높았다. 자민당 지지율도 32.9%에서 27.7%로 내렸으며, 응답자의 65%가 세키 문부과학상이 사임해야 한다고 답했다. 경향신문 영문판은 같은 시기 산케이·FNN과 닛케이·TV도쿄 조사에서는 지지율이 약 60%로 소폭 하락하는 데 그쳤다고 전했다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-06",
+              "figure": "내각 지지율 55.5% (JNN, 2026-12-05~06 조사, 전월 64.9%)",
+              "source": "JNN",
+              "links": [
+                {
+                  "outlet": "The Kyunghyang Shinmun",
+                  "url": "https://www.khan.co.kr/en/article/202612071813047/",
+                  "title": "Takaichi cabinet approval drops 9.4 points amid 'politics and money' controversy"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본 정부, 맞벌이 4인 가구에 연 최대 28만 엔 소득연동 급부 검토",
+              "title_orig": "Japan Mulls Max 280,000-Yen Benefits for Dual-Income Family of 4",
+              "summary": "다카이치 총리는 12월 7일 참의원 특별위원회에서 부부와 자녀 2명 가구에 연 최대 28만 엔을 주는 소득연동 현금급부를 검토 중이라고 밝혔다. 2029회계연도 전면 도입을 목표로 하며 연 2.5조~3조 엔이 들 것으로 전망된다. 정부는 식료품 소비세 한시 인하에 연 약 4.3조 엔이 필요하고 외환특별회계 잉여금을 2~3년간 일반회계로 돌려 충당할 계획이라고 설명했다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "nippon.com",
+                  "url": "https://www.nippon.com/en/articles/-/58527",
+                  "title": "Japan Mulls Max 280,000-Yen Benefits for Dual-Income Family of 4"
+                }
+              ]
+            },
+            {
+              "title_ko": "이 대통령, 민주당 중진 만찬 뒤 당 대표단과 별도 면담…여당 내홍 여전",
+              "title_orig": "Six hours, one dinner and a ruling party still divided",
+              "summary": "이재명 대통령은 12월 7일 민주당 중진 13명을 청와대로 불러 약 4시간 반 저녁을 함께한 뒤 김민석 대표, 정청래 전 대표와 80분간 따로 만나 협력과 갈등 완화를 당부했다. 8일 정 전 대표는 손을 맞잡은 사진 공개에 불만을 페이스북에 올렸고, 김 대표는 대통령 지지를 당 지지로 바꾸지 못하면 2027년 4월 선거에서 질 수 있다고 경고했다. 일부 의원은 당원 투표로 대표 신임을 묻는 방안을 거론했다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10962766",
+                  "title": "Six hours, one dinner and a ruling party still divided"
+                }
+              ]
+            },
+            {
+              "title_ko": "이 대통령 지지율 2주 연속 하락…국민의힘이 민주당에 10.5%p 앞서 [리얼미터]",
+              "title_orig": "李 대통령 지지율 2주째 하락…국힘, 민주에 10.5%p 앞서 [리얼미터]",
+              "summary": "리얼미터가 아시아경제 의뢰로 11월 30일~12월 4일 전국 성인 2,510명(무선 ARS, 응답률 2.5%, 표본오차 ±2.0%p)을 조사한 결과 이 대통령 국정수행 긍정 평가는 35.3%로 전주보다 1.0%p 내렸고 부정 평가는 61.5%였다. 12월 3~4일 1,007명 대상 정당 지지도는 국민의힘 42.7%, 더불어민주당 32.2%, 조국혁신당 8.6%, 개혁신당 3.0%, 무당층 10.1%였다.",
+              "published": "2026-12-07",
+              "figure": "긍정 35.3%·부정 61.5% (리얼미터, 2026-11-30~12-04 조사)",
+              "source": "리얼미터",
+              "links": [
+                {
+                  "outlet": "이투데이",
+                  "url": "https://www.etoday.co.kr/news/view/2657436",
+                  "title": "李 대통령 지지율 2주째 하락…국힘, 민주에 10.5%p 앞서 [리얼미터]"
+                }
+              ]
+            },
+            {
+              "title_ko": "호주 노동당, 여론조사 부진에 유권자 달래기 분주",
+              "title_orig": "Labor scrambles to appease voters after woeful poll",
+              "summary": "12월 7일 공개된 Resolve 조사에서 1차 투표 지지율은 노동당 25%, 연합 26%, 원내이션 26%였고, 6일 공개된 Redbridge 조사(AFR 의뢰)에서는 원내이션 28%, 노동당·연합 각 25%로 나왔다. 빅토리아주 선거 약 1주 뒤 나온 여름 첫 조사로, 알바니지 정부는 유권자 달래기에 나섰다고 보도됐다.",
+              "published": "2026-12-07",
+              "figure": "1차 투표 노동당 25%·연합 26%·원내이션 26% (Resolve)",
+              "source": "Resolve",
+              "links": [
+                {
+                  "outlet": "The New Daily",
+                  "url": "https://www.thenewdaily.com.au/news/politics/australian-politics/2026/12/07/labor-resolve-coalition-poll",
+                  "title": "Labor scrambles to appease voters after woeful poll"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "교도 \"일본은행, 정부에 12월 1.5% 금리인상 방침 전달\"",
+              "title_orig": "Kyodo: BOJ Tells Government It Plans Rate Hike to 1.5%",
+              "summary": "교도통신 보도에 따르면 일본은행은 12월 17~18일 금융정책결정회의에서 정책금리를 0.25%p 올려 1.5%로 하겠다는 방침을 정부에 전달했다. 1.5%는 1995년 이후 약 31년 만의 최고 수준이며, 올해 6월 1%, 9월 1.25% 인상에 이은 세 번째 인상이다. 최종 결정은 불안정한 주가 등 시장 상황을 점검한 뒤 내려진다.",
+              "published": "2026-12-07",
+              "figure": "정책금리 1.25% → 1.5% 인상 방침 (12월 17~18일 회의)",
+              "source": "교도통신 보도",
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/world/2026/12/07/kyodo-boj-tells-government-it-plans-rate-hike-to-15-percent",
+                  "title": "Kyodo: BOJ Tells Government It Plans Rate Hike to 1.5%"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본 7~9월 실질 GDP 연율 -0.8%로 하향 수정",
+              "title_orig": "Japan's Q3 real GDP shrinks 0.8 pct in downward revision",
+              "summary": "내각부가 12월 8일 발표한 7~9월 실질 GDP 수정치는 연율 -0.8%, 전기 대비 -0.2%로 속보치에서 하향 수정됐다. 수출 부진이 하향 요인으로 거론된다.",
+              "published": "2026-12-08",
+              "figure": "실질 GDP -0.8% (2026년 7~9월, 연율 수정치)",
+              "source": "내각부",
+              "links": [
+                {
+                  "outlet": "Xinhua",
+                  "url": "https://english.news.cn/asiapacific/20261208/983bdc6a10554e328498ca58d4c6c777/c.html",
+                  "title": "Japan's Q3 real GDP shrinks 0.8 pct in downward revision"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본 10월 실질임금 0.9% 상승, 가계지출은 1.4% 감소",
+              "title_orig": "Japan's real wages up 0.9 pct in October, household spending down 1.4 pct",
+              "summary": "후생노동성에 따르면 10월 실질임금은 전년 동월보다 0.9% 올라 10개월 연속 증가했고, 명목임금은 3.6% 오른 1인 월 31만 699엔이었다. 총무성 조사에서 2인 이상 가구의 실질 가계지출은 1.4% 줄어 11개월 연속 감소했고, 광열비(-11.4%)와 의류·신발(-9.9%)의 감소폭이 컸다.",
+              "published": "2026-12-08",
+              "figure": "실질임금 +0.9%·실질 가계지출 -1.4% (2026년 10월, 전년동월비)",
+              "source": "후생노동성·총무성",
+              "links": [
+                {
+                  "outlet": "Xinhua",
+                  "url": "https://english.news.cn/20261208/d09b3e08d2624d96bba2953a5305e403/c.html",
+                  "title": "Japan's real wages up 0.9 pct in October, household spending down 1.4 pct"
+                }
+              ]
+            },
+            {
+              "title_ko": "호주중앙은행 금리 동결…내년 생활비 부담은 더 커진다",
+              "title_orig": "LIVE: RBA holds interest rates - but the cost of living will feel worse next year anyway",
+              "summary": "호주중앙은행(RBA)은 12월 8일 기준금리를 만장일치로 4.85%에 동결했다. 올해 다섯 차례 인상한 뒤 약 18년 만의 최고 수준이다. 10월 소비자물가는 4.9%(9월 4.3%), 실업률은 4.9%였고 불록 총재는 2027년이 많은 호주인에게 어려운 해가 될 것이며 물가가 2027년 후반에야 목표 범위(2~3%)로 돌아올 것으로 봤다. 다음 회의는 2027년 2월 9일이다.",
+              "published": "2026-12-08",
+              "figure": "기준금리 4.85% 동결 (2026-12-08)",
+              "source": "호주중앙은행",
+              "links": [
+                {
+                  "outlet": "Domain",
+                  "url": "https://www.domain.com.au/news/live-rba-interest-rate-december-2026-announcement-1590482/",
+                  "title": "LIVE: RBA holds interest rates - but the cost of living will feel worse next year anyway"
+                }
+              ]
+            },
+            {
+              "title_ko": "원화, 엔화 대비 19년 만에 최고…수출 1조 달러·금리 뒷받침",
+              "title_orig": "원화, 엔화 대비 19년 만에 최고…수출 1조 달러·금리 힘",
+              "summary": "12월 7일 원화 가치가 엔화 대비 2007년 12월 이후 약 19년 만에 가장 높은 수준(원당 0.12엔대 초반)을 기록했고, 장중 원/달러 환율은 1,309원 안팎으로 2024년 9월 이후 가장 강세였다고 닛케이를 인용해 보도됐다. 산업부 집계로 올해 연간 수출이 1조 달러에 이르렀고 한국은행은 11월 26일 기준금리를 3.25%로 올렸다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "글로벌이코노믹",
+                  "url": "https://www.g-enews.com/article/World/2026/12/202612080304324115e7e8286d56_1",
+                  "title": "원화, 엔화 대비 19년 만에 최고…수출 1조 달러·금리 힘"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "철도노조 \"9일 밤 9시가 마지노선\"…4차 교섭 2시간 만에 중단",
+              "title_orig": "철도노조 \"9일 밤 9시가 마지노선\"…4차 교섭 2시간 만에 중단",
+              "summary": "코레일 노사의 4차 본교섭이 12월 8일 약 2시간 만에 중단됐다. 안전 인력과 승진제도 개편을 두고 입장 차가 크고 교대근무자 숙소는 진전이 없으며, 노조는 9일 밤 9시까지 개선안이 나오지 않으면 10일 오전 9시부터 총파업에 들어가겠다고 했다. 쟁의행위 찬반투표는 11월 찬성 77.58%로 가결됐다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612081634231722",
+                  "title": "철도노조 \"9일 밤 9시가 마지노선\"…4차 교섭 2시간 만에 중단"
+                }
+              ]
+            },
+            {
+              "title_ko": "아오모리현 동방 앞바다 지진 1년…진도 6강 첫 관측, 피해 3,400동 넘어",
+              "title_orig": "青森県東方沖地震から1年 震度6強初観測で被害3400棟超",
+              "summary": "NHK는 12월 8일 규모 7.5의 아오모리현 동방 앞바다 지진이 발생한 지 1년이 됐다고 전했다. 현재의 진도 계급 운용 이후 아오모리현에서 처음으로 진도 6강이 관측된 하치노헤시를 비롯해 주로 태평양 쪽에서 건물 3,400동 넘게 피해를 입었다.",
+              "published": "2026-12-08",
+              "event_date": "2025-12-08",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261208de88258",
+                  "title": "青森県東方沖地震から1年 震度6強初観測で被害3400棟超"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "2018년 도야마 파출소 습격 전 자위관에 사형 선고(환송심)",
+              "title_orig": "Ex-SDF Member Sentenced to Death over 2018 Police Box Attack",
+              "summary": "도야마 지방재판소는 12월 8일 2018년 경찰관을 흉기로 살해하고 빼앗은 권총으로 경비원을 쏴 숨지게 한 전 자위관 시마즈 게이타(30)에게 사형을 선고했다. 1심은 강도살인을 부정하고 무기징역을 선고했으나 항소심이 양형을 다시 심리하라며 돌려보낸 환송심에서 강도살인죄가 인정됐다. 피해 경비원 딸은 사형이 최소한의 속죄라고 했고 아내는 사형을 원하지 않았다고 전해졌다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "nippon.com",
+                  "url": "https://www.nippon.com/en/articles/-/58574",
+                  "title": "Ex-SDF Member Sentenced to Death over 2018 Police Box Attack"
+                }
+              ]
+            },
+            {
+              "title_ko": "서호주 밀 지대의 강한 산불, 자체 뇌우 구름 만들어",
+              "title_orig": "Intense WA Wheatbelt bushfire generated its own storm cloud",
+              "summary": "퍼스 동쪽 약 370km 보달린 인근에서 12월 5일 번개로 시작된 산불이 약 1만 1천 헥타르를 태웠고, 6일 오후 6시경에는 불이 만든 화재적운(pyroCb)이 형성됐다. 작업자 숙소로 추정되는 건물 2채가 불탔고 수확 전 작물 최대 1,000헥타르가 피해를 입을 것으로 예상된다. 일부 주민과 농장이 대피했으며 8일 아침 진화되고 경보가 하향됐다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2026-12-08/bushfire-cloud-forms-after-intense-western-australia-blaze/107474986",
+                  "title": "Intense WA Wheatbelt bushfire generated its own storm cloud"
+                }
+              ]
+            },
+            {
+              "title_ko": "[오늘(8일)의 사건·사고] 음성 공사장 화재로 작업자 사망…삼성 반도체공장서 6m 추락",
+              "title_orig": "[오늘(8일)의 사건·사고] 음성 공사장 화재로 작업자 사망.. 삼성 반도체공장서 6m 추락",
+              "summary": "12월 8일 오전 8시 47분경 충북 음성 신축 공사장에서 불이 나 60대 작업자가 숨지고 건물 1개 동이 전소됐다. 같은 날 평택 삼성전자 캠퍼스에서는 환기덕트를 청소하던 30대 하청 근로자가 약 6m 아래로 떨어져 치료를 받고 있고, 화성 3층 건물 화재를 진압하던 소방관 1명이 사다리에서 3m가량 떨어져 다쳤다. 원인은 모두 조사 중이다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "한국재난안전뉴스",
+                  "url": "https://www.kdsn.co.kr/news/article.html?no=49902",
+                  "title": "[오늘(8일)의 사건·사고] 음성 공사장 화재로 작업자 사망.. 삼성 반도체공장서 6m 추락"
+                }
+              ]
+            },
+            {
+              "title_ko": "나하 번화가 화재로 건물 2동 소실…인명 피해 없어",
+              "title_orig": "那覇の繁華街で2棟焼ける火事 けが人や逃げ遅れた人なし",
+              "summary": "12월 8일 오후 4시 15분경 오키나와현 나하시 마키시의 번화가에서 불이 나 건물 등 2동이 탔다. NHK는 부상자나 대피하지 못한 사람은 없다고 전했으며, 불이 다른 건물로 번질 우려는 없어졌다. 화재 원인은 알려지지 않았다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261208de88684",
+                  "title": "那覇の繁華街で2棟焼ける火事 けが人や逃げ遅れた人なし"
+                },
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261208de88473",
+                  "title": "沖縄 那覇 繁華街火事 延焼のおそれなくなる けが人情報なし"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-east",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (1) 동유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "투스크 폴란드 총리, 베이징 방문서 중국을 \"믿을 만한 친구\"라며 \"새 장\" 선언",
+              "title_orig": "Polish PM Tusk hails \"new chapter\" in relations with \"trusted friend\" China on Beijing visit",
+              "summary": "투스크 총리는 12월 8일 베이징에서 리창 총리와 시진핑 주석을 만났다. 2017년 이후 폴란드 총리의 첫 방중으로, 농산물 무역·정부 간 협력·LOT 직항 재개 등 3건에 서명했고 LOT는 2027년 8월부터 바르샤바–상하이를 주 최대 4회 운항할 계획이다. 2025년 폴란드의 대중 수출은 약 132억 즈워티, 수입은 약 2,465억 즈워티로 약 19배 차이가 났으며 폴란드 기업 40여 곳이 대표단에 참여했다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-08",
+              "figure": "대중 수출 약 132억 즈워티 vs 수입 약 2,465억 즈워티 (2025년)",
+              "links": [
+                {
+                  "outlet": "Notes from Poland",
+                  "url": "https://notesfrompoland.com/2026/12/08/polish-pm-tusk-hails-new-chapter-in-relations-with-trusted-friend-china-on-beijing-visit/",
+                  "title": "Polish PM Tusk hails \"new chapter\" in relations with \"trusted friend\" China on Beijing visit"
+                }
+              ]
+            },
+            {
+              "title_ko": "폴란드 야당 대표 카친스키, 극우 브라운과의 연정 가능성 배제 안 해",
+              "title_orig": "Polish opposition leader Kaczyński refuses to rule out coalition with radical-right Braun",
+              "summary": "법과정의당(PiS) 대표 카친스키는 12월 7일 자 Rzeczpospolita 인터뷰에서 정부를 바꾸는 데 도움이 될 누구와의 연정도 배제하지 않는다고 말했다. 그는 올해 2월에는 \"동맹은 있을 수 없다\"고 했고 6월에는 브라운을 \"매우 위험하다\"고 평가한 바 있다. 매체가 인용한 eWybory.eu 30일 평균 지지율은 PiS 약 20%, 콘페데라치아 약 13%, 브라운 계열 약 8%이며, 브라운은 이를 \"정치 소설\"이라고 일축했다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "Notes from Poland",
+                  "url": "https://notesfrompoland.com/2026/12/07/polish-opposition-leader-kaczynski-refuses-to-rule-out-coalition-with-radical-right-braun/",
+                  "title": "Polish opposition leader Kaczyński refuses to rule out coalition with radical-right Braun"
+                }
+              ]
+            },
+            {
+              "title_ko": "에르도안 대통령 조카, 펀드 스캔들 연루 기업 지분 1,260만 달러에 매각",
+              "title_orig": "Erdoğan’s nephew sells $12.6 mln stake in company cited in fund scandal",
+              "summary": "튀르키예 에르도안 대통령의 조카가 전동 킥보드 업체 BinBin의 모회사 1000 Yatırımlar Holding 지분 18.37%를 6억 4,470만 리라(약 1,260만 달러)에 전량 매각했고, 자본시장위원회가 12월 3일 서류를 승인했다. 제1야당 CHP 대표는 10월 이 회사와 조카를 지목하며 내부 정보를 가진 이들이 주가 폭락 전에 팔았다고 주장했다. 9월 청산 명령을 받은 펀드 131개 사태로 투자자 45만여 명이 영향을 받았고, 검찰은 주가 조작과 사전 정보 이용 여부를 수사 중이다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "Turkish Minute",
+                  "url": "https://www.turkishminute.com/2026/12/07/erdogans-nephew-sells-12-6-mln-stake-in-company-cited-in-fund-scandal/",
+                  "title": "Erdoğan’s nephew sells $12.6 mln stake in company cited in fund scandal"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "튀르키예 중앙은행, 11월 13일 이후 리라 방어에 200억 달러 매도…JPMorgan 추정",
+              "title_orig": "Turkey has sold $20 billion to support lira since November 13: JPMorgan",
+              "summary": "금융지 Dünya가 12월 7일 인용 보도한 JPMorgan 추정에 따르면 튀르키예 중앙은행은 11월 13일 이후 리라 방어를 위해 약 200억 달러를 팔았다. 총외환보유액은 11월 13일 1,590억 달러에서 27일 1,367억 달러로 줄었고, 11월 26일 주간 대출 입찰 중단으로 기준금리 변경 없이 실질 조달금리가 36%에서 39%로 올랐다. 다음 금리 결정은 12월 10일 발표된다.",
+              "published": "2026-12-07",
+              "figure": "외환 매도 약 200억 달러 (JPMorgan 추정, 11월 13일 이후)",
+              "source": "JPMorgan(Dünya 인용)",
+              "links": [
+                {
+                  "outlet": "Turkish Minute",
+                  "url": "https://www.turkishminute.com/2026/12/07/turkey-has-sold-20-billion-to-support-lira-since-november-13-jpmorgan/",
+                  "title": "Turkey has sold $20 billion to support lira since November 13: JPMorgan"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "러시아 공격으로 우크라이나 하루 새 7명 사망·49명 부상, 폴타바 아파트 200여 가구 피해",
+              "title_orig": "Russian attacks kill 7, injure 49 across Ukraine over past day, damage over 200 apartments in Poltava Oblast",
+              "summary": "우크라이나 당국 집계로 12월 7~8일 하루 동안 러시아 공격에 전국에서 7명이 숨지고 어린이 6명을 포함한 49명이 다쳤다. 폴타바주에서는 아파트 건물이 피격돼 200여 가구가 피해를 입고 8명이 부상했으며, 하르키우주 이지움에서는 활공폭탄으로 여성 2명이 숨졌다. 공군은 8일 밤 러시아 드론 129기 중 96기를 격추하거나 무력화했다고 밝혔다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-49-across-ukraine-over-past-day-damage-over-200-apartments-in-poltava-oblast/",
+                  "title": "Russian attacks kill 7, injure 49 across Ukraine over past day, damage over 200 apartments in Poltava Oblast"
+                }
+              ]
+            },
+            {
+              "title_ko": "튀르키예 북부 탄광 폭발로 광부 1명 사망·15명 부상",
+              "title_orig": "Miner dies, 15 others injured after coal mine blast in northern Turkey",
+              "summary": "12월 7일 저녁 튀르키예 북부 바르틴주 아마스라 인근 민영 탄광에서 폭발이 나 갱도의 60명이 모두 구조됐지만 27세 광부 1명이 병원에서 숨지고 15명이 입원했다. 당국은 메탄 점화와 일부 붕괴를 의심하고 있으며 검찰이 수사에 나서고 에너지부가 조사팀을 임명했다. 노동단체 İSİG는 올해 1~10월 광산 노동자 최소 68명이 숨졌다고 집계했다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "Turkish Minute",
+                  "url": "https://www.turkishminute.com/2026/12/08/miner-dies-15-others-injured-after-coal-mine-blast-in-northern-turkey/",
+                  "title": "Miner dies, 15 others injured after coal mine blast in northern Turkey"
+                }
+              ]
+            },
+            {
+              "title_ko": "러시아에 정보 넘긴다고 믿었으나 실제는 잠복 요원에 보고한 폴란드 남성 유죄",
+              "title_orig": "Polish man who thought he was spying for Russia but was actually reporting to undercover agent convicted",
+              "summary": "폴란드 비드고슈치 지방법원이 11월 선고하고 12월 8일 공개한 판결에서 29세 남성이 징역 3년과 공민권 4년 박탈형을 받았다. 그는 텔레그램으로 러시아 정보기관에 접촉했으나 상대는 폴란드 ABW의 잠복 요원이었으며, 공항·군 항공시설·NATO 합동군훈련센터 관련 정보를 넘겼다. 항소가 가능하며, 폴란드 ABW의 간첩 수사는 지난해 48건으로 2024년의 두 배 넘게 늘었다.",
+              "published": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "Notes from Poland",
+                  "url": "https://notesfrompoland.com/2026/12/08/polish-man-who-thought-he-was-spying-for-russia-but-was-actually-reporting-to-undercover-agent-convicted/",
+                  "title": "Polish man who thought he was spying for Russia but was actually reporting to undercover agent convicted"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-west",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (2) 서유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "독일 작센안할트 주총리에 AfD 지그문트 선출…전후 첫 극우 주정부 수반",
+              "title_orig": "So reagiert Deutschland auf die Wahl von Siegmund",
+              "summary": "12월 8일 작센안할트 주의회에서 AfD의 울리히 지그문트가 2차 투표에서 83석 중 44표를 얻어 주총리에 선출됐다(1차 41표, 과반 42표). 유로뉴스는 전후 독일에서 극우 정당이 주정부를 이끄는 첫 사례라고 전했으며, AfD 의석이 39석이어서 다른 정당에서 최소 5표가 넘어온 셈이나 누구인지는 드러나지 않았다. 마그데부르크에서는 시위대 1,000명 이상이 주총리 관저까지 행진했다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "Jüdische Allgemeine",
+                  "url": "https://www.juedische-allgemeine.de/politik/so-reagiert-deutschland-auf-die-wahl-von-siegmund/",
+                  "title": "So reagiert Deutschland auf die Wahl von Siegmund"
+                },
+                {
+                  "outlet": "ZDFheute",
+                  "url": "https://www.zdfheute.de/politik/deutschland/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-liveblog-100.html",
+                  "title": "Wahl in Sachsen-Anhalt live: Siegmund verfehlt Mehrheit knapp"
+                },
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/08/europe-tonight-germanys-far-right-secures-breakthrough-as-le-pen-slips-in-french-polls",
+                  "title": "Europe Tonight: Germany's far right secures breakthrough as Le Pen slips in French polls"
+                }
+              ]
+            },
+            {
+              "title_ko": "프랑스 르코르뉘 총리, 2027 사회보장 예산에 헌법 49조3항 발동…좌파·사회당 불신임안",
+              "title_orig": "Budget 2027: Sébastien Lecornu déclenche un premier 49.3 sur le budget de la Sécurité sociale",
+              "summary": "르코르뉘 총리는 12월 8일 2027년 사회보장재정법안에 헌법 49조3항을 발동해 표결 없이 통과를 시도했고, LFI·공산·녹색 그룹과 사회당이 각각 불신임안을 냈다. 불신임안은 금요일(12월 11일) 하원 본회의에서 심의되며 가결에는 577석 중 289표가 필요하다. 국민연합(RN)의 바르델라 대표가 불신임에 동조하지 않을 뜻을 시사해 LCP는 정부가 무너질 전망은 낮다고 봤고, 정부는 연금 물가연동 유지 등 양보안을 내놓았다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "LCP",
+                  "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-declenche-un-premier-493-sur-le-budget-de-la-securite",
+                  "title": "Budget 2027: Sébastien Lecornu déclenche un premier 49.3 sur le budget de la Sécurité sociale"
+                },
+                {
+                  "outlet": "LCP",
+                  "url": "https://lcp.fr/actualites/apres-le-493-sur-le-budget-de-la-secu-le-gouvernement-devra-affronter-deux-motions-de",
+                  "title": "Après le 49.3 sur le budget de la Sécu, le gouvernement devra affronter deux motions de censure de gauche"
+                }
+              ]
+            },
+            {
+              "title_ko": "버넘 영국 총리, 올트먼 OpenAI CEO와 통화…AI 안전장치 논의",
+              "title_orig": "UK Prime Minister Andy Burnham Discusses Need for AI Safety Guardrails with Sam Altman",
+              "summary": "영국 총리실은 12월 8일 앤디 버넘 총리가 샘 올트먼 OpenAI CEO와 통화해 안전한 AI 개발과 AI 안전장치에 대한 국제적 합의의 필요성을 논의했다고 밝혔다. 버넘 총리는 영국이 의장국을 맡는 내년 11월 맨체스터 G20 정상회의에서 AI 안전에 관한 글로벌 합의를 이끌어내려 한다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "SBS News",
+                  "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008883786",
+                  "title": "UK Prime Minister Andy Burnham Discusses Need for AI Safety Guardrails with Sam Altman"
+                }
+              ]
+            },
+            {
+              "title_ko": "프랑스 여론조사서 르펜 기세 둔화…리스나르 결선 진출권",
+              "title_orig": "Europe Tonight: Germany's far right secures breakthrough as Le Pen slips in French polls",
+              "summary": "유로뉴스는 새 여론조사에서 마린 르펜이 동력을 잃은 반면 칸 시장 다비드 리스나르가 2027년 대선 결선에 오를 수 있고 르펜을 이길 수 있는 후보로 나타났다고 전했다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/08/europe-tonight-germanys-far-right-secures-breakthrough-as-le-pen-slips-in-french-polls",
+                  "title": "Europe Tonight: Germany's far right secures breakthrough as Le Pen slips in French polls"
+                }
+              ]
+            },
+            {
+              "title_ko": "YouGov 조사, 영국 노동당 지지율 소폭 상승…보수당·리폼은 하락",
+              "title_orig": "Labour support up in polls as Tories and Reform fall away",
+              "summary": "YouGov의 12월 6~7일 웨스트민스터 투표 의향 조사에서 노동당 26%, 보수당 22%, 리폼 UK 20%, 자유민주당 13%, 녹색당 10% 순이었다. 보도는 노동당 지지가 소폭 오르고 보수당과 리폼은 내렸다고 전했다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-07",
+              "figure": "노동 26%·보수 22%·리폼 UK 20% (YouGov, 2026-12-06~07 조사)",
+              "source": "YouGov",
+              "links": [
+                {
+                  "outlet": "The London Economic",
+                  "url": "https://www.thelondoneconomic.com/politics/latest-yougov-polling-labour-support-increases-tory-reform-fall-412326/",
+                  "title": "Labour support up in polls as Tories and Reform fall away"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "UBS \"영란은행, 12월 인상 예상\"…시장은 85.8% 반영",
+              "title_orig": "UBS sees Bank of England raising rates in December as market pressure builds",
+              "summary": "로이터에 따르면 UBS는 영란은행의 다음 0.25%p 금리 인상 시점을 내년 2월에서 12월 17일 회의로 앞당겨 예상했다. 높아진 물가와 미국 연준 인사들의 매파적 발언을 이유로 들었으며, LSEG 데이터상 시장은 12월 인상 가능성을 85.8% 반영하고 있다.",
+              "published": "2026-12-07",
+              "figure": "12월 인상 확률 85.8% (LSEG 시장 반영, 2026-12-07)",
+              "source": "LSEG",
+              "links": [
+                {
+                  "outlet": "Reuters",
+                  "url": "https://live.euronext.com/en/financial-news/ubs-sees-bank-england-raising-rates-december-market-pressure-builds",
+                  "title": "UBS sees Bank of England raising rates in December as market pressure builds"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "영국, 16세 미만 소셜미디어 금지 2027년 5월 26일 시행",
+              "title_orig": "UK social media ban for under-16s set for May 2027",
+              "summary": "영국 정부는 16세 미만의 SNS 이용 금지를 2027년 5월 26일 시행한다고 밝혔다. 유튜브·X·페이스북·인스타그램·스냅챗·틱톡·레딧 등 무한 스크롤 같은 이용 유도 기능을 가진 플랫폼이 대상이고 메시징·온라인 게임·오디오 스트리밍은 제외되며, 위반 시 전 세계 매출의 최대 10%가 과징금으로 부과된다. 의견수렴에 약 11만 6천 건이 접수됐고 응답자의 91%가 최소 연령 16세에 찬성했다.",
+              "published": "2026-12-08",
+              "figure": "찬성 91% (정부 의견수렴 약 11만 6천 건)",
+              "source": "영국 정부",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/08/uk-social-media-ban-for-under-16s-set-for-may-2027",
+                  "title": "UK social media ban for under-16s set for May 2027"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

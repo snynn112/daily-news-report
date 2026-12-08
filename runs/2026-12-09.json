@@ -41,5 +41,19 @@
       "열리지 않은 주소(재시도 안 함): Al Arabiya 후티·시리아 기사, The Arab Weekly, The Edge Singapore, Variety, Washington Post, US News, Premium Times, Crisis Group, Addis Standard 이집트 기사, Radio Fórmula, Heraldo de México, Debate, The Clinic, Yogonet, democracynow 3건, Haitian Times, WTOP 등. 모든 섹션·그룹 note는 빈 문자열",
       "후속 권장: 12-09 케냐 CBK 금리 결정·브라질 Copom 결정, 12-10 페루 하원 에스파 외교장관 불신임 표결·멕시코 11월 물가·에콰도르 노조 전국 동원, 12-14 이스라엘 크네세트 신임투표 시한, 12-15 콜롬비아 최저임금 1차 합의 시한, 레바논 헤즈볼라 12-09 총파업·시위, 소말리아 바이도아 교전 추이"
     ]
+  },
+  "part4": {
+    "status": "partial",
+    "startedAt": "2026-12-09T05:55:00+09:00",
+    "finishedAt": "2026-12-09T06:09:15+09:00",
+    "notes": [
+      "part4: 보조 에이전트 2개(경제 지표표·기사 약 46회 / 기술과학 21회) + 본 작업 검색 5회. 합계 약 72회. 3건 미만 그룹 13개, 빈 그룹 2개(동유럽 사회 및 문화, 서유럽 사건사고).",
+      "경제 지표표: 한국은 12-08 종가(코스피 5,328.41·코스닥 729.53·환율 1,320.2원·국고채 3년 3.682%)와 10월 경상수지(12-08 발표)로 갱신. 한은 3분기 GDP 잠정치(12-09 08:00 KST)·중국 11월 CPI/PPI(12-09)·FOMC 결과(12-09 미국 시간 오후)는 작성 시점에 미발표라 기존 행 유지. 미국 지수·금리는 12-08 종가가 색인되지 않아 12-07 종가로 갱신(VIX는 신뢰 출처 본문 미확인으로 12-04 값 유지). 유가는 12-07 정산가(12-08 정산가 미확인), 금은 12-08 05:14 GMT 장중 시세(종가 아님, period에 명시).",
+      "지표 출처 차이: 코스피 Reuters(Business Recorder) 5,276.22는 장중값이라 제외(종가 5,328.41은 서울신문·글로벌이코노믹·헤럴드경제·코리아중앙데일리 일치). 10년물 BNN Bloomberg 12-08 장중 4.98%·12-07 종가 5.00~5.01%. 금 선물 2월물 3,799.75달러. 러셀2000은 Yahoo Finance 지수표(ad-hoc-news 동일값). 두바이유는 오피넷 원문이 열리지 않아 에너지신문 보도 인용. 제외: 유로존 3분기 GDP 확정치·NFIB 소기업낙관지수(95.2)는 FXStreet·ActionForex 단독 보도라 출처 규정상 미사용.",
+      "경제 기사: 미국 주식시장은 12-08 마감 기사가 색인되지 않고 로이터 재게재본(Sunday Guardian·GV Wire)·AP 계열은 제외해 2건. 연준 인상 확률은 Fox Business(CME FedWatch) 인용. Fox 기사의 10월 PCE 3.8% 표기는 지표표 근원 PCE와 기준이 달라 미사용. Arab News 게재 로이터 유가 기사·유로존 GDP 기사(FXStreet) 제외.",
+      "기술과학: 7건(The Next Web·MIT Technology Review 2·TechCrunch 2·Insurance Journal·Fortune 칼럼). Reuters·The Register·Nature·Science 개별 기사와 생명과학·우주 분야는 검색에 잡히지 않거나 본문이 열리지 않아 미포함(Nature 12-08 기사 2건·TechCrunch 양자 다이아몬드 현미경·Tesla-SpaceX 원문은 본문 미열람). 마이크로소프트 AI 안전법 건은 The Next Web 본문으로 확인(WaPo·CNBC·NBC는 열리지 않음). Insurance Journal은 보험 전문지로 주류 매체 교차 확인 못 함. MIT TR 2건·TechCrunch 2건.",
+      "헤드라인 8건은 part1~3과 경제·기술과학에서 선정(미국 임시예산·셧다운 시한, 이란전 협상 교착, 독일 AfD 주총리, 프랑스 49조3항, 일본 내각 지지율, 연준 인상 전망, 테슬라-스페이스X 합병 무산, 마이크로소프트 AI 안전법). 링크 매체 분포: 알자지라 11/141(약 7.8%) 최다로 25% 기준 충족, 금지 출처 없음.",
+      "후속 권장: 12-09 연준 FOMC 결과·한은 3분기 GDP 잠정치·중국 11월 CPI/PPI·브로드컴 실적·엔비디아 10-Q 제출 기한(12-09), 12-10 미국 11월 CPI·튀르키예 금리 결정·페루 외교장관 불신임 표결, 12-11 프랑스 불신임안 표결·미국 연방 예산 시한."
+    ]
   }
 }

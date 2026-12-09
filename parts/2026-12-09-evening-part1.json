@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-09",
+  "edition": "evening",
+  "part": 1,
+  "generatedAt": "2026-12-09T14:33:18+09:00",
+  "sections": [
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "중국 11월 소비자물가 0.6%↑·생산자물가 5.3%↑…에너지 가격 효과 약화로 둔화",
+              "title_orig": "China's CPI up 0.6 pct in November",
+              "summary": "국가통계국이 12월 9일 발표한 11월 소비자물가(CPI)는 전년동월비 0.6% 올라 10월(0.7%)보다 상승 폭이 줄었고, 전월비로는 0.2% 내렸다. 식품 가격이 3.7% 떨어진 가운데(신선채소 -23.6%, 돼지고기 -9%) 비식품은 1.6% 올랐다. 로이터 보도에 따르면 생산자물가(PPI)는 5.3%로 10월 5.7%에서 둔화했고 근원 CPI는 0.8%로 변동이 없었으며, 유가 하락과 부진한 소비·부동산 침체가 배경으로 꼽혔다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-09",
+              "figure": "CPI 전년동월비 +0.6%, 전월비 -0.2%, PPI 전년동월비 +5.3% (2026년 11월)",
+              "source": "중국 국가통계국",
+              "links": [
+                {
+                  "outlet": "Xinhua",
+                  "url": "https://english.news.cn/20261209/fb9d2437a9ed420fa534e01d47855c64/c.html",
+                  "title": "China's CPI up 0.6 pct in November"
+                },
+                {
+                  "outlet": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+                  "title": "China consumer inflation slows to four-month low in November as energy price boost loses steam"
+                },
+                {
+                  "outlet": "South China Morning Post",
+                  "url": "https://www.scmp.com/economy/china-economy/article/3377051/falling-commodities-slow-chinas-factory-gate-inflation-consumer-prices-remain-subdued",
+                  "title": "Falling commodities slow China's factory-gate inflation as consumer prices remain subdued"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "미 재무부, 이란산 원유 거래망 추가 제재…베센트 \"앞으로 100일은 응징의 시간\"",
+              "title_orig": "An economic 'reckoning'? US Treasury's Bessent announces new Iran sanctions",
+              "summary": "미 재무부는 12월 8일 이란산 원유 수억 달러어치의 반출을 도운 것으로 지목한 유조선 2척과 유럽·중동·아시아의 개인·기업을 제재했다고 밝혔다. 스콧 베센트 재무장관은 8월 시작한 '이코노믹 아웃캐스트' 작전이 100일을 넘겼다며 다음 100일은 이란 관리들의 해외 금융자산 제한 등으로 압박을 높일 것이라고 말했고, 이란 경제가 붕괴 국면이라고 주장했다. 이번 발표는 호르무즈 해협에서 미·이란 교전이 거세지는 가운데 나왔고, 이란 정부의 반응은 기사에 나오지 않는다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions",
+                  "title": "An economic 'reckoning'? US Treasury's Bessent announces new Iran sanctions"
+                }
+              ]
+            },
+            {
+              "title_ko": "클레이턴 국가정보국장 \"이란, 미국 지도자 겨냥 암살 음모 강화\"…FISA 702 갱신 압박",
+              "title_orig": "Iran ramps up plots to kill US leaders, intelligence chief says",
+              "summary": "제이 클레이턴 국가정보국장(DNI)은 12월 8일 저녁 예루살렘포스트와의 전화 브리핑에서 이란이 의원 등 미국 지도자를 겨냥한 치명적 음모를 강화했다고 말했으나, 구체적인 표적이나 새 음모는 밝히지 않았다. 그는 대통령 일일 브리핑의 60% 이상이 해외정보감시법(FISA) 702조 정보에 기반한다며, 정부가 12월 9일 새 인증을 법원에 제출하려 한다고 설명했다. 초당적 하원 의원 그룹은 이 일정을 의회가 따라야 할 이유가 없다며 방위 법안에 갱신을 끼워 넣는 데 반대했다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "The Jerusalem Post",
+                  "url": "https://www.jpost.com/middle-east/iran-news/article-917559",
+                  "title": "Iran ramps up plots to kill US leaders, intelligence chief says"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

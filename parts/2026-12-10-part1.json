@@ -1,0 +1,454 @@
+{
+  "date": "2026-12-10",
+  "part": 1,
+  "generatedAt": "2026-12-10T04:35:00+09:00",
+  "sections": [
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "장궈칭 부총리, 상하이 당서기 겸임…천지닝 낙마 후속 인선",
+              "title_orig": "China taps vice premier to lead Shanghai after shock purge of party chief",
+              "summary": "신화통신은 12월 7일 당 지도부 결정을 전하며 장궈칭 부총리가 상하이시 당서기를 겸임한다고 밝혔다. 전임 천지닝(62)은 11월 25일 당 기율·감찰 기관이 '엄중한 기율·법 위반' 혐의로 조사 중이라고 발표된 인물이며, 로이터는 2025년 이후 반부패 운동에 걸린 현직 정치국원이 그가 네 번째라고 전했다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/world/20261207/china-taps-vice-premier-to-lead-shanghai-after-shock-purge-of-party-chief",
+                  "title": "China taps vice premier to lead Shanghai after shock purge of party chief"
+                },
+                {
+                  "outlet": "South China Morning Post",
+                  "url": "https://www.scmp.com/news/china/politics/article/3377155/vice-premier-zhang-guoqing-replace-ousted-shanghai-party-chief",
+                  "title": "Vice-Premier Zhang Guoqing replaces ousted Shanghai party chief"
+                }
+              ]
+            },
+            {
+              "title_ko": "EU, 대중 무역 방어 패키지 'Diversify EU' 공개…'킬스위치' 신설 제안",
+              "title_orig": "Europe is arming itself for a trade fight with China. Will it pull the trigger?",
+              "summary": "유럽연합 집행위원회가 중국 의존도를 낮추고 경제적 강압에 보복할 수단을 강화하는 'Diversify EU' 무역 툴박스를 내놓았다. 관세·쿼터·표적 제한 조치를 활용하되 기업에 구속력 있는 다변화 목표는 두지 않았고, 심각한 경제적 강압 때 해외 기업을 EU 시장에서 배제할 수 있는 '킬스위치'를 새 도구로 제안했다. 회원국 반대가 없으면 집행위가 발동하는 방식이라 각국의 발언권 요구가 예상되며, 중국이 EU에 제한적 무역조치를 피하라고 촉구했다는 보도도 나왔다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/09/europe-is-arming-itself-for-a-trade-fight-with-china-will-it-pull-the-trigger",
+                  "title": "Europe is arming itself for a trade fight with China. Will it pull the trigger?"
+                },
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/08/kill-switch-diversification-connected-cars-whats-in-the-eus-new-china-trade-package",
+                  "title": "'Kill switch', diversification, connected cars: What's in the EU's new China trade package"
+                }
+              ]
+            },
+            {
+              "title_ko": "왕이–바데풀 제9차 중·독 외교안보 전략대화…우크라이나·무역 놓고 이견",
+              "title_orig": "Germany Urges China to Tell Putin War \"Will Not Succeed\" During High-Level Talks in Beijing",
+              "summary": "12월 7일 베이징에서 열린 제9차 중·독 전략대화에서 바데풀 독일 외무장관은 중국이 푸틴에게 침략이 성공하지 못한다는 점을 분명히 해야 한다고 말했고, 독일은 디커플링을 지지하지 않으며 하나의 중국 정책을 유지한다고 밝혔다. 중국 외교부 발표에 따르면 왕이 부장은 다자주의와 자유무역 수호를 위해 협력하자며 이견은 대화로 풀겠다고 했고, 양측은 2027년 수교 55주년을 앞두고 경제·투자 협력 확대를 논의했다. 바데풀은 왕원타오 상무부장과 별도로 만나 균형 잡힌 무역과 희토류 수출 제한의 신뢰 훼손 문제를 거론했다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "UNITED24 Media",
+                  "url": "https://united24media.com/world/germany-urges-china-to-tell-putin-war-will-not-succeed-during-high-level-talks-in-beijing-25040",
+                  "title": "Germany Urges China to Tell Putin War \"Will Not Succeed\" During High-Level Talks in Beijing"
+                },
+                {
+                  "outlet": "Xinhua",
+                  "url": "https://english.news.cn/20261208/37c3dc864c1e491cab15dc31484922fe/c.html",
+                  "title": "China, Germany hold strategic dialogue on diplomacy, security"
+                }
+              ]
+            },
+            {
+              "title_ko": "홍콩 정부·입법회, 미국 주도 공동성명 '비방·중상' 반박…지미 라이 사건 언급",
+              "title_orig": "HKSAR government, LegCo condemn foreign smears over human rights",
+              "summary": "미국과 몇몇 나라가 12월 6일 발표한 중국 인권 관련 공동성명에 홍콩 정부와 입법회가 '비방과 중상'이라며 반발했다. 홍콩 정부 대변인은 국가보안법과 국가안전수호조례를 계속 시행하겠다며 외부 간섭 중단을 촉구했고, 법원이 증거와 법률에 따라 지미 라이 등을 판결했으며 라이는 유죄·형량에 항소하지 않기로 했다고 밝혔다. 입법회는 일부 국가가 인권을 정치화하고 이중 잣대를 적용한다고 비판했다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "The Star (China Daily/ANN)",
+                  "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/07/hksar-government-legco-condemn-foreign-smears-over-human-rights",
+                  "title": "HKSAR government, LegCo condemn foreign smears over human rights"
+                },
+                {
+                  "outlet": "South China Morning Post",
+                  "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377038/hong-kong-slams-us-led-accusations-activists-jail-terms-untrue-and-biased",
+                  "title": "Hong Kong slams US-led accusations on activists' jail terms as 'untrue and biased'"
+                }
+              ]
+            },
+            {
+              "title_ko": "타이베이–상하이 쌍성포럼 12월 16일 개최…상하이 대만판공실 간부 입국 거부 공방",
+              "title_orig": "Taiwan rejects Beijing's accusations of obstructing Twin-City Forum",
+              "summary": "대만 당국은 12월 16일 타이베이에서 열리는 타이베이–상하이 쌍성포럼에 루산 상하이 부시장이 이끄는 대표단의 방문을 승인했지만 상하이 시 대만판공실 주임·부주임의 입국은 허용하지 않았다. 대륙위원회는 교류를 방해한다는 주장을 부인했고, 중국 국무원 대만판공실 주펑롄 대변인은 민진당 정부가 포럼을 고의로 방해한다고 비판했다. 린이화 타이베이 부시장은 이런 입국 거부가 포럼 역사상 처음이라며 유감을 표했다.",
+              "published": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "Taipei Times",
+                  "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/10/2003869215",
+                  "title": "Taiwan rejects Beijing's accusations of obstructing Twin-City Forum"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "중국 11월 CPI 전년비 0.6%·PPI 5.3%…전월비는 모두 하락",
+              "title_orig": "国家统计局：11月份CPI温和上涨 PPI涨幅有所回落",
+              "summary": "국가통계국은 11월 소비자물가(CPI)가 전년 동월보다 0.6% 올라 상승 폭이 0.1%포인트 줄었고 전월 대비로는 0.2% 내렸다고 발표했다. 식품·에너지를 뺀 근원 CPI는 0.8%로 전월과 같았고, 생산자물가(PPI)는 전년비 5.3%로 상승 폭이 0.4%포인트 둔화했으며 전월비 0.3% 하락했다. 통계국 관계자는 돼지고기·채소·계란 공급 증가와 휘발유·금 장신구 가격 하락, 국제 비철금속·원유 하락을 원인으로 꼽았다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-09",
+              "figure": "CPI +0.6%, PPI +5.3% (2026년 11월, 전년동월비)",
+              "source": "국가통계국",
+              "links": [
+                {
+                  "outlet": "新浪财经",
+                  "url": "https://finance.sina.com.cn/roll/2026-12-09/doc-inkcnwnw2486803.shtml",
+                  "title": "国家统计局：11月份CPI温和上涨 PPI涨幅有所回落"
+                }
+              ]
+            },
+            {
+              "title_ko": "중국 11월 말 외환보유액 3조3,841억 달러…한 달 새 210억 달러 감소, 금은 25개월 연속 매입",
+              "title_orig": "11月末我国外储规模33841亿美元 央行黄金储备“25连增”",
+              "summary": "국가외환관리국에 따르면 11월 말 외환보유액은 10월 말보다 210억 달러(0.62%) 줄었다. 한 증권사 수석이코노미스트는 환율 환산과 자산가격 변동에 따른 평가손실이 주된 원인이라고 설명했다. 중국 인민은행의 금 보유량은 7,894만 온스로 64만 온스 늘어 25개월 연속 증가했다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-07",
+              "figure": "3조3,841억 달러 (2026년 11월 말, 전월 대비 -210억 달러)",
+              "source": "국가외환관리국",
+              "links": [
+                {
+                  "outlet": "新浪财经",
+                  "url": "https://finance.sina.com.cn/stock/2026-12-08/doc-inkckpfw6139557.shtml",
+                  "title": "11月末我国外储规模33841亿美元 央行黄金储备“25连增”"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "시진핑, 중국문학예술계연합회·작가협회 전국대회 개막식 연설…AI·온라인 문화 건전 성장 주문",
+              "title_orig": "Xi stresses cultural confidence, creativity at gathering of artists, writers",
+              "summary": "시진핑 국가주석은 12월 8일 베이징 인민대회당에서 열린 중국문학예술계연합회 제12차, 중국작가협회 제11차 전국대표대회 개막식에서 연설했다. 약 3,000명이 참석했고, 시 주석은 문화적 자신감과 혁신, 사회주의 핵심가치를 강조하며 인공지능이 제기하는 새 문제를 연구하고 온라인 문학·게임·영상의 건전한 성장을 이끌라고 주문했다. 신화통신은 시 주석이 당의 영도를 문예계 번영의 근본 보장이라고 말했다고 전했다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "Xinhua (gov.cn)",
+                  "url": "https://english.www.gov.cn/news/202612/08/content_WS6b180c1ac6d00ca5f9a0ecec.html",
+                  "title": "Xi stresses cultural confidence, creativity at gathering of artists, writers"
+                }
+              ]
+            },
+            {
+              "title_ko": "교육부, 2027년 졸업 대학생 취업 통지…저고도·디지털·녹색·실버경제 신직업 유도",
+              "title_orig": "教育部：支持引导高校毕业生投身新职业",
+              "summary": "교육부는 2027년 졸업 예정 대학생의 취업 업무에 관한 통지를 내려 신직업 체험·훈련 캠프를 열고 저고도경제·디지털경제·녹색경제·실버경제 분야 취업을 유도하라고 각 대학에 요구했다. 중국청년망 보도에는 구체적인 인원 목표나 예산은 나와 있지 않다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "中国青年网",
+                  "url": "https://news.youth.cn/gn/202612/t20261208_17003650.htm",
+                  "title": "教育部：支持引导高校毕业生投身新职业"
+                }
+              ]
+            },
+            {
+              "title_ko": "CHRD, 지난 1년간 수감 중·석방 직후 사망한 인권 옹호자 최소 17명 집계",
+              "title_orig": "China: Defenders' deaths in detention cloud key human rights anniversary",
+              "summary": "중국인권수호자(CHRD)는 국제인권의 날을 앞두고 지난 1년간 수감 중이거나 석방 직후 숨진 인권 활동가·양심수가 최소 17명이라고 주장했다. 12월 1일 숨진 광시 변호사 친웨이진(63), 9월 사망한 신장 수감자 스팅푸(67) 등을 사례로 들었고, 소피 리처드슨 공동대표는 각 사망에 독립적 조사가 필요하다고 말했다. 이 내용은 단체의 집계이며 중국 당국의 입장은 보도에 없다.",
+              "published": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "Chinese Human Rights Defenders",
+                  "url": "https://www.nchrd.org/2026/12/china-defenders-deaths-in-detention-cloud-key-human-rights-anniversary/",
+                  "title": "China: Defenders' deaths in detention cloud key human rights anniversary"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "쓰촨 젠양 찻집 흉기 난동으로 2명 사망·4명 부상…'9명 사망' 가짜 경찰 통보 유포",
+              "title_orig": "四川简阳一茶楼发生一起持刀伤人案致2死4伤 警方通报",
+              "summary": "젠양시 공안국은 12월 6일 밤 룽징로의 찻집에서 술에 취한 53세 남성이 개인 분쟁으로 소란을 피우다 말리던 손님 2명을 흉기로 찔러 숨지게 하고 4명이 경상을 입었다고 12월 8일 통보했다. 용의자는 현장에서 제압돼 형사구류됐다. 온라인에는 '9명 사망·11명 중상'이라는 위조 통보가 퍼졌으며, 청두 인터넷판공실 허위정보 신고 계정이 12월 9일 이를 허위라고 밝혔다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "中国新闻网",
+                  "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744843.shtml",
+                  "title": "四川简阳一茶楼发生一起持刀伤人案致2死4伤 警方通报"
+                },
+                {
+                  "outlet": "腾讯新闻",
+                  "url": "https://news.qq.com/rain/a/20261209A0CELF00",
+                  "title": "“成都简阳一茶楼伤人案件致9人死亡警情通报”系伪造（2026·12·09）"
+                }
+              ]
+            },
+            {
+              "title_ko": "푸젠 지컹 터널 화재, 최고검 '최고 수준 감독 사건' 지정…5명 구금",
+              "title_orig": "China lists fatal tunnel fire case for top-level supervision",
+              "summary": "최고인민검찰원은 12월 8일 푸젠성 선하이고속도로 지컹 터널 화재를 최고 수준의 감독 사건으로 지정했다. 푸딩시 공안은 12월 5일 중대책임사고 혐의로 입건해 5명을 구금했다. 이 사고로 버스 승객 26명이 숨지고 10명이 다쳤다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "Xinhua",
+                  "url": "https://english.news.cn/20261208/a02827e2b76c489b8b8899968131961d/c.html",
+                  "title": "China lists fatal tunnel fire case for top-level supervision"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "하원, 3월 19일까지 임시예산안 344대74 통과…상원은 더 큰 패키지 추진",
+              "title_orig": "House passes short-term funding bill to avoid shutdown as Senate pursues broader plan",
+              "summary": "하원은 12월 9일 정부 예산을 3월 19일까지 잇는 단기 지출법안을 344대74로 통과시켰고, 입법부·군사시설·보훈 부문 연간 예산도 함께 담았다. 톰 콜 세출위원장(공화)은 상원안이 하원을 압박하려 한다고 비판했고, 마이크 존슨 의장은 상원 패키지가 미해결 쟁점을 풀면 검토할 수 있다고 했으나 존 튠 상원 원내대표는 하원안으로 언제 전환할지 밝히지 않았다. 현행 예산은 12월 11일 자정에 만료된다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-09",
+              "figure": "찬성 344·반대 74",
+              "source": "하원 표결",
+              "links": [
+                {
+                  "outlet": "CBS News",
+                  "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/",
+                  "title": "House passes short-term funding bill to avoid shutdown as Senate pursues broader plan"
+                }
+              ]
+            },
+            {
+              "title_ko": "상원 패키지, 이란전 자금 제한 수정안 놓고 표류…셧다운 시한 임박",
+              "title_orig": "Federal workers face risk of government shutdown as funding plans diverge",
+              "summary": "상원 공화당 지도부는 3월 19일까지의 예산에 농업법·보건 조항·국방수권법을 묶은 패키지를 추진 중이나, 민주당은 국방부 자금이 이란 공세 작전에 쓰이지 못하게 하는 수정안을 요구하고 있다. 티머시 케인과 탬미 덕워스 의원이 수정안을 밀고 있고, 제리 모런 의원은 우크라이나 자금 포함을 주장하며, 월요일 저녁에 잡혔던 절차 표결은 미뤄졌다. 트럼프 대통령은 셧다운이 오면 병력 이동과 해외 원조 중단 같은 조치를 하겠다고 경고했다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "Government Executive",
+                  "url": "https://www.govexec.com/management/2026/12/federal-workers-face-risk-government-shutdown-funding-plans-diverge/417635/",
+                  "title": "Federal workers face risk of government shutdown as funding plans diverge"
+                },
+                {
+                  "outlet": "CBS News",
+                  "url": "https://www.cbsnews.com/news/government-shutdown-house-senate-bills/",
+                  "title": "House and Senate push ahead with different plans to avoid government shutdown"
+                }
+              ]
+            },
+            {
+              "title_ko": "대법원, 제3국 추방 정책 변론…보수·진보 대법관 모두 '24시간 이의 기간' 의문",
+              "title_orig": "Supreme Court seems unlikely to block deportations to third countries",
+              "summary": "대법원은 12월 9일 보스턴 연방판사가 이주민에게 제3국 추방 전 이의 기회를 주라고 명령한 사건의 변론을 열었다. 일부 보수 대법관은 정부 주장에 열려 있었으나 이념과 관계없이 현행 24시간 이의 기간을 의문시했고, 소토마요르 대법관은 구금된 사람이 24시간 안에 변호사를 구할 수 있느냐고 물었으며 캐버노 대법관은 최소 72시간이 합리적일 수 있다고 말했다. 정부는 2만5천 명 이상을 24개국 이상으로 추방했다고 밝혔고 판결은 수개월 내 나올 전망이다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "KUOW",
+                  "url": "https://www.kuow.org/law/2026-12-09/supreme-court-seems-unlikely-to-block-deportations-to-third-countries",
+                  "title": "Supreme Court seems unlikely to block deportations to third countries"
+                }
+              ]
+            },
+            {
+              "title_ko": "캐나다 주 총리 회의 토론토서 개막…주간 무역장벽·이민·물가 논의",
+              "title_orig": "Interprovincial trade top of mind as premiers set to meet in Toronto",
+              "summary": "캐나다 주 총리들이 12월 8일 토론토에서 주간 무역장벽, 이민, 경제개발, 물가, 치안 등을 논의하는 연례 회의를 열었다. 퀘벡 총리 측은 연방정부의 중앙집권화 움직임에 맞선 단합을 희망한다고 밝혔고, 더그 포드 온타리오 주 총리는 자신은 주간 무역 예외를 모두 없앴는데 퀘벡 등이 장벽을 추가했다고 불만을 나타냈다. 카니 총리는 그 전날 여러 주 총리와 이누이트 지도자를 만나 대형 사업을 신속히 짓는 계획을 밀어붙였다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "Global News",
+                  "url": "https://globalnews.ca/news/12183485/premiers-meeting-dec-2026/",
+                  "title": "Interprovincial trade top of mind as premiers set to meet in Toronto"
+                }
+              ]
+            },
+            {
+              "title_ko": "포일리에브르 보수당 대표, 보궐선거 부진에 책임 인정하되 대표직 유지 의사",
+              "title_orig": "Poilievre takes responsibility for disappointing byelection results — but vows to stay as leader",
+              "summary": "피에르 포일리에브르 캐나다 보수당 대표가 보궐선거 결과가 실망스러웠다며 책임을 인정하면서도 대표직을 유지하겠다고 밝혔다. 12월 8일 치러진 6곳 보궐선거에서는 자유당 3곳, NDP 2곳, 보수당 1곳이 이겼고, 자유당이 온타리오 브랜트퍼드를 보수당에서 빼앗았다는 보도도 나왔다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "CBC News",
+                  "url": "https://www.cbc.ca/news/politics/poilievre-takes-responsibility-for-disappointing-byelection-results-but-vows-to-stay-as-leader-9.7452559",
+                  "title": "Poilievre takes responsibility for disappointing byelection results — but vows to stay as leader"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "연준, 기준금리 25bp 인상해 4.00~4.25%…올해 두 번째 인상, 점도표 2027년 추가 인상 시사",
+              "title_orig": "Federal Reserve raises interest rates by a quarter point as it battles resurgent inflation",
+              "summary": "연방준비제도는 12월 9일 기준금리를 0.25%포인트 올려 4.00~4.25%로 정했고, 올해 두 번째 인상이다. 이란 전쟁에 따른 유가·가스 가격 상승과 관세, 견조한 성장으로 물가가 목표 2%에서 멀어졌다고 CBS는 전했고, 위원 전망치의 2027년 말 금리 중앙값은 4.6%로 내년 최소 두 차례 추가 인상을 시사한다. Fox Business는 표결이 반대 없는 12대0이었다고 전했으며, 트럼프 대통령은 최근 위원들에게 인하를 촉구하는 서한을 보냈다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-09",
+              "figure": "연방기금금리 목표 4.00~4.25% (2026-12-09 결정)",
+              "source": "연방준비제도",
+              "links": [
+                {
+                  "outlet": "CBS News",
+                  "url": "https://cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026",
+                  "title": "Federal Reserve raises interest rates by a quarter point as it battles resurgent inflation"
+                },
+                {
+                  "outlet": "Fox Business",
+                  "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026",
+                  "title": "December FOMC: Fed hikes interest rates amid stubborn inflation"
+                }
+              ]
+            },
+            {
+              "title_ko": "캐나다중앙은행, 정책금리 0.25%포인트 인상해 2.75%",
+              "title_orig": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+              "summary": "캐나다중앙은행은 12월 9일 정책금리를 2.75%로 0.25%포인트 올렸고 은행금리는 3%, 예금금리는 2.70%가 됐다. 10월 CPI는 3.1%(휘발유 제외 2.2%)였고 3분기 성장률은 2.2%였으며, 4분기는 미국의 새 관세 영향으로 둔화할 것으로 전망했다. 중앙은행은 이번 인상이 경제가 이전에 필요로 했던 통화 부양을 거두는 조치라고 설명했다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-09",
+              "figure": "정책금리 2.75% (2026-12-09 결정)",
+              "source": "캐나다중앙은행",
+              "links": [
+                {
+                  "outlet": "Bank of Canada",
+                  "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+                  "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%"
+                },
+                {
+                  "outlet": "CP24",
+                  "url": "https://www.cp24.com/news/money/2026/12/09/text-of-the-bank-of-canadas-latest-policy-interest-rate-decision/",
+                  "title": "Text of the Bank of Canada's latest policy interest rate decision"
+                }
+              ]
+            },
+            {
+              "title_ko": "하버드 식당 노동자 500여 명 하루 파업…대학원생 파업은 42일째",
+              "title_orig": "Harvard University dining workers walk off job for the day, as labor dispute grows",
+              "summary": "하버드대 식당 직원 500여 명이 12월 7일 UNITE HERE Local 26 소속으로 10년 만에 처음 하루 파업에 나섰다. 노조는 6월부터 계약 없이 일해 왔고 시급 약 30달러가 MIT·노스이스턴보다 낮다고 주장하는 반면 하버드는 4% 임금 인상을 제시했다고 밝혔다. 대학원생 노조 파업은 42일째로 기록을 이어 가고 있으며 노조는 다음 파업이 더 길어질 수 있다고 경고했다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "The Boston Globe",
+                  "url": "https://www.bostonglobe.com/2026/12/07/metro/harvard-union-strike-dining-workers/",
+                  "title": "Harvard University dining workers walk off job for the day, as labor dispute grows"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "보스턴 연방판사, 1년 넘게 체류한 난민 구금 의무화 정책 무효화",
+              "title_orig": "Boston federal judge blocks Trump administration policy mandating detention of some refugees",
+              "summary": "매사추세츠 연방지법의 리처드 스턴스 판사가 영주권을 신청하지 않았거나 받지 못한 채 1년 넘게 체류한 난민을 구금하도록 한 정부 지침을 위법으로 보고 무효화했다. 3월의 임시 차단을 확정한 것으로 수천 명이 영향을 받으며, 원고는 난민 6명과 비영리단체 2곳이다. 정부는 항소할 수 있고 국토안보부는 논평 요청에 즉시 답하지 않았다.",
+              "published": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "The Boston Globe",
+                  "url": "https://www.bostonglobe.com/2026/12/08/metro/judge-blocks-trump-refugee-policy/",
+                  "title": "Boston federal judge blocks Trump administration policy mandating detention of some refugees"
+                }
+              ]
+            },
+            {
+              "title_ko": "샌디에이고 연방판사, ICE의 석방자 재체포 관행 임시 차단",
+              "title_orig": "Federal judge blocks ICE's strategy of rearresting people in San Diego and Imperial counties",
+              "summary": "샌디에이고 연방지법의 데이나 사브로 판사는 ICE가 이미 구금됐다가 석방된 사람을 다시 체포하는 관행을 자의적이라며 임시로 막았다. 샌디에이고·임페리얼 카운티 ICE 직원에게 적용되고, 집단 구성원을 재구금하려면 사전 심문을 거쳐야 하며 이미 추방된 사람은 구제 대상이 아니다. ICE는 논평 요청에 응하지 않았고, 원고 측은 출석 약속에 나온 사람을 체포하는 방식을 '체포 함정'이라고 불렀다.",
+              "published": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "Daylight San Diego",
+                  "url": "https://www.daylightsandiego.org/federal-judge-blocks-ices-strategy-of-rearresting-people-in-san-diego-and-imperial-counties/",
+                  "title": "Federal judge blocks ICE's strategy of rearresting people in San Diego and Imperial counties"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "뉴욕 퀸스에서 총격범이 여성 쏜 직후 경찰이 쏴 사망…피해 여성도 숨져",
+              "title_orig": "Queens police-involved shooting: Cops kill alleged gunman moments after he fatally shot woman",
+              "summary": "12월 8일 밤 9시 반경 퀸스 자메이카 서트핀 대로에서 근무 중이던 NYPD 경관들이 한 남성이 여성에게 총을 쏘는 것을 보고 대응해 남성을 쏘았다. 39세 여성은 병원에서 숨졌고, 용의자 케네스 핀치(58)도 약 45분 뒤 숨졌으며 체포 전력이 11건 있었고 총기가 회수됐다. 경찰은 두 사람이 아는 사이인지 등 경위를 조사 중이다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "amNY",
+                  "url": "https://www.amny.com/news/queens-police-involved-shooting-gunman-killed-12092026/",
+                  "title": "Queens police-involved shooting: Cops kill alleged gunman moments after he fatally shot woman"
+                }
+              ]
+            },
+            {
+              "title_ko": "미 화학안전위, 네브래스카 프리몬트 바이오연료 공장 폭발 최종 보고서…분진 폭발·안전관리 실패 지적",
+              "title_orig": "Final report details safety failures in deadly Fremont biofuels explosion",
+              "summary": "미국 화학안전·위험조사위원회는 2025년 7월 29일 네브래스카주 프리몬트 호라이즌 바이오연료 공장 폭발이 가연성 목재 분진 폭발로 발생했다고 결론냈다. 직원 1명과 그의 두 딸(8세·12세)이 숨졌고, 보고서는 정비·분진 관리 부실과 회사의 청소 정책 미이행을 지적하며 주 화재 법규에 최신 분진 안전 기준이 없었다고 밝혔다. 위원회는 연방 산업안전 당국에 포괄적 가연성 분진 기준 마련을 권고했다.",
+              "published": "2026-12-09",
+              "event_date": "2025-07-29",
+              "links": [
+                {
+                  "outlet": "1011 Now (WOWT)",
+                  "url": "https://1011now.com/2026/12/09/final-report-details-safety-failures-deadly-fremont-biofuels-explosion",
+                  "title": "Final report details safety failures in deadly Fremont biofuels explosion"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

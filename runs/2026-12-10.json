@@ -27,5 +27,19 @@
       "열리지 않은 주소(재시도 안 함): jiji.com 다수, nikkei.com, news.yahoo.co.jp, chunichi.co.jp, tokyo-np.co.jp 등 일본 지역지 다수(robots), franceinfo 2건·France 3·COPE·Sveriges Radio(robots), Europe 1·ICI, m.news.nate.com, mezha.net, dailynewshungary.com, sanayigazetesi.com.tr, english.radio.cz, romaniajournal.ro. 모든 섹션·그룹 note는 빈 문자열",
       "후속 권장: 10일 조희대 대법원장 탄핵안 표결 결과, 10일 일본 국회 소비 감세법안·의원정수 삭감법안 처리와 회기 연장, 10일 튀르키예 중앙은행 결정(14:00 현지), 10일 독일 연방하원 에너지 법안 표결, 11일 프랑스 49.3 불신임안 표결·호주 MYEFO, 14일 스페인 산체스-페이호 회동, 17일 영란은행 결정, 18일 독일 연방상원"
     ]
+  },
+  "part3": {
+    "status": "partial",
+    "startedAt": "2026-12-10T05:21:32+09:00",
+    "finishedAt": "2026-12-10T05:40:01+09:00",
+    "notes": [
+      "3개 섹션(중남미·중동·아프리카) 12개 그룹, 기사 37건, 링크 56개, 빈 그룹 0. 그룹별: 중남미 4·3·3·3, 중동 4·3·2·3, 아프리카 4·2·3·3. 3건 미만 그룹: 중동 사회 및 문화(2), 아프리카 경제(2). 최다 도메인 Infobae·Al Jazeera 각 6링크(10.7%)로 25% 기준 충족",
+      "조사: 보조 에이전트 3개(중남미 / 중동 / 아프리카) 각 extended 30회(합계 90회), 본 작업 2차 extended 11회(브라질 Copom·브라질 사회·중남미 사회·이스라엘 사회·중동 사회·아프리카 경제 2회·아프리카 사회·콜롬비아 재정법·과달루페 순례)와 열람 약 8회. 보조 에이전트 열람은 각 약 24~26회",
+      "중남미: Reuters·BBC Mundo·El País·MercoPress·Folha·Clarín 원문은 검색에 거의 나오지 않아 Infobae·현지 매체 중심. Copom 12-09 결정(현지 저녁)은 작업 시점에 결과 기사가 없어 미반영(동결 예상 보도만 확인). 사회 및 문화는 신뢰 매체의 12-08 이후 기사가 적어 아르헨티나 대학 파업 예고(게시 12-03, 파업일 12-17), 브라질 Enem 재시행(JD1 Notícias, 소규모 매체) 포함. 칠레 개각의 후임 장관 이름은 매체별 표기가 엇갈려 요약에서 뺌. 콜롬비아 재정법 항목은 12-09 ABC Economía 기사와 12-04 Infobae(EFE) 기사 병기. 볼리비아 경유 합의의 노조·정부 해석 차이 병기. 아이티 갱단 소탕(AP 재게재본만 존재)·페루 지방선거 결선 개표(12-06 라이브블로그)·코스타리카 예산 부결(11-29)·보우소나루 면회 불허(스니펫)·아르헨티나 밀레이 임시국회(11-30)는 기간 밖이거나 근거 부족으로 제외",
+      "중동: 아이젠코트 연정 신임투표는 12-10(목) 예정이라 결과 미반영(ToI 시각 표기 차이가 있어 '낮 2시' 등 시각은 요약에서 뺌). 아이젠코트 진영 의석 수가 매체별 47·48로 달라 병기. 미-이란 항목은 JNS(친이스라엘 성향)와 Argus 스니펫 기반이라 당사자 주장으로 표기. 사회 및 문화는 가자 폭풍과 서안 정착민 폭력(ToI 12-04·Al Jazeera 12-06 기획기사는 스니펫)뿐이라 2건. 이란 인권 보고(OHCHR 열람 실패, 스니펫만)·시리아 파운드 하락(The National 기사 일부라 시리아 항목과 중복)·가자 휴전 교착(12-04 Al Jazeera)·초정통파 징병 시위(ToI 11-12 기사)는 제외. 호르무즈 LNG선 항목은 HNGN(저신뢰) 대신 Express Tribune(Reuters 크레딧)만 사용. 이란 국영매체는 사용 안 함",
+      "아프리카: 로이터·BBC·가디언·Jeune Afrique 등 원문 주소는 검색에 거의 나오지 않음. 에티오피아 헌법 개정(Al Jazeera 12-03)은 기간 밖이나 큰 사건의 후속(CTP 12-08 정리와 함께 사건사고에 별도 항목)으로 포함. 경제는 케냐 금리 동결(Rio Times 열람·Business Quest 스니펫)과 나이지리아 보건 임금 합의(Naija News)뿐이라 2건(가나 11월 물가 5.4%는 12-02 로이터 보도라 제외, 아프리카 국채·증시·세디 기사는 신뢰 원문 확보 못 함). 사회 및 문화의 에볼라(ECDC 12-04 갱신, 12-02 기준 수치)·소말리아 콜레라(12-04)는 48시간을 넘지만 진행 중인 보건 위기라 포함, UNESCO 무형유산(12-03)은 제외. 말리 톤카 민간인 피해(RFI 기사의 PressAfrik 재게재본뿐)·소말리아 선거 협상(Somali Guardian 열람 실패)·케냐 IMF 협의·콩고공화국 홍수(ReliefWeb 열람 실패)는 제외. 북아프리카·DR콩고 M23 분쟁의 12-08 이후 새 소식은 확인 못 함",
+      "열리지 않은 주소(재시도 안 함): religionnews.com, thearabweekly.com, ohchr.org, manilatimes.net, washingtontimes.com, haitiantimes.com(robots), heraldodemexico.com.mx, vanguardngr.com, peopledaily.digital, intellinews.com, reliefweb.int, somaliguardian.com, cnnbrasil.com(PROVENANCE_REQUIRED). 모든 섹션·그룹 note는 빈 문자열",
+      "후속 권장: 12-10 이스라엘 크네세트 신임투표 결과, 12-09~11 브라질 의회 재정 조정 표결과 Copom 결정, 12-10 멕시코 상원 중대질병 보험 개혁 처리, 12-11 콜롬비아 오토바이 운전자 시위·볼리비아 경유 대통령령 개정, 12-12 과달루페 대축일, 12-15 아르헨티나 11월 물가(INDEC), 12-17 아르헨티나 대학 파업, 레바논 헤즈볼라 시위 추이, 호르무즈 해협 선박 공격"
+    ]
   }
 }

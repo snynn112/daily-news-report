@@ -41,9 +41,16 @@
     ]
   },
   "part4": {
-    "status": "",
-    "startedAt": "",
-    "finishedAt": "",
-    "notes": []
+    "status": "partial",
+    "startedAt": "2026-12-09T16:43:31+09:00",
+    "finishedAt": "2026-12-09T16:52:46+09:00",
+    "notes": [
+      "고유 기사 32건(업데이트 7건), 빈 그룹 17개. 헤드라인 8건은 섹션 기사 재수록. 수요일, 보조 에이전트 2개(경제 / 기술), extended 검색 약 57회(경제 30·기술 25·본 작업 2)",
+      "기준: reports/2026-12-09.json(Morning generatedAt 06:09 KST). part1~3 파일에 새 소식이 없는 그룹은 직접 조사하지 않고 비움",
+      "지표표: 코스피 5,260.88·코스닥 724.63(글로벌이코노믹), 원/달러 1,319.9원(뉴스1 15:30, 스포탈코리아 게재 주소 열람 확인). 국고채 3년물 12/9 마감값은 어떤 신뢰 출처에서도 확인 못 해 행 제외(12/8 마감 3.682%, 12/9 11:01 장중 3.683%만 확인). 미국 12/8 종가는 CEO Economy·ETF.net(Kitco·BigGo가 같은 값 확인), CNBC·Reuters·Bloomberg 원문은 열리지 않아 2차 매체 기준. 10년물 CEO Economy·ETF.net 5.01% vs Cboe 오후 3시 5.003%, VIX 21.83 vs 21.71(financialmarkets.com) 불일치 — 2차 매체 값 채택",
+      "Morning 경제 기사 '12/8 뉴욕증시 하락·나스닥 1.5%↓'는 실제 12/8 종가(나스닥 +0.84%)와 달라 미국 증시 반등 기사를 update 로 표기. part2 '코스피 장초반 1%대 하락'(디지털데일리)은 마감 기사로 대체되어 합치기에서 제외",
+      "기술과학: 3건만 채택(Reuters 국방법안은 reuters.com 원문을 못 찾고 재게재본뿐이라 The News International 링크 사용, 삼성-모덱서스 Register, OpenWrt Register). 제외: 울워스 분석(ABC, part2 항목과 같은 사건), 리눅스 커널 버그(Register 12/8 18:46 UTC, 기준 이전), ByteWire·BigGo·ceoeconomy 등 신뢰도 낮은 매체 기사, 다이제스트 단서. TechCrunch·MIT TR·Nature는 기준 이후 새 기사 없음",
+      "열리지 않은 주소: CNBC, Axios, The Hill, NBC, nate, greenwichtime, jkn post/1153885, BleepingComputer, Science News. 검색 도구가 다중 allowed_domains 에서 HTTP 400 반복"
+    ]
   }
 }

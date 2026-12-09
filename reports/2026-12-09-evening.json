@@ -1,0 +1,1119 @@
+{
+  "date": "2026-12-09",
+  "edition": "evening",
+  "title": "2026. 12. 09. Daily News Report · Evening",
+  "since": "2026-12-09T06:09:15+09:00",
+  "generatedAt": "2026-12-09T16:52:32+09:00",
+  "status": "partial",
+  "counts": {
+    "items": 43,
+    "emptyGroups": 17
+  },
+  "notes": [
+    "evening part1~3 + part4 합침. 빈 권역 그룹은 part 파일에 새 소식이 없어 비워 둠"
+  ],
+  "sections": [
+    {
+      "id": "headline",
+      "part": "1. 헤드라인",
+      "name": "헤드라인",
+      "groups": [
+        {
+          "name": "오늘의 헤드라인",
+          "items": [
+            {
+              "title_ko": "민주당 등 범여권, 조희대 대법원장 탄핵소추안 제출…표결 빠르면 10일",
+              "title_orig": "Impeachment Motion Introduced Against Chief Justice Cho Hee-dae... Vote Expected as Early as Tomorrow",
+              "summary": "더불어민주당과 범여권 합동 태스크포스(단장 양부남)가 9일 오전 11시 조희대 대법원장 탄핵소추안을 국회에 제출했다. 소추안은 269쪽 분량으로 계엄 당시 사법권 수호 의무 불이행, 이재명 대통령 공직선거법 사건 파기환송 절차 위반, 대법관 재추천 거부 등 6개 사유를 담았고 본회의 보고 뒤 빠르면 10일 표결될 수 있다. 국민의힘과 개혁신당은 공동성명으로 철회를 요구했고, 국민의힘은 국회 일정 전면 보이콧도 검토 중이다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "SBS News",
+                  "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008884764",
+                  "title": "Impeachment Motion Introduced Against Chief Justice Cho Hee-dae... Vote Expected as Early as Tomorrow"
+                },
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/politics/2026/12/09/ppp-reform-party-issue-joint-statement-against-chief",
+                  "title": "PPP, Reform Party Issue Joint Statement Against Chief Justice Impeachment"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본 야당 참의원 5당, 소비 감세법안 부결 방침 확인…여당 '역전 가결' 구상에 맞서",
+              "title_orig": "消費減税法案の否決方針を確認　参院野党5党",
+              "summary": "입헌민주당 등 참의원 야당 5당이 정부·여당이 이번 국회에서 성립시키려는 소비 감세법안을 부결시키기로 9일 방침을 맞췄다. 참의원 특별위원회에서 부결되더라도 여당이 같은 날 본회의에서 표결해 가결시키려는 구상을 두고, 야당은 이를 위한 본회의 긴급 상정도 받아들이지 않기로 했다. 보도에 따르면 회기는 12일까지이지만 연장이 확실한 정세다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "KSB (ANN NEWS)",
+                  "url": "https://news.ksb.co.jp/ann/article/17118128",
+                  "title": "消費減税法案の否決方針を確認　参院野党5党"
+                }
+              ]
+            },
+            {
+              "title_ko": "미 재무부, 이란산 원유 거래망 추가 제재…베센트 \"앞으로 100일은 응징의 시간\"",
+              "title_orig": "An economic 'reckoning'? US Treasury's Bessent announces new Iran sanctions",
+              "summary": "미 재무부는 12월 8일 이란산 원유 수억 달러어치의 반출을 도운 것으로 지목한 유조선 2척과 유럽·중동·아시아의 개인·기업을 제재했다고 밝혔다. 스콧 베센트 재무장관은 8월 시작한 '이코노믹 아웃캐스트' 작전이 100일을 넘겼다며 다음 100일은 이란 관리들의 해외 금융자산 제한 등으로 압박을 높일 것이라고 말했고, 이란 경제가 붕괴 국면이라고 주장했다. 이번 발표는 호르무즈 해협에서 미·이란 교전이 거세지는 가운데 나왔고, 이란 정부의 반응은 기사에 나오지 않는다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions",
+                  "title": "An economic 'reckoning'? US Treasury's Bessent announces new Iran sanctions"
+                }
+              ]
+            },
+            {
+              "title_ko": "후티 미사일, 리야드 킹덤타워 타격…13명 부상",
+              "title_orig": "Houthi missile attack on Riyadh's Kingdom Tower in Saudi Arabia injures 13",
+              "summary": "9일 새벽 1시 27분쯤 후티가 쏜 미사일이 리야드 올라야 지구의 킹덤타워를 맞혀 13명이 다쳤다고 사우디 민방위가 밝혔다(사우디인 7명, 외국인 6명). 후티 군 대변인은 전날 이 건물을 합법적 표적이라며 대피를 경고했고, 사우디 연합군은 별도로 리야드를 겨눈 탄도미사일 2발을 요격했다고 발표했다. 6일 페이살리아 타워 드론 공격에 이어 리야드 랜드마크가 잇따라 공격받았다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-09",
+              "figure": "부상 13명 (사우디 민방위 발표)",
+              "source": "사우디 민방위",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+                  "title": "Houthi missile attack on Riyadh's Kingdom Tower in Saudi Arabia injures 13"
+                },
+                {
+                  "outlet": "CBS News",
+                  "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/",
+                  "title": "Kingdom Tower in Riyadh hit by Houthi strike after warning, wounding 13, officials say"
+                }
+              ]
+            },
+            {
+              "title_ko": "코스피 4거래일 연속 하락, 1.27% 내린 5,260.88 마감…외국인·기관 매도",
+              "title_orig": "코스피, 외인·기관 1.2조 '팔자'에 하락…1% 내린 5260선 마감",
+              "summary": "아침 이후 장이 마감하며 코스피는 1.27% 내린 5,260.88, 4거래일 연속 하락으로 끝났다. 외국인이 약 9,200억 원, 기관이 약 3,700억 원을 팔았고 개인이 약 3,400억 원을 사들였다. 삼성전자(-2.46%)와 SK하이닉스(-3.23%) 등 반도체 대형주가 지수를 끌어내렸고, 시장은 12월 FOMC와 브로드컴 실적 발표를 앞두고 경계하는 분위기였다.",
+              "published": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "글로벌이코노믹",
+                  "url": "https://www.g-enews.com/article/Economy/2026/12/202612091544592812923c501012_1",
+                  "title": "코스피, 외인·기관 1.2조 '팔자'에 하락…1% 내린 5260선 마감"
+                }
+              ],
+              "update": true
+            },
+            {
+              "title_ko": "삼성전자, 데이터센터 냉각설비 업체 모덱서스 145억 달러에 인수…삼성 사상 최대 M&A",
+              "title_orig": "Samsung to acquire data center cooling system firm Modexus in largest deal",
+              "summary": "삼성전자가 미국 데이터센터 냉각 장비 업체 모덱서스를 약 145억 달러 전액 현금으로 100% 인수하기로 하고 이사회 승인을 마쳤다. 2017년 하만(약 80억 달러) 인수를 넘어서는 삼성 최대 규모 인수합병이며, 모덱서스 주주와 각국 규제 당국 승인을 거쳐 2027년 중후반 마무리될 예정이다. 모덱서스의 데이터센터 매출은 2024 회계연도 2.9억 달러에서 2026 회계연도 약 11억 달러로 늘었다.",
+              "published": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/amp/business/companies/20261209/samsung-to-acquire-data-center-cooling-system-firm-modexus-in-largest-deal",
+                  "title": "Samsung to acquire data center cooling system firm Modexus in largest deal"
+                },
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10963731",
+                  "title": "삼성전자, 모덱서스 인수 (Korea Herald)"
+                }
+              ]
+            },
+            {
+              "title_ko": "브라질 하원, 룰라 2차 재정 패키지 법안 긴급처리 318대153 의결",
+              "title_orig": "Câmara aprova urgência para projeto do pacote fiscal do governo Lula",
+              "summary": "아침 이후 하원이 룰라 정부 2차 재정 패키지에 든 법안의 긴급처리를 찬성 318, 반대 153, 기권 4로 의결했다. 법안에는 빅테크 과세, 고소득자 과세 기준에 농업 소득 포함, 은행 CSLL 세율 20%→25% 인상이 담겼고 본회의 표결은 9일로 잡혀 있다. 정부는 17일 예산안 표결과 23일 의회 휴회 전에 처리하길 바라며, 패키지 효과는 2027년 최대 1000억 헤알로 추산된다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-08",
+              "figure": "318 찬성·153 반대·4 기권 (2026-12-08, 하원 표결)",
+              "source": "브라질 하원",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "CartaCapital",
+                  "url": "https://www.cartacapital.com.br/politica/camara-aprova-urgencia-para-projeto-do-pacote-fiscal-do-governo-lula/",
+                  "title": "Câmara aprova urgência para projeto do pacote fiscal do governo Lula"
+                },
+                {
+                  "outlet": "O Tempo",
+                  "url": "https://www.otempo.com.br/politica/congresso/2026/12/8/camara-aprova-urgencia-de-projeto-do-pacote-fiscal-do-governo",
+                  "title": "Câmara aprova urgência de projeto do pacote fiscal do governo"
+                }
+              ]
+            },
+            {
+              "title_ko": "나이지리아 플래토주 공격 사망 106명으로 증가…육군 1000명 추가 투입",
+              "title_orig": "Plateau killings: Death toll hits 106, over 10,000 displaced",
+              "summary": "아침 이후 플래토주 바킨라디 공격 사망자가 106명으로 늘었다고 지역 베롬 청년단체(BYM)가 밝혔다(시신 8구 추가 수습, 실종 3명). 1만 명 넘는 주민이 4개 피난민 캠프로 옮겼고, 육군은 2개 대대 1000명을 추가 투입했으며 육군참모총장은 작전 강화를 지시했다. 주지사는 일부 병력이 콰라주로 이동한 점을 원인으로 거론했고, 북부 상원의원 포럼은 상설 군 기지를 요구했다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-07",
+              "figure": "사망 106명·이재민 1만 명 이상 (BYM 집계, 12월 7일 기준)",
+              "source": "Berom Youth Moulders Association",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Sun (Nigeria)",
+                  "url": "https://thesun.ng/plateau-killings-death-toll-hits-106-over-10000-displaced/",
+                  "title": "Plateau killings: Death toll hits 106, over 10,000 displaced"
+                },
+                {
+                  "outlet": "allAfrica",
+                  "url": "https://allafrica.com/stories/202612080323.html",
+                  "title": "Nigeria: Plateau Attacks - Death Toll Rises to 106"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "asia-pacific",
+      "part": "2. 권역별 뉴스",
+      "name": "1) 아시아-태평양",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "민주당 등 범여권, 조희대 대법원장 탄핵소추안 제출…표결 빠르면 10일",
+              "title_orig": "Impeachment Motion Introduced Against Chief Justice Cho Hee-dae... Vote Expected as Early as Tomorrow",
+              "summary": "더불어민주당과 범여권 합동 태스크포스(단장 양부남)가 9일 오전 11시 조희대 대법원장 탄핵소추안을 국회에 제출했다. 소추안은 269쪽 분량으로 계엄 당시 사법권 수호 의무 불이행, 이재명 대통령 공직선거법 사건 파기환송 절차 위반, 대법관 재추천 거부 등 6개 사유를 담았고 본회의 보고 뒤 빠르면 10일 표결될 수 있다. 국민의힘과 개혁신당은 공동성명으로 철회를 요구했고, 국민의힘은 국회 일정 전면 보이콧도 검토 중이다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "SBS News",
+                  "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008884764",
+                  "title": "Impeachment Motion Introduced Against Chief Justice Cho Hee-dae... Vote Expected as Early as Tomorrow"
+                },
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/politics/2026/12/09/ppp-reform-party-issue-joint-statement-against-chief",
+                  "title": "PPP, Reform Party Issue Joint Statement Against Chief Justice Impeachment"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본 야당 참의원 5당, 소비 감세법안 부결 방침 확인…여당 '역전 가결' 구상에 맞서",
+              "title_orig": "消費減税法案の否決方針を確認　参院野党5党",
+              "summary": "입헌민주당 등 참의원 야당 5당이 정부·여당이 이번 국회에서 성립시키려는 소비 감세법안을 부결시키기로 9일 방침을 맞췄다. 참의원 특별위원회에서 부결되더라도 여당이 같은 날 본회의에서 표결해 가결시키려는 구상을 두고, 야당은 이를 위한 본회의 긴급 상정도 받아들이지 않기로 했다. 보도에 따르면 회기는 12일까지이지만 연장이 확실한 정세다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "KSB (ANN NEWS)",
+                  "url": "https://news.ksb.co.jp/ann/article/17118128",
+                  "title": "消費減税法案の否決方針を確認　参院野党5党"
+                }
+              ]
+            },
+            {
+              "title_ko": "모스크바 법원, 구금된 일본 홋카이도신문 기자 항소 기각",
+              "title_orig": "Russian Court Nixes Appeal against Detention of Japanese Reporter",
+              "summary": "모스크바 법원이 8일 간첩 혐의로 구금된 홋카이도신문 기자의 구금 항소를 기각했다. 러시아 연방보안국(FSB)은 10월 13일 이 기자를 구금했고, 쿠릴 열도 출신으로 우크라이나 전쟁에 동원된 병력 정보를 일본 정보기관 지시로 수집했다고 주장한다. 구금 기한이 12일 끝나 연장 심리가 곧 열릴 전망이며, 기자는 구치소에서 온라인으로 출석했다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "nippon.com",
+                  "url": "https://www.nippon.com/en/articles/-/58599",
+                  "title": "Russian Court Nixes Appeal against Detention of Japanese Reporter"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "렌고·경제동우회 수장, 2027년 춘투 앞두고 임금 인상 지속 합의",
+              "title_orig": "Japan Labor, Biz Leaders Agree to Pursue Continued Wage Growth",
+              "summary": "렌고의 요시노 도모코 회장과 경제동우회 야마구치 아키오 대표간사가 9일 2027년 춘투를 앞두고 임금 인상을 이어 가기로 뜻을 모았다. 렌고는 5% 이상 인상을 목표로 하며, 요시노 회장은 절반 넘는 기업이 달성하면 임금 상승이 정착에 한 걸음 가까워진다고 말했다. 야마구치 대표간사는 조달 가격 인상을 받아들이고 임금 인상과 연구개발로 제품 경쟁력을 높여야 한다고 했다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "nippon.com",
+                  "url": "https://www.nippon.com/en/articles/-/58610",
+                  "title": "Japan Labor, Biz Leaders Agree to Pursue Continued Wage Growth"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "일본 후생노동성, '고령자=65세' 기준 재검토 논의 시작",
+              "title_orig": "Japan Starts Talks on Review of Age Threshold of 65 for Elderly",
+              "summary": "일본 후생노동성 프로젝트팀이 사회보장·노동 제도에서 쓰는 '고령자 65세' 기준을 고칠지 9일 논의를 시작했다. 건강수명이 늘고 고령 취업이 증가한 점을 고려한 것으로, 이 기준에는 법적 근거가 없다. 새해 이후 65세 이상 통계를 따로 집계하는 자료를 파악해 재검토 여부를 정할 계획이며, 공적연금 수급 개시와 개호보험 이용 연령은 원칙적으로 65세다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "nippon.com",
+                  "url": "https://www.nippon.com/en/articles/-/58602",
+                  "title": "Japan Starts Talks on Review of Age Threshold of 65 for Elderly"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "히로시마시 치과의원에서 권총 발사 추정…남성 2명 사망",
+              "title_orig": "【速報】歯科医院で拳銃発砲か 2人死亡　殺人事件で捜査 広島・安佐南区",
+              "summary": "9일 오전 9시 넘어 히로시마시 아사미나미구의 치과의원에서 '권총에 맞았다'는 119 신고가 접수돼 성인 남성 2명의 사망이 확인됐다. 현장에 권총 같은 물건이 남아 있고 제3자가 개입한 정황은 보이지 않아, 경찰은 신원 확인과 함께 살인 사건으로 경위를 수사하고 있다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "KSB (ANN NEWS)",
+                  "url": "https://news.ksb.co.jp/ann/article/17117319",
+                  "title": "【速報】歯科医院で拳銃発砲か 2人死亡　殺人事件で捜査 広島・安佐南区"
+                }
+              ]
+            },
+            {
+              "title_ko": "호주 울워스 두 번째 사이버 공격·호주우편 정보 유출…정부, 슈퍼마켓과 긴급회의",
+              "title_orig": "Federal politics live: Government holds emergency meeting with supermarkets after cyber attacks",
+              "summary": "호주 최대 슈퍼마켓 울워스가 일주일 새 두 번째 사이버 공격을 받아 온라인 플랫폼이 중단됐고, 호주우편은 500만 명 넘는 개인정보가 노출됐다고 밝혔다. 토니 버크 내무장관이 대형 슈퍼마켓과 긴급회의를 열었고 미셸 롤랜드 법무장관은 피해를 고객에게 알리지 않는 임원을 처벌하는 입법을 검토 중이라고 했다. ABC는 11월 공개된 사이버 공격이 25건으로 10년 집계 이래 월간 최다였다고 전했다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880",
+                  "title": "Federal politics live: Government holds emergency meeting with supermarkets after cyber attacks"
+                },
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2026-12-09/woolworths-hack-worst-month-cyber-attacks/107478150",
+                  "title": "Woolworths hack follows worst-ever month of cyber attacks that experts fear is being fuelled by AI"
+                }
+              ]
+            },
+            {
+              "title_ko": "강원 동해 묵호항 활어회센터 화재…점포 20여 곳 소실",
+              "title_orig": "동해 묵호항 활어회센터서 새벽 화재…점포 20여 곳 소실",
+              "summary": "9일 새벽 강원 동해 묵호항 어판장에서 난 불로 점포 20여 곳이 타 전체 약 1075㎡ 중 절반가량이 소실됐다. 소방은 오전 2시 45분 대응 1단계를 발령해 3시 56분 완진했고, 해경 1명이 연기를 마셔 병원으로 옮겨졌다. 어선 15척이 대피해 선박 피해는 없었으며 원인은 확인되지 않아 합동감식이 예정돼 있다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261209000730",
+                  "title": "동해 묵호항 활어회센터서 새벽 화재…점포 20여 곳 소실"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "중국 11월 소비자물가 0.6%↑·생산자물가 5.3%↑…에너지 가격 효과 약화로 둔화",
+              "title_orig": "China's CPI up 0.6 pct in November",
+              "summary": "국가통계국이 12월 9일 발표한 11월 소비자물가(CPI)는 전년동월비 0.6% 올라 10월(0.7%)보다 상승 폭이 줄었고, 전월비로는 0.2% 내렸다. 식품 가격이 3.7% 떨어진 가운데(신선채소 -23.6%, 돼지고기 -9%) 비식품은 1.6% 올랐다. 로이터 보도에 따르면 생산자물가(PPI)는 5.3%로 10월 5.7%에서 둔화했고 근원 CPI는 0.8%로 변동이 없었으며, 유가 하락과 부진한 소비·부동산 침체가 배경으로 꼽혔다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-09",
+              "figure": "CPI 전년동월비 +0.6%, 전월비 -0.2%, PPI 전년동월비 +5.3% (2026년 11월)",
+              "source": "중국 국가통계국",
+              "links": [
+                {
+                  "outlet": "Xinhua",
+                  "url": "https://english.news.cn/20261209/fb9d2437a9ed420fa534e01d47855c64/c.html",
+                  "title": "China's CPI up 0.6 pct in November"
+                },
+                {
+                  "outlet": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+                  "title": "China consumer inflation slows to four-month low in November as energy price boost loses steam"
+                },
+                {
+                  "outlet": "South China Morning Post",
+                  "url": "https://www.scmp.com/economy/china-economy/article/3377051/falling-commodities-slow-chinas-factory-gate-inflation-consumer-prices-remain-subdued",
+                  "title": "Falling commodities slow China's factory-gate inflation as consumer prices remain subdued"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "미 재무부, 이란산 원유 거래망 추가 제재…베센트 \"앞으로 100일은 응징의 시간\"",
+              "title_orig": "An economic 'reckoning'? US Treasury's Bessent announces new Iran sanctions",
+              "summary": "미 재무부는 12월 8일 이란산 원유 수억 달러어치의 반출을 도운 것으로 지목한 유조선 2척과 유럽·중동·아시아의 개인·기업을 제재했다고 밝혔다. 스콧 베센트 재무장관은 8월 시작한 '이코노믹 아웃캐스트' 작전이 100일을 넘겼다며 다음 100일은 이란 관리들의 해외 금융자산 제한 등으로 압박을 높일 것이라고 말했고, 이란 경제가 붕괴 국면이라고 주장했다. 이번 발표는 호르무즈 해협에서 미·이란 교전이 거세지는 가운데 나왔고, 이란 정부의 반응은 기사에 나오지 않는다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions",
+                  "title": "An economic 'reckoning'? US Treasury's Bessent announces new Iran sanctions"
+                }
+              ]
+            },
+            {
+              "title_ko": "클레이턴 국가정보국장 \"이란, 미국 지도자 겨냥 암살 음모 강화\"…FISA 702 갱신 압박",
+              "title_orig": "Iran ramps up plots to kill US leaders, intelligence chief says",
+              "summary": "제이 클레이턴 국가정보국장(DNI)은 12월 8일 저녁 예루살렘포스트와의 전화 브리핑에서 이란이 의원 등 미국 지도자를 겨냥한 치명적 음모를 강화했다고 말했으나, 구체적인 표적이나 새 음모는 밝히지 않았다. 그는 대통령 일일 브리핑의 60% 이상이 해외정보감시법(FISA) 702조 정보에 기반한다며, 정부가 12월 9일 새 인증을 법원에 제출하려 한다고 설명했다. 초당적 하원 의원 그룹은 이 일정을 의회가 따라야 할 이유가 없다며 방위 법안에 갱신을 끼워 넣는 데 반대했다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "The Jerusalem Post",
+                  "url": "https://www.jpost.com/middle-east/iran-news/article-917559",
+                  "title": "Iran ramps up plots to kill US leaders, intelligence chief says"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-east",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (1) 동유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "스웨덴, 폴란드에 패트리엇 방공체계 배치…우크라이나 물류 거점 제슈프 보호",
+              "title_orig": "Sweden deploys Patriot system to Poland to protect Ukrainian logistics hub",
+              "summary": "스웨덴군이 8일 우크라이나 군수 지원의 물류 거점인 폴란드 제슈프(국경에서 약 100km)를 지키기 위해 패트리엇 방공체계를 배치했다고 발표했다. 스웨덴이 국제 패트리엇 작전에 참여하는 것은 처음이며, 지난 1년간 이 지역 방공을 맡아 온 네덜란드의 임무를 넘겨받는다. 최근 러시아 탄도미사일이 폴란드 동부에 떨어졌고, 폴란드가 우크라이나 상공 요격을 제안하자 크렘린은 '대칭적 대응'을 경고했다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/sweden-deploys-patriot-system-to-poland-to-protect-ukrainian-logistics-hub/",
+                  "title": "Sweden deploys Patriot system to Poland to protect Ukrainian logistics hub"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-west",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (2) 서유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "유럽의회 중도 3개 그룹, 메촐라 의장 재선·부의장직 배분 합의",
+              "title_orig": "A 'marriage of convenience' keeps the European Parliament's centrist groups together",
+              "summary": "유럽의회 제1당 EPP와 사회민주당(S&D), 리뉴 유럽이 로베르타 메촐라 의장 재선을 지지하기로 합의했고, 부의장직은 중도우파 3석·사회당 5석·자유주의 3석으로 나눈다. 제3당인 극우 '유럽을 위한 애국자들'은 부의장직을 얻지 못할 전망이다. 합의에는 이민·기후 등 핵심 법안에서 함께 표를 던진다는 약속이 빠졌고, 의장·부의장 선거는 1월 19일 열린다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/09/a-marriage-of-convenience-keeps-the-european-parliaments-centrist-groups-together",
+                  "title": "A 'marriage of convenience' keeps the European Parliament's centrist groups together"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "latam",
+      "part": "2. 권역별 뉴스",
+      "name": "5) 중남미",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "브라질 하원, 룰라 2차 재정 패키지 법안 긴급처리 318대153 의결",
+              "title_orig": "Câmara aprova urgência para projeto do pacote fiscal do governo Lula",
+              "summary": "아침 이후 하원이 룰라 정부 2차 재정 패키지에 든 법안의 긴급처리를 찬성 318, 반대 153, 기권 4로 의결했다. 법안에는 빅테크 과세, 고소득자 과세 기준에 농업 소득 포함, 은행 CSLL 세율 20%→25% 인상이 담겼고 본회의 표결은 9일로 잡혀 있다. 정부는 17일 예산안 표결과 23일 의회 휴회 전에 처리하길 바라며, 패키지 효과는 2027년 최대 1000억 헤알로 추산된다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-08",
+              "figure": "318 찬성·153 반대·4 기권 (2026-12-08, 하원 표결)",
+              "source": "브라질 하원",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "CartaCapital",
+                  "url": "https://www.cartacapital.com.br/politica/camara-aprova-urgencia-para-projeto-do-pacote-fiscal-do-governo-lula/",
+                  "title": "Câmara aprova urgência para projeto do pacote fiscal do governo Lula"
+                },
+                {
+                  "outlet": "O Tempo",
+                  "url": "https://www.otempo.com.br/politica/congresso/2026/12/8/camara-aprova-urgencia-de-projeto-do-pacote-fiscal-do-governo",
+                  "title": "Câmara aprova urgência de projeto do pacote fiscal do governo"
+                }
+              ]
+            },
+            {
+              "title_ko": "멕시코 상원, 9일 상임위 연석회의서 고액 의료보험 개혁안 논의…여당 '90% 합의'",
+              "title_orig": "Senado discutirá reforma de seguros médicos mayores este miércoles",
+              "summary": "아침 보도 이후, 상원이 9일(수) 상임위 연석회의에서 고액 의료보험 규제 개혁안을 다루기로 했다고 전해졌다. 여당 모레나의 이그나시오 미에르 상원 원내대표는 보험사·민간병원·연방정부와의 실무 협의에서 90%가 합의됐고 수정은 있어도 취지는 유지된다고 말했다. 개혁안은 보험료 인상을 물가 범위로 묶고 소비자청(Profeco)의 감독·과태료 권한을 키우는 것이 골자이며, 보험사들은 수정을 요구하고 정기 회기는 10일 끝난다.",
+              "published": "2026-12-08",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Expansión",
+                  "url": "https://politica.expansion.mx/congreso/2026/12/08/senado-discutira-miercoles-reforma-seguros-medicos-mayores",
+                  "title": "Senado discutirá reforma de seguros médicos mayores este miércoles"
+                }
+              ]
+            },
+            {
+              "title_ko": "칠레 카스트, 주택장관에 롤란도 임명…세 번째 개각에 정당들은 '더 큰 개편' 압박",
+              "title_orig": "Kast encabeza cambio de gabinete en Vivienda: inviste a Guillermo Rolando en medio de presión de los partidos por un ajuste mayor",
+              "summary": "카스트 대통령은 지난 금요일 물러난 이반 포두헤 주택장관의 후임으로 피녜라 정부 때 주택차관을 지낸 기예르모 롤란도를 앉히고 9일 아침 취임식을 열 예정이다. 포두헤는 예산 집행률 수치를 두고 재무장관·예산국과 충돌한 끝에 사임했다. 여러 정당은 롤란도 인선을 환영하면서도 정치적 비중이 큰 인사를 넣는 더 큰 개편을 요구하지만, 카스트는 이를 꺼리는 것으로 라 테르세라가 전했다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "La Tercera",
+                  "url": "https://www.latercera.com/politica/noticia/kast-encabeza-cambio-de-gabinete-en-vivienda-inviste-a-guillermo-rolando-en-medio-de-presion-de-los-partidos-por-un-ajuste-mayor/",
+                  "title": "Kast encabeza cambio de gabinete en Vivienda: inviste a Guillermo Rolando en medio de presión de los partidos por un ajuste mayor"
+                },
+                {
+                  "outlet": "24horas",
+                  "url": "https://www.24horas.cl/actualidad/politica/guillermo-rolando-nuevo-ministro-de-vivienda-tras-salida-de-ivan-poduje",
+                  "title": "Guillermo Rolando es el nuevo ministro de Vivienda de Kast en reemplazo de Iván Poduje"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "콜롬비아 정부, 디젤 보조금 폐지 놓고 화물운송 단체와 9일 대화…성탄 시즌 파업 우려",
+              "title_orig": "Colombia: Gobierno dialogará con transportistas por precio del diésel",
+              "summary": "콜롬비아 정부가 9일 화물운송 단체들과 디젤(ACPM) 보조금 단계적 폐지 문제를 논의하는 대화 테이블을 연다. 재정 개편안(경제 구제법) 44조는 2027년 3월부터 18개월에 걸쳐 국내 디젤 가격과 국제 기준가의 격차를 좁히도록 했는데, 교통장관은 정부 원안에는 없고 의회가 넣은 조항이라고 밝혔다. 트럭 단체들은 운임과 식품 가격이 뛴다며 반발해 연말 성수기 파업 가능성이 거론된다.",
+              "published": "2026-12-09",
+              "figure": "갤런당 약 11,320페소 (2026년 12월 전국 13개 도시 평균)",
+              "source": "CREG",
+              "links": [
+                {
+                  "outlet": "Prensa Latina",
+                  "url": "https://www.prensa-latina.cu/2026/12/09/colombia-gobierno-dialogara-con-transportistas-por-precio-del-diesel/",
+                  "title": "Colombia: Gobierno dialogará con transportistas por precio del diésel"
+                },
+                {
+                  "outlet": "Valora Analitik",
+                  "url": "https://www.valoraanalitik.com/precio-del-diesel-en-colombia-gobierno-de-la-espriella-responde-a-reclamos-de-camioneros/",
+                  "title": "Precio del diésel en Colombia: Gobierno De la Espriella responde a reclamos de camioneros"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "셰인바움, 시날로아 폭력을 외국 개입과 연결…'개입은 폭력만 키운다'",
+              "title_orig": "Sheinbaum rechaza injerencia extranjera antes de reunirse con Trump en el G20: 'Provoca más violencia'",
+              "summary": "아침 보도 이후 셰인바움 대통령이 8일 시날로아주 마사틀란의 안보 행사에서, 외국의 개입은 도움이 되지 않고 오히려 폭력을 키운다며 선을 그었다. 그는 미국 내 마약 소비와 미국발 무기 밀매도 폭력의 원인으로 짚으면서 안보 협력은 하되 종속이나 간섭은 없어야 한다고 했다. 시날로아에는 연방 병력 2만6103명이 배치돼 있고, 대통령은 며칠 뒤 마이애미 G20 정상회의에서 트럼프 대통령과 만난다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-08",
+              "figure": "연방 병력 26,103명 (시날로아 배치)",
+              "source": "멕시코 정부(El Financiero 보도)",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "El Financiero",
+                  "url": "https://www.elfinanciero.com.mx/nacional/2026/12/08/sheinbaum-rechaza-injerencia-extranjera-antes-de-reunirse-con-trump-en-el-g20-provoca-mas-violencia/",
+                  "title": "Sheinbaum rechaza injerencia extranjera antes de reunirse con Trump en el G20: 'Provoca más violencia'"
+                },
+                {
+                  "outlet": "El Heraldo de México",
+                  "url": "https://heraldodemexico.com.mx/nacional/2026/12/8/sheinbaum-entrega-patrullas-y-vehiculos-blindados-en-sinaloa-2929414.html",
+                  "title": "Sheinbaum entrega patrullas y vehículos blindados en Sinaloa"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "middle-east",
+      "part": "2. 권역별 뉴스",
+      "name": "6) 중동",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "레바논 헤즈볼라 지지층, 9일 전국 총파업·시위 호소…헤즈볼라는 '공식 성명 아냐'",
+              "title_orig": "Hezbollah supporters to stage nationwide shutdown as Lebanon tensions soar",
+              "summary": "아침 이후 헤즈볼라 지지층이 9일 오전 9시부터 전국 총파업과 대규모 시위를 벌이자는 온라인 호소를 퍼뜨렸다. 헤즈볼라는 공식 성명을 낸 적이 없다면서도 시위는 지지한다고 밝혔고, 베이루트 남부 교외 학교와 레바논대는 휴교한다. 아운 대통령은 화요일 폭발물 사건의 사법위원회 회부 명령에 서명하며 되돌릴 수 없다는 입장을 거듭 밝혔고, 지난 일주일 시위로 보안군 약 120명이 다쳤다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-08",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/news/mena/2026/12/09/hezbollah-supporters-to-stage-nationwide-shutdown-as-lebanon-tensions-soar/",
+                  "title": "Hezbollah supporters to stage nationwide shutdown as Lebanon tensions soar"
+                },
+                {
+                  "outlet": "Arab News",
+                  "url": "https://arabnews.com/middle-east/hezbollah-distances-itself-from-call-for-nationwide-strike-protests-3015669",
+                  "title": "Hezbollah distances itself from call for nationwide strike, protests"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "후티 미사일, 리야드 킹덤타워 타격…13명 부상",
+              "title_orig": "Houthi missile attack on Riyadh's Kingdom Tower in Saudi Arabia injures 13",
+              "summary": "9일 새벽 1시 27분쯤 후티가 쏜 미사일이 리야드 올라야 지구의 킹덤타워를 맞혀 13명이 다쳤다고 사우디 민방위가 밝혔다(사우디인 7명, 외국인 6명). 후티 군 대변인은 전날 이 건물을 합법적 표적이라며 대피를 경고했고, 사우디 연합군은 별도로 리야드를 겨눈 탄도미사일 2발을 요격했다고 발표했다. 6일 페이살리아 타워 드론 공격에 이어 리야드 랜드마크가 잇따라 공격받았다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-09",
+              "figure": "부상 13명 (사우디 민방위 발표)",
+              "source": "사우디 민방위",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+                  "title": "Houthi missile attack on Riyadh's Kingdom Tower in Saudi Arabia injures 13"
+                },
+                {
+                  "outlet": "CBS News",
+                  "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/",
+                  "title": "Kingdom Tower in Riyadh hit by Houthi strike after warning, wounding 13, officials say"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "africa",
+      "part": "2. 권역별 뉴스",
+      "name": "7) 아프리카",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "에티오피아 야권·무장세력 7개 연합, 헌법 개정 거부…아비 정부 퇴진·과도정부 요구",
+              "title_orig": "Ethiopian opposition coalition rejects constitutional overhaul, calls for transitional government",
+              "summary": "TPLF, 오로모해방군(OLA), 아마라 파노, 오가덴해방전선 등 7개 세력으로 이뤄진 '생존을 위한 에티오피아 인민세력연합'이 최근 비준된 헌법 개정을 거부하고 아비 정부 퇴진과 과도정부 구성을 요구했다. 개정안은 집행권을 가진 대통령제와 6년 임기를 도입하고 민족 공동체의 분리독립권을 없앴으며, 연합은 이것이 아비 총리가 2027년 4월 대통령이 될 길을 닦는다고 비판했다. 정부는 22만 명 넘는 주민 대표와 협의를 거쳤다고 반박한다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "Anadolu Agency",
+                  "url": "https://aa.com.tr/en/africa/ethiopian-opposition-coalition-rejects-constitutional-overhaul-calls-for-transitional-government/4152561",
+                  "title": "Ethiopian opposition coalition rejects constitutional overhaul, calls for transitional government"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "나이지리아 플래토주 공격 사망 106명으로 증가…육군 1000명 추가 투입",
+              "title_orig": "Plateau killings: Death toll hits 106, over 10,000 displaced",
+              "summary": "아침 이후 플래토주 바킨라디 공격 사망자가 106명으로 늘었다고 지역 베롬 청년단체(BYM)가 밝혔다(시신 8구 추가 수습, 실종 3명). 1만 명 넘는 주민이 4개 피난민 캠프로 옮겼고, 육군은 2개 대대 1000명을 추가 투입했으며 육군참모총장은 작전 강화를 지시했다. 주지사는 일부 병력이 콰라주로 이동한 점을 원인으로 거론했고, 북부 상원의원 포럼은 상설 군 기지를 요구했다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-07",
+              "figure": "사망 106명·이재민 1만 명 이상 (BYM 집계, 12월 7일 기준)",
+              "source": "Berom Youth Moulders Association",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Sun (Nigeria)",
+                  "url": "https://thesun.ng/plateau-killings-death-toll-hits-106-over-10000-displaced/",
+                  "title": "Plateau killings: Death toll hits 106, over 10,000 displaced"
+                },
+                {
+                  "outlet": "allAfrica",
+                  "url": "https://allafrica.com/stories/202612080323.html",
+                  "title": "Nigeria: Plateau Attacks - Death Toll Rises to 106"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "economy",
+      "part": "3. 경제",
+      "name": "경제",
+      "dashboard": [
+        {
+          "id": "kr",
+          "name": "한국",
+          "en": "KOREA",
+          "tables": [
+            {
+              "name": "주식시장·환율",
+              "rows": [
+                {
+                  "name": "코스피",
+                  "value": "5,260.88",
+                  "change": "-67.53p (-1.27%)",
+                  "period": "2026-12-09 15:30 종가",
+                  "source": "글로벌이코노믹",
+                  "url": "https://www.g-enews.com/article/Economy/2026/12/202612091544592812923c501012_1"
+                },
+                {
+                  "name": "코스닥",
+                  "value": "724.63",
+                  "change": "-4.90p (-0.67%)",
+                  "period": "2026-12-09 15:30 종가",
+                  "source": "글로벌이코노믹",
+                  "url": "https://www.g-enews.com/article/Economy/2026/12/202612091544592812923c501012_1"
+                },
+                {
+                  "name": "원/달러 환율",
+                  "value": "1,319.9원",
+                  "change": "-0.3원",
+                  "period": "2026-12-09 15:30 주간거래 종가",
+                  "source": "뉴스1(스포탈코리아 게재)",
+                  "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553771004"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us",
+          "name": "미국",
+          "en": "UNITED STATES",
+          "tables": [
+            {
+              "name": "주식시장",
+              "rows": [
+                {
+                  "name": "S&P 500",
+                  "value": "7,257.08",
+                  "change": "+34.54p (+0.48%)",
+                  "period": "2026-12-08 종가",
+                  "source": "CEO Economy",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-08"
+                },
+                {
+                  "name": "다우존스",
+                  "value": "50,738.80",
+                  "change": "+318.19p (+0.63%)",
+                  "period": "2026-12-08 종가",
+                  "source": "CEO Economy",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-08"
+                },
+                {
+                  "name": "나스닥 종합",
+                  "value": "24,026.11",
+                  "change": "+200.07p (+0.84%)",
+                  "period": "2026-12-08 종가",
+                  "source": "CEO Economy",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-08"
+                },
+                {
+                  "name": "러셀 2000",
+                  "value": "2,716.49",
+                  "change": "-8.77p (-0.32%)",
+                  "period": "2026-12-08 종가",
+                  "source": "CEO Economy",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-08"
+                },
+                {
+                  "name": "VIX",
+                  "value": "21.83",
+                  "change": "-1.43 (-6.15%)",
+                  "period": "2026-12-08 종가",
+                  "source": "ETF.net",
+                  "url": "https://etf.net/news/software-stocks-lift-wall-street-2026-12-08"
+                },
+                {
+                  "name": "미 국채 10년물 금리",
+                  "value": "5.01%",
+                  "change": "보합",
+                  "period": "2026-12-08 종가",
+                  "source": "CEO Economy",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-08"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "헤드라인",
+          "items": [
+            {
+              "title_ko": "코스피 4거래일 연속 하락, 1.27% 내린 5,260.88 마감…외국인·기관 매도",
+              "title_orig": "코스피, 외인·기관 1.2조 '팔자'에 하락…1% 내린 5260선 마감",
+              "summary": "아침 이후 장이 마감하며 코스피는 1.27% 내린 5,260.88, 4거래일 연속 하락으로 끝났다. 외국인이 약 9,200억 원, 기관이 약 3,700억 원을 팔았고 개인이 약 3,400억 원을 사들였다. 삼성전자(-2.46%)와 SK하이닉스(-3.23%) 등 반도체 대형주가 지수를 끌어내렸고, 시장은 12월 FOMC와 브로드컴 실적 발표를 앞두고 경계하는 분위기였다.",
+              "published": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "글로벌이코노믹",
+                  "url": "https://www.g-enews.com/article/Economy/2026/12/202612091544592812923c501012_1",
+                  "title": "코스피, 외인·기관 1.2조 '팔자'에 하락…1% 내린 5260선 마감"
+                }
+              ],
+              "update": true
+            },
+            {
+              "title_ko": "삼성전자, 데이터센터 냉각설비 업체 모덱서스 145억 달러에 인수…삼성 사상 최대 M&A",
+              "title_orig": "Samsung to acquire data center cooling system firm Modexus in largest deal",
+              "summary": "삼성전자가 미국 데이터센터 냉각 장비 업체 모덱서스를 약 145억 달러 전액 현금으로 100% 인수하기로 하고 이사회 승인을 마쳤다. 2017년 하만(약 80억 달러) 인수를 넘어서는 삼성 최대 규모 인수합병이며, 모덱서스 주주와 각국 규제 당국 승인을 거쳐 2027년 중후반 마무리될 예정이다. 모덱서스의 데이터센터 매출은 2024 회계연도 2.9억 달러에서 2026 회계연도 약 11억 달러로 늘었다.",
+              "published": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/amp/business/companies/20261209/samsung-to-acquire-data-center-cooling-system-firm-modexus-in-largest-deal",
+                  "title": "Samsung to acquire data center cooling system firm Modexus in largest deal"
+                },
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10963731",
+                  "title": "삼성전자, 모덱서스 인수 (Korea Herald)"
+                }
+              ]
+            },
+            {
+              "title_ko": "미 증시 반등 마감…S&P 500 +0.48%·나스닥 +0.84%, 연준 인상 앞두고 소프트웨어주 강세",
+              "title_orig": "Software stocks lift S&P 500 and Nasdaq ahead of expected Fed rate hike",
+              "summary": "12월 8일(현지) 뉴욕증시는 전날의 약세에서 벗어나 S&P 500이 0.48%, 다우가 0.63%, 나스닥이 0.84% 오르며 마감했다. 소프트웨어 ETF가 3.9% 급등한 반면 반도체 ETF는 0.7% 내렸고, 선물시장은 수요일 연준의 0.25%p 금리 인상 가능성을 약 95%로 반영했다.",
+              "published": "2026-12-08",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "ETF.net",
+                  "url": "https://etf.net/news/software-stocks-lift-wall-street-2026-12-08",
+                  "title": "Software stocks lift S&P 500 and Nasdaq ahead of expected Fed rate hike"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "한국 주식시장",
+          "items": [
+            {
+              "title_ko": "코스피 4거래일 연속 하락, 1.27% 내린 5,260.88 마감…외국인·기관 매도",
+              "title_orig": "코스피, 외인·기관 1.2조 '팔자'에 하락…1% 내린 5260선 마감",
+              "summary": "아침 이후 장이 마감하며 코스피는 1.27% 내린 5,260.88, 4거래일 연속 하락으로 끝났다. 외국인이 약 9,200억 원, 기관이 약 3,700억 원을 팔았고 개인이 약 3,400억 원을 사들였다. 삼성전자(-2.46%)와 SK하이닉스(-3.23%) 등 반도체 대형주가 지수를 끌어내렸고, 시장은 12월 FOMC와 브로드컴 실적 발표를 앞두고 경계하는 분위기였다.",
+              "published": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "글로벌이코노믹",
+                  "url": "https://www.g-enews.com/article/Economy/2026/12/202612091544592812923c501012_1",
+                  "title": "코스피, 외인·기관 1.2조 '팔자'에 하락…1% 내린 5260선 마감"
+                }
+              ],
+              "update": true
+            },
+            {
+              "title_ko": "삼성전자·SK하이닉스 흔드는 메모리 '이상신호'…낸드 고정가 8% 하락",
+              "title_orig": "삼전닉스 주가 어쩌나…개미들 떨게 한 이상신호 포착",
+              "summary": "11월 범용 낸드 평균 고정거래가격이 전월보다 8.0% 떨어졌고, 트렌드포스는 내년 1분기 낸드 계약가가 보합이거나 최대 5% 내릴 것으로 내다봤다. 번스타인은 D램 가격이 1년 안에 정점을 찍을 수 있다고 봤고, BNP파리바는 메모리 수급 균형 시점을 2028년 중반에서 내년 중반으로 앞당겼다. 삼성전자와 SK하이닉스 주가는 상반기 장중 고점 대비 각각 약 51%, 58% 낮은 수준이다.",
+              "published": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "한국경제",
+                  "url": "https://hankyung.com/article/2026120990896",
+                  "title": "삼전닉스 주가 어쩌나…개미들 떨게 한 이상신호 포착"
+                }
+              ]
+            },
+            {
+              "title_ko": "현대모비스 9.13% 급등…CES 2027 앞두고 피지컬AI 기대",
+              "title_orig": "현대모비스 9.13% 급등…CES 2027 앞두고 피지컬AI 기대감",
+              "summary": "현대모비스가 유가증권시장에서 9.13% 오른 37만6,500원에 마감했다. 내년 1월 CES 2027을 앞두고 현대차그룹의 로봇·피지컬 AI 투자가 다시 주목받았고, 삼성증권은 전장·로보틱스 사업이 경기방어주에서 성장주로 인식을 바꿀 것으로 전망했다. 이날 자동차부품 업종은 5.31% 올라 코스피 업종 중 가장 강했다.",
+              "published": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "스페셜타임스",
+                  "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=496220",
+                  "title": "현대모비스 9.13% 급등…CES 2027 앞두고 피지컬AI 기대감"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "미국 주식시장",
+          "items": [
+            {
+              "title_ko": "미 증시 반등 마감…S&P 500 +0.48%·나스닥 +0.84%, 연준 인상 앞두고 소프트웨어주 강세",
+              "title_orig": "Software stocks lift S&P 500 and Nasdaq ahead of expected Fed rate hike",
+              "summary": "12월 8일(현지) 뉴욕증시는 전날의 약세에서 벗어나 S&P 500이 0.48%, 다우가 0.63%, 나스닥이 0.84% 오르며 마감했다. 소프트웨어 ETF가 3.9% 급등한 반면 반도체 ETF는 0.7% 내렸고, 선물시장은 수요일 연준의 0.25%p 금리 인상 가능성을 약 95%로 반영했다.",
+              "published": "2026-12-08",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "ETF.net",
+                  "url": "https://etf.net/news/software-stocks-lift-wall-street-2026-12-08",
+                  "title": "Software stocks lift S&P 500 and Nasdaq ahead of expected Fed rate hike"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "주요 기업",
+          "items": [
+            {
+              "title_ko": "삼성전자, 데이터센터 냉각설비 업체 모덱서스 145억 달러에 인수…삼성 사상 최대 M&A",
+              "title_orig": "Samsung to acquire data center cooling system firm Modexus in largest deal",
+              "summary": "삼성전자가 미국 데이터센터 냉각 장비 업체 모덱서스를 약 145억 달러 전액 현금으로 100% 인수하기로 하고 이사회 승인을 마쳤다. 2017년 하만(약 80억 달러) 인수를 넘어서는 삼성 최대 규모 인수합병이며, 모덱서스 주주와 각국 규제 당국 승인을 거쳐 2027년 중후반 마무리될 예정이다. 모덱서스의 데이터센터 매출은 2024 회계연도 2.9억 달러에서 2026 회계연도 약 11억 달러로 늘었다.",
+              "published": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/amp/business/companies/20261209/samsung-to-acquire-data-center-cooling-system-firm-modexus-in-largest-deal",
+                  "title": "Samsung to acquire data center cooling system firm Modexus in largest deal"
+                },
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10963731",
+                  "title": "삼성전자, 모덱서스 인수 (Korea Herald)"
+                }
+              ]
+            },
+            {
+              "title_ko": "NHN클라우드 해킹으로 페이코 회원 606만 명 정보 유출…금감원 현장점검",
+              "title_orig": "NHN Cloud breach leads to leak of 6.06 million Payco customer records; hacking that began in Gwangju spreads to Pangyo, compromising Payco personal data",
+              "summary": "11월 29일 새벽 NHN클라우드 데이터센터가 침해된 뒤 12월 5일 서버에서 개인정보가 빠져나가, 페이코 회원 약 606만 명(개인 약 570만, 가맹점 약 36만)이 피해를 입었다. 이름·생년월일·주소·연락처·계좌번호가 유출됐고 일부는 주민등록번호와 신분증 사본도 포함됐지만 결제정보와 암호화 키는 안전하다고 회사는 밝혔다. 금융감독원이 12월 8~14일 현장점검에 들어갔고 경찰도 수사 중이다.",
+              "published": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "JKN",
+                  "url": "https://news.jkn.co.kr/editions/english/post/1152735",
+                  "title": "NHN Cloud breach leads to leak of 6.06 million Payco customer records; hacking that began in Gwangju spreads to Pangyo, compromising Payco personal data"
+                }
+              ]
+            },
+            {
+              "title_ko": "한화오션, 창사 이래 최대 상선 계약…LNG운반선 10척 3.2조 원 수주",
+              "title_orig": "한화오션, 창사 이래 최대 상선 계약…LNG 운반선 10척 3.2조 수주 [종합]",
+              "summary": "한화오션이 미주 지역 선주와 LNG운반선 10척, 총 3조 2,222억 원 규모의 건조 계약을 맺었다. 단일 상선 계약으로는 회사 역대 최대이며, 거제사업장에서 건조해 2031년 상반기까지 모두 인도한다.",
+              "published": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "이투데이",
+                  "url": "https://www.etoday.co.kr/news/view/2658655",
+                  "title": "한화오션, 창사 이래 최대 상선 계약…LNG 운반선 10척 3.2조 수주 [종합]"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "tech",
+      "part": "4. 기술과학",
+      "name": "기술과학",
+      "groups": [
+        {
+          "name": "주요 기사",
+          "items": [
+            {
+              "title_ko": "미 하원, 중국 대상 AI 칩 수출 제한 담은 국방수권법안 이번 주 표결 전망",
+              "title_orig": "US defense bill proposes new AI chip export curbs on China",
+              "summary": "약 4,000쪽 분량의 2027 회계연도 국방수권법안에 중국의 첨단 AI 칩·반도체 장비 접근을 제한하는 조항이 담겼고, 하원이 이번 주 안에 표결할 것으로 보도됐다. 엔비디아 블랙웰 칩의 중국 수출을 18개월간 금지하고, 고성능 AI 칩의 원격 클라우드 접근에 허가를 요구하며, 수출 칩 위치 추적을 의무화하는 내용이다. 동맹국에 중국 대상 장비 판매 제한을 압박하는 MATCH 법과 중국산 차량 판매를 2042년까지 막는 조항도 포함됐는데, 네덜란드 장관은 MATCH 법 타협안을 거부했다고 보도됐다.",
+              "published": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "The News International",
+                  "url": "https://thenews.com.pk/latest/1426930-us-defense-bill-proposes-new-ai-chip-export-curbs-on-china",
+                  "title": "US defense bill proposes new AI chip export curbs on China"
+                }
+              ]
+            },
+            {
+              "title_ko": "삼성, 데이터센터 냉각업체 모덱서스를 145억 달러에 인수",
+              "title_orig": "Samsung takes a chill bill: $14.5 billion for datacenter cooling outfit Modexus",
+              "summary": "삼성전자가 미국 데이터센터 냉각 장비업체 모덱서스를 주당 267.35달러, 총 145억 달러에 인수하기로 했다. 전날 시작가 대비 38% 프리미엄이며 모덱서스는 북미 대형 클라우드 사업자에 장비를 공급한다. 삼성은 앞서 인수한 독일 플락트그룹처럼 자회사로 운영할 계획이고, 거래는 2027년 중반 마무리를 예상한다.",
+              "published": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "The Register",
+                  "url": "https://www.theregister.com/off-prem/2026/12/09/samsung-takes-a-chill-bill-145-billion-for-datacenter-cooling-outfit-modexus/5315465",
+                  "title": "Samsung takes a chill bill: $14.5 billion for datacenter cooling outfit Modexus"
+                }
+              ]
+            },
+            {
+              "title_ko": "오픈WRT, 소규모 자원봉사 인력 이유로 보안 패치 지원 기간 축소",
+              "title_orig": "OpenWrt shrinks security support window, citing its small and part-time team",
+              "summary": "라우터용 리눅스 기반 운영체제 오픈WRT가 보안 패치를 제공하는 릴리스 범위를 줄여, 이제는 다음 주요 버전이 나올 때까지만 지원한다. 기존에는 주요 버전을 최소 1년 또는 다음 주요 버전 출시 후 6개월 중 늦은 쪽까지 지원했다. 현재 지원 대상인 25.12는 다음 버전(2027년 2월 예정) 전까지 11개월 공백이 생겨 통신사·ISP가 공급한 수백만 대 기기에 영향이 갈 수 있고, 유지관리자는 자원봉사 인력으로는 구버전 관리가 어렵다고 설명했다.",
+              "published": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "The Register",
+                  "url": "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472",
+                  "title": "OpenWrt shrinks security support window, citing its small and part-time team"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

@@ -1,8 +1,8 @@
-2026-12-10T17:33:15+09:00 evening
+2026-12-11T07:48:46+09:00 morning
 FAIL spym yahoo:SPYM HTTPError: HTTP Error 429: Too Many Requests
 OK   spym  nasdaq:SPYM $85.29 2026-12-09 종가
 OK   jp_h  yahoojp:2563.T 379.2엔 2026-12-10 종가
-OK   sppe  boerse-frankfurt 17.54유로 2026-12-09 종가
+OK   sppe  boerse-frankfurt 17.21유로 2026-12-10 종가
 FAIL qqqm yahoo:QQQM HTTPError: HTTP Error 429: Too Many Requests
 OK   qqqm  nasdaq:QQQM $269.17 2026-12-09 종가
 FAIL spmo yahoo:SPMO HTTPError: HTTP Error 429: Too Many Requests
@@ -49,4 +49,4 @@ FAIL qtum yahoo:QTUM HTTPError: HTTP Error 429: Too Many Requests
 OK   qtum  nasdaq:QTUM $127.78 2026-12-09 종가
 OK   btc   coinbase:BTC-USD $50,438.99 2026-12-09 종가
 OK   eth   coinbase:ETH-USD $1,510.08 2026-12-09 종가
--> prices/2026-12-10-evening.json ok=28/28
+-> prices/2026-12-11.json ok=28/28

@@ -252,8 +252,8 @@ row: `{ "name": "소비자물가 상승률(전년동월비)", "value": "2.8%", "
 | crypto 가상화폐 | `BTC · 비트코인 (USD)`, `ETH · 이더리움 (USD)` |
 
 **시세 수집 방식 (검색 없음)**
-- 저장소의 GitHub Actions(`.github/workflows/prices.yml`, `scripts/fetch_prices.py`)가 매일 06:35(Morning)·16:25(Evening) KST에 위 28개 종목의 종가를 받아 `prices/DATE.json`·`prices/DATE-evening.json` 으로 저장한다. 앱은 이 파일을 우선 쓰고, 값을 받지 못한 종목은 `확인 불가`로 보여 준다.
-- 값 형식: 미국 상장 `$85.29`, 일본 `379.2엔`, 독일 `17.54유로`, 국내 `23,590원`, 금 `161,100원/g`, 가상화폐 `$50,438.99`(UTC 일봉). `period` 는 `2026-12-09 종가`.
+- 저장소의 GitHub Actions(`.github/workflows/prices.yml`, `scripts/fetch_prices.py`)가 매일 06:05(Morning, 06:17·06:28 재시도)·16:25(Evening, 17:10·17:55 재시도) KST에 위 28개 종목의 종가를 받아 `prices/DATE.json`·`prices/DATE-evening.json` 으로 저장한다. 앱은 이 파일을 우선 쓰고, 값을 받지 못한 종목은 `확인 불가`로 보여 준다.
+- 값 형식: 미국 상장 `$85.29`, 일본 `379.2엔`, 독일 `17.54유로`, 국내 `23,590원`, 금 `161,100원/g`, 가상화폐 `$46,958.66`(실행 시점 가격, 24시간 변동). `period` 는 `2026-12-09 종가`.
 - 종목을 바꾸거나 더하려면 `scripts/fetch_prices.py` 의 표(`N`, `REGIONS`)와 이 표를 함께 고친다. **리포트 작업(Morning·Evening ④)은 `prices/` 와 이 스크립트를 고치지 않는다.**
 
 ### parts/DATE-partN.json

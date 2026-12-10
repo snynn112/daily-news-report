@@ -1,0 +1,14 @@
+jp-kabutan FAIL HTTPError: HTTP Error 405: Not Allowed
+jp-yahoojp HTTP 200 len=184277 :: 終値、高値、安値はもちろんのこと年初来高値/安値もご覧いただけます。Yahoo!ファイナンスでは株価速報、チャート、ランキング、ポートフォリオ、ニュース、掲示板など投資判断に役立つ情報を掲載しています。"/><link rel="canonical" href="https://finance.yahoo.co.jp/quote/2563.T"/><meta property="fb:app_id" 
+jp-yahoojp-hist HTTP 200 len=167042 :: NO-MATCH head=<!DOCTYPE html><html lang="ja" prefix="og: http://ogp.me/ns# fb: http://ogp.me/ns/fb#"><head><meta charSet="utf-8"/><met
+jp-google HTTP 200 len=1232211 :: NO-MATCH head=<!doctype html><html lang="en" dir="ltr"><head><base href="https://www.google.com/finance/"><link rel="preconnect" href=
+jp-tv HTTP 200 len=378279 :: NO-MATCH head= <!DOCTYPE html> <html lang="en" dir="ltr" class="is-not-authenticated is-not-pro theme-light" data-theme="light"> <he
+de-justetf HTTP 200 len=435978 :: quote::before{content:"\e329"}.fa-up-left::before{content:"\e2bd"}.fa-bring-front::before{content:"\f857"}.fa-chess-board::before{content:"\f43c"}.fa-burger-cheese::before{content:"\f7f1"}.fa-cheeseburger::before{content:"\f7f1"}.fa-building-circle-check::before{content:"\e4d2"}.fa-repeat-1::before{
+de-bf-api HTTP 200 len=583 :: {"changeToPrevDayAbsolute":0.1060,"changeToPrevDayInPercent":0.6100,"closingPricePrevTradingDay":17.539,"currency":{"originalValue":"EUR","translations":{"others":"Euro"}},"dayHigh":17.6105,"dayLow":17.4265,"isin":"IE00BYYW2V44","lastPrice":17.539,"lastPriceIndicator":null,"mic":"XETR","minimumTrada
+de-yahoo-de FAIL HTTPError: HTTP Error 404: Not Found
+de-tv HTTP 200 len=391402 :: NO-MATCH head= <!DOCTYPE html> <html lang="en" dir="ltr" class="is-not-authenticated is-not-pro theme-light" data-theme="light"> <he
+de-ariva FAIL HTTPError: HTTP Error 404: Not Found
+au-naver-m HTTP 200 len=39917 :: <!DOCTYPE html><html lang="ko" translate="no"><head><meta charSet="utf-8"/><meta charSet="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,minimum-scale=1.
+au-naver-api HTTP 200 len=1135 :: [{"localTradedAt":"2026-12-10T00:00:00+09:00","closePrice":"161,100","fluctuationsType":{"code":"2","text":"상승","name":"RISING"},"fluctuations":"1,010","fluctuationsRatio":"0.63","openPrice":"0","highPrice":"0","lowPrice":"0"},{"localTradedAt":"2026-12-09T00:00:00+09:00","closePrice":"160,090","fluc
+au-naver-daily FAIL HTTPError: HTTP Error 410: 410
+au-naver-main HTTP 200 len=101352 :: NO-MATCH head=<!DOCTYPE html><html lang="ko" class="" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="w

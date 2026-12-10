@@ -276,6 +276,9 @@ def main():
     os.makedirs('prices', exist_ok=True)
     with open(f'prices/{name}.json', 'w', encoding='utf-8') as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
+    if out['ok'] >= out['total'] - 2:  # 앱이 오늘 파일을 못 찾을 때 쓰는 최신본(날짜가 3일 안일 때만 사용)
+        with open(f'prices/latest-{"evening" if ed == "evening" else "morning"}.json', 'w', encoding='utf-8') as f:
+            json.dump(out, f, ensure_ascii=False, indent=1)
     msg = '\n'.join(log) + f'\n-> prices/{name}.json ok={out["ok"]}/{out["total"]}'
     print(msg)
     open('prices/last.log', 'w', encoding='utf-8').write(dt.datetime.now(KST).isoformat(timespec='seconds') + ' ' + ed + '\n' + msg + '\n')

@@ -65,18 +65,16 @@ def stooq_bars(sym):
     return [(dt.date.fromisoformat(r[0]), float(r[4])) for r in rows if len(r) >= 5 and r[4] not in ('', 'null')][-12:]
 
 def nasdaq_bars(sym):
-    import re
-    req = urllib.request.Request(f'https://api.nasdaq.com/api/quote/{sym}/info?assetclass=etf',
+    end = dt.datetime.now(KST).date(); start = end - dt.timedelta(days=25)
+    req = urllib.request.Request(f'https://api.nasdaq.com/api/quote/{sym}/historical?assetclass=etf&fromdate={start.isoformat()}&todate={end.isoformat()}&limit=15',
         headers={'User-Agent': HDR['User-Agent'], 'Accept': 'application/json, text/plain, */*', 'Origin': 'https://www.nasdaq.com', 'Referer': 'https://www.nasdaq.com/'})
-    with urllib.request.urlopen(req, timeout=15) as r: j = json.load(r)['data']
-    pdt = j['primaryData']
-    if str(j.get('marketStatus', '')).lower() not in ('closed', 'after-hours', 'pre-market'):
-        raise ValueError('장중 또는 상태 불명: ' + str(j.get('marketStatus')))
-    m = re.search(r'([A-Za-z]{3})[a-z]*\s+(\d{1,2}),\s*(\d{4})', pdt['lastTradeTimestamp'])
-    mon = ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'].index(m.group(1).lower()) + 1
-    d1 = dt.date(int(m.group(3)), mon, int(m.group(2)))
-    c1 = float(pdt['lastSalePrice'].replace('$', '').replace(',', '')); diff = float(pdt['netChange'].replace(',', ''))
-    return [(d1 - dt.timedelta(days=1), c1 - diff), (d1, c1)]
+    with urllib.request.urlopen(req, timeout=15) as r: j = json.load(r)
+    rows = ((j.get('data') or {}).get('tradesTable') or {}).get('rows') or []
+    out = []
+    for w in rows:
+        m, d, y = w['date'].split('/')
+        out.append((dt.date(int(y), int(m), int(d)), float(w['close'].replace('$', '').replace(',', ''))))
+    return sorted(out)
 
 def google_bars(q):
     import re

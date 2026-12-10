@@ -17,7 +17,7 @@ N = {
  'iemg': ('IEMG · 신흥국 (미국)', 'IEMG', 'usd'),
  'sgov': ('SGOV · 미국 초단기국채 0-3M (미국)', 'SGOV', 'usd'),
  'vglt': ('VGLT · 미국 장기국채 (미국)', 'VGLT', 'usd'),
- 'gold': ('금 99.99_1kg (KRX 금시장·원/g)', None, 'krw'),
+ 'gold': ('금 99.99_1kg (KRX 금시장·원/g)', None, 'krwg'),
  't500': ('TIGER 미국S&P500 (360750)', '360750.KS', 'krw'),
  't100': ('TIGER 미국나스닥100 (133690)', '133690.KS', 'krw'),
  'tdiv': ('TIGER 미국배당다우존스 (458730)', '458730.KS', 'krw'),
@@ -76,6 +76,43 @@ def nasdaq_bars(sym):
         out.append((dt.date(int(y), int(m), int(d)), float(w['close'].replace('$', '').replace(',', ''))))
     return sorted(out)
 
+def yjp_bars(code):
+    import re
+    b = http(f'https://finance.yahoo.co.jp/quote/{code}/history')
+    out = []
+    for m in re.finditer(r'<th[^>]*>(\d{4})/(\d{2})/(\d{2})</th>(.*?)</tr>', b, re.S):
+        v = re.findall(r'_StyledNumber__value_\w+">([\d,.]+)<', m.group(4))
+        if len(v) >= 4: out.append((dt.date(int(m.group(1)), int(m.group(2)), int(m.group(3))), float(v[3].replace(',', ''))))
+    return sorted(out)[-12:]
+
+def naver_gold_bars():
+    j = json.loads(http('https://api.stock.naver.com/marketindex/metals/M04020000/prices?page=1&pageSize=8'))
+    return sorted((dt.date.fromisoformat(w['localTradedAt'][:10]), float(w['closePrice'].replace(',', ''))) for w in j)
+
+def prev_weekday(d):
+    d -= dt.timedelta(days=1)
+    while d.weekday() >= 5: d -= dt.timedelta(days=1)
+    return d
+
+def sppe_row(today, ed):
+    """Xetra SPPE: 마감(현지 17:30 이후) 뒤면 마지막 가격, 장중이면 전 거래일 종가를 쓴다."""
+    j = json.loads(http('https://api.boerse-frankfurt.de/v1/data/price_information/single?isin=IE00BYYW2V44&mic=XETR'))
+    ts = dt.datetime.fromisoformat(j['timestampLastPrice']); d = ts.date()
+    last, prev = float(j['lastPrice']), float(j['closingPricePrevTradingDay'])
+    if ts.hour * 60 + ts.minute >= 17 * 60 + 30:
+        diff = last - prev; pct = diff / prev * 100; sg = '+' if diff >= 0 else '-'
+        return dict(value=f'{last:,.2f}유로', change=f'{sg}{abs(pct):.2f}% ({sg}{abs(diff):.2f})', period=f'{d.isoformat()} 종가')
+    old = f'prices/{today}.json'  # 장중: 같은 날 Morning 파일(마감 후 수집)에 같은 날짜 종가가 있으면 그 줄을 그대로 쓴다
+    pd_ = prev_weekday(d)
+    try:
+        for reg in json.load(open(old, encoding='utf-8'))['dashboard']:
+            for t in reg['tables']:
+                for w in t['rows']:
+                    if w['name'] == N['sppe'][0] and w['value'] != '확인 불가' and w['period'].startswith(pd_.isoformat()):
+                        return dict(value=w['value'], change=w['change'], period=w['period'])
+    except Exception: pass
+    return dict(value=f'{prev:,.2f}유로', change='', period=f'{pd_.isoformat()} 종가')
+
 def google_bars(q):
     import re
     t = http(f'https://www.google.com/finance/quote/{q}?hl=en')
@@ -115,8 +152,8 @@ def fmt(key, bars, sym):
     (d1, c1), (d0, c0) = bars[-1], bars[-2]
     diff = c1 - c0; pct = diff / c0 * 100
     sg = '+' if diff >= 0 else '-'
-    if cur == 'krw':
-        v = f'{round(c1):,}원'; chg = f'{sg}{abs(pct):.2f}% ({sg}{abs(round(diff)):,})'
+    if cur in ('krw', 'krwg'):
+        v = f'{round(c1):,}원' + ('/g' if cur == 'krwg' else ''); chg = f'{sg}{abs(pct):.2f}% ({sg}{abs(round(diff)):,})'
     elif cur == 'usd':
         v = f'${c1:,.2f}'; chg = f'{sg}{abs(pct):.2f}% ({sg}{abs(diff):.2f})'
     elif cur == 'eur':
@@ -142,7 +179,15 @@ def main():
         if cur == 'usd': srcs.append(('nasdaq', sym, lambda s=sym: nasdaq_bars(s), f'https://www.nasdaq.com/market-activity/etf/{sym.lower()}', 'Nasdaq'))
         if key in GOOG: srcs.append(('google', GOOG[key], lambda q=GOOG[key]: google_bars(q), f'https://www.google.com/finance/quote/{GOOG[key]}', 'Google Finance'))
         if nv: srcs.append(('naver', nv, lambda c=nv, k=key: (naver_check(c, NAMECHK[k]) if k in NAMECHK else None) or naver_bars(c), f'https://finance.naver.com/item/main.naver?code={nv}', '네이버 증권'))
-        if not srcs: log.append(f'SKIP {key} (심볼 없음)')
+        if key == 'jp_h': srcs.append(('yahoojp', '2563.T', lambda: yjp_bars('2563.T'), 'https://finance.yahoo.co.jp/quote/2563.T', 'Yahoo!ファイナンス'))
+        if key == 'gold': srcs.append(('naver', 'M04020000', naver_gold_bars, 'https://m.stock.naver.com/marketindex/metals/M04020000', '네이버 증권(국내 금)'))
+        if key == 'sppe':
+            try:
+                r = sppe_row(today, ed); row = dict(name=nm, source='Deutsche Börse', url='https://live.deutsche-boerse.com/en/etf/ie00byyw2v44', **r)
+                log.append(f'OK   {key:5} boerse-frankfurt {row["value"]} {row["period"]}')
+            except Exception as e: log.append(f'FAIL {key} boerse-frankfurt {type(e).__name__}: {str(e)[:80]}')
+            if row: srcs = []
+        if not srcs and not row and key != 'sppe': log.append(f'SKIP {key} (심볼 없음)')
         for kind, code, fn, url, label in srcs:
             if time.time() - T0 > 480: log.append(f'TIME {key} 시간 초과'); break
             try:

@@ -75,6 +75,22 @@ def stooq_bars(sym):
     rows = [l.split(',') for l in http(f'https://stooq.com/q/d/l/?s={sym}&i=d').strip().splitlines()[1:]]
     return [(dt.date.fromisoformat(r[0]), float(r[4])) for r in rows if len(r) >= 5 and r[4] not in ('', 'null')][-12:]
 
+def nasdaq_info_bars(sym):
+    """Nasdaq info: 정규장 마감 직후부터 'Closed at ...' 값(종가·전일 대비)이 나온다(일별 이력보다 훨씬 빠름)."""
+    import re
+    req = urllib.request.Request(f'https://api.nasdaq.com/api/quote/{sym}/info?assetclass=etf',
+        headers={'User-Agent': HDR['User-Agent'], 'Accept': 'application/json, text/plain, */*', 'Origin': 'https://www.nasdaq.com', 'Referer': 'https://www.nasdaq.com/'})
+    with urllib.request.urlopen(req, timeout=15) as r: j = json.load(r)['data']
+    for blk in (j.get('secondaryData'), j.get('primaryData')):
+        t = (blk or {}).get('lastTradeTimestamp') or ''
+        m = re.search(r'Closed at ([A-Za-z]{3})[a-z]* (\d{1,2}), (\d{4})', t)
+        if not m: continue
+        mon = ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'].index(m.group(1).lower()) + 1
+        d1 = dt.date(int(m.group(3)), mon, int(m.group(2)))
+        c1 = float(blk['lastSalePrice'].replace('$', '').replace(',', '')); diff = float(blk['netChange'].replace(',', ''))
+        return [(d1 - dt.timedelta(days=1), c1 - diff), (d1, c1)]
+    raise ValueError('종가 표시 없음(장중이거나 형식 변경)')
+
 def nasdaq_bars(sym):
     end = dt.datetime.now(KST).date(); start = end - dt.timedelta(days=25)
     req = urllib.request.Request(f'https://api.nasdaq.com/api/quote/{sym}/historical?assetclass=etf&fromdate={start.isoformat()}&todate={end.isoformat()}&limit=15',
@@ -129,6 +145,20 @@ def coinbase_bars(pair):
     today_utc = dt.datetime.now(dt.timezone.utc).date()  # 오늘(UTC) 막대는 진행 중이라 뺀다
     out = [(dt.datetime.fromtimestamp(c[0], dt.timezone.utc).date(), float(c[4])) for c in j]
     return sorted(x for x in out if x[0] < today_utc)[-10:]
+
+def coinbase_24h(pair, name):
+    """가상화폐는 24시간 거래라서 '실행 시점 가격'과 24시간 전 대비 변동을 쓴다(일봉 종가는 UTC 기준이라 한국 아침에는 하루 늦다)."""
+    now = time.time()
+    last = float(json.loads(http(f'https://api.exchange.coinbase.com/products/{pair}/ticker'))['price'])
+    cs = json.loads(http(f'https://api.exchange.coinbase.com/products/{pair}/candles?granularity=3600'))  # 최근 300시간, 최신순
+    ref = None
+    for c in sorted(cs, key=lambda x: x[0]):
+        if c[0] <= now - 86400: ref = float(c[3])  # 24시간 전 시각 캔들의 시가
+    if ref is None: raise ValueError('24시간 전 캔들 없음')
+    diff = last - ref; pct = diff / ref * 100; sg = '+' if diff >= 0 else '-'
+    t = dt.datetime.fromtimestamp(now, KST)
+    return dict(name=name, value=f'${last:,.2f}', change=f'{sg}{abs(pct):.2f}% ({sg}{abs(diff):,.2f})',
+                period=f'{t:%Y-%m-%d %H:%M} KST 기준 (24시간 변동)', source='Coinbase', url=f'https://www.coinbase.com/price/{pair.split("-")[0].lower()}')
 
 def kraken_bars(pair):
     j = json.loads(http(f'https://api.kraken.com/0/public/OHLC?pair={pair}&interval=1440'))['result']
@@ -208,9 +238,14 @@ def main():
         st, nv = ALT.get(key, (None, None))
         if st: srcs.append(('stooq', st, lambda s=st: stooq_bars(s), f'https://stooq.com/q/?s={st}', 'Stooq'))
         if key in CRYPTO:
+            try:
+                row = coinbase_24h(CRYPTO[key][0], nm); log.append(f'OK   {key:5} coinbase-24h {row["value"]} {row["period"]}')
+            except Exception as e: log.append(f'FAIL {key} coinbase-24h {type(e).__name__}: {str(e)[:80]}')
+        if key in CRYPTO and not row:
             cb, kr = CRYPTO[key]
             srcs.append(('coinbase', cb, lambda c=cb: coinbase_bars(c), f'https://www.coinbase.com/price/{cb.split("-")[0].lower()}', 'Coinbase'))
             srcs.append(('kraken', kr, lambda c=kr: kraken_bars(c), 'https://www.kraken.com/prices', 'Kraken'))
+        if cur == 'usd' and sym: srcs.append(('nasdaq-info', sym, lambda s=sym: nasdaq_info_bars(s), f'https://www.nasdaq.com/market-activity/etf/{sym.lower()}', 'Nasdaq'))
         if cur == 'usd' and sym: srcs.append(('nasdaq', sym, lambda s=sym: nasdaq_bars(s), f'https://www.nasdaq.com/market-activity/etf/{sym.lower()}', 'Nasdaq'))
         if key in GOOG: srcs.append(('google', GOOG[key], lambda q=GOOG[key]: google_bars(q), f'https://www.google.com/finance/quote/{GOOG[key]}', 'Google Finance'))
         if nv: srcs.append(('naver', nv, lambda c=nv, k=key: (naver_check(c, NAMECHK[k]) if k in NAMECHK else None) or naver_bars(c), f'https://finance.naver.com/item/main.naver?code={nv}', '네이버 증권'))

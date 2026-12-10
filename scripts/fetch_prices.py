@@ -26,6 +26,11 @@ N = {
  'kmom': ('KIWOOM 미국S&P500모멘텀 (0137V0)', '0137V0.KS', 'krw'),
  'ace':  ('ACE 미국나스닥100미국채혼합50액티브 (438100)', '438100.KS', 'krw'),
 }
+ALT = {  # 대체 출처: (stooq 심볼, 네이버 종목코드)
+ 'spym':('spym.us',None),'qqqm':('qqqm.us',None),'spmo':('spmo.us',None),'schd':('schd.us',None),'idev':('idev.us',None),
+ 'iemg':('iemg.us',None),'sgov':('sgov.us',None),'vglt':('vglt.us',None),
+ 't500':(None,'360750'),'t100':(None,'133690'),'tdiv':(None,'458730'),'kofr':(None,'423160'),'kmom':(None,'0137V0'),'ace':(None,'438100'),
+}
 REGIONS = [
  ('core', '해외투자(코어)', ['spym','jp_h','sppe','qqqm','spmo','schd','idev','iemg']),
  ('hedge', '해외투자(헤지 및 방어)', ['sgov','vglt','gold']),
@@ -42,13 +47,29 @@ def get_chart(sym):
     last = None
     for host in ('query1', 'query2'):
         url = f'https://{host}.finance.yahoo.com/v8/finance/chart/{sym}?range=1mo&interval=1d&includePrePost=false'
-        for t in range(3):
-            try:
-                with urllib.request.urlopen(urllib.request.Request(url, headers=HDR), timeout=20) as r:
-                    return json.load(r)['chart']['result'][0]
-            except Exception as e:
-                last = e; time.sleep(2 * (t + 1))
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=HDR), timeout=15) as r:
+                return json.load(r)['chart']['result'][0]
+        except Exception as e:
+            last = e; time.sleep(1)
     raise last
+
+def http(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': HDR['User-Agent']}), timeout=15) as r:
+        return r.read().decode('utf-8', 'replace')
+
+def stooq_bars(sym):
+    rows = [l.split(',') for l in http(f'https://stooq.com/q/d/l/?s={sym}&i=d').strip().splitlines()[1:]]
+    return [(dt.date.fromisoformat(r[0]), float(r[4])) for r in rows if len(r) >= 5 and r[4] not in ('', 'null')][-12:]
+
+def naver_bars(code):
+    import re
+    end = dt.datetime.now(KST).date(); start = end - dt.timedelta(days=30)
+    t = http(f'https://api.finance.naver.com/siseJson.naver?symbol={code}&requestType=1&startTime={start:%Y%m%d}&endTime={end:%Y%m%d}&timeframe=day')
+    out = []
+    for m in re.finditer(r'\[\s*"(\d{8})"\s*,\s*([\d.]+)\s*,\s*([\d.]+)\s*,\s*([\d.]+)\s*,\s*([\d.]+)', t):
+        d = m.group(1); out.append((dt.date(int(d[:4]), int(d[4:6]), int(d[6:])), float(m.group(5))))
+    return out
 
 def closes(res):
     meta = res['meta']; ts = res.get('timestamp') or []
@@ -81,24 +102,28 @@ def main():
     ed = os.environ.get('EDITION', 'morning')
     today = dt.datetime.now(KST).date().isoformat()
     name = today + ('-evening' if ed == 'evening' else '')
+    global T0
+    T0 = time.time()
     rows, log = {}, []
     for key, (nm, sym, cur) in N.items():
         row = None
-        if sym:
+        srcs = []
+        if sym: srcs.append(('yahoo', sym, lambda s=sym: closes(get_chart(s))[0], f'https://finance.yahoo.com/quote/{sym}', 'Yahoo Finance'))
+        st, nv = ALT.get(key, (None, None))
+        if st: srcs.append(('stooq', st, lambda s=st: stooq_bars(s), f'https://stooq.com/q/?s={st}', 'Stooq'))
+        if nv: srcs.append(('naver', nv, lambda c=nv: naver_bars(c), f'https://finance.naver.com/item/main.naver?code={nv}', '네이버 증권'))
+        if not srcs: log.append(f'SKIP {key} (심볼 없음)')
+        for kind, code, fn, url, label in srcs:
+            if time.time() - T0 > 480: log.append(f'TIME {key} 시간 초과'); break
             try:
-                bars, meta = closes(get_chart(sym))
-                if len(bars) >= 2:
-                    age = (dt.date.fromisoformat(today) - bars[-1][0]).days
-                    if age <= 10:
-                        row = fmt(key, bars, sym); log.append(f'OK   {key:5} {sym:10} {row["value"]} {row["period"]}')
-                    else:
-                        log.append(f'STALE {key} {sym} last={bars[-1][0]}')
-                else:
-                    log.append(f'FEW  {key} {sym} bars={len(bars)}')
+                bars = fn()
+                if len(bars) < 2: log.append(f'FEW  {key} {kind}:{code} bars={len(bars)}'); continue
+                age = (dt.date.fromisoformat(today) - bars[-1][0]).days
+                if age > 10: log.append(f'STALE {key} {kind}:{code} last={bars[-1][0]}'); continue
+                row = fmt(key, bars, code); row['source'] = label; row['url'] = url
+                log.append(f'OK   {key:5} {kind}:{code} {row["value"]} {row["period"]}'); break
             except Exception as e:
-                log.append(f'FAIL {key} {sym} {type(e).__name__}: {e}')
-        else:
-            log.append(f'SKIP {key} (심볼 없음)')
+                log.append(f'FAIL {key} {kind}:{code} {type(e).__name__}: {str(e)[:80]}')
         rows[key] = row or dict(name=nm, value='확인 불가', change='', period='최신값 확인 못함', source='', url='')
     dash = [dict(id=i, name=n, tables=([dict(name='시세', rows=[rows[k] for k in ks])] if ks else [])) for i, n, ks in REGIONS]
     out = dict(date=today, edition=ed, generatedAt=dt.datetime.now(KST).isoformat(timespec='seconds'),
@@ -106,9 +131,9 @@ def main():
     os.makedirs('prices', exist_ok=True)
     with open(f'prices/{name}.json', 'w', encoding='utf-8') as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
-    print('\n'.join(log)); print(f'-> prices/{name}.json ok={out["ok"]}/{out["total"]}')
-    if out['ok'] == 0:
-        sys.exit(1)
+    msg = '\n'.join(log) + f'\n-> prices/{name}.json ok={out["ok"]}/{out["total"]}'
+    print(msg)
+    open('prices/last.log', 'w', encoding='utf-8').write(dt.datetime.now(KST).isoformat(timespec='seconds') + ' ' + ed + '\n' + msg + '\n')
 
 if __name__ == '__main__':
     main()

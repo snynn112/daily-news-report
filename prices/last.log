@@ -1,23 +1,23 @@
-2026-12-11T07:57:48+09:00 morning
+2026-12-11T08:05:20+09:00 morning
 FAIL spym yahoo:SPYM HTTPError: HTTP Error 429: Too Many Requests
-OK   spym  nasdaq:SPYM $85.29 2026-12-09 종가
+OK   spym  nasdaq-info:SPYM $82.80 2026-12-10 종가
 OK   jp_h  yahoojp:2563.T 379.2엔 2026-12-10 종가
 OK   sppe  boerse-frankfurt 17.21유로 2026-12-10 종가
 FAIL qqqm yahoo:QQQM HTTPError: HTTP Error 429: Too Many Requests
-OK   qqqm  nasdaq:QQQM $269.17 2026-12-09 종가
+OK   qqqm  nasdaq-info:QQQM $260.45 2026-12-10 종가
 FAIL spmo yahoo:SPMO HTTPError: HTTP Error 429: Too Many Requests
-OK   spmo  nasdaq:SPMO $127.56 2026-12-09 종가
+OK   spmo  nasdaq-info:SPMO $122.51 2026-12-10 종가
 FAIL schd yahoo:SCHD HTTPError: HTTP Error 429: Too Many Requests
-OK   schd  nasdaq:SCHD $35.18 2026-12-09 종가
+OK   schd  nasdaq-info:SCHD $34.36 2026-12-10 종가
 FAIL idev yahoo:IDEV HTTPError: HTTP Error 429: Too Many Requests
-OK   idev  nasdaq:IDEV $87.78 2026-12-09 종가
+OK   idev  nasdaq-info:IDEV $84.96 2026-12-10 종가
 FAIL iemg yahoo:IEMG HTTPError: HTTP Error 429: Too Many Requests
-OK   iemg  nasdaq:IEMG $72.11 2026-12-09 종가
+OK   iemg  nasdaq-info:IEMG $69.68 2026-12-10 종가
 FAIL sgov yahoo:SGOV HTTPError: HTTP Error 429: Too Many Requests
-OK   sgov  nasdaq:SGOV $100.49 2026-12-09 종가
+OK   sgov  nasdaq-info:SGOV $100.51 2026-12-10 종가
 FAIL vglt yahoo:VGLT HTTPError: HTTP Error 429: Too Many Requests
-OK   vglt  nasdaq:VGLT $52.05 2026-12-09 종가
-OK   gold  naver:M04020000 161,100원/g 2026-12-10 종가
+OK   vglt  nasdaq-info:VGLT $52.31 2026-12-10 종가
+OK   gold  naver:M04020000 161,100원/g 2026-12-11 종가
 FAIL t500 yahoo:360750.KS HTTPError: HTTP Error 429: Too Many Requests
 OK   t500  naver:360750 23,630원 2026-12-10 종가
 FAIL t100 yahoo:133690.KS HTTPError: HTTP Error 429: Too Many Requests
@@ -32,21 +32,21 @@ OK   kmom  naver:0137V0 9,300원 2026-12-10 종가
 FAIL ace yahoo:438100.KS HTTPError: HTTP Error 429: Too Many Requests
 OK   ace   naver:438100 13,890원 2026-12-10 종가
 FAIL dtcr yahoo:DTCR HTTPError: HTTP Error 429: Too Many Requests
-OK   dtcr  nasdaq:DTCR $23.92 2026-12-09 종가
+OK   dtcr  nasdaq-info:DTCR $23.18 2026-12-10 종가
 FAIL grid yahoo:GRID HTTPError: HTTP Error 429: Too Many Requests
-OK   grid  nasdaq:GRID $158.12 2026-12-09 종가
+OK   grid  nasdaq-info:GRID $152.18 2026-12-10 종가
 FAIL ura yahoo:URA HTTPError: HTTP Error 429: Too Many Requests
-OK   ura   nasdaq:URA $30.07 2026-12-09 종가
+OK   ura   nasdaq-info:URA $28.49 2026-12-10 종가
 FAIL fiw yahoo:FIW HTTPError: HTTP Error 429: Too Many Requests
-OK   fiw   nasdaq:FIW $118.99 2026-12-09 종가
+OK   fiw   nasdaq-info:FIW $115.29 2026-12-10 종가
 FAIL botz yahoo:BOTZ HTTPError: HTTP Error 429: Too Many Requests
-OK   botz  nasdaq:BOTZ $30.33 2026-12-09 종가
+OK   botz  nasdaq-info:BOTZ $29.17 2026-12-10 종가
 FAIL ufo yahoo:UFO HTTPError: HTTP Error 429: Too Many Requests
-OK   ufo   nasdaq:UFO $39.91 2026-12-09 종가
+OK   ufo   nasdaq-info:UFO $39.41 2026-12-10 종가
 FAIL cibr yahoo:CIBR HTTPError: HTTP Error 429: Too Many Requests
-OK   cibr  nasdaq:CIBR $109.59 2026-12-09 종가
+OK   cibr  nasdaq-info:CIBR $106.21 2026-12-10 종가
 FAIL qtum yahoo:QTUM HTTPError: HTTP Error 429: Too Many Requests
-OK   qtum  nasdaq:QTUM $127.78 2026-12-09 종가
-OK   btc   coinbase:BTC-USD $50,438.99 2026-12-09 종가
-OK   eth   coinbase:ETH-USD $1,510.08 2026-12-09 종가
+OK   qtum  nasdaq-info:QTUM $122.23 2026-12-10 종가
+OK   btc   coinbase-24h $46,958.66 2026-12-11 08:05 KST 기준 (24시간 변동)
+OK   eth   coinbase-24h $1,446.50 2026-12-11 08:05 KST 기준 (24시간 변동)
 -> prices/2026-12-11.json ok=28/28

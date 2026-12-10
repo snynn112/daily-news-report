@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-10",
+  "edition": "evening",
+  "part": 1,
+  "generatedAt": "2026-12-10T14:45:00+09:00",
+  "sections": [
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "시진핑, '군사전략기획공작조례' 서명…2027년 1월 1일 시행",
+              "title_orig": "Xi Jinping Issues New Military Strategic Planning Regulations, Emphasizing Defense and Military Modernization",
+              "summary": "중앙군사위 주석인 시진핑 국가주석이 12월 9일 '군사전략기획공작조례'에 서명해 공포했고, 2027년 1월 1일부터 시행된다. 10장 60개 조로 이뤄진 이 조례는 중앙군사위의 전반 지도, 전구의 작전 책임, 군종의 전력 건설을 축으로 군사전략 계획의 수립·집행·평가와 감독 절차를 정비하며, 신화통신은 작전·전력 건설·전쟁 준비를 함께 추진하도록 한다고 전했다. 이 내용은 신화통신 보도를 SBS가 서울발로 전한 것으로, 중국 당국 발표에 근거한다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "SBS News",
+                  "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008885642",
+                  "title": "Xi Jinping Issues New Military Strategic Planning Regulations, Emphasizing Defense and Military Modernization"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "상원, 연말 통합예산안 절차 표결 45대50 부결…금요일 자정 셧다운 시한 앞두고 교착",
+              "title_orig": "Thune's nightmare before Christmas",
+              "summary": "아침 이후 달라진 점은 상원이 12월 9일 수요일 존 튠 원내대표의 연말 통합예산안 절차 표결을 45대50으로 부결시켰다는 것이다(통과에는 60표 필요). 민주당 전원이 반대했고 일부 공화당 의원도 이탈했으며, 민주당은 이란 공격 작전 제한을 요구하는 반면 마코 루비오 국무장관은 백악관이 그런 제한을 지지하지 않는다고 밝혔다. 하원이 통과시킨 344대74 임시예산안(3월 19일까지)이 대안으로 남아 있고, 연방 예산은 금요일 자정에 소진되며, 국방수권법(NDAA)이 60년 만에 처리되지 못할 수 있다는 우려도 나온다. 매시·카나 의원이 목요일 하원에서 이란전 미군 철수안 표결을 추진 중이다.",
+              "published": "2026-12-10",
+              "event_date": "2026-12-09",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Axios",
+                  "url": "https://axios.com/2026/12/10/thune-senate-government-shutdown-farm-bill-ndaa",
+                  "title": "Thune's nightmare before Christmas"
+                },
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/world/americas/us-house-passes-funding-bill-to-avert-christmas-shutdown-but-senate-deadlock-remains-1.500777929",
+                  "title": "Will the US avoid a Christmas government shutdown? House passes funding bill as Senate stalls"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

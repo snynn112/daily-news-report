@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-10",
+  "part1": {
+    "status": "partial",
+    "startedAt": "2026-12-10T14:31:00+09:00",
+    "finishedAt": "2026-12-10T14:45:00+09:00",
+    "notes": [
+      "새 기사 2건(중국 정치 1, 미국 정치 1), 업데이트 1건(미국 상원 표결), 빈 그룹 6개. 그룹별: 중국 1·0·0·0, 미국 1·0·0·0",
+      "기준: reports/2026-12-10.json(Morning 최종본) 없음 → parts/2026-12-10-part1~3 중 가장 늦은 generatedAt 05:39:40 KST 기준. 목요일, extended 검색 15회(상한), 보조 에이전트 미사용",
+      "중국: 군사전략기획공작조례(12/9 신화 보도, SBS 서울발 기사로 확인)만 채택. EU 'Diversify EU' 패키지에 대한 외교부 반응(12/9 CNA 보도를 EconoTimes가 12/10 09:12 KST 전함)은 EconoTimes만 열려 제외. 12/10 중국 증시는 16:00 KST 마감 전이라 제외(The Standard 기사는 12/9 저장본). 시노펙 석유 수요 감소 전망(Bloomberg 12/10)은 제목만 확인되고 본문 미열람이라 제외(Arabian Post는 9월 기사). 터널 화재(NPR 12/6 보도)는 Morning 항목과 같은 사건. 정책·사회·사건사고 12/10 새 소식 확인 못함",
+      "미국: 상원 통합예산안 절차 표결 부결 45대50(Axios 12/10 09:38 KST, Gulf News)은 Morning의 '상원 패키지 표류' 항목의 결과 업데이트로 채택. 표결 반대 공화당 의원 수는 매체별로 달라(HuffPost 5명, Reuters 6명) 숫자를 쓰지 않음. Reuters 원문은 bdnews24 재게재본, HuffPost는 Yahoo 재게재본이라 링크하지 않음. 연준 12/9 결정 후 시장 마감·워시 의장 기자회견은 Yahoo Finance·CNBC(열리지 않음)·Eurasia Business News만 확인되어 제외. 사건사고·사회는 12/9~10 새 사건 검색 결과 없음. 12/10 CPI는 미국 시각 08:30 발표라 미반영",
+      "열리지 않은 주소: cnbc.com. 모든 섹션·그룹 note는 빈 문자열"
+    ]
+  },
+  "part2": {
+    "status": "",
+    "startedAt": "",
+    "finishedAt": "",
+    "notes": []
+  },
+  "part3": {
+    "status": "",
+    "startedAt": "",
+    "finishedAt": "",
+    "notes": []
+  },
+  "part4": {
+    "status": "",
+    "startedAt": "",
+    "finishedAt": "",
+    "notes": []
+  }
+}

@@ -1,8 +1,8 @@
 {
  "date": "2026-12-10",
  "edition": "evening",
- "generatedAt": "2026-12-10T17:14:27+09:00",
- "ok": 15,
+ "generatedAt": "2026-12-10T17:24:23+09:00",
+ "ok": 18,
  "total": 18,
  "dashboard": [
   {
@@ -22,19 +22,19 @@
       },
       {
        "name": "iShares S&P500 엔화헤지 (일본 상장·엔)",
-       "value": "확인 불가",
-       "change": "",
-       "period": "최신값 확인 못함",
-       "source": "",
-       "url": ""
+       "value": "379.2엔",
+       "change": "-1.86% (-7.2)",
+       "period": "2026-12-10 종가",
+       "source": "Yahoo!ファイナンス",
+       "url": "https://finance.yahoo.co.jp/quote/2563.T"
       },
       {
        "name": "SPPE (독일 상장·유로)",
-       "value": "확인 불가",
+       "source": "Deutsche Börse",
+       "url": "https://live.deutsche-boerse.com/en/etf/ie00byyw2v44",
+       "value": "17.54유로",
        "change": "",
-       "period": "최신값 확인 못함",
-       "source": "",
-       "url": ""
+       "period": "2026-12-09 종가"
       },
       {
        "name": "QQQM · 나스닥100 (미국)",
@@ -105,11 +105,11 @@
       },
       {
        "name": "금 99.99_1kg (KRX 금시장·원/g)",
-       "value": "확인 불가",
-       "change": "",
-       "period": "최신값 확인 못함",
-       "source": "",
-       "url": ""
+       "value": "161,100원/g",
+       "change": "+0.63% (+1,010)",
+       "period": "2026-12-10 종가",
+       "source": "네이버 증권(국내 금)",
+       "url": "https://m.stock.naver.com/marketindex/metals/M04020000"
       }
      ]
     }

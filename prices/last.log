@@ -1,9 +1,8 @@
-2026-12-10T17:14:27+09:00 evening
+2026-12-10T17:24:23+09:00 evening
 FAIL spym yahoo:SPYM HTTPError: HTTP Error 429: Too Many Requests
 OK   spym  nasdaq:SPYM $85.29 2026-12-09 종가
-SKIP jp_h (심볼 없음)
-FAIL sppe yahoo:SPPE.DE HTTPError: HTTP Error 429: Too Many Requests
-FAIL sppe google:SPPE:ETR ValueError: 값 없음(구조 변경 또는 동의 화면)
+OK   jp_h  yahoojp:2563.T 379.2엔 2026-12-10 종가
+OK   sppe  boerse-frankfurt 17.54유로 2026-12-09 종가
 FAIL qqqm yahoo:QQQM HTTPError: HTTP Error 429: Too Many Requests
 OK   qqqm  nasdaq:QQQM $269.17 2026-12-09 종가
 FAIL spmo yahoo:SPMO HTTPError: HTTP Error 429: Too Many Requests
@@ -18,7 +17,7 @@ FAIL sgov yahoo:SGOV HTTPError: HTTP Error 429: Too Many Requests
 OK   sgov  nasdaq:SGOV $100.49 2026-12-09 종가
 FAIL vglt yahoo:VGLT HTTPError: HTTP Error 429: Too Many Requests
 OK   vglt  nasdaq:VGLT $52.05 2026-12-09 종가
-SKIP gold (심볼 없음)
+OK   gold  naver:M04020000 161,100원/g 2026-12-10 종가
 FAIL t500 yahoo:360750.KS HTTPError: HTTP Error 429: Too Many Requests
 OK   t500  naver:360750 23,630원 2026-12-10 종가
 FAIL t100 yahoo:133690.KS HTTPError: HTTP Error 429: Too Many Requests
@@ -32,4 +31,4 @@ FAIL kmom yahoo:0137V0.KS HTTPError: HTTP Error 429: Too Many Requests
 OK   kmom  naver:0137V0 9,300원 2026-12-10 종가
 FAIL ace yahoo:438100.KS HTTPError: HTTP Error 429: Too Many Requests
 OK   ace   naver:438100 13,890원 2026-12-10 종가
--> prices/2026-12-10-evening.json ok=15/18
+-> prices/2026-12-10-evening.json ok=18/18

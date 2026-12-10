@@ -1,8 +1,8 @@
 {
  "date": "2026-12-10",
  "edition": "evening",
- "generatedAt": "2026-12-10T17:09:09+09:00",
- "ok": 6,
+ "generatedAt": "2026-12-10T17:12:22+09:00",
+ "ok": 7,
  "total": 18,
  "dashboard": [
   {
@@ -167,11 +167,11 @@
       },
       {
        "name": "KODEX CD금리액티브(합성)",
-       "value": "확인 불가",
-       "change": "",
-       "period": "최신값 확인 못함",
-       "source": "",
-       "url": ""
+       "value": "1,074,295원",
+       "change": "+0.03% (+305)",
+       "period": "2026-12-10 종가",
+       "source": "네이버 증권",
+       "url": "https://finance.naver.com/item/main.naver?code=459580"
       }
      ]
     }

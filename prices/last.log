@@ -1,22 +1,31 @@
-2026-12-10T17:09:09+09:00 evening
+2026-12-10T17:12:22+09:00 evening
 FAIL spym yahoo:SPYM HTTPError: HTTP Error 429: Too Many Requests
-FAIL spym stooq:spym.us ValueError: Invalid isoformat string: '(async()=>{const c="AAAAAGsaXgG8WBPwBOwLZIevyASJDTvTB
+FAIL spym nasdaq:SPYM ValueError: 장중 또는 상태 불명: Global Trading Session
+FAIL spym google:SPYM:NYSEARCA ValueError: 값 없음(구조 변경 또는 동의 화면)
 SKIP jp_h (심볼 없음)
 FAIL sppe yahoo:SPPE.DE HTTPError: HTTP Error 429: Too Many Requests
+FAIL sppe google:SPPE:ETR ValueError: 값 없음(구조 변경 또는 동의 화면)
 FAIL qqqm yahoo:QQQM HTTPError: HTTP Error 429: Too Many Requests
-FAIL qqqm stooq:qqqm.us ValueError: Invalid isoformat string: '(async()=>{const c="AAAAAGsaXgZv77wPWEbHL5YYZcc9FHXFB
+FAIL qqqm nasdaq:QQQM ValueError: 장중 또는 상태 불명: Global Trading Session
+FAIL qqqm google:QQQM:NASDAQ ValueError: 값 없음(구조 변경 또는 동의 화면)
 FAIL spmo yahoo:SPMO HTTPError: HTTP Error 429: Too Many Requests
-FAIL spmo stooq:spmo.us ValueError: Invalid isoformat string: '(async()=>{const c="AAAAAGsaXghbjaXWGhXqYdjvmPd26WGeB
+FAIL spmo nasdaq:SPMO ValueError: 장중 또는 상태 불명: Global Trading Session
+FAIL spmo google:SPMO:NYSEARCA ValueError: 값 없음(구조 변경 또는 동의 화면)
 FAIL schd yahoo:SCHD HTTPError: HTTP Error 429: Too Many Requests
-FAIL schd stooq:schd.us ValueError: Invalid isoformat string: '(async()=>{const c="AAAAAGsaXgsBnHI9dz6B3w6lGs7Kf58rB
+FAIL schd nasdaq:SCHD ValueError: 장중 또는 상태 불명: Global Trading Session
+FAIL schd google:SCHD:NYSEARCA ValueError: 값 없음(구조 변경 또는 동의 화면)
 FAIL idev yahoo:IDEV HTTPError: HTTP Error 429: Too Many Requests
-FAIL idev stooq:idev.us ValueError: Invalid isoformat string: '(async()=>{const c="AAAAAGsaXg0d2an-vGfzenvA53ZfCPsEB
+FAIL idev nasdaq:IDEV ValueError: 장중 또는 상태 불명: Global Trading Session
+FAIL idev google:IDEV:NYSEARCA ValueError: 값 없음(구조 변경 또는 동의 화면)
 FAIL iemg yahoo:IEMG HTTPError: HTTP Error 429: Too Many Requests
-FAIL iemg stooq:iemg.us ValueError: Invalid isoformat string: '(async()=>{const c="AAAAAGsaXhBOsCpBgQAU0ihBMgKBU_nXB
+FAIL iemg nasdaq:IEMG ValueError: 장중 또는 상태 불명: Global Trading Session
+FAIL iemg google:IEMG:NYSEARCA ValueError: 값 없음(구조 변경 또는 동의 화면)
 FAIL sgov yahoo:SGOV HTTPError: HTTP Error 429: Too Many Requests
-FAIL sgov stooq:sgov.us ValueError: Invalid isoformat string: '(async()=>{const c="AAAAAGsaXhMbVMjSYxEQv6ghUV7K4l8bB
+FAIL sgov nasdaq:SGOV ValueError: 장중 또는 상태 불명: Global Trading Session
+FAIL sgov google:SGOV:NYSEARCA ValueError: 값 없음(구조 변경 또는 동의 화면)
 FAIL vglt yahoo:VGLT HTTPError: HTTP Error 429: Too Many Requests
-FAIL vglt stooq:vglt.us ValueError: Invalid isoformat string: '(async()=>{const c="AAAAAGsaXhXYprAV4WQVTahL7SYNujg3B
+FAIL vglt nasdaq:VGLT ValueError: 장중 또는 상태 불명: Global Trading Session
+FAIL vglt google:VGLT:NASDAQ ValueError: 값 없음(구조 변경 또는 동의 화면)
 SKIP gold (심볼 없음)
 FAIL t500 yahoo:360750.KS HTTPError: HTTP Error 429: Too Many Requests
 OK   t500  naver:360750 23,630원 2026-12-10 종가
@@ -26,9 +35,9 @@ FAIL tdiv yahoo:458730.KS HTTPError: HTTP Error 429: Too Many Requests
 OK   tdiv  naver:458730 14,725원 2026-12-10 종가
 FAIL kofr yahoo:423160.KS HTTPError: HTTP Error 429: Too Many Requests
 OK   kofr  naver:423160 110,760원 2026-12-10 종가
-SKIP kcd (심볼 없음)
+OK   kcd   naver:459580 1,074,295원 2026-12-10 종가
 FAIL kmom yahoo:0137V0.KS HTTPError: HTTP Error 429: Too Many Requests
 OK   kmom  naver:0137V0 9,300원 2026-12-10 종가
 FAIL ace yahoo:438100.KS HTTPError: HTTP Error 429: Too Many Requests
 OK   ace   naver:438100 13,890원 2026-12-10 종가
--> prices/2026-12-10-evening.json ok=6/18
+-> prices/2026-12-10-evening.json ok=7/18

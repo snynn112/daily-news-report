@@ -24,7 +24,7 @@
 
 part4 추가 절차:
 - `parts/DATE-part1.json`~`parts/DATE-part3.json` 중 없는 것이 있으면 빠진 권역을 2-6절 검색 예산 안에서 채운다(그룹당 최소 3건 목표, 예산이 없으면 빈 그룹). 시간이 모자라 못 채운 권역은 그룹 `items`를 비워 두고 `status`를 `partial`로 하며, 사유는 `runs/DATE.json`과 리포트 최상위 `notes`에만 적는다.
-- 최종 `reports/DATE.json`을 만들고 `index.json`의 `dates` 맨 앞에 DATE를 추가(중복 금지), `latest`와 `updated`를 갱신한다.
+- 최종 리포트는 **직접 쓰지 않고** `python3 scripts/merge_report.py DATE` 로 만든다(7절). 이 스크립트가 섹션 순서·주식 골격·note 비우기·counts·status·`index.json` 갱신·점검 경고를 모두 처리한다.
 - 마지막 응답(예약 작업 알림에 표시됨)은 한국어 3줄 이내: 상태, 기사 수, 빈 칸 수.
 
 ## 2. 참고 매체와 검색 방법
@@ -333,3 +333,35 @@ Evening은 **그날 Morning 리포트(`reports/DATE.json`) 이후에 새로 생�
 - **evening-part4** 는 evening part1~3 파일이 없는 권역을 직접 조사하지 않고 빈 그룹으로 둔다(status `partial`, 사유는 runs notes). 검색은 주식시장 표·경제 기사·기술과학·헤드라인 보강에만 쓴다.
 - 각 단계는 2-6절의 검색 상한을 지킨다. 한도에 가까워지면 검색을 멈추고 확보한 것으로 쓴다.
 
+## 7. 예약 작업 절차 (8개 작업이 모두 이 절을 따른다)
+
+예약 작업의 지시문은 짧게 두고 세부는 이 절에 둔다. 사람이 지켜보지 않는 자동 실행이므로 질문하지 않고 끝까지 한다. Gmail 등 메일 도구는 쓰지 않는다.
+
+### 7-1. 공통 순서
+1. 저장소 준비: 세션에 없으면 `add_repo`(owner `snynn112`, repo `daily-news-report`, access `push`) 후 `git clone --depth 1 https://github.com/snynn112/daily-news-report`, 있으면 `git pull`.
+2. `DATE=$(TZ=Asia/Seoul date +%F)`, 요일 `TZ=Asia/Seoul date +%u`(6·7 주말). **GUIDE.md 를 읽기 전에** 끝난 작업인지 확인한다(작업별 기준은 7-2). 끝났으면 한 줄만 남기고 종료한다.
+3. **GUIDE.md 는 필요한 절만 읽는다.** `grep -n '^## \|^### ' GUIDE.md` 로 위치를 찾고 `sed -n 'A,Bp'` 로 읽는다. 읽을 범위는 7-2 표. 전부 읽지 않는다.
+4. 조사·작성 → 결과 파일 저장 → `python3 -m json.tool` 검증 → 커밋(`DATE partN` 또는 `DATE evening-partN`) → `main` 푸시(충돌 시 `git pull --rebase` 후 1회 재시도). 한도에 가까워도 푸시까지는 끝낸다.
+5. 마지막 응답: 한국어 한 줄(③·④는 3줄 이내 알림 형식).
+
+### 7-2. 작업별 기준
+
+| 작업 | 끝난 것으로 보는 조건 | 읽을 범위 | 담당 |
+|---|---|---|---|
+| Morning ①②③ | `reports/DATE.json` 또는 `parts/DATE-partN.json` 있음 | 1·2·3절, 4절 '기사 항목'~'섹션'·'parts', 5절 | 권역 조사 → `parts/DATE-partN.json` |
+| Evening ①②③ | `reports/DATE-evening.json` 또는 `parts/DATE-evening-partN.json` 있음 | 위 + 6절 | 같음, Morning 이후 새 소식·변화만 |
+| Morning ④ | `reports/DATE.json` 있음 | 1·2·3절, 4절 '기사 항목'~'섹션'·'경제 지표표'·'parts', 5절 | 7-3 |
+| Evening ④ | `reports/DATE-evening.json` 있음 | 위 + 6절 | 7-3 |
+
+주식 섹션·`prices/`·`scripts/` 는 읽을 필요도 고칠 필요도 없다(자동 수집·합치기 스크립트 담당).
+
+### 7-3. ④ 단계(최종 완성)
+1. **시작 표시:** 조사에 들어가기 전에 `runs/DATE[-evening].json` 의 part4 에 `startedAt` 만 적어 바로 푸시한다(재시도 작업이 진행 중인지 알아본다).
+2. 조사: 2-6절 예산·보조 에이전트 수를 지킨다. Morning: 경제 지표표 전체(한국·미국·세계) + 경제 기사 + 기술과학 + 헤드라인. Evening: 주식시장 표(한국·미국)만 + 경제 기사 + 기술과학 + 헤드라인(6-1절).
+3. `parts/DATE[-evening]-part4.json`(형식은 parts 와 같음, `sections` 에 **headline·economy·tech** 만)을 쓴다. 앞 단계(part1~3)가 없는 권역은 Morning 만 예산 안에서 같은 파일에 함께 넣고, Evening 은 직접 조사하지 않는다.
+4. `python3 scripts/merge_report.py DATE [evening]` 를 실행한다. 경고(링크 없음·25% 초과·쓰지 않는 출처·Morning 과 겹침·작업 메모 의심 등)가 나오면 part4(또는 해당 part) 파일을 고쳐 경고가 없어질 때까지 다시 실행한다. 최종 리포트를 손으로 합치거나 고치지 않는다.
+5. `runs/DATE[-evening].json` part4 항목을 마무리하고 커밋·푸시한다(`DATE part4`, `DATE evening-part4`).
+6. 시세 파일 확인: `prices/DATE.json`(Morning) 또는 `prices/DATE-evening.json`(Evening)이 없으면 `gh api -X POST repos/snynn112/daily-news-report/actions/workflows/prices.yml/dispatches -f ref=main -f 'inputs[edition]=morning'`(Evening 은 `evening`)을 한 번 실행해 본다. 실패해도 무시한다(자동 수집이 따로 돈다).
+
+### 7-4. ④ 재시도 작업
+Morning ④(05:55)와 Evening ④(16:43)는 각각 재시도 작업이 06:12·17:00 에 한 번 더 뜬다. 재시도 작업은 `reports/DATE[-evening].json` 이 있으면 바로 종료한다. 없고 `runs` part4 의 `startedAt` 이 12분 안이면(원래 작업이 진행 중) 종료한다. 시작 표시가 없거나 12분이 지났으면 7-3 을 처음부터 한다(이미 있는 `parts/` 파일은 다시 만들지 않는다).

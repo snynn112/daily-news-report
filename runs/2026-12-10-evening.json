@@ -38,9 +38,15 @@
     ]
   },
   "part4": {
-    "status": "",
-    "startedAt": "",
-    "finishedAt": "",
-    "notes": []
+    "status": "partial",
+    "startedAt": "2026-12-10T16:43:00+09:00",
+    "finishedAt": "2026-12-10T17:10:00+09:00",
+    "notes": [
+      "evening part1~3 합침, 헤드라인 8개 포함 기사 60건(헤드라인 제외 52건, 업데이트 13건), 빈 그룹 15개. Morning 최종본(reports/2026-12-10.json)이 없어 parts/2026-12-10-part1~3(최신 generatedAt 05:39:40 KST)을 기준으로 삼았고 경제·기술과학·주식은 Morning 기준이 없어 12-09 Morning·Evening 항목과 겹치지 않게 선별",
+      "조사: 목요일, 보조 에이전트 3개(주식시장 표·경제 기사 / 기술과학 / 주식 시세) 검색 합계 약 67회(경제 약 22·기술 약 21·시세 24). 경제 표: 코스피·코스닥·환율은 Seoul Economic Daily(12-10 15:30), 국고채 3년물 3.619%는 Aju Press 한 곳에서만 확인. 미국 지수는 The Library(2차 사이트) 값 사용 — AP 재게재·Vista Partners 값과 일치, Reuters(The Standard) 값은 잠정치라 불채택. 러셀 2000은 AP 2,734.85와 2,734.86 차이 중 후자 채택. VIX·10년물은 thecompanychronicle(20.73, 4.92%)와 달랐으나 The Library·Vista 일치값 채택. 외국인 순매도액은 매체별로 달라(Korea Times 4,568억, Aju 4,605억) 약 4,570억 원으로 표기",
+      "주식 시세: 18종목 중 5종목만 확인. 포함: TIGER 미국S&P500 12-10 종가, TIGER 나스닥100·배당다우존스·ACE 438100·금 99.99는 12-09 종가(12-10 종가 미확인, period에 날짜 명시; ACE는 등락 정보 없음). 제외: 미국 상장 8종(저장본뿐), 일본 상장 iShares S&P500 엔화헤지·독일 SPPE(시세 페이지 열리지 않음), KIWOOM 0137V0(12-08 값뿐), KODEX KOFR·CD금리액티브(저장본). 코어·예비자금 탭은 rows 비움, etf·crypto 탭은 tables 비움",
+      "제외·미반영: 연준 후 국내 외국인 연속 순매도일수(매체별 상충), 아침 이후 12-10 한국 CPI 등 12-10 밤 미국 11월 CPI 반응, 호주 사이버 공격 ABC 라이브블로그는 기술 항목 대신 아태 사건사고 항목으로만 사용, 제미나이 미니 기사는 본문 미확인이라 제외, 리비안은 KFGO 재게재 링크 제외 후 TechCrunch만 사용, 엔비디아·한화오션 일부는 Seeking Alpha·Yahoo 등 금지 출처 중심이라 제외, KHNP 체코 재선정·KEPCO KPS 수주 후보는 한도로 미포함",
+      "기술과학 열리지 않은 주소: TechCrunch 일부(권한 시간초과; Hawley·Realta·Rivian 사실은 Forbes·mezha·Reuters 게재본으로 교차 확인), nature.com 목차, thehill.com, digitimes 일부. 경제: cnbc.com·mlq.ai·theclosingprint·investinglive·kitco·m.news.nate.com. 과학(우주·보건) 새 소식은 신뢰 출처를 못 찾아 핵융합·양자컴퓨팅 2건만 포함. 모든 note는 빈 문자열"
+    ]
   }
 }

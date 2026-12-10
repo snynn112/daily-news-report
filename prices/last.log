@@ -1,0 +1,34 @@
+2026-12-10T17:09:09+09:00 evening
+FAIL spym yahoo:SPYM HTTPError: HTTP Error 429: Too Many Requests
+FAIL spym stooq:spym.us ValueError: Invalid isoformat string: '(async()=>{const c="AAAAAGsaXgG8WBPwBOwLZIevyASJDTvTB
+SKIP jp_h (심볼 없음)
+FAIL sppe yahoo:SPPE.DE HTTPError: HTTP Error 429: Too Many Requests
+FAIL qqqm yahoo:QQQM HTTPError: HTTP Error 429: Too Many Requests
+FAIL qqqm stooq:qqqm.us ValueError: Invalid isoformat string: '(async()=>{const c="AAAAAGsaXgZv77wPWEbHL5YYZcc9FHXFB
+FAIL spmo yahoo:SPMO HTTPError: HTTP Error 429: Too Many Requests
+FAIL spmo stooq:spmo.us ValueError: Invalid isoformat string: '(async()=>{const c="AAAAAGsaXghbjaXWGhXqYdjvmPd26WGeB
+FAIL schd yahoo:SCHD HTTPError: HTTP Error 429: Too Many Requests
+FAIL schd stooq:schd.us ValueError: Invalid isoformat string: '(async()=>{const c="AAAAAGsaXgsBnHI9dz6B3w6lGs7Kf58rB
+FAIL idev yahoo:IDEV HTTPError: HTTP Error 429: Too Many Requests
+FAIL idev stooq:idev.us ValueError: Invalid isoformat string: '(async()=>{const c="AAAAAGsaXg0d2an-vGfzenvA53ZfCPsEB
+FAIL iemg yahoo:IEMG HTTPError: HTTP Error 429: Too Many Requests
+FAIL iemg stooq:iemg.us ValueError: Invalid isoformat string: '(async()=>{const c="AAAAAGsaXhBOsCpBgQAU0ihBMgKBU_nXB
+FAIL sgov yahoo:SGOV HTTPError: HTTP Error 429: Too Many Requests
+FAIL sgov stooq:sgov.us ValueError: Invalid isoformat string: '(async()=>{const c="AAAAAGsaXhMbVMjSYxEQv6ghUV7K4l8bB
+FAIL vglt yahoo:VGLT HTTPError: HTTP Error 429: Too Many Requests
+FAIL vglt stooq:vglt.us ValueError: Invalid isoformat string: '(async()=>{const c="AAAAAGsaXhXYprAV4WQVTahL7SYNujg3B
+SKIP gold (심볼 없음)
+FAIL t500 yahoo:360750.KS HTTPError: HTTP Error 429: Too Many Requests
+OK   t500  naver:360750 23,630원 2026-12-10 종가
+FAIL t100 yahoo:133690.KS HTTPError: HTTP Error 429: Too Many Requests
+OK   t100  naver:133690 155,000원 2026-12-10 종가
+FAIL tdiv yahoo:458730.KS HTTPError: HTTP Error 429: Too Many Requests
+OK   tdiv  naver:458730 14,725원 2026-12-10 종가
+FAIL kofr yahoo:423160.KS HTTPError: HTTP Error 429: Too Many Requests
+OK   kofr  naver:423160 110,760원 2026-12-10 종가
+SKIP kcd (심볼 없음)
+FAIL kmom yahoo:0137V0.KS HTTPError: HTTP Error 429: Too Many Requests
+OK   kmom  naver:0137V0 9,300원 2026-12-10 종가
+FAIL ace yahoo:438100.KS HTTPError: HTTP Error 429: Too Many Requests
+OK   ace   naver:438100 13,890원 2026-12-10 종가
+-> prices/2026-12-10-evening.json ok=6/18

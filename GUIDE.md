@@ -260,6 +260,8 @@ row: `{ "name": "소비자물가 상승률(전년동월비)", "value": "2.8%", "
 - 주식 시세 에이전트는 검색 30회(주말 15회) 안에서 끝낸다. 80%에 이르면 멈추고, 못 구한 종목은 row를 뺀다(빈 탭은 `tables: []`가 아니라 표를 두고 `rows: []`로 두어도 앱이 '등록된 종목이 없습니다'로 보여 준다).
 - 주말·공휴일에는 새 거래가 없으므로 직전 거래일 값을 쓰고 `period`에 그 날짜를 적는다.
 
+- **자동 시세 수집(참고):** 저장소의 GitHub Actions(`.github/workflows/prices.yml`, `scripts/fetch_prices.py`)가 매일 06:35·16:25(KST)에 `prices/DATE.json`·`prices/DATE-evening.json` 을 따로 만든다. 앱은 이 값을 주식 탭에 먼저 쓰고, 값을 못 받은 종목(일본 상장 엔화헤지, SPPE, KRX 금)만 이 리포트의 값으로 채운다. 그러므로 시세 에이전트는 **그 세 종목을 우선** 조사하고, 나머지는 시간이 남을 때만 확인한다. `prices/` 파일은 읽기만 하고 고치지 않는다.
+
 ### parts/DATE-partN.json
 ```json
 { "date": "DATE", "part": 1, "generatedAt": "ISO8601", "sections": [ /* 담당 섹션 */ ], "notes": [] }

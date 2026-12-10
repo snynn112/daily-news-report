@@ -27,10 +27,11 @@ N = {
  'ace':  ('ACE 미국나스닥100미국채혼합50액티브 (438100)', '438100.KS', 'krw'),
 }
 ALT = {  # 대체 출처: (stooq 심볼, 네이버 종목코드)
- 'spym':('spym.us',None),'qqqm':('qqqm.us',None),'spmo':('spmo.us',None),'schd':('schd.us',None),'idev':('idev.us',None),
- 'iemg':('iemg.us',None),'sgov':('sgov.us',None),'vglt':('vglt.us',None),
- 't500':(None,'360750'),'t100':(None,'133690'),'tdiv':(None,'458730'),'kofr':(None,'423160'),'kmom':(None,'0137V0'),'ace':(None,'438100'),
+ 'spym':(None,None),'qqqm':(None,None),'spmo':(None,None),'schd':(None,None),'idev':(None,None),
+ 'iemg':(None,None),'sgov':(None,None),'vglt':(None,None),
+ 'kcd':(None,'459580'),'t500':(None,'360750'),'t100':(None,'133690'),'tdiv':(None,'458730'),'kofr':(None,'423160'),'kmom':(None,'0137V0'),'ace':(None,'438100'),
 }
+GOOG = {'sppe': 'SPPE:ETR', 'spym': 'SPYM:NYSEARCA', 'qqqm': 'QQQM:NASDAQ', 'spmo': 'SPMO:NYSEARCA', 'schd': 'SCHD:NYSEARCA', 'idev': 'IDEV:NYSEARCA', 'iemg': 'IEMG:NYSEARCA', 'sgov': 'SGOV:NYSEARCA', 'vglt': 'VGLT:NASDAQ'}
 REGIONS = [
  ('core', '해외투자(코어)', ['spym','jp_h','sppe','qqqm','spmo','schd','idev','iemg']),
  ('hedge', '해외투자(헤지 및 방어)', ['sgov','vglt','gold']),
@@ -44,6 +45,7 @@ REGIONS = [
 HDR = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36', 'Accept': 'application/json'}
 
 def get_chart(sym):
+    time.sleep(2.5)
     last = None
     for host in ('query1', 'query2'):
         url = f'https://{host}.finance.yahoo.com/v8/finance/chart/{sym}?range=1mo&interval=1d&includePrePost=false'
@@ -61,6 +63,34 @@ def http(url):
 def stooq_bars(sym):
     rows = [l.split(',') for l in http(f'https://stooq.com/q/d/l/?s={sym}&i=d').strip().splitlines()[1:]]
     return [(dt.date.fromisoformat(r[0]), float(r[4])) for r in rows if len(r) >= 5 and r[4] not in ('', 'null')][-12:]
+
+def nasdaq_bars(sym):
+    import re
+    req = urllib.request.Request(f'https://api.nasdaq.com/api/quote/{sym}/info?assetclass=etf',
+        headers={'User-Agent': HDR['User-Agent'], 'Accept': 'application/json, text/plain, */*', 'Origin': 'https://www.nasdaq.com', 'Referer': 'https://www.nasdaq.com/'})
+    with urllib.request.urlopen(req, timeout=15) as r: j = json.load(r)['data']
+    pdt = j['primaryData']
+    if str(j.get('marketStatus', '')).lower() not in ('closed', 'after-hours', 'pre-market'):
+        raise ValueError('장중 또는 상태 불명: ' + str(j.get('marketStatus')))
+    m = re.search(r'([A-Za-z]{3})[a-z]*\s+(\d{1,2}),\s*(\d{4})', pdt['lastTradeTimestamp'])
+    mon = ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'].index(m.group(1).lower()) + 1
+    d1 = dt.date(int(m.group(3)), mon, int(m.group(2)))
+    c1 = float(pdt['lastSalePrice'].replace('$', '').replace(',', '')); diff = float(pdt['netChange'].replace(',', ''))
+    return [(d1 - dt.timedelta(days=1), c1 - diff), (d1, c1)]
+
+def google_bars(q):
+    import re
+    t = http(f'https://www.google.com/finance/quote/{q}?hl=en')
+    m = re.search(r'data-last-price="([\d.]+)"', t); ts = re.search(r'data-last-normal-market-timestamp="(\d+)"', t)
+    pv = re.search(r'Previous close.*?class="P6K39c">[^\d]*([\d,]+\.?\d*)', t, re.S)
+    if not (m and ts and pv): raise ValueError('값 없음(구조 변경 또는 동의 화면)')
+    d1 = dt.datetime.fromtimestamp(int(ts.group(1)), dt.timezone.utc).date()
+    return [(d1 - dt.timedelta(days=1), float(pv.group(1).replace(',', ''))), (d1, float(m.group(1)))]
+
+NAMECHK = {'kcd': 'CD금리'}  # 코드가 확실하지 않은 종목은 종목명을 확인한 뒤에만 값을 쓴다
+def naver_check(code, must):
+    nm = json.loads(http(f'https://m.stock.naver.com/api/stock/{code}/basic')).get('stockName', '')
+    if must not in nm: raise ValueError(f'종목명 불일치: {nm}')
 
 def naver_bars(code):
     import re
@@ -111,7 +141,9 @@ def main():
         if sym: srcs.append(('yahoo', sym, lambda s=sym: closes(get_chart(s))[0], f'https://finance.yahoo.com/quote/{sym}', 'Yahoo Finance'))
         st, nv = ALT.get(key, (None, None))
         if st: srcs.append(('stooq', st, lambda s=st: stooq_bars(s), f'https://stooq.com/q/?s={st}', 'Stooq'))
-        if nv: srcs.append(('naver', nv, lambda c=nv: naver_bars(c), f'https://finance.naver.com/item/main.naver?code={nv}', '네이버 증권'))
+        if cur == 'usd': srcs.append(('nasdaq', sym, lambda s=sym: nasdaq_bars(s), f'https://www.nasdaq.com/market-activity/etf/{sym.lower()}', 'Nasdaq'))
+        if key in GOOG: srcs.append(('google', GOOG[key], lambda q=GOOG[key]: google_bars(q), f'https://www.google.com/finance/quote/{GOOG[key]}', 'Google Finance'))
+        if nv: srcs.append(('naver', nv, lambda c=nv, k=key: (naver_check(c, NAMECHK[k]) if k in NAMECHK else None) or naver_bars(c), f'https://finance.naver.com/item/main.naver?code={nv}', '네이버 증권'))
         if not srcs: log.append(f'SKIP {key} (심볼 없음)')
         for kind, code, fn, url, label in srcs:
             if time.time() - T0 > 480: log.append(f'TIME {key} 시간 초과'); break

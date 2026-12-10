@@ -27,5 +27,19 @@
       "열리지 않은 주소(재시도 안 함): The Conversation(호주 Resolve), France 24, Balkan Insight, BTA, Ukrainska Pravda, Anadolu(폴란드), Euronews 2건(작센안할트 후속·장기기증), money.usnews.com, washingtontimes.com, franceinfo.fr, politics.co.uk, 373news, japantoday, asia.nikkei.com, jiji.com 일부, chunichi.co.jp, Yahoo Japan, japantimes.co.jp, jen.jiji.com(robots), euronews Spain heating(PROVENANCE_REQUIRED). 모든 섹션·그룹 note는 빈 문자열",
       "후속 권장: 12-11 일본 임시국회 연장 의결과 12-12 회기 종료·소비세 감세 법안 처리, 12-17~18 일본은행 회의, 12-11 프랑스 국민의회 예산안 재심의(49조 3항)·불신임안, 12-14 스페인 산체스-페이호 회동, 12-17 영란은행, 12-18 호주 반유대주의 왕립위 최종보고, 조희대 탄핵심판 일정, 12-11 인도네시아 부통령 선출 결과"
     ]
+  },
+  "part3": {
+    "status": "partial",
+    "startedAt": "2026-12-11T05:21:00+09:00",
+    "finishedAt": "2026-12-11T05:50:00+09:00",
+    "notes": [
+      "3개 섹션(중남미·중동·아프리카) 12개 그룹, 기사 41건, 링크 47개, 빈 그룹 0. 그룹별: 중남미 3·5·3·4, 중동 3·3·3·4, 아프리카 4·3·3·3. 3건 미만 그룹 없음(정치 및 외교 3건 그룹 포함 모두 최소 3건). 최다 도메인 Al Jazeera 11링크(23%)·Infobae 6링크(13%)로 part3 안에서는 25% 기준 충족이나 part4 합산 시 Al Jazeera 비중 재점검 필요",
+      "조사: 보조 에이전트 3개(중남미 / 중동 / 아프리카) extended 각 30회(합계 90회), 본 작업 2차 extended 검색 10회와 열람 약 10회(이스라엘 신임 표결 결과 확인, 아이티, 가자, 이란·미국, 단고테 원문 매체, 하레디 징병 합의 등)",
+      "중남미: Reuters·BBC·Folha·O Globo 본문은 검색에서 확보하지 못해 Infobae·Bloomberg Línea·Mexico News Daily·Agência Senado·Cambio Colombia 등으로 구성. 베네수엘라(루비오 선거 일정)는 Rio Times 단독이라 제외, 쿠바(CiberCuba 러시아 방문)는 망명 성향 매체 단독이라 제외. 멕시코 최저임금(12-07)·칠레 물가(12-07)·브라질 Copom(소규모 매체 단독)·아르헨티나 임시국회(11-30)는 48시간 초과 또는 단독 소규모 매체라 제외. 브라질 상파울루 호우(12-07)는 진행 중 재난의 후속 집계로 사용. 쿠바 인권의날 항목은 반체제 성향 매체의 익명 취재 기반이라 요약에 주장임을 명시. 아이티는 AP 원문 대신 Breaking Belize News 기사로 확인",
+      "중동: 이스라엘 신정부 신임투표 결과(58대 50)는 Times of Israel 라이브블로그 제목과 JNS 본문으로 확인(NBC·France 24·Haaretz는 robots 차단). 열람한 Times of Israel 라이브블로그 본문 캐시는 표결 전 내용이라 득표 수는 JNS 기준. 가자 구호(12-04)·레바논 시위(12-05)·하마스 군사조직 수장 사살(12-06)·이란 물가(12-07)·이스라엘 재무장관(12-06)은 48시간을 넘겼으나 진행 중인 큰 사안의 최신 보도라 사용(12-09~10 신규 기사 부재). 이란 물가 수치는 The National(Ilna 인용 91%)과 다른 매체(80.1%)가 달라 The National 수치와 출처를 명시. 후티 리야드 킹덤타워 피격은 Gulf News 라이브블로그 단독 보도라 '걸프뉴스에 따르면'으로 표기. 이집트 IMF(11-19)·시리아 기고문·NPR·PBS 기사는 제외. 중동 문화 그룹에 해당하는 신뢰 기사는 찾지 못함",
+      "아프리카: 사헬·에티오피아·마그레브·가나·탄자니아·우간다·프랑스어권 12-09 이후 신뢰 매체 기사를 못 찾아 포함하지 못함. allAfrica 요약 페이지(짐바브웨·모잠비크·말라리아·마약)는 재게재라 제외, 단고테는 Channels Television 원문으로 대체(투자액이 보도마다 600억/700억 달러로 달라 범위로 표기). 세네갈 의회 해산 시사(12-01)·튀니지 HRW·남수단 출마비·콩고 루붕기·고마 패션은 기간 초과 또는 미열람이라 제외. 플래토주 사망자 수는 비공식 집계 80~98명으로 보도마다 달라 '주장'으로 표기. 소말리아 교전은 날짜(12-06/07)와 사망자 수가 매체마다 달라 범위로 표기",
+      "열리지 않은 주소(재시도 안 함): npr.org 가자 기사, Haaretz 라이브블로그, NBC 뉴스, France 24 라이브, washingtontimes.com, lasillavacia.com 기사, eluniversal.com(robots), lapatilla.com, africanews.com·theguardian.com·dailymaverick.co.za 홈페이지, bbc.com 개별 기사 2건. 모든 섹션·그룹 note는 빈 문자열",
+      "후속 권장: 12-11 이후 아이젠코트 정부 출범·인사, 12-13~15 마이애미 G20(남아공 배제·멕시코 트럼프 회담), 12-15 이후 이라크 민병대 철수, 12-16 콜롬비아 세제개편안 표결, 12-17 멕시코 중앙은행 회의, 페루 외무장관 불신임 표결 결과, 12-31 남아공 AGOA 만료, 이란 리알·물가 추이, 콩고민주공화국 에볼라 확산"
+    ]
   }
 }

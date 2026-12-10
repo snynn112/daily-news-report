@@ -193,6 +193,13 @@ def main():
     name = today + ('-evening' if ed == 'evening' else '')
     global T0
     T0 = time.time()
+    if os.environ.get('FORCE') != '1':  # 같은 이름의 파일이 이미 완성돼 있으면 다시 받지 않는다(여러 번 예약해 둔 실행이 중복 커밋하지 않게)
+        try:
+            old = json.load(open(f'prices/{name}.json', encoding='utf-8'))
+            if old.get('ok', 0) >= old.get('total', 1) - 2:
+                print(f'이미 있음: prices/{name}.json ok={old["ok"]}/{old["total"]} — 건너뜀'); return
+        except Exception:
+            pass
     rows, log = {}, []
     for key, (nm, sym, cur) in N.items():
         row = None

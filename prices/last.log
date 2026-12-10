@@ -1,31 +1,23 @@
-2026-12-10T17:12:22+09:00 evening
+2026-12-10T17:14:27+09:00 evening
 FAIL spym yahoo:SPYM HTTPError: HTTP Error 429: Too Many Requests
-FAIL spym nasdaq:SPYM ValueError: 장중 또는 상태 불명: Global Trading Session
-FAIL spym google:SPYM:NYSEARCA ValueError: 값 없음(구조 변경 또는 동의 화면)
+OK   spym  nasdaq:SPYM $85.29 2026-12-09 종가
 SKIP jp_h (심볼 없음)
 FAIL sppe yahoo:SPPE.DE HTTPError: HTTP Error 429: Too Many Requests
 FAIL sppe google:SPPE:ETR ValueError: 값 없음(구조 변경 또는 동의 화면)
 FAIL qqqm yahoo:QQQM HTTPError: HTTP Error 429: Too Many Requests
-FAIL qqqm nasdaq:QQQM ValueError: 장중 또는 상태 불명: Global Trading Session
-FAIL qqqm google:QQQM:NASDAQ ValueError: 값 없음(구조 변경 또는 동의 화면)
+OK   qqqm  nasdaq:QQQM $269.17 2026-12-09 종가
 FAIL spmo yahoo:SPMO HTTPError: HTTP Error 429: Too Many Requests
-FAIL spmo nasdaq:SPMO ValueError: 장중 또는 상태 불명: Global Trading Session
-FAIL spmo google:SPMO:NYSEARCA ValueError: 값 없음(구조 변경 또는 동의 화면)
+OK   spmo  nasdaq:SPMO $127.56 2026-12-09 종가
 FAIL schd yahoo:SCHD HTTPError: HTTP Error 429: Too Many Requests
-FAIL schd nasdaq:SCHD ValueError: 장중 또는 상태 불명: Global Trading Session
-FAIL schd google:SCHD:NYSEARCA ValueError: 값 없음(구조 변경 또는 동의 화면)
+OK   schd  nasdaq:SCHD $35.18 2026-12-09 종가
 FAIL idev yahoo:IDEV HTTPError: HTTP Error 429: Too Many Requests
-FAIL idev nasdaq:IDEV ValueError: 장중 또는 상태 불명: Global Trading Session
-FAIL idev google:IDEV:NYSEARCA ValueError: 값 없음(구조 변경 또는 동의 화면)
+OK   idev  nasdaq:IDEV $87.78 2026-12-09 종가
 FAIL iemg yahoo:IEMG HTTPError: HTTP Error 429: Too Many Requests
-FAIL iemg nasdaq:IEMG ValueError: 장중 또는 상태 불명: Global Trading Session
-FAIL iemg google:IEMG:NYSEARCA ValueError: 값 없음(구조 변경 또는 동의 화면)
+OK   iemg  nasdaq:IEMG $72.11 2026-12-09 종가
 FAIL sgov yahoo:SGOV HTTPError: HTTP Error 429: Too Many Requests
-FAIL sgov nasdaq:SGOV ValueError: 장중 또는 상태 불명: Global Trading Session
-FAIL sgov google:SGOV:NYSEARCA ValueError: 값 없음(구조 변경 또는 동의 화면)
+OK   sgov  nasdaq:SGOV $100.49 2026-12-09 종가
 FAIL vglt yahoo:VGLT HTTPError: HTTP Error 429: Too Many Requests
-FAIL vglt nasdaq:VGLT ValueError: 장중 또는 상태 불명: Global Trading Session
-FAIL vglt google:VGLT:NASDAQ ValueError: 값 없음(구조 변경 또는 동의 화면)
+OK   vglt  nasdaq:VGLT $52.05 2026-12-09 종가
 SKIP gold (심볼 없음)
 FAIL t500 yahoo:360750.KS HTTPError: HTTP Error 429: Too Many Requests
 OK   t500  naver:360750 23,630원 2026-12-10 종가
@@ -40,4 +32,4 @@ FAIL kmom yahoo:0137V0.KS HTTPError: HTTP Error 429: Too Many Requests
 OK   kmom  naver:0137V0 9,300원 2026-12-10 종가
 FAIL ace yahoo:438100.KS HTTPError: HTTP Error 429: Too Many Requests
 OK   ace   naver:438100 13,890원 2026-12-10 종가
--> prices/2026-12-10-evening.json ok=7/18
+-> prices/2026-12-10-evening.json ok=15/18

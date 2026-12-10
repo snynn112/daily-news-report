@@ -1,8 +1,8 @@
 {
  "date": "2026-12-10",
  "edition": "evening",
- "generatedAt": "2026-12-10T17:12:22+09:00",
- "ok": 7,
+ "generatedAt": "2026-12-10T17:14:27+09:00",
+ "ok": 15,
  "total": 18,
  "dashboard": [
   {
@@ -14,11 +14,11 @@
      "rows": [
       {
        "name": "SPYM · S&P500 (미국)",
-       "value": "확인 불가",
-       "change": "",
-       "period": "최신값 확인 못함",
-       "source": "",
-       "url": ""
+       "value": "$85.29",
+       "change": "+0.05% (+0.04)",
+       "period": "2026-12-09 종가",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/market-activity/etf/spym"
       },
       {
        "name": "iShares S&P500 엔화헤지 (일본 상장·엔)",
@@ -38,43 +38,43 @@
       },
       {
        "name": "QQQM · 나스닥100 (미국)",
-       "value": "확인 불가",
-       "change": "",
-       "period": "최신값 확인 못함",
-       "source": "",
-       "url": ""
+       "value": "$269.17",
+       "change": "+0.61% (+1.64)",
+       "period": "2026-12-09 종가",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/market-activity/etf/qqqm"
       },
       {
        "name": "SPMO · S&P500 모멘텀 (미국)",
-       "value": "확인 불가",
-       "change": "",
-       "period": "최신값 확인 못함",
-       "source": "",
-       "url": ""
+       "value": "$127.56",
+       "change": "+1.52% (+1.91)",
+       "period": "2026-12-09 종가",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/market-activity/etf/spmo"
       },
       {
        "name": "SCHD · 미국 배당 (미국)",
-       "value": "확인 불가",
-       "change": "",
-       "period": "최신값 확인 못함",
-       "source": "",
-       "url": ""
+       "value": "$35.18",
+       "change": "-1.10% (-0.39)",
+       "period": "2026-12-09 종가",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/market-activity/etf/schd"
       },
       {
        "name": "IDEV · 선진국 (미국)",
-       "value": "확인 불가",
-       "change": "",
-       "period": "최신값 확인 못함",
-       "source": "",
-       "url": ""
+       "value": "$87.78",
+       "change": "+0.31% (+0.27)",
+       "period": "2026-12-09 종가",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/market-activity/etf/idev"
       },
       {
        "name": "IEMG · 신흥국 (미국)",
-       "value": "확인 불가",
-       "change": "",
-       "period": "최신값 확인 못함",
-       "source": "",
-       "url": ""
+       "value": "$72.11",
+       "change": "+1.08% (+0.77)",
+       "period": "2026-12-09 종가",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/market-activity/etf/iemg"
       }
      ]
     }
@@ -89,19 +89,19 @@
      "rows": [
       {
        "name": "SGOV · 미국 초단기국채 0-3M (미국)",
-       "value": "확인 불가",
-       "change": "",
-       "period": "최신값 확인 못함",
-       "source": "",
-       "url": ""
+       "value": "$100.49",
+       "change": "+0.00% (+0.00)",
+       "period": "2026-12-09 종가",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/market-activity/etf/sgov"
       },
       {
        "name": "VGLT · 미국 장기국채 (미국)",
-       "value": "확인 불가",
-       "change": "",
-       "period": "최신값 확인 못함",
-       "source": "",
-       "url": ""
+       "value": "$52.05",
+       "change": "+0.81% (+0.42)",
+       "period": "2026-12-09 종가",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/market-activity/etf/vglt"
       },
       {
        "name": "금 99.99_1kg (KRX 금시장·원/g)",

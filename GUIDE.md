@@ -365,3 +365,8 @@ Evening은 **그날 Morning 리포트(`reports/DATE.json`) 이후에 새로 생�
 
 ### 7-4. ④ 재시도 작업
 Morning ④(05:55)와 Evening ④(16:43)는 각각 재시도 작업이 06:12·17:00 에 한 번 더 뜬다. 재시도 작업은 `reports/DATE[-evening].json` 이 있으면 바로 종료한다. 없고 `runs` part4 의 `startedAt` 이 12분 안이면(원래 작업이 진행 중) 종료한다. 시작 표시가 없거나 12분이 지났으면 7-3 을 처음부터 한다(이미 있는 `parts/` 파일은 다시 만들지 않는다).
+
+### 7-5. ④ 작성 범위 요약 (재시도 작업이 참고)
+- **Morning ④:** `parts/DATE-part4.json` 의 sections = headline·economy·tech. economy `dashboard` 는 한국(거시 / 주식시장·환율 / 가능하면 국내 유가)·미국(거시 / 주식시장)·세계(거시 / 국제 유가·원자재), 기사 그룹은 헤드라인·한국 주식시장·미국 주식시장·주요 기업 각 3~5개. tech 5~8개, headline 5~8개. 조사: 보조 에이전트 2개(경제 / 기술과학), 검색 합계 80회(경제 40 + 기술과학 40). part1~3 중 없는 권역은 같은 파일에 예산 안에서 채운다. 알림용 마지막 응답 3줄(`📰 YYYY. MM. DD. Daily News Report 준비 완료`, 상태·기사 수, 문제 요약, 주소 https://workingtorch-scheduler.netlify.app/#news).
+- **Evening ④:** `parts/DATE-evening-part4.json` 의 sections = headline·economy·tech, 모두 Morning 이후 새 소식·변화만. economy `dashboard` 는 한국 `주식시장·환율`(15:30 마감값)·미국 `주식시장`(직전 거래일 종가) 두 표만. 기사 그룹 최대 5개, tech 최대 8개, headline 5~8개. 조사: 평일 보조 에이전트 2개·검색 합계 60회, 주말 45회(주식시장 조사 생략). evening part1~3 이 없는 권역은 직접 조사하지 않는다. 알림용 3줄(`🌙 YYYY. MM. DD. Daily News Report · Evening 준비 완료`, 새 기사·업데이트 수, 문제 요약, 주소 …/#news-evening).
+- 공통: 주식 섹션은 쓰지 않는다. AP News·POLITICO·연합뉴스 차단(allowed_domains 금지). 링크는 확인한 실제 기사 원문, 요약은 한국어 2~3문장, 한 매체 25% 초과 금지, note 는 "".

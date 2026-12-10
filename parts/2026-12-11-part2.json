@@ -1,0 +1,749 @@
+{
+  "date": "2026-12-11",
+  "part": 2,
+  "generatedAt": "2026-12-11T05:11:43+09:00",
+  "sections": [
+    {
+      "id": "asia-pacific",
+      "part": "2. 권역별 뉴스",
+      "name": "1) 아시아-태평양",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "국회, 조희대 대법원장 탄핵소추안 가결…헌정사상 첫 대법원장 탄핵",
+              "title_orig": "Chief justice voices regret after National Assembly votes for unprecedented impeachment",
+              "summary": "국회가 12월 10일 본회의에서 조희대 대법원장 탄핵소추안을 가결했다. 뉴스1에 따르면 표결은 찬성 169표, 반대 4표, 기권 3표, 무효 4표였고, 소추의결서가 송달되면 직무가 정지되며 헌법재판소는 원칙적으로 180일 안에 선고해야 한다. 조 대법원장은 가결에 유감을 표하고 헌재에서 다투겠다고 밝혔으며, 국민의힘은 반발하면서 장외 여론전을 예고했다.",
+              "published": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10966115",
+                  "title": "Chief justice voices regret after National Assembly votes for unprecedented impeachment"
+                },
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/politics/assembly/6382801",
+                  "title": "[대법원장 탄핵] 조희대 탄핵안 가결…헌정사 첫 대법원장 탄핵심판(종합)"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본 정부·여당, 임시국회 23일까지 연장 방침…식료품 소비세 감세 법안 처리 난항",
+              "title_orig": "迫る会期末 食料品の消費税減税関連法案 採決か 会期延長か",
+              "summary": "현 임시국회 회기는 12월 12일까지인데, 정부·여당은 식료품 소비세 감세 관련 법안과 중의원 의원정수 삭감 법안을 성립시키기 위해 23일까지 연장하는 방안이 유력하다고 ANN이 전했다. 자민당은 12일 참의원 채결을 제안했지만 입헌민주당이 다카이치 총리 출석 질의를 요구해 합의가 늦어졌고, NHK에 따르면 여야는 11일 총리 출석 질의에 합의했다. 일본유신회가 밀어 온 정수 삭감 법안은 심의에 들어가지 못해 회기 안 성립이 어렵다는 보도도 나왔다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261210de89807",
+                  "title": "迫る会期末 食料品の消費税減税関連法案 採決か 会期延長か"
+                },
+                {
+                  "outlet": "ANN",
+                  "url": "https://news.ksb.co.jp/ann/article/17123585",
+                  "title": "今国会の会期延長へ 23日まで有力 政府・与党 消費減税・定数削減法案の成立図る"
+                },
+                {
+                  "outlet": "nippon.com",
+                  "url": "https://www.nippon.com/en/articles/-/58661",
+                  "title": "LDP Seeks Fri. Votes in Senate on Consumption Tax Cut Bill"
+                }
+              ]
+            },
+            {
+              "title_ko": "다카이치 내각 지지율 55.5%로 9.4%p 급락…문부과학상 정치자금 파티 논란",
+              "title_orig": "Takaichi cabinet approval drops 9.4 points amid 'politics and money' controversy",
+              "summary": "JNN(TBS) 전화조사(12월 5~6일, 유효응답 1,016명)에서 다카이치 내각 지지율은 55.5%로 전월보다 9.4%포인트 떨어져 2025년 10월 출범 이후 JNN 조사 최저를 기록했고, 자민당 지지율은 32.9%에서 27.7%로 내려갔다. 세키 문부과학상이 다카이치 총리를 강사로 초청한 정치자금 파티 문제가 배경으로, 응답자의 65%가 세키 장관의 사임을 요구했다. 경향신문 영문판은 산케이·FNN 약 60.6%, 닛케이·TV도쿄 60%, 마이니치(11월 하순) 41% 등 다른 기관의 수치도 함께 전했다.",
+              "published": "2026-12-07",
+              "event_date": "2026-12-06",
+              "figure": "55.5% (JNN, 2026-12-05~06 조사, 전월 대비 -9.4%p)",
+              "source": "JNN(TBS)",
+              "links": [
+                {
+                  "outlet": "The Kyunghyang Shinmun",
+                  "url": "https://www.khan.co.kr/en/article/202612071813047/",
+                  "title": "Takaichi cabinet approval drops 9.4 points amid 'politics and money' controversy"
+                }
+              ]
+            },
+            {
+              "title_ko": "이재명 대통령 지지율 리얼미터 35.3%·갤럽 40%…정당 지지도는 조사별로 엇갈려",
+              "title_orig": "이 대통령 지지율 35.3%…민주 32.2%·국힘 42.7% 4주연속 오차 밖[리얼미터]",
+              "summary": "리얼미터(11월 30일~12월 4일, 전국 2,510명, 표본오차 ±2.0%p) 조사에서 국정 긍정 평가는 35.3%로 전주보다 1.0%포인트 내렸고, 정당 지지도(12월 3~4일)는 국민의힘 42.7%, 더불어민주당 32.2%로 4주 연속 오차범위 밖 격차를 보였다. 한국갤럽(12월 1~3일, 전국 1,000명, ±3.1%p)은 긍정 40%, 부정 50%에 민주당 37%, 국민의힘 28%로 정당 우위가 반대로 나와 조사 방식에 따른 차이가 컸다.",
+              "published": "2026-12-07",
+              "figure": "대통령 긍정 35.3% (리얼미터, 2026-11-30~12-04) / 40% (한국갤럽, 2026-12-01~03)",
+              "source": "리얼미터·한국갤럽",
+              "links": [
+                {
+                  "outlet": "부산일보",
+                  "url": "https://www.busan.com/view/busan/view.php?code=2026120708535464222",
+                  "title": "이 대통령 지지율 35.3%…민주 32.2%·국힘 42.7% 4주연속 오차 밖[리얼미터]"
+                },
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612041013123887",
+                  "title": "李대통령 지지율 40%…민주 37%·국힘 28%로 오차범위 밖[한국갤럽]"
+                }
+              ]
+            },
+            {
+              "title_ko": "인도네시아, 12월 11일 부통령 보궐 선출·취임…기브란 사임 뒤 헌법 8조 2항 첫 적용",
+              "title_orig": "Indonesia set to elect, inaugurate new vice-president on Friday (Dec 11)",
+              "summary": "기브란 부통령이 대법원이 고교 동등학력 증명서를 무효로 판결한 뒤 11월 12일 사임함에 따라, 국민협의회(MPR)가 12월 11일 본회의에서 후임 부통령을 선출한다. 프라보워 대통령은 안디 암란 술라이만 농업장관과 수기오노 조정장관 두 명을 후보로 냈고 합의 추대를 우선한다. 헌법 8조 2항이 처음 적용되는 사례다.",
+              "published": "2026-12-10",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "The Star",
+                  "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/10/indonesia-set-to-elect-inaugurate-new-vice-president-on-friday-dec-11",
+                  "title": "Indonesia set to elect, inaugurate new vice-president on Friday (Dec 11)"
+                }
+              ]
+            },
+            {
+              "title_ko": "대만 입법위원 8곳 보궐선거 앞두고 국민당·민진당 공천 전략 공개",
+              "title_orig": "KMT, DPP outline nomination strategies for legislative by-elections",
+              "summary": "11월 28일 지방선거에서 현직 입법위원 8명이 시장·현장에 당선돼 타이중·타이난·가오슝·장화·윈린·자이현·자이시·진먼 8곳에서 2027년 3월 말까지 보궐선거를 치러야 한다. 국민당은 상무위원회에서 공천 규칙을 만장일치로 통과시켰고 무소속·야당과의 협력도 검토하며, 민진당은 라이칭더 주석이 후보 조율 태스크포스를 꾸렸다.",
+              "published": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "Taipei Times",
+                  "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/10/2003869216",
+                  "title": "KMT, DPP outline nomination strategies for legislative by-elections"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본 참의원 내각위, 안보상 중요 토지 취득 규제법안 가결",
+              "title_orig": "安全保障上重要な土地の取得規制法案 参院内閣委員会で可決",
+              "summary": "안보상 중요한 토지 등의 취득을 규제하는 법안이 12월 10일 참의원 내각위원회에서 찬성 다수로 가결됐다. NHK에 따르면 법안은 취득을 사전에 심사하고 위험이 있다고 판단되면 규제를 강화하는 구조다.",
+              "published": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261210de89675",
+                  "title": "安全保障上重要な土地の取得規制法案 参院内閣委員会で可決"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "미 연준 금리 인상에 한미 금리차 1%p로 재확대…원/달러 1,320원대, 한은 1월 인상 압력",
+              "title_orig": "US Fed's rate hike puts Korea in a tighter spot",
+              "summary": "연준이 12월 9일(현지시간) 기준금리를 0.25%포인트 올려 4.00~4.25%로 정했고, 한국은행 기준금리(3.25%)와의 격차는 다시 1%포인트로 벌어졌다. 원/달러 환율은 12월 10일 오후 1,320.38원으로 올랐고 코스피는 90.21포인트(1.71%) 상승한 5,351.09에 마감했지만 외국인 이탈 우려가 제기된다. 코리아중앙데일리는 11월 소비자물가가 전년 대비 2.7%였다며 전문가들이 한은의 내년 1~2월 추가 인상 가능성을 점친다고 전했다.",
+              "published": "2026-12-10",
+              "figure": "코스피 5,351.09 (2026-12-10 종가, +1.71%)",
+              "source": "뉴스1",
+              "links": [
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10965709",
+                  "title": "US Fed's rate hike puts Korea in a tighter spot"
+                },
+                {
+                  "outlet": "Korea JoongAng Daily",
+                  "url": "https://www.koreajoongangdaily.com/business/fed-rate-hike-puts-pressure-on-bok-to-raise-rates-as-early-as-january-next-year/13016821",
+                  "title": "Fed rate hike puts pressure on BOK to raise rates as early as January next year"
+                },
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/finance/general-stock/6383168",
+                  "title": "'미 금리 인상' 한국과 격차 더 벌어져…코스피 '외국인 이탈' 우려"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본 7~9월 GDP 개정치 전기비 -0.2%(연율 -0.8%)…속보치 보합에서 하향",
+              "title_orig": "Japan's revised GDP shows economy contracted in third quarter",
+              "summary": "내각부가 12월 8일 발표한 개정치에서 일본의 7~9월 실질 GDP는 전분기 대비 0.2% 감소했고, 시사통신은 이를 연율 0.8% 감소로 전했다. 속보치는 보합이었으며 수출이 예상보다 약해 하향 조정됐다. 다카이치 정부는 물가 대응용 소비세 감세 법안을 야당이 다수인 참의원에서 통과시키는 데 어려움을 겪고 있고, 일본은행 통화정책 결정은 다음 주로 예정돼 있다.",
+              "published": "2026-12-08",
+              "figure": "-0.2% (2026년 7~9월, 전기비, 개정치)",
+              "source": "내각부",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/08/japans-revised-gdp-shows-economy-contracted-in-third-quarter",
+                  "title": "Japan's revised GDP shows economy contracted in third quarter"
+                },
+                {
+                  "outlet": "Jiji Press",
+                  "url": "https://jen.jiji.com/business/economy/2026120800224/",
+                  "title": "Japan's July-Sept. GDP Falls Revised 0.8 Pct at Annual Rate"
+                }
+              ]
+            },
+            {
+              "title_ko": "호주중앙은행, 기준금리 4.85% 만장일치 동결…올해 5차례 인상 뒤",
+              "title_orig": "Reserve Bank board leaves cash rate on hold at 4.85pc in December in unanimous decision",
+              "summary": "호주중앙은행(RBA)이 12월 8일 기준금리를 18년 만의 최고 수준인 4.85%로 만장일치 동결했다. 불록 총재는 추가 인상 여부가 불분명하다며 기본 전망은 경기침체가 아니라고 밝혔고, 10월 실업률은 4.9%다. 다음 결정은 2027년 2월 9일이다.",
+              "published": "2026-12-08",
+              "figure": "4.85% (2026-12-08 결정, 만장일치 동결)",
+              "source": "호주중앙은행(RBA)",
+              "links": [
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602",
+                  "title": "Reserve Bank board leaves cash rate on hold at 4.85pc in December in unanimous decision"
+                }
+              ]
+            },
+            {
+              "title_ko": "혼다, 시카마 마히토 이사를 차기 사장에 내정…2027년 4월 취임",
+              "title_orig": "ホンダ 四竈真人氏の社長昇格を発表",
+              "summary": "혼다는 12월 10일 미베 도시히로 사장의 후임으로 시카마 마히토 이사(49)가 사장에 오른다고 발표했다. 취임일은 2027년 4월 1일이며, NHK는 시카마 이사가 개발 부문 출신으로 닛산과의 협업을 추진해 온 인물이라고 소개했다. 미베 사장은 2021년부터 사장을 맡아 왔다.",
+              "published": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261210de89367",
+                  "title": "ホンダ 四竈真人氏の社長昇格を発表"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "철도노조·코레일 총파업 직전 잠정합의…12월 10일 파업 유보",
+              "title_orig": "Railway Labor and Management Avert General Strike... Trains Running Normally Today",
+              "summary": "철도노조와 코레일이 협상 시한을 3시간 넘긴 12월 9일 밤 11시 50분쯤 잠정합의에 이르러 10일 오전 9시로 예고됐던 총파업을 유보했고 열차는 정상 운행됐다. 지난 7월부터 28차례 교섭을 거쳤으며, 합의에는 안전 인력 확충, 승진 제도 개선, 2인 1실 지침 폐지, 숙소·근무환경 개선이 담겼고 조합원 찬반투표가 남아 있다.",
+              "published": "2026-12-10",
+              "event_date": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "SBS News",
+                  "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008885941",
+                  "title": "Railway Labor and Management Avert General Strike... Trains Running Normally Today"
+                }
+              ]
+            },
+            {
+              "title_ko": "인도 텔랑가나주 니파 바이러스 확진자 5명 사망, 약 700명 격리",
+              "title_orig": "Nipah virus outbreak in India kills five, nearly 700 quarantined",
+              "summary": "인도 텔랑가나주 자그티알·카림나가르에서 니파 바이러스 확진자 5명이 숨졌고 692명이 격리됐다. 지난달 자그티알 모임에서 박쥐에 오염된 야자술이 감염원으로 지목되며, 연방 보건당국은 대응팀과 이동 검사실을 보냈다. WHO는 치명률이 40~75%이고 승인된 백신이 없다고 밝혔다.",
+              "published": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india",
+                  "title": "Nipah virus outbreak in India kills five, nearly 700 quarantined"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본 정부, '인구 종합전략' 수립을 내년 3월 말로 연기…외국인 수용 방침과 보조 맞춘다",
+              "title_orig": "政府の「人口総合戦略」策定時期先送り 年明け以降も議論へ",
+              "summary": "일본 정부가 12월 10일 관계 부대신 회의에서 연내를 목표로 했던 인구 종합전략의 수립 시기를 내년 3월 말로 미루겠다는 뜻을 밝혔다. 같은 시기에 정리될 외국인 수용 기본방침과 정합성을 맞추기 위해서이며, 회의에서는 체류자격 요건 엄격화의 영향도 논의됐다.",
+              "published": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261210de89745",
+                  "title": "政府の「人口総合戦略」策定時期先送り 年明け以降も議論へ"
+                },
+                {
+                  "outlet": "琉球新報",
+                  "url": "https://ryukyushimpo.jp/kyodo/entry-5634288.html",
+                  "title": "人口戦略策定は来年３月末に 外国人基本方針踏まえ検討"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "국회 앞에서 조희대 탄핵 반대 50대 남성 차량에 불…중상",
+              "title_orig": "Man attempts self-immolation outside parliament after opposing DP's push to impeach chief justice",
+              "summary": "12월 10일 낮 12시 50분쯤 국회 정문 앞에서 50대 남성이 차량에 불을 붙이려다 화재가 나 중상을 입고 병원으로 옮겨졌고, 불은 오후 1시 16분쯤 꺼졌다. 차 안에서는 태극기, 확성기, 탄핵 반대 전단이 발견됐으며 뉴스핌은 소방 인력 129명과 장비 37대가 투입됐다고 전했다. 환자 상태는 매체에 따라 심정지 또는 의식 없는 3도 화상으로 다르게 보도됐다.",
+              "published": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10965812",
+                  "title": "Man attempts self-immolation outside parliament after opposing DP's push to impeach chief justice"
+                },
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261210001059",
+                  "title": "[종합] '조희대 탄핵 반대' 尹 지지자, 국회 앞 차량 화재로 중상...분신 추정"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본 육상자위대 3위, 나가노 '사적 훈련' 모임 뒤 사망…경찰 수사",
+              "title_orig": "陸自隊員死亡「私的な訓練」 頭に袋かぶせ尋問に耐える訓練も",
+              "summary": "나가노현에서 열린 '사적 훈련' 모임 뒤 25세 육상자위대 대원이 숨졌고, 경찰이 전국 주둔지에서 참가한 현역 대원들의 실태를 수사하고 있다. NHK에 따르면 전직 자위관인 회사 사장이 참가자를 모집했고, 훈련에는 머리에 자루를 씌우고 심문을 견디게 하는 내용도 포함됐다.",
+              "published": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261210de89778",
+                  "title": "陸自隊員死亡「私的な訓練」 頭に袋かぶせ尋問に耐える訓練も"
+                },
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261210de89332",
+                  "title": "「私的訓練」自衛官死亡 各地の駐屯地から隊員参加 実態を捜査"
+                }
+              ]
+            },
+            {
+              "title_ko": "호주 골드코스트서 차량 돌진·화재…37세 소방관 사망, 경찰은 가정폭력 사건으로 수사",
+              "title_orig": "Firefighter dies after driving car into Gold Coast unit in suspected domestic violence incident",
+              "summary": "12월 9일 새벽 4시쯤 인화물질을 실은 승용차가 퀸즐랜드주 골드코스트 툰의 연립주택에 돌진했고, 운전자인 37세 뉴사우스웨일스주 소방관이 전신 화상으로 병원에서 숨졌다. 거주자는 경미한 연기 흡입 증상을 보였다. 경찰은 가정폭력 사건으로 보고 어느 정도 계획된 범행이라며 퀸즐랜드·NSW 합동 수사에 나섰고, 주변 도로와 학교 2곳이 통제·폐쇄됐다.",
+              "published": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2026-12-09/gold-coast-lockdown-car-crash-unit-fire/107477800",
+                  "title": "Firefighter dies after driving car into Gold Coast unit in suspected domestic violence incident"
+                }
+              ]
+            },
+            {
+              "title_ko": "히로시마 치과의원서 원장·환자 숨진 채 발견…환자가 원장 쏜 뒤 숨진 것으로 추정",
+              "title_orig": "広島 歯科医院で院長と患者死亡 患者は治療方針に不満か",
+              "summary": "12월 9일 히로시마시 치과의원에서 원장과 환자가 숨진 채 발견됐고 현장 부근에서 권총과 비슷한 물건이 나왔다. NHK는 수사관계자 취재를 토대로 환자가 예약 없이 찾아와 접수한 뒤 진찰실에서 원장을 쏘고 숨진 것으로 보인다고 전했으며, 이 환자는 이전부터 치료 방침에 불만을 보였다고 한다.",
+              "published": "2026-12-10",
+              "event_date": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261210de89334",
+                  "title": "広島 歯科医院で院長と患者死亡 患者は治療方針に不満か"
+                }
+              ]
+            },
+            {
+              "title_ko": "서울 구로구 교량서 10대 여성 떨어뜨린 20대 남성 긴급체포",
+              "title_orig": "Man in His 20s Arrested for Throwing Teenage Woman Off Bridge",
+              "summary": "12월 8일 밤 서울 구로구의 교량에서 술에 취한 20대 남성이 10대 여성을 아래로 떨어뜨려 피해자가 중환자실에서 치료를 받고 있다. 경찰은 12월 9일 이 남성을 살인미수 혐의로 긴급체포했다.",
+              "published": "2026-12-10",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/society/2026/12/10/man-in-his-20s-arrested-for-throwing-teenage-woman-off",
+                  "title": "Man in His 20s Arrested for Throwing Teenage Woman Off Bridge"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-east",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (1) 동유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "튀르키예 대법원, CHP 전당대회 무효 판결 확정…외즐 당수 배제, 검찰은 불체포특권 해제 추진",
+              "title_orig": "Turkey's top appeals court rejects challenge to opposition leader's ouster as CHP chief",
+              "summary": "튀르키예 대법원이 CHP의 2023년 전당대회 무효 판결에 대한 항소를 기각해 5월 21일 판결이 확정됐고, 외즐 의원은 당수에서 배제되는 반면 클르츠다로을루가 복귀한다. 기각 사유는 법원이 복권시킨 지도부가 항소를 철회했다는 절차적 문제였으며, 외즐은 이를 '사법 쿠데타'라고 비판했다. 헐리예트 데일리 뉴스에 따르면 앙카라 검찰은 뇌물·자금세탁 혐의로 외즐 등 의원 4명의 불체포특권 해제를 요청하는 서류를 법무부에 보냈고, 4명은 모두 혐의를 부인한다.",
+              "published": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "Turkish Minute",
+                  "url": "https://www.turkishminute.com/2026/12/09/turkeys-top-appeals-court-rejects-challenge-to-opposition-leaders-ouster-as-chp-chief/",
+                  "title": "Turkey's top appeals court rejects challenge to opposition leader's ouster as CHP chief"
+                },
+                {
+                  "outlet": "Hürriyet Daily News",
+                  "url": "https://www.hurriyetdailynews.com/prosecutors-move-to-lift-immunity-of-ozel-three-mps-230357",
+                  "title": "Prosecutors move to lift immunity of Özel, three MPs"
+                }
+              ]
+            },
+            {
+              "title_ko": "헝가리 마자르 정부, EU 법치 조사(7조) 종결 추진에 유럽의회 사회민주 그룹 제동",
+              "title_orig": "Exclusive: Socialists put brakes on Hungary's bid to end EU rule-of-law scrutiny",
+              "summary": "4월 집권한 페테르 마자르 정부가 2018년 시작된 EU 7조 절차의 종결을 원하며, 마자르의 티서당이 속한 EPP는 찬성하고 극우 유럽애국자당은 즉각 무조건 종결을 요구한다. 반면 사회민주(S&D) 그룹은 개혁이 아직 불충분하다며 제동을 걸었고, 의장단 회의에서 결의안 방향이 정해질 예정이다. 절차 종료 권한은 이사회에 있다.",
+              "published": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/07/exclusive-socialists-put-brakes-on-hungarys-bid-to-end-eu-rule-of-law-scrutiny",
+                  "title": "Exclusive: Socialists put brakes on Hungary's bid to end EU rule-of-law scrutiny"
+                }
+              ]
+            },
+            {
+              "title_ko": "인도 모디 총리, 체코 첫 방문…바비시 총리·파벨 대통령과 12월 10~11일 회담",
+              "title_orig": "Indian PM Modi to visit Prague Dec. 10–11 for talks with Babiš and Pavel",
+              "summary": "모디 인도 총리가 12월 10~11일 체코를 처음 방문해 바비시 총리, 파벨 대통령과 회담한다. 무역·투자, 방위산업, 사이버보안, 연구개발이 의제이며 공동성명이 예정돼 있다. 모디 총리는 이후 캐나다, 마이애미 G20, 벨기에를 차례로 순방할 계획이다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "Expats.cz",
+                  "url": "https://www.expats.cz/czech-news/article/indian-pm-modi-to-visit-prague-dec-10-11-for-talks-with-babis-and-pavel",
+                  "title": "Indian PM Modi to visit Prague Dec. 10–11 for talks with Babiš and Pavel"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "튀르키예 중앙은행, 기준금리 36% 동결…11월 물가 30.08%",
+              "title_orig": "Turkey's central bank holds key interest rate at 36 percent",
+              "summary": "튀르키예 중앙은행이 올해 마지막 회의에서 정책금리를 36%로 동결했고, 로이터 조사에 응한 이코노미스트 17명이 모두 동결을 예상했다. 11월 연간 물가상승률은 30.08%로 10월(29.77%)보다 높아졌지만 월간 상승률은 1.11%로 둔화됐고, 중앙은행은 연말 물가 전망을 28%에서 29.5%로 올렸다. 다음 회의는 1월 21일이다.",
+              "published": "2026-12-10",
+              "figure": "정책금리 36% (2026-12-10 결정, 동결)",
+              "source": "튀르키예 중앙은행",
+              "links": [
+                {
+                  "outlet": "Turkish Minute",
+                  "url": "https://www.turkishminute.com/2026/12/10/turkeys-central-bank-holds-key-interest-rate-at-36-percent/",
+                  "title": "Turkey's central bank holds key interest rate at 36 percent"
+                }
+              ]
+            },
+            {
+              "title_ko": "루마니아, 1월부터 취약 가구 전기요금 지원 2배로…EU 안보 대출(SAFE) 1차 지급 승인",
+              "title_orig": "December, 2026",
+              "summary": "루마니아 정부는 1월 1일부터 3개월간 취약 가구 약 70만 가구에 대한 전기요금 지원을 두 배로 늘리기로 했고, 가스 저장률은 74%로 지난해보다 낮다. 유럽위원회는 EU 안보 대출(SAFE)의 1차 지급 신청을 승인했으며 약 12억 유로 가운데 이달 약 9.95억 유로가 집행되고, 루마니아의 총 배정액은 166.8억 유로로 EU 2위다.",
+              "published": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "Radio Romania International",
+                  "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/december-2026-id1092710.html",
+                  "title": "December, 2026"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "폴란드 내 우크라이나 지지 55%로 하락…2025년 3월 71%에서 줄어",
+              "title_orig": "Support for Ukraine in war with Russia falls to 55% in Poland",
+              "summary": "More in Common 의뢰로 Pollster가 11월에 실시한 조사(Rzeczpospolita 보도)에서 러시아와의 전쟁에서 우크라이나를 지지한다는 폴란드인은 55%로, 2025년 12월 61%, 2025년 3월 71%에서 줄었다. 러시아 지지는 5%, 양쪽 동등 7%, 어느 쪽도 아님 23%였다. CBOS 8월 조사에서는 폴란드-우크라이나 관계를 부정적으로 보는 응답이 46%로 최고치였고, 우크라이나의 EU 가입 지지는 7월 50%로 2023년 74%에서 떨어졌다.",
+              "published": "2026-12-10",
+              "figure": "우크라이나 지지 55% (More in Common·Pollster, 2026년 11월 조사)",
+              "source": "More in Common·Pollster",
+              "links": [
+                {
+                  "outlet": "Notes from Poland",
+                  "url": "https://notesfrompoland.com/2026/12/10/support-for-ukraine-in-war-with-russia-falls-to-55-in-poland/",
+                  "title": "Support for Ukraine in war with Russia falls to 55% in Poland"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스탄불 대지진 시나리오 연구: 최악의 경우 사망 약 7만 명",
+              "title_orig": "İstanbul earthquake could kill 70,000 in worst-case scenario: study",
+              "summary": "스위스·튀르키예 연구진이 마르마라해 규모 7.2 지진을 모의한 결과 이스탄불의 최악 시나리오 사망자는 약 7만 명, 부상자는 22만 명이었고 중간 추정 사망자는 약 3만 8,400명이었다. 연구는 〈Natural Hazards Research〉에 실렸으며 발생 시기를 예측한 것은 아니다.",
+              "published": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "Turkish Minute",
+                  "url": "https://turkishminute.com/2026/12/09/istanbul-earthquake-could-kill-70000-in-worst-case-scenario-study/",
+                  "title": "İstanbul earthquake could kill 70,000 in worst-case scenario: study"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "러시아 공습, 우크라이나 체르니히우 쇼핑센터 타격…최소 1명 사망·30여 명 부상",
+              "title_orig": "Deadly Russian air strike hits northern Ukraine shopping centre",
+              "summary": "러시아의 공습이 우크라이나 북부 체르니히우의 쇼핑센터를 타격해 최소 1명이 숨지고 30명 넘게 다쳤다. 유로뉴스 저녁 뉴스는 쇼핑센터 잔해 아래에서 여성의 시신이 발견됐다고 전했다. 사상자 수는 아직 확정되지 않았다.",
+              "published": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/deadly-russian-air-strike-hits-northern-ukraine-shopping-centre",
+                  "title": "Deadly Russian air strike hits northern Ukraine shopping centre"
+                },
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/video/2026/12/10/latest-news-bulletin-december-10th-2026-evening",
+                  "title": "Latest news bulletin | December 10th, 2026 – Evening"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-west",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (2) 서유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "독일 작센안할트, 2차대전 이후 첫 극우 주정부 출범…AfD 지크문트 주총리 선출",
+              "title_orig": "Germany's AfD to lead first far-right state government since World War II",
+              "summary": "작센안할트 주의회가 12월 8일 AfD의 울리히 지크문트를 주총리로 선출했다. 전체 83표 가운데 1차 투표는 41표에 그쳐 2차 투표에서 44표를 얻었고, 기민련 후보는 25표, 좌파당 후보는 9표, 기권은 5표였다. 메르츠 총리는 '나라의 깊은 전환점'이라 했고 슈타인마이어 대통령은 헌법 준수를 촉구하는 공개서한을 썼으며, 마그데부르크에서는 수백 명이 시위하며 일부가 경찰과 충돌했다.",
+              "published": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt",
+                  "title": "Germany's AfD to lead first far-right state government since World War II"
+                }
+              ]
+            },
+            {
+              "title_ko": "프랑스 상원, 2027년 예산안 1차 독회 가결…양원 합의 실패로 국민의회 재심의",
+              "title_orig": "French Senate backs 2027 state budget but political deadlock remains",
+              "summary": "프랑스 상원이 2027년 국가 예산안을 1차 독회에서 찬성 188표, 반대 123표, 기권 32표로 가결했고, 정부는 2027년 성장률 전망을 1%에서 0.5%로 낮췄다. 르코르뉘 총리는 가결안으로 재정적자가 GDP의 5.1%(최대 5.2%)가 된다고 밝혔으며, 르펜의 RN은 연금생활자 소득세 공제 한도 축소안을 철회하지 않으면 불신임하겠다고 위협한다. 양원 합동위원회는 합의에 실패해 예산안은 12월 11일 국민의회로 돌아가고, 르코르뉘는 헌법 49조 3항을 다시 쓸 전망이다.",
+              "published": "2026-12-10",
+              "event_date": "2026-12-09",
+              "figure": "상원 표결 찬성 188 · 반대 123 · 기권 32 (2026-12-09~10)",
+              "source": "프랑스 상원",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/10/french-senate-backs-2027-state-budget-but-political-deadlock-remains",
+                  "title": "French Senate backs 2027 state budget but political deadlock remains"
+                }
+              ]
+            },
+            {
+              "title_ko": "영국 하원, 번햄 총리의 EU 파트너십 법안 2차 독회 397대 116 가결",
+              "title_orig": "MPs back Andy Burnham's new EU deal as it passes first Commons hurdle",
+              "summary": "영국 하원이 12월 7일 유럽 파트너십 법안을 2차 독회에서 찬성 397표, 반대 116표로 통과시켰고, 보수당의 저지 시도는 116대 400으로 부결됐다. 법안은 식음료 분야 대부분의 통관 검사를 없애고 EU와 탄소배출권거래제를 연계하는 내용으로, 배드노크 보수당 대표는 '트로이 목마'라며 폐지를 공언했고 패라지 리폼 UK 대표도 단일시장 재가입이라며 유권자와의 약속 위반이라고 비판했다. 법안은 추가 의회 심의를 거쳐야 하며 철강과 EU 학생 등록금 협상은 아직 진행 중이다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-07",
+              "links": [
+                {
+                  "outlet": "ITV News",
+                  "url": "https://www.itv.com/news/2026-12-07/mps-back-andy-burnhams-new-eu-deal-as-it-passes-first-commons-hurdle",
+                  "title": "MPs back Andy Burnham's new EU deal as it passes first Commons hurdle"
+                }
+              ]
+            },
+            {
+              "title_ko": "마크롱, 2027년 대선 일정 변경 협의 지시…1차 투표 4월 18일을 1주 앞당기는 방안",
+              "title_orig": "Macron orders talks on change to French presidential election dates",
+              "summary": "마크롱 대통령이 2027년 대통령 선거 일정 변경을 위한 협의를 지시했다. 현행 일정은 1차 투표 4월 18일, 결선 5월 2일이며, 라르셰 상원의장 등은 노동절 직후 결선이 열리는 점과 10월 17일 시위 폭력에 따른 치안 우려를 이유로 4월 11일과 25일로 앞당기자고 한다. 협의는 로랑 뉘네스 내무장관이 후보들과 진행한다.",
+              "published": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/09/macron-orders-consultations-on-possible-change-to-french-presidential-election-dates",
+                  "title": "Macron orders talks on change to French presidential election dates"
+                }
+              ]
+            },
+            {
+              "title_ko": "스페인 산체스-페이호 14일 모클로아서 권력 이양 회동…PP·Vox 협상이 총리 선출 변수",
+              "title_orig": "Sánchez y Feijóo se reúnen el lunes en Moncloa para arrancar el traspaso de poderes",
+              "summary": "11월 29일 총선에서 PP가 132석, PSOE가 116석, Vox가 52석을 얻었고(Vozpópuli), 산체스 총리는 12월 6일 의회에서 '모범적인' 권력 이양을 약속했다. 산체스와 페이호 PP 대표는 12월 14일 오전 10시 모클로아 궁에서 만나 이양 절차를 시작하며, 총리 선출 투표 일정은 아직 나오지 않았다. 페이호가 총리 후보이며 PP와 Vox의 협상이 열려 있어 의회 과반을 좌우한다.",
+              "published": "2026-12-10",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "Que.es",
+                  "url": "https://www.que.es/2026/12/10/traspaso-poderes-sanchez-feijoo/",
+                  "title": "Sánchez y Feijóo se reúnen el lunes en Moncloa para arrancar el traspaso de poderes"
+                },
+                {
+                  "outlet": "Vozpópuli",
+                  "url": "https://www.vozpopuli.com/espana/politica/resultado-elecciones-2026-feijoo-gana-vox-sube-a-52-escanos-y-sanchez-reune-hoy-a-su-ejecutiva-tras-perder-el-gobierno.html",
+                  "title": "Resultado elecciones 2026: Feijóo gana, Vox sube a 52 escaños y Sánchez reúne hoy a su Ejecutiva tras perder el Gobierno"
+                }
+              ]
+            },
+            {
+              "title_ko": "멜로니 총리, EU 정상회의 앞두고 상원서 오성운동과 충돌…'EU 약화 아닌 정치 프로젝트로 되돌리려는 것'",
+              "title_orig": "Meloni cuts reply short after Senate clash with M5S",
+              "summary": "다음 주 EU 정상회의를 앞두고 상원에서 정부 입장을 설명하던 멜로니 총리가 오성운동(M5S) 소속 로베르토 스카르핀토 상원의원을 비판한 뒤 큰 항의를 받고 답변을 일찍 마쳤다. 쟁점은 1992년 보르셀리노 검사 폭탄 테러 관련 발언이었다. 같은 날 하원에서 멜로니는 'EU를 약화하려는 것이 아니라 정치적 프로젝트로 되돌리려는 것'이라고 말했다.",
+              "published": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "ANSA",
+                  "url": "https://www.ansa.it/english/news/politics/2026/12/10/senate-clash-with-m5s-leads-meloni-to-cut-reply-short_285394c2-93ea-4470-a99b-9ff210b94574.html",
+                  "title": "Senate clash with M5S leads Meloni to cut reply short"
+                },
+                {
+                  "outlet": "ANSA",
+                  "url": "https://www.ansa.it/english/news/politics/2026/12/10/not-working-against-eu-seeking-to-make-it-a-political-project-again-meloni_07bba3a9-869c-4bcd-b21f-d9bb97c1b06a.html",
+                  "title": "Not working against EU, seeking to make it a political project again - Meloni"
+                }
+              ]
+            },
+            {
+              "title_ko": "영국 YouGov 지지율: 노동당 26%·보수당 22%·리폼 UK 20%",
+              "title_orig": "Our latest Westminster voting intention poll (6-7 December 2026) shows a four point lead for Labour",
+              "summary": "YouGov의 12월 6~7일 웨스트민스터 투표의향 조사에서 노동당은 26%로 직전(11월 29~30일)보다 1%포인트 올랐고, 보수당 22%(-1), 리폼 UK 20%(-2), 자민당 13%(+2), 녹색당 10%, 리스토어 브리튼과 SNP 각 3%, 플라이드 컴루 2%였다. 노동당이 보수당에 4%포인트 앞선 결과다.",
+              "published": "2026-12-08",
+              "event_date": "2026-12-07",
+              "figure": "노동당 26% · 보수당 22% · 리폼 UK 20% (YouGov, 2026-12-06~07)",
+              "source": "YouGov",
+              "links": [
+                {
+                  "outlet": "YouGov",
+                  "url": "https://x.com/YouGov/status/2130243145933652402",
+                  "title": "Our latest Westminster voting intention poll (6-7 December 2026) shows a four point lead for Labour"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "프랑스 10월 경상수지 적자 34억 유로…최근 12개월 적자 208억 유로로 2배",
+              "title_orig": "Le déficit courant de la France atteint 3,4 milliards d'euros en octobre",
+              "summary": "프랑스은행이 12월 8일 발표한 국제수지에서 10월 경상수지 적자는 34억 유로로 9월(29억 유로)보다 늘었다. 상품수지 적자가 60억 유로에서 77억 유로로 커졌고 서비스수지 흑자는 47억 유로에서 62억 유로로 늘었으며, 최근 12개월 경상수지 적자는 208억 유로로 전년 동기 113억 유로의 약 두 배다.",
+              "published": "2026-12-08",
+              "figure": "-34억 유로 (2026년 10월, 경상수지)",
+              "source": "프랑스은행",
+              "links": [
+                {
+                  "outlet": "Economie Matin",
+                  "url": "https://www.economiematin.fr/deficit-courant-france-octobre-2026-banque-de-france",
+                  "title": "Le déficit courant de la France atteint 3,4 milliards d'euros en octobre"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "독일 연방의회, 장기기증 '반대 의사 표시제' 가결…2030년 시행",
+              "title_orig": "Widerspruchslösung bei der Organspende beschlossen",
+              "summary": "독일 연방의회가 12월 9일 찬성 354표, 반대 212표, 기권 14표로 장기기증 반대 의사 표시제(옵트아웃)를 의결했다. 기민·기사·사민·좌파·녹색 의원 254명이 낸 법안으로 2030년 1월 1일 전면 시행되며, 사망한 성인은 반대 등록이 없으면 기증자로 본다. 환자 단체는 '가짜 승리'라 비판했고 의료 단체는 환영했다.",
+              "published": "2026-12-10",
+              "event_date": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "LTO",
+                  "url": "https://www.lto.de/recht/nachrichten/n/bundestag-stimmt-fuer-widerspruchsloesung-bei-der-organspende",
+                  "title": "Widerspruchslösung bei der Organspende beschlossen"
+                }
+              ]
+            },
+            {
+              "title_ko": "번햄 총리, 사회 돌봄 개혁 위한 정당 대표 초당 회담 개최",
+              "title_orig": "Burnham to hold more talks on 'fixing' social care system with party leaders",
+              "summary": "번햄 영국 총리가 12월 9일 사회 돌봄 개혁을 위한 정당 대표 회담을 열었고 배드노크 보수당 대표와 에드 데이비 자민당 대표가 참석했다. 보수당은 세금 인상과 차입 확대 없는 재원 계획을 요구했고, 자민당은 지방정부의 돌봄자 지원이 2014/15년 이후 실질 기준 거의 3분의 1 줄었다고 주장했다. 정부는 이용 시점에 무료인 국가돌봄서비스를 구상하고 있으며 구체적 재원안은 아직 나오지 않았다.",
+              "published": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "ITV News",
+                  "url": "https://www.itv.com/news/2026-12-09/burnham-to-hold-more-talks-on-fixing-social-care-system-with-party-leaders",
+                  "title": "Burnham to hold more talks on 'fixing' social care system with party leaders"
+                }
+              ]
+            },
+            {
+              "title_ko": "스페인 대법원, 다니 아우베스 무죄 확정…검찰 상고 기각",
+              "title_orig": "Spain's Supreme Court upholds acquittal of ex-Brazil defender Alves after sexual assault conviction",
+              "summary": "스페인 대법원이 12월 9일 검찰 상고를 기각하고 전 브라질 대표팀 수비수 다니 아우베스의 무죄를 만장일치로 확정했다. 대법원은 증거가 '빈약하고 불충분'하다고 봤으며 피해자가 거짓말했다고 판단한 것은 아니라고 밝혔다. 아우베스는 2022년 바르셀로나 클럽 성폭행 혐의로 4년 6개월형을 받았다가 항소심에서 무죄로 뒤집혔다.",
+              "published": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "ESPN",
+                  "url": "https://www.espn.com/soccer/story/_/id/50731453/dani-alves-acquittal-upheld-barcelona",
+                  "title": "Spain's Supreme Court upholds acquittal of ex-Brazil defender Alves after sexual assault conviction"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "영국 검찰, 앤드루 테이트 추가 기소…2012년 15세 소녀 상대 성범죄 혐의 4건",
+              "title_orig": "UK prosecutors charge Andrew Tate with sexual offences against 15-year-old girl",
+              "summary": "영국 검찰(CPS)이 앤드루 테이트에게 2012년 15세 소녀를 상대로 한 성범죄 혐의 4건을 추가로 기소했다. 테이트는 앞서 강간 10건, 인신매매 2건 등 42건으로 기소돼 있었고, 형 트리스탄도 기소 상태다. 형제의 미국 인도 심리는 2027년 1월 14일 플로리다에서 열리며, 혐의는 유죄 판단이 아니다.",
+              "published": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/09/uk-prosecutors-charge-andrew-tate-with-sexual-offences-against-15-year-old-girl",
+                  "title": "UK prosecutors charge Andrew Tate with sexual offences against 15-year-old girl"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/9/manosphere-influencer-andrew-tate-faces-4-new-counts-of-sex-offence-charges",
+                  "title": "Manosphere influencer Andrew Tate faces 4 new counts of sex offence charges"
+                }
+              ]
+            },
+            {
+              "title_ko": "영국 검찰, 영국계 이란인 택시기사를 외무부 직원 감시 혐의로 기소",
+              "title_orig": "British-Iranian man charged with spying on UK ministry staff",
+              "summary": "런던 북쪽 보어햄우드의 택시 기사 시아바시 라스티니파르드(45, 이란 출생 영국 시민)가 2023년 국가안보법상 외국 정보기관을 돕는 행위 혐의로 기소됐다. 2025년 5월~2026년 3월 외무부 직원을 감시한 혐의이며, 다른 28세 여성도 체포됐다가 보석으로 풀려났다. 에드 밀리밴드 외무장관은 이란 대사를 소환했고 댄 자비스 안보장관은 '극히 심각하다'고 말했다.",
+              "published": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/09/british-iranian-man-charged-with-spying-on-uk-ministry-staff",
+                  "title": "British-Iranian man charged with spying on UK ministry staff"
+                },
+                {
+                  "outlet": "ITV News",
+                  "url": "https://www.itv.com/news/2026-12-09/suspect-charged-with-spying-on-uk-foreign-office-staff-for-iran",
+                  "title": "Suspect charged with spying on UK Foreign Office staff for Iran"
+                }
+              ]
+            },
+            {
+              "title_ko": "파리 근교 수영장 단지에 대형 화재…지붕 일부 붕괴, 부상자 없어",
+              "title_orig": "France: Major fire ravages swimming complex on the outskirts of Paris",
+              "summary": "12월 9일 파리 근교 수영장 단지에서 큰 불이 나 지붕 일부가 무너졌다. 부상자는 없는 것으로 전해졌다.",
+              "published": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/video/2026/12/09/france-major-fire-ravages-swimming-complex-on-the-outskirts-of-paris",
+                  "title": "France: Major fire ravages swimming complex on the outskirts of Paris"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

@@ -12,5 +12,20 @@
       "열리지 않은 주소(재시도 안 함): scmp.com 3375564, npr.org 다수(robots), usnews.com(robots), washingtonpost.com 2건, thehill.com 다수, cbc.ca 2건, manilatimes.net, upi.com, asiatimes.com, news.10jqka.com.cn, en.cppcc.gov.cn, kvia.com, nbcnews 라이브, nationalobserver, KESQ, wisevoter(권한 거부). 모든 섹션·그룹 note는 빈 문자열",
       "후속 권장: 12-11 상원 임시예산안 표결 결과(셧다운 여부), 12-13~15 마이애미 G20(미중 정상회담·캐나다-미국 관세), 12-15 완커 MTN004 만기·12-21 MTN005 회의, 12-15경 중국 11월 산업생산·소매판매, 12월 중순 국무원 상무회의, 미국 FY27 NDAA 양원 표결, 푸딩 터널 화재 조사 결과"
     ]
+  },
+  "part2": {
+    "status": "partial",
+    "startedAt": "2026-12-11T04:47:00+09:00",
+    "finishedAt": "2026-12-11T05:12:03+09:00",
+    "notes": [
+      "3개 섹션(아시아-태평양·동유럽·서유럽) 12개 그룹, 기사 41건, 링크 57개, 빈 그룹 0. 그룹별: 아태 7·4·3·5, 동유럽 3·2·2·1, 서유럽 7·1·3·3. 3건 미만 그룹: 동유럽 경제(2)·사회 및 문화(2)·사건사고(1), 서유럽 경제(1). 최다 도메인 Euronews 8링크(14%)·NHK 7링크(12%)로 25% 기준 충족",
+      "조사: 보조 에이전트 3개(일본 / 한국·나머지 아태·동유럽 / 서유럽) extended 각 35회(합계 105회). 일본 에이전트 최종 보고가 중간에 깨져 같은 에이전트에 재전송만 요청(추가 검색 없음). 본 작업 2차 extended 검색 11회(일본 BOJ·GDP, 영국 BoE·번햄 EU법안·YouGov, 독일 경제, 동유럽 경제·사건사고, 스페인, 테이트·이란 스파이 기소 대체 링크)와 열람 5회",
+      "일본: NHK 본문은 리드만 열려 일부 항목은 사실이 적고, 시사·교도·중일·니혼케이자이는 robots 차단이라 제외. 내각 지지율은 JNN 수치를 경향신문 영문판으로만 확인(요미우리·아사히 등 개별 조사 원문 미확인). BOJ 12월 인상 전망(Reuters 조사)·기업물가 7.7%(시사)·10월 실질임금은 Reuters 원문이 지역 라디오 재게재(KFGO·WKZO)와 투자정보 사이트뿐이거나 열리지 않아 제외(GDP는 Euronews와 시사 제목으로 확인). 독감(12-04 NHK)·출생아(Japan Times 11-28)는 48시간 초과로 제외",
+      "한국: 리얼미터(12-07 부산일보)·갤럽(12-04 파이낸셜뉴스, 연합뉴스 제공)은 48시간을 넘겼으나 주간 정례 지지율의 최신 발표라 사용. 호주 노동당 지지율(The New Daily 12-07, 조사기관 불명)·인도 RBI(gwcindia 블로그)·파푸아 시위(제목만)·뉴질랜드(해당 기사 없음)는 제외",
+      "동유럽: 튀르키예 매체 Turkish Minute가 3링크(정부 비판 성향이라 CHP는 Hürriyet Daily News와 병기). 헝가리 EU 7조(Euronews 12-07)는 48시간을 약간 넘김. 폴란드 정부 불신임 표결(Anadolu 열리지 않음)·체코 공영방송 수신료·발칸·발트는 12-09~10 기사 부재. 폴란드·체코·헝가리 경제·사건사고 기사 확인 못 함. 루마니아 항목은 Radio Romania(공영 대외방송)만이고 총리 이름·정치 평가는 뺌",
+      "서유럽: Euronews 일부(AfD 후속·장기기증 영문판 등)는 열리지 않아 Al Jazeera·LTO로 대체. 독일 ZDF Politbarometer(berlinmorgen 재게재 2차 매체)·영국 하원 표결 newshub·YouGov 해설 thedailybritain·네덜란드 연정 DutchNews(12-03)·Elabe 12월(수치 상충)·BCC 전망(12-04)·BoE 동결 전망(Reuters 조사는 지역 방송 재게재와 robots 차단)·영국 노동시장 통계·독일 ZEW·스페인 난방비(Euronews 열리지 않음)는 제외. 영국 지지율은 YouGov 자체 게시(X)를 사용. 독일·이탈리아·스페인·네덜란드 사건사고는 신뢰 매체 기사 없음. 파리 근교 수영장 화재는 Euronews 영상 목록 요약만 확인",
+      "열리지 않은 주소(재시도 안 함): The Conversation(호주 Resolve), France 24, Balkan Insight, BTA, Ukrainska Pravda, Anadolu(폴란드), Euronews 2건(작센안할트 후속·장기기증), money.usnews.com, washingtontimes.com, franceinfo.fr, politics.co.uk, 373news, japantoday, asia.nikkei.com, jiji.com 일부, chunichi.co.jp, Yahoo Japan, japantimes.co.jp, jen.jiji.com(robots), euronews Spain heating(PROVENANCE_REQUIRED). 모든 섹션·그룹 note는 빈 문자열",
+      "후속 권장: 12-11 일본 임시국회 연장 의결과 12-12 회기 종료·소비세 감세 법안 처리, 12-17~18 일본은행 회의, 12-11 프랑스 국민의회 예산안 재심의(49조 3항)·불신임안, 12-14 스페인 산체스-페이호 회동, 12-17 영란은행, 12-18 호주 반유대주의 왕립위 최종보고, 조희대 탄핵심판 일정, 12-11 인도네시아 부통령 선출 결과"
+    ]
   }
 }

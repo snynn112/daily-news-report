@@ -25,12 +25,23 @@ N = {
  'kcd':  ('KODEX CD금리액티브(합성)', None, 'krw'),
  'kmom': ('KIWOOM 미국S&P500모멘텀 (0137V0)', '0137V0.KS', 'krw'),
  'ace':  ('ACE 미국나스닥100미국채혼합50액티브 (438100)', '438100.KS', 'krw'),
+ 'dtcr': ('DTCR · 데이터센터·디지털 인프라 (미국)', 'DTCR', 'usd'),
+ 'grid': ('GRID · 스마트 그리드 (미국)', 'GRID', 'usd'),
+ 'ura':  ('URA · 우라늄 (미국)', 'URA', 'usd'),
+ 'fiw':  ('FIW · 수자원 (미국)', 'FIW', 'usd'),
+ 'botz': ('BOTZ · 로보틱스·AI (미국)', 'BOTZ', 'usd'),
+ 'ufo':  ('UFO · 우주 (미국)', 'UFO', 'usd'),
+ 'cibr': ('CIBR · 사이버보안 (미국)', 'CIBR', 'usd'),
+ 'qtum': ('QTUM · 양자컴퓨팅 (미국)', 'QTUM', 'usd'),
+ 'btc':  ('BTC · 비트코인 (USD)', None, 'usd'),
+ 'eth':  ('ETH · 이더리움 (USD)', None, 'usd'),
 }
 ALT = {  # 대체 출처: (stooq 심볼, 네이버 종목코드)
  'spym':(None,None),'qqqm':(None,None),'spmo':(None,None),'schd':(None,None),'idev':(None,None),
  'iemg':(None,None),'sgov':(None,None),'vglt':(None,None),
  'kcd':(None,'459580'),'t500':(None,'360750'),'t100':(None,'133690'),'tdiv':(None,'458730'),'kofr':(None,'423160'),'kmom':(None,'0137V0'),'ace':(None,'438100'),
 }
+CRYPTO = {'btc': ('BTC-USD', 'XBTUSD'), 'eth': ('ETH-USD', 'ETHUSD')}
 GOOG = {'sppe': 'SPPE:ETR', 'spym': 'SPYM:NYSEARCA', 'qqqm': 'QQQM:NASDAQ', 'spmo': 'SPMO:NYSEARCA', 'schd': 'SCHD:NYSEARCA', 'idev': 'IDEV:NYSEARCA', 'iemg': 'IEMG:NYSEARCA', 'sgov': 'SGOV:NYSEARCA', 'vglt': 'VGLT:NASDAQ'}
 REGIONS = [
  ('core', '해외투자(코어)', ['spym','jp_h','sppe','qqqm','spmo','schd','idev','iemg']),
@@ -39,8 +50,8 @@ REGIONS = [
  ('reserve', '국내투자(예비자금)', ['kofr','kcd']),
  ('pension', '국내투자(연금저축)', ['tdiv','t500','kmom','t100']),
  ('irp', '국내투자(IRP)', ['tdiv','t500','kmom','ace']),
- ('etf', '주요 ETF', []),
- ('crypto', '가상화폐', []),
+ ('etf', '주요 ETF', ['dtcr','grid','ura','fiw','botz','ufo','cibr','qtum']),
+ ('crypto', '가상화폐', ['btc','eth']),
 ]
 HDR = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36', 'Accept': 'application/json'}
 
@@ -113,6 +124,19 @@ def sppe_row(today, ed):
     except Exception: pass
     return dict(value=f'{prev:,.2f}유로', change='', period=f'{pd_.isoformat()} 종가')
 
+def coinbase_bars(pair):
+    j = json.loads(http(f'https://api.exchange.coinbase.com/products/{pair}/candles?granularity=86400'))
+    today_utc = dt.datetime.now(dt.timezone.utc).date()  # 오늘(UTC) 막대는 진행 중이라 뺀다
+    out = [(dt.datetime.fromtimestamp(c[0], dt.timezone.utc).date(), float(c[4])) for c in j]
+    return sorted(x for x in out if x[0] < today_utc)[-10:]
+
+def kraken_bars(pair):
+    j = json.loads(http(f'https://api.kraken.com/0/public/OHLC?pair={pair}&interval=1440'))['result']
+    rows = next(v for k, v in j.items() if k != 'last')
+    today_utc = dt.datetime.now(dt.timezone.utc).date()
+    out = [(dt.datetime.fromtimestamp(r[0], dt.timezone.utc).date(), float(r[4])) for r in rows]
+    return sorted(x for x in out if x[0] < today_utc)[-10:]
+
 def google_bars(q):
     import re
     t = http(f'https://www.google.com/finance/quote/{q}?hl=en')
@@ -176,7 +200,11 @@ def main():
         if sym: srcs.append(('yahoo', sym, lambda s=sym: closes(get_chart(s))[0], f'https://finance.yahoo.com/quote/{sym}', 'Yahoo Finance'))
         st, nv = ALT.get(key, (None, None))
         if st: srcs.append(('stooq', st, lambda s=st: stooq_bars(s), f'https://stooq.com/q/?s={st}', 'Stooq'))
-        if cur == 'usd': srcs.append(('nasdaq', sym, lambda s=sym: nasdaq_bars(s), f'https://www.nasdaq.com/market-activity/etf/{sym.lower()}', 'Nasdaq'))
+        if key in CRYPTO:
+            cb, kr = CRYPTO[key]
+            srcs.append(('coinbase', cb, lambda c=cb: coinbase_bars(c), f'https://www.coinbase.com/price/{cb.split("-")[0].lower()}', 'Coinbase'))
+            srcs.append(('kraken', kr, lambda c=kr: kraken_bars(c), 'https://www.kraken.com/prices', 'Kraken'))
+        if cur == 'usd' and sym: srcs.append(('nasdaq', sym, lambda s=sym: nasdaq_bars(s), f'https://www.nasdaq.com/market-activity/etf/{sym.lower()}', 'Nasdaq'))
         if key in GOOG: srcs.append(('google', GOOG[key], lambda q=GOOG[key]: google_bars(q), f'https://www.google.com/finance/quote/{GOOG[key]}', 'Google Finance'))
         if nv: srcs.append(('naver', nv, lambda c=nv, k=key: (naver_check(c, NAMECHK[k]) if k in NAMECHK else None) or naver_bars(c), f'https://finance.naver.com/item/main.naver?code={nv}', '네이버 증권'))
         if key == 'jp_h': srcs.append(('yahoojp', '2563.T', lambda: yjp_bars('2563.T'), 'https://finance.yahoo.co.jp/quote/2563.T', 'Yahoo!ファイナンス'))

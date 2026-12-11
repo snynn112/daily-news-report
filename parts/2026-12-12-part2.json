@@ -1,0 +1,700 @@
+{
+  "date": "2026-12-12",
+  "part": 2,
+  "generatedAt": "2026-12-12T05:07:07+09:00",
+  "sections": [
+    {
+      "id": "asia-pacific",
+      "part": "2. 권역별 뉴스",
+      "name": "1) 아시아-태평양",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "이재명 대통령 지지율 35%, 한국갤럽 기준 취임 후 최저…한준호 후보자 부적합 54%",
+              "title_orig": "李대통령 지지율 35% 취임 후 최저…\"한준호 부적합 54%\" [한국갤럽]",
+              "summary": "한국갤럽이 12월 8~10일 전국 만 18세 이상 1,003명을 무선전화로 조사한 결과, 이 대통령의 직무 긍정 평가는 35%로 전주보다 5%p 떨어져 취임 후 가장 낮았고 부정 평가는 54%였다. 정당 지지도는 더불어민주당 34%, 국민의힘 30%로 격차가 4%p까지 좁혀졌다. 한준호 행정안전부 장관 후보자는 적합 17%, 부적합 54%였다(표본오차 ±3.1%p, 응답률 10.7%).",
+              "published": "2026-12-11",
+              "event_date": "2026-12-10",
+              "figure": "긍정 35%·부정 54% (한국갤럽 12월 2주, 12월 8~10일 조사)",
+              "source": "한국갤럽",
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612111045256615",
+                  "title": "李대통령 지지율 35% 취임 후 최저…\"한준호 부적합 54%\" [한국갤럽]"
+                },
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261211000382",
+                  "title": "'한준호·조희대 논란'에 李대통령 지지율 35% '취임 후 최저'…민주·국힘 격차 좁혀 [한국갤럽]"
+                }
+              ]
+            },
+            {
+              "title_ko": "한준호 행안부 장관 후보자 청문회 15시간 만에 종료…범여권 일부도 사퇴 요구",
+              "title_orig": "한준호 '마라톤' 청문회 15시간 만에 종료…막판까지 \"타진요\" \"사퇴 안 말려\" 공방(종합3보)",
+              "summary": "국회 행정안전위원회의 한준호 후보자 인사청문회가 12월 10일 오전부터 11일 새벽까지 약 15시간 이어졌다. 경력·기증 관련 진술의 진위와 정치자금, 위장전입, 차명주식 의혹을 두고 공방이 벌어졌고, 조국혁신당과 진보당은 청문회 뒤에도 의문이 풀리지 않았다며 자진 사퇴를 요구했다. 국민의힘은 보고서 채택에 반대하며 지명 철회를 촉구했고, 보고서 채택 시점은 여야 간사 협의로 정해진다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612110200471053",
+                  "title": "한준호 '마라톤' 청문회 15시간 만에 종료…막판까지 \"타진요\" \"사퇴 안 말려\" 공방(종합3보)"
+                },
+                {
+                  "outlet": "서울신문",
+                  "url": "https://seoul.co.kr/news/politics/2026/12/11/20261211500151",
+                  "title": "범여권 소수 정당들 \"한준호, 청문회에서도 의문 해소 안돼\""
+                }
+              ]
+            },
+            {
+              "title_ko": "조희대 탄핵 가결 뒤 국민의힘 헌재 앞 규탄대회…15·22일 본회의 보이콧 검토",
+              "title_orig": "국힘, 11일 헌재 앞 의총·규탄 대회… 연말 국회 멈춰서나 [조희대 탄핵안 가결]",
+              "summary": "12월 10일 조희대 대법원장 탄핵소추안이 본회의에서 가결되기 전, 국민의힘 의원들이 의장실 앞 복도를 점거하면서 물리적 충돌이 빚어져 일부 의원이 다쳤다. 국민의힘은 11일 헌법재판소 앞에서 의원총회와 규탄집회를 열어 각하·기각을 촉구했고, 15일과 22일 본회의에 불참하는 방안을 포함한 국회 일정 보이콧을 검토하고 있다.",
+              "published": "2026-12-10",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612102121487643",
+                  "title": "국힘, 11일 헌재 앞 의총·규탄 대회… 연말 국회 멈춰서나 [조희대 탄핵안 가결]"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본 소비세 감세 법안, 참의원 특별위서 1표 차 부결…임시국회 23일까지 연장·14일 본회의 '역전 가결' 시도",
+              "title_orig": "消費減税法案 参院特別委で否決 政府与党は本会議で逆転可決・成立目指す",
+              "summary": "12월 11일 참의원 특별위원회가 식료품 소비세 감세 관련 법안을 야당의 일치 반대로 1표 차 부결시켰다. 중의원은 같은 날 밤 12일에 끝날 예정이던 임시국회 회기를 23일까지 11일 연장하기로 의결했고, 여야는 월요일(14일) 참의원 본회의에서 이 법안을 표결하기로 합의했다. 자민당·일본유신회 연립은 위원회에 속하지 않은 일본보수당과 무소속 의원의 찬성에 기대 본회의에서 뒤집는 '역전 가결'을 노리며, 중의원 비례대표 31석 삭감 법안은 참의원 심의 개시 전망조차 서 있지 않다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "ANN 뉴스",
+                  "url": "https://news.ksb.co.jp/ann/article/17126793",
+                  "title": "消費減税法案 参院特別委で否決 政府与党は本会議で逆転可決・成立目指す"
+                },
+                {
+                  "outlet": "nippon.com",
+                  "url": "https://www.nippon.com/en/articles/-/58818",
+                  "title": "Current Diet Session Extended until Dec. 23"
+                }
+              ]
+            },
+            {
+              "title_ko": "다카이치 총리, 향후 5년 방위비 66.3조 엔 표명…법인세 포함 재원 검토",
+              "title_orig": "高市総理 防衛費5年間で66.3兆円 法人増税も視野に財源検討へ",
+              "summary": "다카이치 총리는 12월 11일 2027년도부터 5년간 방위비를 약 66조 3천억 엔으로 하겠다고 밝혔다. 현행 계획(43조 엔)의 약 1.5배이며 연간 규모는 2027년도 8.9조 엔에서 2031년도 약 13.5조 엔으로 늘어난다. 증액에 필요한 약 4.6조 엔 중 약 5분의 4는 세출 개혁과 세외수입으로 메우고 나머지 약 9천억 엔은 법인세 등 세제 조치로 여당 세제조사회가 내년 말까지 논의하며, 방위산업 투융자·경제안보까지 합친 총액은 약 90조 엔으로 최종연도 GDP의 약 3%다. 미국이 동맹국에 요구하는 3.5%에는 못 미친다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-11",
+              "figure": "5년 약 66.3조 엔 (2027~2031년도)",
+              "source": "일본 정부",
+              "links": [
+                {
+                  "outlet": "ANN 뉴스",
+                  "url": "https://news.ksb.co.jp/ann/article/17127085",
+                  "title": "高市総理 防衛費5年間で66.3兆円 法人増税も視野に財源検討へ"
+                },
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/world/2026/12/11/japan-sets-record-663-trillion-yen-defense-budget-over-five",
+                  "title": "Japan Sets Record 66.3 Trillion Yen Defense Budget Over Five Years"
+                }
+              ]
+            },
+            {
+              "title_ko": "태국 아누틴 총리, 하원 불신임 표결서 신임 346표로 생존",
+              "title_orig": "Anutin survives censure vote with 346 votes in favour and 148 against",
+              "summary": "태국 하원은 12월 11일 아누틴 총리에 대한 불신임 토론 뒤 표결에서 신임 346표, 반대 148표, 기권 5표로 총리를 유임시켰고 대상 각료 18명 전원이 신임을 유지했다. 인민당 낫타퐁 대표가 이끈 야당은 부패, 권한 남용, 독립기관 개입, 경제·재해 대응 실패를 문제 삼았다. 이 토론은 12월 7일부터 10일까지 열렸다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "The Nation Thailand",
+                  "url": "https://www.nationthailand.com/news/politics/40074513",
+                  "title": "Anutin survives censure vote with 346 votes in favour and 148 against"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "코스피 5.36% 급락해 5,064.32 마감…외국인 2.7조 원 순매도",
+              "title_orig": "[마감시황]코스피 5,064.32 마감…외국인·기관 동반 매도에 5.36% 급락",
+              "summary": "12월 11일 코스피는 286.77포인트(5.36%) 내린 5,064.32로 마감했고 코스닥은 3.53% 하락한 707.88이었다. 외국인이 2조 6,918억 원, 기관이 5,392억 원 순매도했으며 개인은 2조 3,549억 원 순매수했다. 삼성전자는 5.89%, SK하이닉스는 8.12% 떨어졌고, 미국 물가에 따른 긴축 장기화 우려와 AI 랠리 지속성·데이터센터 자금 조달 부담, 연말 유동성 약화가 하락 요인으로 꼽혔다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-11",
+              "figure": "코스피 5,064.32 (-5.36%, 2026-12-11 종가)",
+              "source": "한국거래소 마감 집계(서울신문 보도)",
+              "links": [
+                {
+                  "outlet": "서울신문",
+                  "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500209",
+                  "title": "[마감시황]코스피 5,064.32 마감…외국인·기관 동반 매도에 5.36% 급락"
+                },
+                {
+                  "outlet": "아시아경제",
+                  "url": "https://view.asiae.co.kr/article/2026121115335561148",
+                  "title": "코스피, 286.77P 내린 5064.32 마감(5.36%↓)"
+                }
+              ]
+            },
+            {
+              "title_ko": "닛케이평균 장중 2,000엔 넘게 급락…AI·반도체주 약세, 다음 주 일은 회의 주목",
+              "title_orig": "日経平均は2059円安、来週は日銀会合などに関心",
+              "summary": "12월 11일 일본 증시에서 닛케이225가 오후 2시 50분 기준 2,059엔 내리며 급락했다. 패스트리테일링, 어드반테스트, 도쿄일렉트론 등이 지수를 끌어내렸고 서비스업·비철금속·은행업이 업종별 하락 상위에 올랐다. 일본은행 금융정책결정회의가 다음 주 열려 18일 결과가 나올 예정이어서 시장 관심이 쏠린다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "Zaikei(Fisco)",
+                  "url": "https://www.zaikei.co.jp/article/20261211/881880.html",
+                  "title": "日経平均は2059円安、来週は日銀会合などに関心"
+                }
+              ]
+            },
+            {
+              "title_ko": "호주 중간 재정전망(MYEFO) 발표…NDIS 가격 상한·물가연동 1년 동결로 35억 호주달러 절감 추진",
+              "title_orig": "Federal politics: 'It isn't the 1980s': PM defends $3.5bn NDIS budget savings — as it happened",
+              "summary": "호주 정부는 12월 11일 중간 재정전망을 내놓고 2027년 7월부터 1년간 국가장애보험(NDIS) 가격 상한 인상과 계획 지수 조정을 멈춰 향후 추계 기간에 35억 호주달러를 절감하겠다고 밝혔다. 체임버스 재무장관은 순절감이 130억 호주달러라고 주장했지만 이번 회계연도에 반영되는 몫은 약 3억 호주달러에 그친다. 앨버니지 총리는 연 약 500억 호주달러 규모가 된 NDIS를 두고 \"1980년대가 아니다\"라며 사회가 선택한 비용이라고 옹호했다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-11",
+              "figure": "NDIS 향후 추계기간 절감 약 35억 호주달러(2026-12-11 발표)",
+              "source": "호주 정부 MYEFO",
+              "links": [
+                {
+                  "outlet": "ABC News Australia",
+                  "url": "https://www.abc.net.au/news/2026-12-11/federal-politics-live-blog-myefo-mid-year-budget-update/107484682",
+                  "title": "Federal politics: 'It isn't the 1980s': PM defends $3.5bn NDIS budget savings — as it happened"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "나고야지법, 위슈마 씨 입관 수용 중 사망 소송서 국가에 약 2,600만 엔 배상 명령",
+              "title_orig": "入管収容中のウィシュマさん死亡 国に賠償命じる 名古屋地裁",
+              "summary": "나고야지방재판소는 12월 11일 5년 전 나고야 출입국 관리 시설에 수용돼 있다가 숨진 스리랑카 여성 위슈마 씨의 유족이 낸 소송에서 국가에 배상을 명령했다. 배상액은 약 2,600만 엔 규모로 보도됐고, 재판장은 필요한 처치를 다했다면 사망을 피할 수 있었을 가능성이 있다고 판단했다. 외국인 수용 제도와 의료 대응의 책임을 법원이 인정한 판결이다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-11",
+              "figure": "약 2,600만 엔 배상 명령",
+              "source": "나고야지방재판소 판결",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261211de90144",
+                  "title": "入管収容中のウィシュマさん死亡 国に賠償命じる 名古屋地裁"
+                },
+                {
+                  "outlet": "東京新聞",
+                  "url": "https://www.tokyo-np.co.jp/article/534292",
+                  "title": "入管収容中にウィシュマさん死亡、国に賠償命じる判決 裁判長「処置を尽くせば死を回避できた可能性」"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본 범죄백서: 2025년 특수사기 2만 7,832건으로 32.3% 증가, 역대 최다",
+              "title_orig": "特殊詐欺、認知件数が過去最多＝「オレオレ」半数―犯罪白書",
+              "summary": "법무성이 12월 11일 공표한 범죄백서에 따르면 2025년 일본의 특수사기 인지 건수는 2만 7,832건으로 전년보다 32.3% 늘어 사상 최다였고, 피해액은 약 1,423억 엔으로 거의 두 배가 됐다. 경찰관이나 친족을 사칭하는 '오레오레' 사기가 1만 4,489건으로 절반가량을 차지했고 SNS 투자·로맨스 사기도 늘었다. 백서는 익명·유동형 범죄 그룹의 관여를 의심한다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-11",
+              "figure": "2만 7,832건(+32.3%, 2025년)",
+              "source": "법무성 범죄백서",
+              "links": [
+                {
+                  "outlet": "nippon.com",
+                  "url": "https://www.nippon.com/ja/articles/-/58764",
+                  "title": "特殊詐欺、認知件数が過去最多＝「オレオレ」半数―犯罪白書"
+                }
+              ]
+            },
+            {
+              "title_ko": "나라현 인플루엔자 환자 전주의 1.4배…경보 수준 넘은 지역도",
+              "title_orig": "インフルエンザ患者 前週から1.4倍 警報レベル超の地域も 奈良",
+              "summary": "나라현은 12월 6일까지 1주일 동안 인플루엔자 환자가 990명 보고돼 전주의 약 1.4배로 늘었다고 밝혔다. 유행이 계속 확산하고 있으며 경보 수준을 넘은 지역도 나왔다. 현은 주민에게 감염 대책을 철저히 해 달라고 당부했다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-11",
+              "figure": "990명(12월 6일까지 1주, 전주 대비 약 1.4배)",
+              "source": "나라현",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261211de90146",
+                  "title": "インフルエンザ患者 前週から1.4倍 警報レベル超の地域も 奈良"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "에히메 사다미사키 앞바다에 훈련 중 소형기 추락…3명 행방불명",
+              "title_orig": "小型機は佐田岬沖合に墜落 運輸安全委員会が調査官派遣",
+              "summary": "오이타 공항을 이륙해 훈련 비행 중 연락이 끊긴 소형기가 12월 11일 에히메현 사다미사키 앞바다에 추락한 것으로 국토교통성이 판단했다. 해상에서 발견된 부유물이 이 기체의 부품으로 확인됐으며, 탑승자 3명은 행방불명이다. 운수안전위원회가 사고 조사관을 현지에 보냈다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261211de90475",
+                  "title": "小型機は佐田岬沖合に墜落 運輸安全委員会が調査官派遣"
+                }
+              ]
+            },
+            {
+              "title_ko": "서울 중구 약수역 교차로서 차량이 인도 덮쳐 2명 사망…운전자 \"급발진\" 주장",
+              "title_orig": "Car Plows Into Sidewalk at Seoul Intersection, Killing Two",
+              "summary": "12월 11일 오후 2시 20분쯤 서울 중구 약수역 교차로에서 승용차가 인도로 돌진해 50대 남성 보행자와 60대 여성이 숨지고 70대 여성이 골절상으로 치료를 받고 있다. 60대 운전자는 음주 측정에서 음성이었고 급발진을 주장했으며, 경찰은 교통사고처리특례법상 치사 혐의로 입건해 경위를 조사 중이다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/society/2026/12/11/car-plows-into-sidewalk-at-seoul-intersection-killing-two",
+                  "title": "Car Plows Into Sidewalk at Seoul Intersection, Killing Two"
+                }
+              ]
+            },
+            {
+              "title_ko": "미야기현 산중 두 번째 시신, 9월부터 실종된 시즈오카 19세 대학생으로 확인",
+              "title_orig": "2nd Body Found in Miyagi Identified as Missing Shizuoka Student",
+              "summary": "경찰은 12월 11일 미야기현 산속에서 발견된 두 번째 시신이 9월 13일 저녁 가족과 연락한 뒤 행방이 끊긴 시즈오카현 가케가와시의 19세 대학생이라고 밝혔다. 가나가와·미야기 양 현경 합동수사본부는 이미 16세 고교생 시신 유기 혐의로 영장이 발부된 34세 남성이 이 여성의 시신 유기에도 관여했다고 의심해 접촉 경위를 조사하고 있다. 가족은 극단적 선택의 조짐은 없었다고 밝혔다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "nippon.com",
+                  "url": "https://www.nippon.com/en/articles/-/58782",
+                  "title": "2nd Body Found in Miyagi Identified as Missing Shizuoka Student"
+                },
+                {
+                  "outlet": "The Japan Times",
+                  "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/crime-legal/miyagi-mountains-second-body/",
+                  "title": "Second body found in Miyagi identified as 19-year-old woman"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-east",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (1) 동유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "폴란드, 향후 G20 정상회의 4회 초청 확보…다음 주 마이애미 회의엔 미국 초청 손님으로 참석",
+              "title_orig": "Poland says it has secured invites to next four G20 summits",
+              "summary": "폴란드 외교부 대변인 마치에이 베비오르는 영국·한국·멕시코·사우디아라비아로부터 향후 G20 정상회의 초청을 받았다고 확인했다. 영국과 한국은 다음 두 차례 회의 개최국으로 확정됐고 멕시코와 사우디는 2029·2030년 의장국을 희망하고 있다. 폴란드는 다음 주 미국 마이애미 G20에 미국 정부의 초청 손님으로 나바로츠키 대통령이 참석하며, 푸틴 대통령은 불참한다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "Notes from Poland",
+                  "url": "https://notesfrompoland.com/2026/12/11/poland-says-it-has-secured-invites-to-next-four-g20-summits/",
+                  "title": "Poland says it has secured invites to next four G20 summits"
+                }
+              ]
+            },
+            {
+              "title_ko": "푸틴, 연례 직통 대화 앞서 자포리자 전역 장악 의지…영토 통제 주장은 서방 추정과 차이",
+              "title_orig": "A Direct Line from the Kremlin, but Putin's numbers don't add up",
+              "summary": "푸틴 대통령은 군 회의에서 자포리자주 전체를 장악할 계획이며 도네츠크 잔여 지역 확보가 우선이라고 밝혔고, 우크라이나가 자포리자주의 15%, 도네츠크의 8%만 통제한다고 주장했다. 우크라이나와 서방 분석가들은 각각 약 25%와 약 20%로 추정하며, 게라시모프 참모총장이 말한 자포리자시 포위 임박도 전황 지도와 맞지 않는다는 지적이 나온다. 존 랫클리프 CIA 국장은 전황을 사실상 전략적 교착으로 평가한 것으로 전해졌다.",
+              "published": "2026-12-10",
+              "event_date": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/10/a-direct-line-from-the-kremlin-but-putins-numbers-dont-add-up",
+                  "title": "A Direct Line from the Kremlin, but Putin's numbers don't add up"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "헝가리 의회, 14~16일 임시회기…월요일 2027년 예산안·CETA 비준안 표결",
+              "title_orig": "Háromnapos ülés vár az Országgyűlésre, hétfőn dönthetnek a 2027-es költségvetésről",
+              "summary": "헝가리 의회는 다음 주 월요일(14일)부터 수요일(16일)까지 회기를 열며, 월요일에 마자르 총리의 연설에 이어 2027년 예산안과 캐나다-EU 경제무역협정(CETA) 공포안을 표결한다. 화요일에는 여러 법안의 위원회 보고서와 수정안 토론이 이어지고, 수요일 임시회기에서 이들 안건에 대한 표결이 진행된다. 대통령이 위헌 사유로 돌려보낸 법안도 월요일 의제에 올라 있다.",
+              "published": "2026-12-10",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "Index.hu",
+                  "url": "https://index.hu/belfold/2026/12/10/orszaggyules-koltsegvetes-szavazas-rendkivuli-ules-hallerne-nagy-aniko/",
+                  "title": "Háromnapos ülés vár az Országgyűlésre, hétfőn dönthetnek a 2027-es költségvetésről"
+                }
+              ]
+            },
+            {
+              "title_ko": "튀르키예 2027년 최저임금 협상 시작…최대 노총 TÜRK-İŞ는 불참",
+              "title_orig": "Türkiye opens 2027 minimum wage negotiations",
+              "summary": "튀르키예 노동사회보장부는 12월 9일 앙카라에서 2027년 최저임금 협상을 시작했으나, 최대 노총 TÜRK-İŞ가 참석을 거부했다. 현재 순최저임금은 월 2만 8,075.50리라인데 노총은 4만 6,000리라, 약 64% 인상을 요구하고 있다. 최저임금은 12월 중 위원회가 결정할 예정이다.",
+              "published": "2026-12-09",
+              "event_date": "2026-12-09",
+              "figure": "현 순최저임금 28,075.50리라, 노총 요구 46,000리라",
+              "source": "TÜRK-İŞ",
+              "links": [
+                {
+                  "outlet": "Hürriyet Daily News",
+                  "url": "https://www.hurriyetdailynews.com/turkiye-opens-2027-minimum-wage-negotiations-230349",
+                  "title": "Türkiye opens 2027 minimum wage negotiations"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "폴란드 대통령, 상점 야간 주류 판매·모든 주류 광고 금지법 서명",
+              "title_orig": "Poland bans nighttime alcohol sales in shops and all forms of alcohol advertising",
+              "summary": "나바로츠키 대통령이 12월 11일 상점의 오후 10시~오전 6시 주류 포장 판매를 금지하고(지자체는 오후 9시~오전 9시로 확대 가능) 모든 주류 광고·판촉을 금지하는 법에 서명했다. 광고 위반에는 최대 100만 즐로티의 벌금이 부과되며 대부분의 조항은 2027년 6월 1일 시행되고, 주류 판매 허가 수수료는 2028년 1월부터 두 배로 오른다. 하원은 10월 표결에서 출석 433명 중 400명 찬성으로 이 법을 통과시켰다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "Notes from Poland",
+                  "url": "https://notesfrompoland.com/2026/12/11/poland-bans-nighttime-alcohol-sales-in-shops-and-all-forms-of-alcohol-advertising/",
+                  "title": "Poland bans nighttime alcohol sales in shops and all forms of alcohol advertising"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "러시아, 키이우·드니프로 등 대규모 공습…우크라이나 공군 \"미사일 34발·드론 130대 격추\"",
+              "title_orig": "Russian strikes kill six, target key infrastructure across Ukraine",
+              "summary": "우크라이나 공군에 따르면 러시아는 12월 10일 저녁부터 11일 낮까지 탄도미사일 3발, Kh-101 순항미사일 33발, 드론 158대를 발사했고 미사일 34발과 드론 130대가 요격·무력화됐다. 23곳이 피격됐으며 알자지라는 키이우 인근 2명, 드니프로 2명, 수미 2명 등 6명이 숨졌다고 전했다. 젤렌스키 대통령은 러시아가 1시간 안에 키이우와 드니프로에 탄도미사일 16발을 쏘았다며 드니프로강 교량 타격으로 우크라이나를 둘로 가르려 한다고 주장했다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "Ukrinform",
+                  "url": "https://www.ukrinform.net/rubric-ato/4194191-air-defenses-down-34-missiles-130-drones-in-russian-overnight-attack-on-ukraine.html",
+                  "title": "Air defenses down 34 missiles, 130 drones in Russian overnight attack on Ukraine"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine",
+                  "title": "Russian strikes kill six, target key infrastructure across Ukraine"
+                }
+              ]
+            },
+            {
+              "title_ko": "자포리자서 러시아 공습으로 버스 승객 등 25명 사망",
+              "title_orig": "Russian bus strikes kill 25, military general among four dead in Kyiv car bomb",
+              "summary": "자포리자 주지사 미하일로 세미킨에 따르면 러시아의 공격으로 버스 승객 20명이 숨지고 아이를 포함해 11명이 다쳤으며, 같은 날 앞서 대중교통 수단 공격으로 5명이 더 숨져 사망자는 모두 25명이다. 젤렌스키 대통령은 \"완전히 미친 짓\"이라며 표적을 오인했을 리 없다고 비판했다. 러시아 측의 즉각적인 입장은 나오지 않았다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "ABC News Australia",
+                  "url": "https://www.abc.net.au/news/2026-12-12/russian-bus-strikes-kill-25-in-kyiv/107491690",
+                  "title": "Russian bus strikes kill 25, military general among four dead in Kyiv car bomb"
+                }
+              ]
+            },
+            {
+              "title_ko": "키이우서 차량 폭탄으로 우크라이나군 준장 포함 4명 사망",
+              "title_orig": "Russian bus strikes kill 25, military general among four dead in Kyiv car bomb",
+              "summary": "키이우에서 발생한 차량 폭발로 북부 작전사령부 부사령관 세르히 시르첸코 준장과 군 장교 2명, 전직 국가방위군 출신 1명 등 4명이 숨졌다. 우크라이나 검찰은 이를 테러 행위로 규정했고 보안국(SBU)은 러시아의 우크라이나 불안정화 시도의 일환이라고 주장했다. 러시아 당국은 즉각 입장을 내지 않았다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "ABC News Australia",
+                  "url": "https://www.abc.net.au/news/2026-12-12/russian-bus-strikes-kill-25-in-kyiv/107491690",
+                  "title": "Russian bus strikes kill 25, military general among four dead in Kyiv car bomb"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-west",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (2) 서유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "프랑스 르코르뉘 총리, 사회보장·국가예산 수입부문에 49.3조 발동…좌파 불신임안 부결",
+              "title_orig": "En direct - Budget de l'État 2027 : Sébastien Lecornu déclenche à nouveau le 49.3 sur la partie recettes",
+              "summary": "르코르뉘 총리는 12월 11일 오전 사회보장예산 수입부문에, 오후에는 국가예산 수입부문에 헌법 49.3조를 다시 발동했다. 좌파가 낸 불신임안 두 건은 각각 125표와 172표에 그쳐 가결선 289표에 못 미쳤고, 국민연합(RN)은 이번에 불신임에 가세하지 않았지만 연금 소득공제 한도 문제로 압박을 이어가겠다고 밝혔다. 예산 최종 채택은 다음 주 금요일(18일) 무렵으로 예상된다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "Europe 1",
+                  "url": "https://www.europe1.fr/politique/en-direct-budget-de-letat-2027-sebastien-lecornu-declenche-a-nouveau-le-493-sur-la-partie-recettes-1255907",
+                  "title": "En direct - Budget de l'État 2027 : Sébastien Lecornu déclenche à nouveau le 49.3 sur la partie recettes"
+                }
+              ]
+            },
+            {
+              "title_ko": "독일 CDU 연방집행부, AfD 주정부 차관직 맡으려던 모링 제명 결정",
+              "title_orig": "CDU entzieht Mohring Mitgliedsrechte „mit sofortiger Wirkung“",
+              "summary": "독일 기민당(CDU) 연방집행부는 12월 11일 미하엘 모링을 당에서 제명하기로 결정했다. 모링은 작센안할트주에서 AfD 소속 울리히 지크문트 주총리가 이끄는 정부의 차관직을 맡으려던 인물로, 최근 출범한 이 주정부에 CDU 당원이 참여하는 것을 당이 받아들이지 않겠다는 결정이다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "ZDFheute",
+                  "url": "https://www.zdfheute.de/politik/deutschland/mike-mohring-ausschluss-cdu-afd-100.html",
+                  "title": "CDU entzieht Mohring Mitgliedsrechte „mit sofortiger Wirkung“"
+                }
+              ]
+            },
+            {
+              "title_ko": "EU 중기예산 협상 내년 1월로 연기…스페인 정권 이양기 임시 총리 서명 거부가 원인",
+              "title_orig": "Caught up in the Spanish paella: Madrid's politics wreck EU budget talks",
+              "summary": "코스타 유럽이사회 의장이 다음 주 정상회의에서 하려던 EU 중기예산(MFF) 협상을 2027년 1월 하순으로 미뤘다. 지난달 총선에서 패한 산체스 임시 총리가 정권 이양기에는 예산 관련 중대 결정에 서명할 수 없다고 했고, 후임 총리 후보인 국민당(PP) 페이호의 취임도 1월에야 예상되기 때문이다. PP가 90개가 넘는 조건을 담은 문서를 보낸 것이 협상을 흔들었다는 EU 관계자의 말이 전해졌으며, 450억 유로 우크라이나 지원 대출 논의도 보류됐다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/11/caught-up-in-the-spanish-paella-madrids-politics-wreck-eu-budget-talks",
+                  "title": "Caught up in the Spanish paella: Madrid's politics wreck EU budget talks"
+                }
+              ]
+            },
+            {
+              "title_ko": "스페인 상임위, 22일 임시정부 긴급칙령 4건 추인 표결…새 의회는 23일 구성",
+              "title_orig": "Diputación Permanente convalida el 22-D los cuatro decretos de Sánchez antes de las Cortes",
+              "summary": "스페인 의회 상임위원회는 12월 22일 산체스 임시정부가 11월 24일 승인한 긴급칙령 4건의 추인 여부를 표결한다. 칙령은 출산·사별 휴가 확대, 2027년까지 은행 이자마진·수수료 과세 연장(주거 재원 약 14억 유로), 소비자신용 금리 상한 22%, 철도·버스 정기권 할인 유지를 담고 있으며 추인되지 않으면 효력을 잃는다. 바스크민족당(PNV)의 표가 변수이고 새 의회는 다음 날인 23일 구성된다. 국민당은 사회노동당에 기권을 요구하는 입장이다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-22",
+              "links": [
+                {
+                  "outlet": "Moncloa.com",
+                  "url": "https://www.moncloa.com/2026/12/11/diputacion-permanente-decretos-22d-sanchez-3485154",
+                  "title": "Diputación Permanente convalida el 22-D los cuatro decretos de Sánchez antes de las Cortes"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "영국 10월 GDP 전월 대비 0%…서비스업 0.1% 감소",
+              "title_orig": "GDP monthly estimate, UK: October 2026",
+              "summary": "영국 통계청(ONS)은 12월 11일 10월 GDP가 전월 대비 성장이 없었다고 발표했다. 서비스업은 0.1% 줄었고 생산은 0.3%, 건설은 0.7% 늘었다. 8~10월 석 달로는 직전 석 달보다 0.6% 증가했다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-11",
+              "figure": "10월 전월 대비 0.0%, 8~10월 3개월 +0.6%",
+              "source": "영국 통계청(ONS)",
+              "links": [
+                {
+                  "outlet": "Office for National Statistics",
+                  "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026",
+                  "title": "GDP monthly estimate, UK: October 2026"
+                }
+              ]
+            },
+            {
+              "title_ko": "독일 기업 도산 신청, 1~9월 1만 9,452건으로 7.3% 증가…9월은 13.4% 급증",
+              "title_orig": "Unternehmensinsolvenzen im September 2026: +13,4 % gegenüber September 2025",
+              "summary": "독일 연방통계청은 12월 11일 9월 기업 도산 신청이 2,200건으로 전년 같은 달보다 13.4% 늘었다고 밝혔다. 1~9월 누적은 1만 9,452건으로 7.3% 증가했다. 채권자 청구액은 약 298억 유로로 전년 같은 기간(약 401억 유로)보다 줄었다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-11",
+              "figure": "9월 2,200건(+13.4%), 1~9월 19,452건(+7.3%)",
+              "source": "독일 연방통계청",
+              "links": [
+                {
+                  "outlet": "Destatis",
+                  "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_435_52411.html",
+                  "title": "Unternehmensinsolvenzen im September 2026: +13,4 % gegenüber September 2025"
+                }
+              ]
+            },
+            {
+              "title_ko": "이탈리아 10월 산업생산 전월비 0.2%·전년비 1.2% 증가",
+              "title_orig": "Istat, produzione industriale ottobre +0,2% su mese, +1,2% su anno",
+              "summary": "이탈리아 통계청(Istat)에 따르면 10월 산업생산은 전월보다 0.2%, 전년 같은 달보다 1.2% 증가했다. 8~10월 석 달 평균은 직전 석 달보다 0.1% 줄었다. 전월 대비로는 소비재와 중간재가 늘고 자본재·에너지가 감소했다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-11",
+              "figure": "10월 전월비 +0.2%, 전년비 +1.2%",
+              "source": "이탈리아 통계청(Istat)",
+              "links": [
+                {
+                  "outlet": "ANSA",
+                  "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/11/istat-produzione-industriale-ottobre-02-su-mese-12-su-anno_1b567aca-8ccf-41c2-a01f-da95d5ea3ae5.html",
+                  "title": "Istat, produzione industriale ottobre +0,2% su mese, +1,2% su anno"
+                }
+              ]
+            },
+            {
+              "title_ko": "ASML·아홀드·셸 등 네덜란드 대기업 37곳, 장애보험료 놓고 정부 상대 소송",
+              "title_orig": "37 major Dutch companies take government to court over disability insurance premium",
+              "summary": "네덜란드 대기업 37곳이 장애보험(Aof) 보험료가 급여 지급에 필요한 수준보다 많이 걷히고 있다며 세무당국을 상대로 시범 소송을 냈다. 첫 심리는 12월 10일에 열렸고, 원고 측은 대법원에 법적 쟁점을 질의해 달라고 요청할 계획이다. 보도는 금융지 FD를 인용했다.",
+              "published": "2026-12-10",
+              "event_date": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "NL Times",
+                  "url": "https://nltimes.nl/2026/12/10/37-major-dutch-companies-take-government-court-disability-insurance-premium",
+                  "title": "37 major Dutch companies take government to court over disability insurance premium"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "독일 연방의회, 간병보험 개편법 305대 269로 가결…2028년 급여 인상 폐지",
+              "title_orig": "Pflegereform mit zahlreichen Änderungen beschlossen",
+              "summary": "독일 연방의회는 12월 11일 기명투표에서 찬성 305, 반대 269, 기권 1로 간병보험 개편법을 통과시켰다. 2027년부터 보험료를 안정시키고 약 75억 유로의 예상 적자를 메우는 법으로, 2028년 예정이던 급여 조정은 없애고 2029년부터 해마다 물가상승률만큼 올린다. 요양등급 1의 월 131유로 부담경감액은 기존 수급자에게 2028년 6월 말까지 유지되며 간병 동행(Pflegebegleitung)은 2028년 7월 도입된다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-11",
+              "figure": "찬성 305·반대 269·기권 1",
+              "source": "독일 연방의회",
+              "links": [
+                {
+                  "outlet": "독일 연방의회",
+                  "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-pflegeneuordnung-1243524",
+                  "title": "Pflegereform mit zahlreichen Änderungen beschlossen"
+                }
+              ]
+            },
+            {
+              "title_ko": "네덜란드 정신건강 돌봄 노동자 10개 기관 파업…임금·근무 일정 놓고",
+              "title_orig": "Mental health workers on strike for better working conditions Thursday",
+              "summary": "네덜란드 파르나시아, 아르킨, GGZ 센트랄 등 정신건강 돌봄 기관 10곳의 직원들이 12월 10일 파업에 들어갔다. 사측의 최종안(2027년 2.2%, 2028년 2.5% 임금 인상)을 거부하고 더 높은 수당과 예측 가능한 근무 일정을 요구한다. 파업 중에는 일요일 수준으로 운영돼 외래 진료소가 닫히고 긴급하지 않은 진료는 미뤄지며 응급 진료는 유지된다.",
+              "published": "2026-12-10",
+              "event_date": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "NL Times",
+                  "url": "https://nltimes.nl/2026/12/10/mental-health-workers-strike-better-working-conditions-thursday",
+                  "title": "Mental health workers on strike for better working conditions Thursday"
+                }
+              ]
+            },
+            {
+              "title_ko": "네덜란드 저소득 가구, 내년 보육료 부담 늘어…시간당 요금 인상이 보조 상한 초과",
+              "title_orig": "Low-income families to pay more for childcare next year",
+              "summary": "NOS 조사를 인용한 보도에 따르면 정부가 시간당 보육료 지원 상한을 3.3% 올렸지만 보육 기관은 요금을 4.4~4.5% 올릴 계획이어서 저소득 가구의 부담이 커진다. 연 총소득 3만 6,000유로의 한부모는 이틀 보육 기준 월 약 15유로를 더 내게 되고, 중위소득 가구(4만 8,000유로)는 방과후 돌봄 두 자녀 기준 월 약 14유로를 더 낸다. 사회고용부는 NOS의 계산이 대표성이 없다고 반박했다.",
+              "published": "2026-12-10",
+              "event_date": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "NL Times",
+                  "url": "https://nltimes.nl/2026/12/10/low-income-families-pay-childcare-next-year",
+                  "title": "Low-income families to pay more for childcare next year"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "쾰른 경찰, 크리스마스 마켓 테러 계획 의혹 이라크 국적 38세 남성 위험방지 구금",
+              "title_orig": "Köln: Anschlag auf Weihnachtsmarkt geplant? Mann in Gewahrsam",
+              "summary": "쾰른 경찰은 이슬람국가(IS)와 연관됐고 크리스마스 마켓 공격 계획에 연루됐다는 의심을 받는 쾰른 거주 38세 이라크 남성을 12월 11일 롱게리히 지구에서 구금했다. 보안 당국의 제보로 수사가 시작됐으며 법원 명령에 따른 위험 방지 조치로 형사 체포가 아니고, 압수한 전자 저장매체를 분석 중이다. 경찰은 공격 계획이 실제로 있었는지 불분명하며 허위 고발 가능성도 배제하지 않는다면서 크리스마스 마켓 경비는 당분간 바꾸지 않는다고 밝혔다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "t-online",
+                  "url": "https://www.t-online.de/nachrichten/panorama/kriminalitaet/id_101573260/koeln-anschlag-auf-weihnachtsmarkt-geplant-mann-in-gewahrsam.html",
+                  "title": "Köln: Anschlag auf Weihnachtsmarkt geplant? Mann in Gewahrsam"
+                }
+              ]
+            },
+            {
+              "title_ko": "로테르담 마스플락터 수소 파이프라인 화재서 '고의 흔적'…네덜란드 총리 \"외국 개입 배제 못 해\"",
+              "title_orig": "Dutch PM: Foreign state, sabotage real possibilities in Rotterdam hydrogen fire",
+              "summary": "로테르담항 마스플락터의 약 32km 수소 파이프라인에서 12월 6일(일) 저녁 난 불이 8일(화) 아침에야 진화됐으며 부상자는 없었다. 경찰과 검찰은 감식에서 고의 가능성의 흔적을 발견했다고 밝혔고, 예턴 총리는 외국 개입 가능성을 배제할 수 없다고 했으며 판 베일 법무장관은 러시아 등 외국 국가 시나리오가 \"명시적으로 검토 대상\"이지만 특정 국가를 가리키는 증거는 없다고 설명했다. 항만 업계는 가동 중단 손실을 수백만 유로로 추산한다.",
+              "published": "2026-12-10",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "NL Times",
+                  "url": "https://nltimes.nl/2026/12/10/dutch-pm-foreign-state-sabotage-real-possibilities-rotterdam-hydrogen-fire",
+                  "title": "Dutch PM: Foreign state, sabotage real possibilities in Rotterdam hydrogen fire"
+                }
+              ]
+            },
+            {
+              "title_ko": "헤이그 신부용품점 방화·폭발 사건 재판 종결…주범에 종신형 구형, 선고 1월 29일",
+              "title_orig": "Suspect in Hague explosion that killed 6 apologizes to victims' families as trial ends",
+              "summary": "2024년 12월 7일 헤이그 타르베캄프에서 신부용품점 방화로 건물 일부가 무너져 주민 6명이 숨지고 5명이 다쳤다. 9일간 이어진 재판이 끝나면서 검찰은 전 여자친구의 가게를 노려 사촌 둘에게 범행을 시킨 혐의의 주범(35)에게 종신형을, 나머지 피고인들에게는 징역 30년·28년·4년을 구형했고 주범은 최후 진술에서 유족에게 사과했다. 선고는 2027년 1월 29일 열린다.",
+              "published": "2026-12-10",
+              "event_date": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "NL Times",
+                  "url": "https://nltimes.nl/2026/12/10/suspect-hague-explosion-killed-6-apologizes-victims-families-trial-ends",
+                  "title": "Suspect in Hague explosion that killed 6 apologizes to victims' families as trial ends"
+                }
+              ]
+            },
+            {
+              "title_ko": "밀라노 공원서 16세 소년 피살…21세 남성 자수해 범행 시인",
+              "title_orig": "'Sono stato io', confessa il ragazzo che ha ucciso Riccardo Argint",
+              "summary": "밀라노 베디 데차 공원에서 12월 8일 저녁 흉기에 찔린 16세 소년이 병원에서 숨졌고, 21세 남성이 10일 아침 검찰에 출석해 자신의 범행이라고 자백한 뒤 고의살인 혐의로 구금됐다. 동년배 1명은 불구속으로 수사를 받고 있으며, 동기는 공원에서의 소규모 마약 거래를 둘러싼 갈등으로 추정된다.",
+              "published": "2026-12-10",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "ANSA",
+                  "url": "https://ansa.it/sito/notizie/cronaca/2026/12/10/sedicenne-ucciso-a-milano-confessa-un-21enne-sono-stato-io_053f489b-2e05-4d17-a01c-ef813dec05a8.html",
+                  "title": "'Sono stato io', confessa il ragazzo che ha ucciso Riccardo Argint"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

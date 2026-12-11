@@ -30,10 +30,17 @@
     ]
   },
   "part3": {
-    "status": "",
-    "startedAt": "",
-    "finishedAt": "",
-    "notes": []
+    "status": "ok",
+    "startedAt": "2026-12-12T05:21:49+09:00",
+    "finishedAt": "2026-12-12T05:36:58+09:00",
+    "notes": [
+      "3개 섹션(중남미·중동·아프리카) 12개 그룹, 기사 40건, 링크 45개, 빈 그룹 0, 3건 미만 그룹 0. 그룹별: 중남미 3·4·3·4, 중동 4·3·4·3, 아프리카 3·3·3·3. 최다 도메인 Al Jazeera 7링크(약 16%)로 25% 기준 충족",
+      "조사: 보조 에이전트 3개(중남미 / 중동 / 아프리카) extended 각 30·36·36회, 본 작업 보강 extended 10회와 열람 약 10회(Forbes Brasil·IOL 음타타·Malay Mail·La Jornada·Daily Trust·Somali Guardian·Caretas·PM News·UN News 등 본문 확인). 나머지 핵심 사실은 보조 에이전트가 본문을 열어 확인한 것",
+      "중남미: Reuters·BBC Mundo·El País·Folha·O Globo 원문이 검색에 거의 나오지 않아 Infobae·Caretas·RPP·Congresso em Foco·Primicias 등 열리는 매체 위주. 브라질 기업후원 한도 삭제는 Forbes Brasil 기준 212대 174(TV Sim Brasil은 같은 표결을 한도 유지안 부결로 표기해 표현이 달라 Forbes만 사용). 베네수엘라 5차 대화(Radio América VE 단독, 결과 없음)·콜롬비아 세제개편 충돌(CNN Spanish 재게재 robots)·칠레 케스트 이민법안(어제와 중복)·칠레 Cadem 조사(12-06, 기간 초과)·브라질 Copom(12-09, 기간 초과) 제외. 문화 소재는 신뢰 매체 기사를 찾지 못해 사회 그룹에 사회 기사만 사용. 멕시코 연준·페소 기사는 El Independiente 단독 수치(Investing.com과 환율 기준 불일치)이며 BC 금리 격차 수치는 뺌",
+      "중동: 이스라엘 여론조사·연정 지지율 12-10~12 신규 기사 미확인. 부총리 이름이 매체마다 달라 요약에서 제외. 이란 혁명수비대 기뢰 주장은 IranWire 단독 출처라 '주장'으로 귀속하고 CENTCOM 봉쇄 발표(Gulf News)를 함께 사용. 제외: 사우디-후티 공방·유가 하락(어제와 중복), 이란 사형집행(UN, 12-09 IranWire), 이라크 예산(12-08). 하레디 양보 기사는 ToI 칼럼(의견)이라 '칼럼에 따르면'으로 귀속. Haaretz·NST·Zawya·RTÉ·JPost·Manila Times 열리지 않음(재시도 안 함)",
+      "아프리카: afreeque.com(집계)·Rio Times·Yahoo 게시본 기반 후보(말리 법령 입법, 모로코 예산, 나이지리아 증시, 다카르 파업, ADF 납치, 가나 대통령 부르키나 방문, 카빌라 반군-부룬디)는 2-2 기준으로 제외. 나이지리아 나이라는 AllAfrica 대신 Daily Trust 원문 사용. 소말리아 바이도아는 Rio Times의 사망 172명 주장 대신 Somali Guardian 기준(AP 인용은 장교 발언으로 귀속). UN News 에볼라(12-09)는 48시간 경계. 남아공 OR탐보 사건일은 기사마다 달라 event_date 생략. 열리지 않은 주소: SABC·News24·BBC 2건·RFI·Addis Standard·The Africa Report·Leadership.ng",
+      "후속 권장: 12-14~15 마이애미 G20(남아공 불참), 12-17 아르헨티나 상원 2027 예산 본회의·멕시코 Banxico 회의, 12-20 MONUSCO 임무 갱신, 이스라엘 2027 예산·하레디 병역법, 코기주 납치 학생 구출 여부, 12-15 브라질 PEC 공포 후 STF 제소, 콜롬비아 최저임금 12-14·15 협의(12-30 전 포고령)"
+    ]
   },
   "part4": {
     "status": "",

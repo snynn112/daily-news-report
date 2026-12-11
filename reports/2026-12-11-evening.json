@@ -1,0 +1,1246 @@
+{
+  "date": "2026-12-11",
+  "edition": "evening",
+  "title": "2026. 12. 11. Daily News Report · Evening",
+  "since": "2026-12-11T06:30:00+09:00",
+  "generatedAt": "2026-12-11T16:54:46+09:00",
+  "status": "partial",
+  "counts": {
+    "items": 51,
+    "emptyGroups": 15
+  },
+  "notes": [],
+  "sections": [
+    {
+      "id": "headline",
+      "part": "1. 헤드라인",
+      "name": "헤드라인",
+      "groups": [
+        {
+          "name": "오늘의 헤드라인",
+          "items": [
+            {
+              "title_ko": "코스피 5.36% 폭락 마감…외국인 2조6천억 순매도, 사이드카 발동",
+              "title_orig": "KOSPI plunges over 5% as Wall Street sell-off broadens",
+              "summary": "코스피는 11일 5,064.32로 마감해 하루 새 286.77포인트(5.36%) 내렸고 코스닥도 3.53% 하락한 707.88로 장을 마쳤다. 개장 직후 매도 사이드카가 발동됐고 원/달러 환율은 1,327.7원으로 올랐다. NH투자증권은 AI 투자 자금 조달 불확실성과 내년 미국 추가 금리 인상 가능성을 하락 배경으로 꼽았다.",
+              "published": "2026-12-11",
+              "update": true,
+              "figure": "코스피 -5.36%, 코스닥 -3.53% (2026-12-11 종가)",
+              "links": [
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/economy/others/20261211/kospi-plunges-over-5-as-wall-street-sell-off-broadens",
+                  "title": "KOSPI plunges over 5% as Wall Street sell-off broadens"
+                }
+              ]
+            },
+            {
+              "title_ko": "기술주 추가 매도…AI 투자 불안에 아시아 증시 동반 급락·유럽 선물 약세",
+              "title_orig": "Further sell-off in tech stocks as anxiety grows over the future of AI",
+              "summary": "금요일 아시아 증시가 일제히 급락해 닛케이는 3%대 후반, 코스피와 대만 가권지수는 5%대 하락했고 유럽 증시 선물도 약세를 보였다. 미 11월 소비자물가 3.7%로 추가 금리 인상 기대가 굳어진 데다 AI 인프라 자금 조달 우려가 겹쳤고 엔비디아가 5.5% 떨어졌다. 브렌트유는 87달러 선으로 내렸고 비트코인은 4만7천 달러 아래로 밀렸다.",
+              "published": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/11/further-sell-off-in-tech-stocks-as-anxiety-grows-over-the-future-of-ai",
+                  "title": "Further sell-off in tech stocks as anxiety grows over the future of AI"
+                }
+              ]
+            },
+            {
+              "title_ko": "다우 1,587포인트 급락·나스닥 729포인트 하락…10일 뉴욕증시 3% 안팎 마감",
+              "title_orig": "Dow Drops 1,587; Nasdaq Sinks 729; S&P 500 Loses 212",
+              "summary": "10일 뉴욕증시는 S&P 500이 7,046.57(-2.9%), 다우가 49,148.59(-3.1%), 나스닥이 23,334.34(-3.0%)로 마감했다. 연준의 금리 인상과 AI 투자 자금 조달 우려가 겹친 하락으로, 10년물 국채금리는 장중 4.99%까지 올랐다가 4.92%로 내려왔다.",
+              "published": "2026-12-10",
+              "update": true,
+              "figure": "10년물 4.92% (2026-12-10 종가)",
+              "source": "AP",
+              "links": [
+                {
+                  "outlet": "TV News Check",
+                  "url": "https://tvnewscheck.com/business/article/dow-drops-1587-nasdaq-sinks-729-sp-500-loses-212/",
+                  "title": "Dow Drops 1,587; Nasdaq Sinks 729; S&P 500 Loses 212"
+                }
+              ]
+            },
+            {
+              "title_ko": "조희대 대법원장 직무정지…헌재 판단 앞두고 여야 공방",
+              "title_orig": "조희대 탄핵안 가결 이튿날…與 “헌재, 신속·공정 판단해야”",
+              "summary": "아침 이후 확인된 바로는 탄핵소추안 가결에 따라 조희대 대법원장의 직무가 10일 정지됐고, 사건은 헌법재판소 판단을 기다리는 단계로 넘어갔다. 더불어민주당은 헌재에 신속하고 공정한 판단을 촉구했고, 김민석 대표는 대법원장이 침묵으로 내란을 방조했다고 주장했다. 국민의힘은 본회의 표결에 불참했으며, 한병도 원내대표는 국민의힘이 의사진행으로 표결을 막으려 했다며 국회법에 따라 책임을 묻겠다고 했다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-10",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "서울신문",
+                  "url": "https://www.seoul.co.kr/news/politics/2026/12/11/20261211500091",
+                  "title": "조희대 탄핵안 가결 이튿날…與 “헌재, 신속·공정 판단해야”"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본 정부, 5년간 방위비 ‘60조엔대 후반’으로 최종 조정…총리 11일 밤 판단 표명 전망",
+              "title_orig": "来年度から5年間の防衛費 60兆円台後半で最終調整",
+              "summary": "ANN 보도에 따르면 정부는 내년도부터 5년간 방위비 총액을 60조엔대 후반으로 하는 방향으로 최종 조정에 들어갔다. 당초 검토안은 50조엔대 중반이었으나 여당과 보수층의 증액 요구로 올라갔다고 한다. 다카이치 총리가 11일 안보3문서 개정 관련 유식자회의 보고서를 받은 뒤 총액과 재원에 대한 판단을 밝힐 전망이며, 각의 결정은 18일께가 목표다.",
+              "published": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "ANN뉴스",
+                  "url": "https://news.ksb.co.jp/ann/article/17124706",
+                  "title": "来年度から5年間の防衛費 60兆円台後半で最終調整"
+                }
+              ]
+            },
+            {
+              "title_ko": "러시아, 1시간 사이 키이우·드니프로에 탄도미사일 16발…젤렌스키 발표",
+              "title_orig": "Russia launches large overnight missile and drone attack on Ukraine",
+              "summary": "젤렌스키 대통령은 러시아가 한 시간 사이 키이우와 드니프로에 탄도미사일 16발을 쐈다고 밝혔다. 우크라이나 매체 h.ua는 키이우주에서 2명이 숨졌다고 전했으며, 하르키우와 크리비리흐도 공격을 받았으나 크리비리흐 드론 공격의 인명 피해는 없었다고 한다. 우크라이나 공군은 Tu-160 폭격기 최대 5대가 이륙했다고 경고했다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "h.ua",
+                  "url": "https://en.h.ua/2026/12/11/russia-attacks-ukraine-missiles-drones",
+                  "title": "Russia launches large overnight missile and drone attack on Ukraine"
+                },
+                {
+                  "outlet": "UNN",
+                  "url": "https://unn.ua/en/news/russia-launched-16-ballistic-missiles-at-kyiv-and-dnipro-in-one-hour-zelenskyy",
+                  "title": "Russia launched 16 ballistic missiles at Kyiv and Dnipro in one hour — Zelenskyy"
+                }
+              ]
+            },
+            {
+              "title_ko": "아이젠코트 내각 첫 회의·안보내각 구성…트럼프 백악관 초청, 네타냐후는 야당서 집회 호소",
+              "title_orig": "Congratulating Eisenkot, Board of Peace says looking forward to implementing Gaza plan with him",
+              "summary": "아침 이후 새 내각이 첫 회의를 열어 아이젠코트 총리, 요람 코헨 부총리, 리베르만 국방장관, 라피드 외무장관 등 8명으로 국가안보 내각을 승인했고, 라피드는 취임 뒤 첫 통화를 루비오 미 국무장관과 했다. 트럼프 대통령은 아이젠코트를 백악관에 초청했다고 액시오스에 말했지만 총리실의 통화 결과 발표에는 초청 언급이 없었고, 미국·프랑스·영국·독일·우크라이나·노르웨이·인도와 가자 평화위원회가 새 정부를 환영했다. 네타냐후 전 총리는 아이젠코트가 독재를 추구한다고 비난하며 토요일 밤 지지자 집회를 호소했다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-10",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog-december-11-2026/",
+                  "title": "Congratulating Eisenkot, Board of Peace says looking forward to implementing Gaza plan with him"
+                },
+                {
+                  "outlet": "Jerusalem Post",
+                  "url": "https://www.jpost.com/israel-election-2026/2026-12-11/live-updates-917843",
+                  "title": "Israel Election, Politics Live Updates: Eisenkot forms gov't, ousts Netanyahu"
+                }
+              ]
+            },
+            {
+              "title_ko": "나이지리아 플래토주 학살 사망 100명 넘었다는 보도…부통령 11일 현장 방문",
+              "title_orig": "Plateau Killing: Shettima Visits State Today as Famadewa Leads President's Delegation",
+              "summary": "아침 시점에 사망 98명 주장이 전해졌던 플래토주 습격과 관련해, 이후 보도는 최근 공격으로 100명 넘게 숨지고 1만 명 넘게 피란했다고 전했다. 키심 셰티마 부통령이 11일 조스를 찾아 피해 가족을 만나고 현장을 점검하며, 국토안보보좌관 아데인카 파마데와 소장이 이끄는 대통령 대표단도 파견됐다. 티누부 대통령은 월요일 국방장관·플래토 주지사와 만나 바르킨 라디 지역 사건을 논의했다.",
+              "published": "2026-12-11",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "ThisDay",
+                  "url": "https://www.thisdaylive.com/2026/12/11/plateau-killing-shettima-visits-state-today-as-famadewa-leads-presidents-delegation/",
+                  "title": "Plateau Killing: Shettima Visits State Today as Famadewa Leads President's Delegation"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "asia-pacific",
+      "part": "2. 권역별 뉴스",
+      "name": "1) 아시아-태평양",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "조희대 대법원장 직무정지…헌재 판단 앞두고 여야 공방",
+              "title_orig": "조희대 탄핵안 가결 이튿날…與 “헌재, 신속·공정 판단해야”",
+              "summary": "아침 이후 확인된 바로는 탄핵소추안 가결에 따라 조희대 대법원장의 직무가 10일 정지됐고, 사건은 헌법재판소 판단을 기다리는 단계로 넘어갔다. 더불어민주당은 헌재에 신속하고 공정한 판단을 촉구했고, 김민석 대표는 대법원장이 침묵으로 내란을 방조했다고 주장했다. 국민의힘은 본회의 표결에 불참했으며, 한병도 원내대표는 국민의힘이 의사진행으로 표결을 막으려 했다며 국회법에 따라 책임을 묻겠다고 했다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-10",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "서울신문",
+                  "url": "https://www.seoul.co.kr/news/politics/2026/12/11/20261211500091",
+                  "title": "조희대 탄핵안 가결 이튿날…與 “헌재, 신속·공정 판단해야”"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본 정부, 5년간 방위비 ‘60조엔대 후반’으로 최종 조정…총리 11일 밤 판단 표명 전망",
+              "title_orig": "来年度から5年間の防衛費 60兆円台後半で最終調整",
+              "summary": "ANN 보도에 따르면 정부는 내년도부터 5년간 방위비 총액을 60조엔대 후반으로 하는 방향으로 최종 조정에 들어갔다. 당초 검토안은 50조엔대 중반이었으나 여당과 보수층의 증액 요구로 올라갔다고 한다. 다카이치 총리가 11일 안보3문서 개정 관련 유식자회의 보고서를 받은 뒤 총액과 재원에 대한 판단을 밝힐 전망이며, 각의 결정은 18일께가 목표다.",
+              "published": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "ANN뉴스",
+                  "url": "https://news.ksb.co.jp/ann/article/17124706",
+                  "title": "来年度から5年間の防衛費 60兆円台後半で最終調整"
+                }
+              ]
+            },
+            {
+              "title_ko": "다카이치 총리, 정치자금 논란 문부과학상 기용 방침 재확인…방위상은 안보3문서 개정 의욕",
+              "title_orig": "首相「文科相真摯に説明」 防衛相、安保文書改定意欲",
+              "summary": "11일 참의원 본회의에서 다카이치 총리는 정치자금 파티 문제로 추궁받는 세키 요시히로 문부과학상이 국회와 기자회견에서 성실히 설명해 왔다며 기용 방침을 거듭 밝혔고, 문부과학상은 직무에 전념하겠다고 말했다. 같은 자리에서 고이즈미 신지로 방위상은 안보3문서 개정에 의욕을 보였다. 총리는 국채 발행액을 적절히 관리해 강한 경제와 재정 지속가능성을 양립시키겠다고도 했다.",
+              "published": "2026-12-11",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Daily Sports",
+                  "url": "https://www.daily.co.jp/society/politics/2026/12/11/0021125776.shtml",
+                  "title": "首相「文科相真摯に説明」 防衛相、安保文書改定意欲"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "코스피 11일 4%대 급락·매도 사이드카 발동…외국인 2조 원대 순매도",
+              "title_orig": "KOSPI Plunges Over 4% in Early Trade, Triggering Sell-Side Sidecar",
+              "summary": "아침 보도 뒤 개장한 11일 코스피가 전날 미국 증시 급락 여파로 4%대 하락해 오전 9시 7분 매도 사이드카가 발동됐고, 오후 2시 24분께는 낙폭이 4.86%까지 커졌다. 외국인이 2조 원 넘게 순매도했고 삼성전자는 5%, SK하이닉스는 7% 안팎 내렸다. 원/달러 환율은 1,331원 안팎에서 움직였다.",
+              "published": "2026-12-11",
+              "update": true,
+              "figure": "코스피 5,091(-4.86%), 원/달러 1,331.10원 (12월 11일 14:24 장중)",
+              "source": "뉴데일리 장중 보도",
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/market/2026/12/11/kospi-plunges-over-4-percent-in-early-trade-triggering-sell",
+                  "title": "KOSPI Plunges Over 4% in Early Trade, Triggering Sell-Side Sidecar"
+                },
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/economy/20261211/seoul-stocks-sharply-down-late-friday-morning-amid-woes-over-ai-funding-fed-rates",
+                  "title": "Seoul stocks sharply down late Friday morning amid woes over AI funding, Fed rates"
+                }
+              ]
+            },
+            {
+              "title_ko": "닛케이평균 오전장 2,000엔 안팎 급락·엔 161엔대 후반…재무상 ‘과감한 조치’ 경고",
+              "title_orig": "日経平均午前終値1925円安 強まるAI不信、内需株・債券へ逃避",
+              "summary": "11일 도쿄증시에서 닛케이평균이 한때 2,000엔 넘게 떨어져 5만 8,000엔을 밑돌았고 오전 종가는 전일보다 1,925.92엔 내린 57,888.12엔이었다. 미국에서 AI 데이터센터 투자 자금 우려가 번진 영향이다. 엔은 한때 1달러=161엔대 후반까지 약세를 보였고, 가타야마 재무상은 각의 후 회견에서 필요하면 주저 없이 과감한 조치를 취하겠다고 견제했다.",
+              "published": "2026-12-11",
+              "figure": "닛케이평균 57,888.12엔(-1,925.92엔) (12월 11일 오전장 종가)",
+              "source": "닛케이",
+              "links": [
+                {
+                  "outlet": "Nikkei",
+                  "url": "https://www.nikkei.com/article/DGXZQOFL110X6TR11C26A2000000/",
+                  "title": "日経平均午前終値1925円安 強まるAI不信、内需株・債券へ逃避"
+                },
+                {
+                  "outlet": "8and",
+                  "url": "https://8and.jp/2026/12/11/%E6%97%A5%E7%B5%8C%E5%B9%B3%E5%9D%87%E3%81%8C%E4%B8%80%E6%99%822000%E5%86%86%E8%B6%85%E5%AE%89%E3%81%A75%E4%B8%878000%E5%86%86%E5%89%B2%E3%82%8C%E3%80%811%E3%83%89%E3%83%AB161%E5%86%86%E5%8F%B0/",
+                  "title": "日経平均が一時2000円超安で5万8000円割れ、1ドル161円台の円安に片山財務相「果断な措置」 家計への影響は"
+                }
+              ]
+            },
+            {
+              "title_ko": "호주 중간 재정 전망(MYEFO): 2026-27 적자 251억 호주달러로 축소, 이후 적자는 확대",
+              "title_orig": "MYEFO Trims 2026-27 Deficit to $25.1bn but Out-Year Shortfalls Widen by $32.8bn",
+              "summary": "호주 연방정부가 11일 중간 재정·경제 전망(MYEFO)을 내놨다. 2026-27회계연도 재정적자는 5월 예산 때의 315억 호주달러에서 251억 호주달러로 줄지만, 이후 3년 누적 적자 전망은 5월보다 328억 호주달러 늘었다. 실업률은 내년 5.25%, 물가상승률은 올해 3.5%로 전망됐고 물가가 중앙은행 목표 범위로 돌아오는 시점은 2028년 이후로 밀렸다.",
+              "published": "2026-12-11",
+              "figure": "2026-27 재정적자 251억 호주달러 (MYEFO, 2026-12-11 발표)",
+              "source": "호주 정부 MYEFO",
+              "links": [
+                {
+                  "outlet": "Fixed Income News Australia",
+                  "url": "https://www.fixedincomenews.com.au/myefo-trims-2026-27-deficit-to-25-1bn-but-out-year-shortfalls-widen-by-32-8bn/",
+                  "title": "MYEFO Trims 2026-27 Deficit to $25.1bn but Out-Year Shortfalls Widen by $32.8bn"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "인도 텔랑가나 니파 바이러스, 10일 검사 67건 전원 음성…확진 6명 중 5명 사망",
+              "title_orig": "Telangana reports no new Nipah cases as all 67 samples test negative",
+              "summary": "아침 이후 나온 집계에서 12월 10일 검사한 67건이 모두 음성이어서 신규 확진·사망은 없었다. 누적 131건 검사에서 양성은 6명(5명 사망, 1명 치료 중)이고 격리자는 자택 435명, 병원 264명 등 699명이다. 당국은 11월 중순 야자술 모임과의 연관성을 조사 중이며, 자그티알·카림나가르에서 야자술 채취·판매·음용을 임시 중단시켰다.",
+              "published": "2026-12-11",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The News Minute",
+                  "url": "https://www.thenewsminute.com/telangana/telangana-reports-no-new-nipah-cases-as-all-67-samples-test-negative",
+                  "title": "Telangana reports no new Nipah cases as all 67 samples test negative"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "구로 교량 10대 여성 추락 사건, 20대 남성 영장실질심사…살인미수 혐의",
+              "title_orig": "10대 여성 다리 밑으로 던져놓고 “술 취해 장난”…20대 남성 구속 심사",
+              "summary": "아침 보도의 긴급체포에 이어 11일 오전 서울남부지법에서 20대 남성에 대한 구속영장 실질심사가 열렸고, 혐의는 살인미수다. 사건은 12월 8일 밤 11시 40분께 구로구 개봉동 교량에서 벌어졌으며 피해 여성은 중태로 중환자실 치료를 받고 있다. 피의자는 술에 취해 기억이 잘 나지 않지만 장난이었다고 진술했고, 두 사람은 아는 사이였다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-08",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "세계일보",
+                  "url": "https://www.segye.com/newsView/20261211507914",
+                  "title": "10대 여성 다리 밑으로 던져놓고 “술 취해 장난”…20대 남성 구속 심사"
+                }
+              ]
+            },
+            {
+              "title_ko": "호주 기업 연쇄 해킹…울워스 고객 1,400만 명·우정공사 500만 명 정보 노출 가능성",
+              "title_orig": "What you need to know today about the hacks on Australian businesses",
+              "summary": "ABC 정리에 따르면 호주우정공사는 500만 명 이상의 개인정보에 접근됐을 가능성이 있고, 울워스는 12월 4일 해킹으로 고객 약 1,400만 명의 정보가 접근됐으며 온라인몰은 금요일에도 중단 상태다. NAB는 DDoS 공격으로 온라인뱅킹이 끊겼고 배닝스와 부스트주스 등에서도 침해가 확인됐다. 앨버니지 총리는 내년 프라이버시법 개혁을 예고했다.",
+              "published": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198",
+                  "title": "What you need to know today about the hacks on Australian businesses"
+                }
+              ]
+            },
+            {
+              "title_ko": "미야기 산중 시신 2구 중 1구, 시즈오카 19세 여대생으로 신원 확인",
+              "title_orig": "【速報】宮城山中2人遺体 不明だった遺体の身元は静岡県の女子大学生（19）と判明",
+              "summary": "11월 미야기현 시치카주쿠초 산중에서 발견된 시신 2구 가운데 신원 불명이던 1명이 11일 경찰 발표로 시즈오카현 가케가와시의 19세 여대생으로 확인됐다. 다른 1명은 요코하마시의 고교 1학년 여학생으로, 34세 남성이 유괴·시신 유기 혐의로 체포돼 있다. 가나가와·미야기 양 현경이 합동수사본부를 꾸려 이 남성이 여대생 시신에 대해서도 사정을 아는 것으로 보고 조사 중이다.",
+              "published": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "ANN뉴스",
+                  "url": "https://news.ksb.co.jp/ann/article/17124368",
+                  "title": "【速報】宮城山中2人遺体 不明だった遺体の身元は静岡県の女子大学生（19）と判明"
+                },
+                {
+                  "outlet": "The Japan Times",
+                  "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/crime-legal/miyagi-mountains-second-body/",
+                  "title": "Second body found in Miyagi identified as 19-year-old woman"
+                }
+              ]
+            },
+            {
+              "title_ko": "오사카 가난초 건설회사 기숙사서 남성 사망…동료 44세 남성 체포",
+              "title_orig": "大阪 河南町 寮で男性殺害か 同僚とみられる建設作業員逮捕",
+              "summary": "11일 아침 오사카부 가난초의 건설회사 기숙사에서 40대로 보이는 남성이 머리에서 피를 흘리며 쓰러진 채 발견돼 사망이 확인됐다. 경찰은 동료로 보이는 44세 건설작업원을 체포했고, 이 남성은 ‘사람을 죽였다’며 자수한 것으로 전해졌다. 경찰은 살인 혐의로 수사하고 있다.",
+              "published": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261211de90055",
+                  "title": "大阪 河南町 寮で男性殺害か 同僚とみられる建設作業員逮捕"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "홍콩·중국 증시 11일 오전 동반 약세…STAR 50 3.6% 급락",
+              "title_orig": "Hong Kong stocks slide as turmoil in US equities underscores AI financing jitters",
+              "summary": "11일 오전장 마감 시점에 항셍지수는 1% 내린 22,190.36으로 11월 25일 이후 가장 낮은 종가를 향했고, 본토에서는 CSI 300이 1.2%, 과학혁신판 STAR 50이 3.6% 밀렸다. SCMP는 미국 증시의 급락, AI 인프라 투자가 지속될 수 있을지에 대한 의구심, 연준이 금리 인상을 이어갈 것이라는 기대를 낙폭의 배경으로 꼽았다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-11",
+              "figure": "항셍 22,190.36(-1.0%), CSI 300 -1.2%, STAR 50 -3.6% (12월 11일 오전장 마감 시점)",
+              "source": "South China Morning Post",
+              "links": [
+                {
+                  "outlet": "South China Morning Post",
+                  "url": "https://www.scmp.com/business/china-business/article/3377666/hong-kong-stocks-slide-turmoil-us-equities-underscores-ai-financing-jitters",
+                  "title": "Hong Kong stocks slide as turmoil in US equities underscores AI financing jitters"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "뉴욕증시 10일 3% 안팎 급락 마감…다우 1,586포인트↓, 트럼프는 연준 맹비난",
+              "title_orig": "U.S. stocks tumble as AI financing fears, rate worries hit Wall Street",
+              "summary": "아침 보도에서 장중 1,300포인트대 낙폭이던 다우지수는 10일 마감 기준 1,586.58포인트(3.13%) 내린 49,148.59로 끝났고, S&P 500은 2.91%, 나스닥은 3.03% 하락해 11개 업종이 모두 약세였다. 엔비디아 후원을 받는 데이터센터 업체 엔스케일이 웨스트버지니아 캠퍼스 공사를 줄이겠다고 밝히며 AI 투자 자금 조달 우려가 커졌고, 연준의 추가 인상 전망과 11월 물가도 부담이 됐다. 트럼프 대통령은 소셜미디어에 연준 금리 정책이 증시를 끌어내렸다며 '미친 짓'이라고 비난했다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-10",
+              "update": true,
+              "figure": "다우 49,148.59(-3.13%), S&P 500 7,046.57(-2.91%), 나스닥 23,334.34(-3.03%) (12월 10일 종가)",
+              "source": "Xinhua 집계",
+              "links": [
+                {
+                  "outlet": "Xinhua",
+                  "url": "https://english.news.cn/20261211/923eb13feb1a494c890b386ee78bd46e/c.html",
+                  "title": "U.S. stocks tumble as AI financing fears, rate worries hit Wall Street"
+                },
+                {
+                  "outlet": "Mediaite",
+                  "url": "https://www.mediaite.com/media/news/trump-blames-the-fed-for-driving-down-the-stock-market-claims-its-as-if-they-want-to-see-our-country-do-badly/",
+                  "title": "Trump Blames The Fed For Driving Down The Stock Market, Claims It's as if 'They Want To See Our Country Do Badly'"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-east",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (1) 동유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "인도-체코, ‘전략적 동반자 관계’로 격상…7개 협정 서명·2030년까지 교역 2배 로드맵",
+              "title_orig": "India-Czech Strategic Partnership: Trade Targets, 7 Pacts and Key Outcomes of PM Modi's Prague Visit",
+              "summary": "아침 보도에서 예정이던 모디 총리의 프라하 방문이 10일 바비시 총리와의 회담을 거쳐 양국 관계를 전략적 동반자 관계로 격상하는 결과로 이어졌다. 인도 외교부 발표에 따르면 연 40억 달러가량인 교역을 2030년까지 최소 두 배로 늘리는 로드맵을 채택했고, 환경·원자력 연구·방산·철도 등 7건의 협정과 양해각서에 서명했다. 광업·교육 공동실무그룹과 사이버보안 대화도 새로 만든다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-10",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Statesman",
+                  "url": "https://thestatesman.com/india/india-czech-strategic-partnership-trade-targets-7-pacts-and-key-outcomes-of-pm-modis-prague-visit-1503673175.html",
+                  "title": "India-Czech Strategic Partnership: Trade Targets, 7 Pacts and Key Outcomes of PM Modi's Prague Visit"
+                },
+                {
+                  "outlet": "ANI",
+                  "url": "https://www.aninews.in/news/world/europe/strategic-partnership-india-czech-republic-decides-to-elevate-bilateral-ties20261211013645/",
+                  "title": "\"Strategic Partnership\": India, Czech Republic decides to elevate bilateral ties"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "러시아, 1시간 사이 키이우·드니프로에 탄도미사일 16발…젤렌스키 발표",
+              "title_orig": "Russia launches large overnight missile and drone attack on Ukraine",
+              "summary": "젤렌스키 대통령은 러시아가 한 시간 사이 키이우와 드니프로에 탄도미사일 16발을 쐈다고 밝혔다. 우크라이나 매체 h.ua는 키이우주에서 2명이 숨졌다고 전했으며, 하르키우와 크리비리흐도 공격을 받았으나 크리비리흐 드론 공격의 인명 피해는 없었다고 한다. 우크라이나 공군은 Tu-160 폭격기 최대 5대가 이륙했다고 경고했다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "h.ua",
+                  "url": "https://en.h.ua/2026/12/11/russia-attacks-ukraine-missiles-drones",
+                  "title": "Russia launches large overnight missile and drone attack on Ukraine"
+                },
+                {
+                  "outlet": "UNN",
+                  "url": "https://unn.ua/en/news/russia-launched-16-ballistic-missiles-at-kyiv-and-dnipro-in-one-hour-zelenskyy",
+                  "title": "Russia launched 16 ballistic missiles at Kyiv and Dnipro in one hour — Zelenskyy"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-west",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (2) 서유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "latam",
+      "part": "2. 권역별 뉴스",
+      "name": "5) 중남미",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "페루 하원, 외무장관 불신임 표결 하루 연기…11일 오전 9시 재개",
+              "title_orig": "Congreso posterga debate de censura contra canciller Carlos Espá para este viernes",
+              "summary": "아침 시점 이후 달라진 점은 하원 본회의가 10일 불신임 토론을 끝내지 못하고 표결을 11일 오전 9시(현지)로 미뤘다는 것이다. 오스카르 레토 하원의장은 회의장 분위기가 토론을 이어가기에 적절치 않았다고 설명했다. 가결에는 66표가 필요하며, 통과하면 에스파 외무장관은 즉시 물러나고 후지모리 대통령이 72시간 안에 후임을 지명해야 한다.",
+              "published": "2026-12-10",
+              "event_date": "2026-12-10",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Gestión",
+                  "url": "https://gestion.pe/peru/politica/congreso-posterga-debate-de-censura-contra-canciller-carlos-espa-para-este-viernes-noticia/",
+                  "title": "Congreso posterga debate de censura contra canciller Carlos Espá para este viernes"
+                }
+              ]
+            },
+            {
+              "title_ko": "칠레 정부, 상원 헌법위원장 책임론 제기…사회당 \"추방 못 한 건 정부 탓\"",
+              "title_orig": "Vodanovic defiende a Mirosevic tras ofensiva de La Moneda y culpa al Gobierno por la migración ilegal",
+              "summary": "정부 대변인 곤살로 아레나스는 이민·치안 법안이 상원 헌법위원회에서 지연된다며 블라도 미로세비치 위원장(자유당)을 비판했고, 불법 이민자 구금 연장 법안이 긴급 처리 요청이 다섯 번 있었는데도 두 달 가까이 계류 중이라고 말했다. 마르틴 아라우 안전부 장관도 우선 처리 법안 7건에 '의지 부족'이 있다고 주장했다. 이에 사회당 대표 파울리나 보다노비치 상원의원은 추방은 행정부 권한이라며, 카스트 대통령이 공약한 30만 명 추방을 나중에 '은유'라고 부른 점을 들어 책임을 정부에 돌렸다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "BioBioChile",
+                  "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/11/vodanovic-defiende-a-mirosevic-tras-ofensiva-de-la-moneda-y-culpa-al-gobierno-por-la-migracion-ilegal.shtml",
+                  "title": "Vodanovic defiende a Mirosevic tras ofensiva de La Moneda y culpa al Gobierno por la migración ilegal"
+                }
+              ]
+            },
+            {
+              "title_ko": "칠레 헌재, 우파 의원들의 2027년 인권기구(INDH) 예산 반대 청구 심리 불회부",
+              "title_orig": "Revés para la derecha: TC no admite a trámite requerimiento contra financiamiento del INDH para 2027",
+              "summary": "칠레 헌법재판소가 10일 우파 하원의원 55명이 낸 2027년 예산 중 국가인권기구(INDH) 배정액 약 170억 페소 관련 청구를 심리에 부치지 않기로 했다. 청구는 국민자유당의 한스 마로프스키 의원이 주도했고 공화당·칠레 바모스·인민당 의원들도 동참했다. 헌재는 결정의 법적 근거나 재판관별 표결은 밝히지 않았다.",
+              "published": "2026-12-10",
+              "event_date": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "BioBioChile",
+                  "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/10/reves-para-la-derecha-tc-no-admite-a-tramite-requerimiento-contra-financiamiento-del-indh-para-2027.shtml",
+                  "title": "Revés para la derecha: TC no admite a trámite requerimiento contra financiamiento del INDH para 2027"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "브라질 하원, 재정조정 헌법수정안 1차 투표 통과…찬성 356·반대 116",
+              "title_orig": "Câmara aprova em 1º turno o texto-base da PEC do ajuste fiscal",
+              "summary": "아침 시점에는 상원 통과까지만 보도됐으나, 이후 하원 본회의가 1차 투표에서 기본 텍스트를 찬성 356표, 반대 116표, 기권 3표로 승인했다. 이 수정안은 부채 대비 GDP가 오를 때 실질 지출 증가를 1.8%로 묶고 인건비는 물가만 반영하며, 보건·교육을 뺀 행정비를 2026년 대비 30% 줄이는 내용이다. 정부는 2027년부터 연 780억 헤알 절감을 노리고 있고, 수정 요구(destaque) 심사는 11일부터 이어진다.",
+              "published": "2026-12-10",
+              "event_date": "2026-12-10",
+              "figure": "찬성 356·반대 116·기권 3 (하원 1차 투표)",
+              "source": "브라질 하원",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Agência Câmara",
+                  "url": "https://www.camara.leg.br/noticias/1328507-camara-aprova-em-1o-turno-o-texto-base-da-pec-do-ajuste-fiscal",
+                  "title": "Câmara aprova em 1º turno o texto-base da PEC do ajuste fiscal"
+                }
+              ]
+            },
+            {
+              "title_ko": "콜롬비아 세제개편안, 최종 보고서 미제출로 정체…임시회기 소집 불가피 관측",
+              "title_orig": "Reforma tributaria tendría que discutirse en sesiones extraordinarias",
+              "summary": "아침 이후 전해진 소식으로, 데 라 에스프리에야 정부의 '경제 구제법'(세제개편안)은 10일까지 상·하원 본회의에 올릴 최종 보고서(ponencia)가 제출되지 않아 멈춰 섰고, 정기 회기 안에 끝내지 못하면 정부가 임시회기를 소집해야 한다는 보도가 나왔다. 정부는 1차 토론을 통과한 조항도 바꿀 수 있다는 입장이며, 디젤 보조금 폐지와 오토바이 의무보험(SOAT) 폐지안은 되돌리는 데 동의했다. 미겔 고메스 마르티네스 재무장관이 급진변화당·자유당·라 우 등과 만났고 일부 정당은 변경을 요구하는 별도 보고서를 내겠다고 밝혔다.",
+              "published": "2026-12-10",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "El Universal (Colombia)",
+                  "url": "https://www.eluniversal.com.co/colombia/2026/12/10/reforma-tributaria-tendria-que-discutirse-en-sesiones-extraordinarias/",
+                  "title": "Reforma tributaria tendría que discutirse en sesiones extraordinarias"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "콜롬비아 대통령 겨냥 드론 공격, 4명 체포…민간인 2명 사망",
+              "title_orig": "Atentado con dron en Pasto: capturan a cuatro tras ataque al presidente de la Espriella",
+              "summary": "아침 이후 데 라 에스프리에야 대통령이 파스토 드론 공격 가담 혐의자 4명이 체포됐다고 확인했고, 사망자는 민간인 2명이라고 밝혔다. 경찰 수사는 FARC 이탈 조직 자코보 아레나스 서부 블록 산하 프랑코 베나비데스 조직을 지목했다. 대통령은 파스토에 헌병 300명을 보내고 나리뇨주 다른 지자체도 군사화하겠다고 했다.",
+              "published": "2026-12-10",
+              "event_date": "2026-12-09",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Pulzo",
+                  "url": "https://pulzo.com/nacion/atentado-con-dron-en-pasto-capturan-a-cuatro-tras-ataque-al-presidente-de-la-espriella-PP5377048A",
+                  "title": "Atentado con dron en Pasto: capturan a cuatro tras ataque al presidente de la Espriella"
+                }
+              ]
+            },
+            {
+              "title_ko": "에콰도르 연안 마나비주 폭우 침수…엘니뇨 사망자 55명으로 증가",
+              "title_orig": "Puerto López Underwater: New Floods Hit Ecuador's Manabí Amid Rising El Niño Death Toll",
+              "summary": "에콰도르 연안 마나비주 푸에르토 로페스가 8~9일 밤새 내린 폭우로 침수돼 주택에 물이 차고 차량이 휩쓸렸다. 엘니뇨 관련 사망자는 9일 오후 5시 기준 55명으로 월요일 보고의 47명에서 늘었고, 피해 주민은 약 19만 7천 명, 피해 주택은 5만 6천 채가 넘으며 221채는 완전히 무너졌다. 기상수문청은 마나비·과야스·산타엘레나에 적색경보를 내렸고, 산타엘레나에서는 화요일 차량이 강물에 휩쓸려 4명이 숨졌다.",
+              "published": "2026-12-10",
+              "event_date": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "Latin Times",
+                  "url": "https://www.latintimes.com/ecuador-el-nino-rains-flooding-manabi-coast-602570",
+                  "title": "Puerto López Underwater: New Floods Hit Ecuador's Manabí Amid Rising El Niño Death Toll"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "middle-east",
+      "part": "2. 권역별 뉴스",
+      "name": "6) 중동",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "아이젠코트 내각 첫 회의·안보내각 구성…트럼프 백악관 초청, 네타냐후는 야당서 집회 호소",
+              "title_orig": "Congratulating Eisenkot, Board of Peace says looking forward to implementing Gaza plan with him",
+              "summary": "아침 이후 새 내각이 첫 회의를 열어 아이젠코트 총리, 요람 코헨 부총리, 리베르만 국방장관, 라피드 외무장관 등 8명으로 국가안보 내각을 승인했고, 라피드는 취임 뒤 첫 통화를 루비오 미 국무장관과 했다. 트럼프 대통령은 아이젠코트를 백악관에 초청했다고 액시오스에 말했지만 총리실의 통화 결과 발표에는 초청 언급이 없었고, 미국·프랑스·영국·독일·우크라이나·노르웨이·인도와 가자 평화위원회가 새 정부를 환영했다. 네타냐후 전 총리는 아이젠코트가 독재를 추구한다고 비난하며 토요일 밤 지지자 집회를 호소했다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-10",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog-december-11-2026/",
+                  "title": "Congratulating Eisenkot, Board of Peace says looking forward to implementing Gaza plan with him"
+                },
+                {
+                  "outlet": "Jerusalem Post",
+                  "url": "https://www.jpost.com/israel-election-2026/2026-12-11/live-updates-917843",
+                  "title": "Israel Election, Politics Live Updates: Eisenkot forms gov't, ousts Netanyahu"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "유가, 미 하원 이란전 제동 결의·네타냐후 퇴진에 하락…주간 3% 가까이 내림세",
+              "title_orig": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
+              "summary": "아침 이후 11일 오전(01:29 GMT) 브렌트유는 1.29% 내린 배럴당 89.02달러, WTI는 1.44% 내린 80.73달러로 둘 다 주간 기준 3% 가까운 하락세에 올랐다. 미 하원이 의회 승인 없이는 이란전쟁을 중단하도록 하는 결의안을 근소한 차이로 지지했고 네타냐후 총리 퇴진까지 겹치며 3월 이후 쌓인 지정학 위험 프리미엄이 일부 걷혔다. 한 애널리스트는 시장이 평화 자체가 아니라 평화의 가능성을 가격에 반영하는 중이라고 말했다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-11",
+              "figure": "브렌트 89.02달러/배럴 (2026-12-11 01:29 GMT)",
+              "source": "로이터",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Business Recorder",
+                  "url": "https://www.brecorder.com/news/40453137/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster",
+                  "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "사우디 연합, 리야드 타격 보복 예멘 공습…후티 \"눈에는 눈\" 보복 공언",
+              "title_orig": "Houthis vow retaliation against Saudi strikes on Yemen",
+              "summary": "아침 시점 이후 사우디 주도 연합이 수요일 후티의 리야드 킹덤센터 타격(13명 부상)에 대응해 예멘을 공습했고, 후티 당국자는 11일 '눈에는 눈, 시설에는 시설'이라며 보복을 공언했다. 후티 매체는 사나와 호데이다를 비롯해 타이즈·하자·다마르에도 공습이 있었다고 주장했고, 후티 보건부는 사나대학 공격으로 12명이 다쳤다고 했다. 연합 대변인 투르키 알말리키는 대학을 노렸다는 보도는 근거가 없다며 후티 훈련 캠프와 발사 지점을 파괴했다고 밝혔다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-10",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/world/mena/houthis-threaten-retaliation-after-saudi-strikes-on-yemen-following-riyadh-tower-attack-1.500779639",
+                  "title": "Houthis vow retaliation against Saudi strikes on Yemen"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "africa",
+      "part": "2. 권역별 뉴스",
+      "name": "7) 아프리카",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "라마포사, 헌법 서명 30주년 연설…내년 '국민 대화' 본격 추진",
+              "title_orig": "Ramaphosa urges unity to fulfil Constitution's promise",
+              "summary": "라마포사 대통령은 10일 요하네스버그 콘스티튜션 힐에서 열린 헌법 서명 30주년 행사에서 빈곤·실업·불평등이 여전히 헌법의 약속을 갉아먹는다고 말했다. 그는 정부·기업·노동·시민사회가 함께해야 한다며, 모든 마을과 타운십에 닿는 '국민 대화'를 내년에 본격 시작하겠다고 밝혔다. 또 민주주의 후퇴가 나타나는 시기에 남아공이 입헌주의와 법치의 사례라고 강조했다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "Sowetan",
+                  "url": "https://www.sowetan.co.za/news/2026-12-11-ramaphosa-urges-unity-to-fulfil-constitutions-promise/",
+                  "title": "Ramaphosa urges unity to fulfil Constitution's promise"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "케냐 중앙은행, 기준금리 8.75% 동결…내년 세계은행·AfDB 자금 조달 모색",
+              "title_orig": "Kenya seeks World Bank, AfDB funding for 2027 as CBK holds interest rate at 8.75%",
+              "summary": "케냐 중앙은행 통화정책위원회가 9일 기준금리를 8.75%로 두 번 연속 동결했다. 11월 물가상승률은 7.6%로 10월 7.3%에서 올라 정부 목표 상단 7.5%를 넘었지만, 중앙은행은 우유·옥수수·연료 가격 등 공급 요인이라 보고 내년 3~4월부터 연료발 물가 압력이 누그러질 것으로 내다봤다. 카마우 투게 총재는 세계은행·아프리카개발은행·중국·일본에서 자금을 구하고 2027년 국제 자본시장 복귀도 검토한다고 말했다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-09",
+              "figure": "7.6% (2026년 11월, 전년동월비)",
+              "source": "케냐 중앙은행",
+              "links": [
+                {
+                  "outlet": "People Daily",
+                  "url": "https://peopledaily.digital/business/kenya-seeks-world-bank-afdb-funding-for-2027-as-cbk-holds-interest-rate-at-8-75",
+                  "title": "Kenya seeks World Bank, AfDB funding for 2027 as CBK holds interest rate at 8.75%"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "나이지리아 플래토주 학살 사망 100명 넘었다는 보도…부통령 11일 현장 방문",
+              "title_orig": "Plateau Killing: Shettima Visits State Today as Famadewa Leads President's Delegation",
+              "summary": "아침 시점에 사망 98명 주장이 전해졌던 플래토주 습격과 관련해, 이후 보도는 최근 공격으로 100명 넘게 숨지고 1만 명 넘게 피란했다고 전했다. 키심 셰티마 부통령이 11일 조스를 찾아 피해 가족을 만나고 현장을 점검하며, 국토안보보좌관 아데인카 파마데와 소장이 이끄는 대통령 대표단도 파견됐다. 티누부 대통령은 월요일 국방장관·플래토 주지사와 만나 바르킨 라디 지역 사건을 논의했다.",
+              "published": "2026-12-11",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "ThisDay",
+                  "url": "https://www.thisdaylive.com/2026/12/11/plateau-killing-shettima-visits-state-today-as-famadewa-leads-presidents-delegation/",
+                  "title": "Plateau Killing: Shettima Visits State Today as Famadewa Leads President's Delegation"
+                }
+              ]
+            },
+            {
+              "title_ko": "수단 북다르푸르 3개 도시에 드론 공격…민간인 사상 보고",
+              "title_orig": "Drone Strikes Target Three North Darfur Towns",
+              "summary": "현지 매체 다르푸르24에 따르면 북다르푸르의 멜리트·알쿠마·움 카다다에 드론 공격이 있었다. 멜리트에서는 현지 취재원 두 명이 군 드론으로 추정했고, 한 취재원은 시골병원의 옛 어린이병동을 신속지원군(RSF)이 본부와 장비 창고로 쓰고 있었다고 전했다. 최소 두 곳에서 민간인 사망·부상이 보고됐으나 전체 규모는 확인되지 않았고, 움 카다다에서는 RSF 대원 여럿이 숨졌다는 전언이 있다.",
+              "published": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "Darfur24",
+                  "url": "https://darfur24.com/en/2026/12/11/drone-strikes-target-three-north-darfur-towns/",
+                  "title": "Drone Strikes Target Three North Darfur Towns"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "economy",
+      "part": "3. 경제",
+      "name": "경제",
+      "dashboard": [
+        {
+          "id": "kr",
+          "name": "한국",
+          "en": "KOREA",
+          "tables": [
+            {
+              "name": "주식시장·환율",
+              "rows": [
+                {
+                  "name": "코스피",
+                  "value": "5,064.32",
+                  "change": "-5.36% (-286.77)",
+                  "period": "2026-12-11 종가",
+                  "source": "서울경제",
+                  "url": "https://m.sedaily.com/article/20125694"
+                },
+                {
+                  "name": "코스닥",
+                  "value": "707.88",
+                  "change": "-3.53% (-25.90)",
+                  "period": "2026-12-11 종가",
+                  "source": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/economy/others/20261211/kospi-plunges-over-5-as-wall-street-sell-off-broadens"
+                },
+                {
+                  "name": "원/달러 환율",
+                  "value": "1,327.7원",
+                  "change": "+6.5원 (+0.49%)",
+                  "period": "2026-12-11 15:30 주간거래 종가",
+                  "source": "아시아경제",
+                  "url": "https://view.asiae.co.kr/article/2026121116151673173"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us",
+          "name": "미국",
+          "en": "UNITED STATES",
+          "tables": [
+            {
+              "name": "주식시장",
+              "rows": [
+                {
+                  "name": "S&P 500",
+                  "value": "7,046.57",
+                  "change": "-2.91% (-211.50)",
+                  "period": "2026-12-10 종가",
+                  "source": "AP (TV News Check)",
+                  "url": "https://tvnewscheck.com/business/article/dow-drops-1587-nasdaq-sinks-729-sp-500-loses-212/"
+                },
+                {
+                  "name": "다우존스",
+                  "value": "49,148.59",
+                  "change": "-3.13% (-1,586.58)",
+                  "period": "2026-12-10 종가",
+                  "source": "AP (TV News Check)",
+                  "url": "https://tvnewscheck.com/business/article/dow-drops-1587-nasdaq-sinks-729-sp-500-loses-212/"
+                },
+                {
+                  "name": "나스닥 종합",
+                  "value": "23,334.34",
+                  "change": "-3.03% (-729.04)",
+                  "period": "2026-12-10 종가",
+                  "source": "AP (TV News Check)",
+                  "url": "https://tvnewscheck.com/business/article/dow-drops-1587-nasdaq-sinks-729-sp-500-loses-212/"
+                },
+                {
+                  "name": "러셀 2000",
+                  "value": "2,653.03",
+                  "change": "-2.99% (-81.83)",
+                  "period": "2026-12-10 종가",
+                  "source": "CEO Economy",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-10"
+                },
+                {
+                  "name": "VIX",
+                  "value": "26.23",
+                  "change": "+26.53% (+5.50)",
+                  "period": "2026-12-10 종가",
+                  "source": "CEO Economy",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-10"
+                },
+                {
+                  "name": "미 국채 10년물 금리",
+                  "value": "4.92%",
+                  "change": "장중 최고 4.99%에서 하락",
+                  "period": "2026-12-10 종가",
+                  "source": "AP (TV News Check)",
+                  "url": "https://tvnewscheck.com/business/article/dow-drops-1587-nasdaq-sinks-729-sp-500-loses-212/"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "헤드라인",
+          "items": [
+            {
+              "title_ko": "기술주 추가 매도…AI 투자 불안에 아시아 증시 동반 급락·유럽 선물 약세",
+              "title_orig": "Further sell-off in tech stocks as anxiety grows over the future of AI",
+              "summary": "금요일 아시아 증시가 일제히 급락해 닛케이는 3%대 후반, 코스피와 대만 가권지수는 5%대 하락했고 유럽 증시 선물도 약세를 보였다. 미 11월 소비자물가 3.7%로 추가 금리 인상 기대가 굳어진 데다 AI 인프라 자금 조달 우려가 겹쳤고 엔비디아가 5.5% 떨어졌다. 브렌트유는 87달러 선으로 내렸고 비트코인은 4만7천 달러 아래로 밀렸다.",
+              "published": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/11/further-sell-off-in-tech-stocks-as-anxiety-grows-over-the-future-of-ai",
+                  "title": "Further sell-off in tech stocks as anxiety grows over the future of AI"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "한국 주식시장",
+          "items": [
+            {
+              "title_ko": "5% 폭락한 코스피, 외국인 2.5조 ‘팔자’에 5060선 추락",
+              "title_orig": "5% 폭락한 코스피, 외국인 2.5조 ‘팔자’에 5060선 추락 [마켓시그널]",
+              "summary": "코스피는 시초가 5,139.76에서 출발해 오전 9시 7분 KOSPI200 선물이 5% 넘게 빠지며 매도 사이드카가 발동됐고, 5,064.32에 마감했다. 12월 4일 이후 처음 나온 사이드카다. 개인이 2조 원대를 순매수했지만 외국인·기관 매도를 막지 못했다.",
+              "published": "2026-12-11",
+              "update": true,
+              "figure": "코스피 5,064.32(-5.36%), 코스닥 707.88(-3.53%)",
+              "links": [
+                {
+                  "outlet": "서울경제",
+                  "url": "https://m.sedaily.com/article/20125694",
+                  "title": "5% 폭락한 코스피, 외국인 2.5조 ‘팔자’에 5060선 추락 [마켓시그널]"
+                }
+              ]
+            },
+            {
+              "title_ko": "외국인 2조7천억 순매도…코스피 5.4% 폭락, 환율 1327.7원",
+              "title_orig": "“외국인 2조7000억 던졌다”…코스피 5.4% 폭락, 5000선도 위태",
+              "summary": "외국인이 코스피에서 2조6,918억 원, 기관이 5,392억 원을 팔았고 개인이 2조3,549억 원을 사들였다. 원/달러 환율은 주간 종가 1,327.7원으로 6.5원 올랐으며, 삼성전자가 5.89%(17만5,900원), SK하이닉스가 8.12%(116만5,000원) 떨어졌다. 미 AI 데이터센터 공사 중단 소식과 필라델피아반도체지수 4.69% 급락, 물가 부담에 따른 긴축 우려가 하락 이유로 거론됐다.",
+              "published": "2026-12-11",
+              "update": true,
+              "figure": "외국인 -2조6,918억 원, 환율 1,327.7원(+6.5원)",
+              "links": [
+                {
+                  "outlet": "디지털데일리",
+                  "url": "https://www.ddaily.co.kr/page/view/2026121115522811536",
+                  "title": "“외국인 2조7000억 던졌다”…코스피 5.4% 폭락, 5000선도 위태"
+                }
+              ]
+            },
+            {
+              "title_ko": "[마감시황] ‘검은 금요일’ 코스피 5.36% 폭락…5064.32 마감",
+              "title_orig": "[마감시황] '검은 금요일' 코스피 5.36% 폭락…5064.32 마감",
+              "summary": "반도체와 소재·부품·장비주가 낙폭을 키웠고 삼성전기가 8.21%, SK스퀘어가 8.60% 하락했다. 대신증권은 외국인이 7거래일 연속 순매도했다고 설명했고 키움증권은 악재가 반복되며 투자자들이 부정적 뉴스에 더 민감해졌다고 분석했다. 시장에는 내년 1월 연준의 추가 인상 가능성이 80.4% 반영된 것으로 전해졌다.",
+              "published": "2026-12-11",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261211000660",
+                  "title": "[마감시황] '검은 금요일' 코스피 5.36% 폭락…5064.32 마감"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "미국 주식시장",
+          "items": [
+            {
+              "title_ko": "다우 1,587포인트 급락·나스닥 729포인트 하락…10일 뉴욕증시 3% 안팎 마감",
+              "title_orig": "Dow Drops 1,587; Nasdaq Sinks 729; S&P 500 Loses 212",
+              "summary": "10일 뉴욕증시는 S&P 500이 7,046.57(-2.9%), 다우가 49,148.59(-3.1%), 나스닥이 23,334.34(-3.0%)로 마감했다. 연준의 금리 인상과 AI 투자 자금 조달 우려가 겹친 하락으로, 10년물 국채금리는 장중 4.99%까지 올랐다가 4.92%로 내려왔다.",
+              "published": "2026-12-10",
+              "update": true,
+              "figure": "10년물 4.92% (2026-12-10 종가)",
+              "source": "AP",
+              "links": [
+                {
+                  "outlet": "TV News Check",
+                  "url": "https://tvnewscheck.com/business/article/dow-drops-1587-nasdaq-sinks-729-sp-500-loses-212/",
+                  "title": "Dow Drops 1,587; Nasdaq Sinks 729; S&P 500 Loses 212"
+                }
+              ]
+            },
+            {
+              "title_ko": "뉴욕증시 3% 안팎 급락…11개 업종 전부 하락, 달러지수 1% 상승",
+              "title_orig": "AI 데이터센터 자금난 우려…뉴욕증시 일제히 3% 안팎 급락-[글로벌 마감 시황]",
+              "summary": "S&P 500의 11개 업종이 모두 내려 기술주가 3.8%, 산업재가 3.6% 하락했고 필라델피아반도체지수는 4.69% 급락했다. 다우는 지난달 23일 이후 처음 5만선 밑으로 내려갔다. 달러지수는 1% 올라 작년 3월 이후 최고 수준이고 금 선물은 2.18%, 비트코인은 5.68% 하락했다.",
+              "published": "2026-12-11",
+              "update": true,
+              "figure": "필라델피아반도체 -4.69%, 달러지수 +1%",
+              "links": [
+                {
+                  "outlet": "한국경제TV",
+                  "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110012",
+                  "title": "AI 데이터센터 자금난 우려…뉴욕증시 일제히 3% 안팎 급락-[글로벌 마감 시황]"
+                }
+              ]
+            },
+            {
+              "title_ko": "뉴욕증시, AI·인플레이션·긴축 삼중고에 급락…나스닥 3.03%↓",
+              "title_orig": "뉴욕증시, AIㆍ인플레이션ㆍ긴축 삼중고에 급락⋯나스닥 3.03%↓ [상보]",
+              "summary": "종목별로는 엔비디아가 5.46%, 샌디스크가 8.54%, 인텔이 7.42%, 마이크론이 3.97%, 마이크로소프트가 3.56%, 애플이 3.08% 내렸다. 전날 급등했던 마이크론이 하루 만에 하락으로 돌아선 점이 눈에 띈다.",
+              "published": "2026-12-11",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "이투데이",
+                  "url": "https://www.etoday.co.kr/news/view/2659625",
+                  "title": "뉴욕증시, AIㆍ인플레이션ㆍ긴축 삼중고에 급락⋯나스닥 3.03%↓ [상보]"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "주요 기업",
+          "items": [
+            {
+              "title_ko": "‘18만 전자’·‘120만 닉스’ 동반 붕괴…AI 부채 우려에 직격탄",
+              "title_orig": "‘18만 전자’·‘120만 닉스’ 동반 붕괴…AI 부채 우려에 직격탄 [종목 Pick]",
+              "summary": "전날 오른 삼성전자와 SK하이닉스가 11일 장 초반 각각 18만 원, 120만 원 선을 내줬고 마감 때는 삼성전자 -5.89%(17만5,900원), SK하이닉스 -8.12%(116만5,000원)로 낙폭이 커졌다. 증권가에서는 HBM·서버 D램 수요가 여전히 강해 과매도라는 시각도 나왔다.",
+              "published": "2026-12-11",
+              "update": true,
+              "figure": "삼성전자 17만5,900원(-5.89%), SK하이닉스 116만5,000원(-8.12%) (종가는 서울경제·아이뉴스24 기준)",
+              "links": [
+                {
+                  "outlet": "헤럴드경제",
+                  "url": "https://biz.heraldcorp.com/article/10966468",
+                  "title": "‘18만 전자’·‘120만 닉스’ 동반 붕괴…AI 부채 우려에 직격탄 [종목 Pick]"
+                }
+              ]
+            },
+            {
+              "title_ko": "은행주도 급락…하나금융 9%대, 신한지주 6%대 하락",
+              "title_orig": "파랗게 질린 코스피 5.36% 급락⋯외인·기관 동반 이탈",
+              "summary": "코스피가 급락하자 차익실현 매물이 몰린 은행주가 크게 내려 하나금융지주 -9.16%, 신한지주 -6.78%, KB금융 -6.40%, 우리금융지주 -5.82%를 기록했다. 삼성전기(-8.21%)와 삼성생명(-6.95%)의 낙폭도 컸고 시장에서는 증안펀드 집행 가능성에 관심이 쏠렸다. 코스닥에서는 주성엔지니어링이 9.33%, 에코프로가 6.29% 내렸다.",
+              "published": "2026-12-11",
+              "figure": "하나금융 -9.16%",
+              "links": [
+                {
+                  "outlet": "아이뉴스24",
+                  "url": "https://www.inews24.com/view/2036576",
+                  "title": "파랗게 질린 코스피 5.36% 급락⋯외인·기관 동반 이탈"
+                }
+              ]
+            },
+            {
+              "title_ko": "로언 디지털, 텍사스 300MW 데이터센터 공사 중단…ERCOT 감사로 AI 사업 18건 연기",
+              "title_orig": "AI 투자 어쩌나 공포 덮친 이유가…미국서 또 악재 터졌다",
+              "summary": "데이터센터 개발사 로언 디지털 인프라가 전력망 연결 지연을 이유로 텍사스주 템플의 300MW급 데이터센터 공사를 멈췄다. 텍사스 전력망 운영기관 ERCOT는 주지사 지시로 감사를 벌이며 AI 관련 사업 18건(약 11GW)을 연기했고, 공공요금위원회는 17일 감사 결과를 검토한다. 엔스케일의 웨스트버지니아 앤트로픽 데이터센터 중단에 이어 AI 인프라 악재가 이어졌다.",
+              "published": "2026-12-11",
+              "figure": "300MW, 11GW(18건)",
+              "links": [
+                {
+                  "outlet": "한국경제",
+                  "url": "https://hankyung.com/article/2026121138777",
+                  "title": "AI 투자 어쩌나 공포 덮친 이유가…미국서 또 악재 터졌다"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "stocks",
+      "part": "4. 주식",
+      "name": "주식",
+      "groups": [],
+      "note": "",
+      "dashboard": [
+        {
+          "id": "core",
+          "name": "해외투자(코어)",
+          "tables": []
+        },
+        {
+          "id": "hedge",
+          "name": "해외투자(헤지 및 방어)",
+          "tables": []
+        },
+        {
+          "id": "isa",
+          "name": "국내투자(ISA)",
+          "tables": []
+        },
+        {
+          "id": "reserve",
+          "name": "국내투자(예비자금)",
+          "tables": []
+        },
+        {
+          "id": "pension",
+          "name": "국내투자(연금저축)",
+          "tables": []
+        },
+        {
+          "id": "irp",
+          "name": "국내투자(IRP)",
+          "tables": []
+        },
+        {
+          "id": "etf",
+          "name": "주요 ETF",
+          "tables": []
+        },
+        {
+          "id": "crypto",
+          "name": "가상화폐",
+          "tables": []
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "part": "5. 기술과학",
+      "name": "기술과학",
+      "groups": [
+        {
+          "name": "주요 기사",
+          "items": [
+            {
+              "title_ko": "마이크로소프트, 실제 공격 중인 또 다른 IIS 원격코드실행 결함에 긴급 패치",
+              "title_orig": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+              "summary": "마이크로소프트가 NemesIIS와 별개인 IIS 결함 CVE-2026-105519(CVSS 8.1)에 정기 주기를 벗어난 긴급 보안 업데이트를 내놨고, 미 CISA는 이를 악용 확인 목록에 올려 연방 기관에 13일까지 패치하라고 했다. 이 결함은 ASP.NET 폼 인증과 설정 기반 접근 제한을 쓰는 IIS에서 조작된 요청 하나로 인증 없이 제한을 우회하거나 원격 코드를 실행할 수 있게 한다. Censys는 폼 인증 로그인을 노출한 IIS 호스트가 약 7만 2천 대라고 추정했고, Huntress는 NemesIIS로 10일까지 약 3,250대 서버가 피해를 입었다고 집계했다.",
+              "published": "2026-12-11",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Hacker News",
+                  "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+                  "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability"
+                }
+              ]
+            },
+            {
+              "title_ko": "엔비디아 젠슨 황, 중국 칩 유출 방지책 발표…시스템 소유권 유지·위치 검증",
+              "title_orig": "Nvidia's Huang announces new safeguards to prevent chip transfers to China",
+              "summary": "젠슨 황 CEO는 하원 정보위원회 비공개 청문회를 앞두고 낸 서면 발언에서, 클라우드 고객에게 칩을 파는 대신 엔비디아가 소유한 완성형 시스템을 공급하겠다고 밝혔다. 주기적 현장 점검과 GPU 신원·위치 확인 기술을 도입하고, 클라우드 사업자에게 최종 사용자 공개와 필요한 미 정부 허가 취득을 요구하며 베라 루빈 시스템부터 바로 적용한다. 의원들은 싱가포르 메가스피드 사건 등을 들어 비판을 이어갔다.",
+              "published": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china",
+                  "title": "Nvidia's Huang announces new safeguards to prevent chip transfers to China"
+                }
+              ]
+            },
+            {
+              "title_ko": "앤트로픽, 선제형 AI 에이전트 ‘클로드 듀엣’ 한국 포함 150개국 출시",
+              "title_orig": "Anthropic rolls out AI agent Claude Duet in 150 nations, including S. Korea",
+              "summary": "앤트로픽이 이메일·캘린더 등 연결된 도구를 하루 종일 살피다가 요청이 없어도 작업을 먼저 처리하는 독립 앱 ‘클로드 듀엣’을 한국 등 150여 개국에 내놨다. 프로·맥스·울트라·팀 요금제에 포함되며 한국 출시일은 12월 11일이다. 메타가 전날 한국에서 AI 에이전트 ‘뮤즈’를 공개했고 오픈AI도 이달 초 ‘닷츠’를 선보여 에이전트 경쟁이 거세지고 있다.",
+              "published": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/business/20261211/anthropic-rolls-out-ai-agent-claude-duet-in-150-nations-including-s-korea",
+                  "title": "Anthropic rolls out AI agent Claude Duet in 150 nations, including S. Korea"
+                }
+              ]
+            },
+            {
+              "title_ko": "휴머노이드 로봇, 개발에서 양산 경쟁으로…CES 2027 키워드는 ‘규모’",
+              "title_orig": "Humanoid Robots Shift From Development to Mass Production at CES 2027",
+              "summary": "휴머노이드 로봇 업계가 기술 개발 단계를 넘어 대량 생산과 초기 시장 선점 경쟁으로 옮겨가고 있다. 2027년 1월 6일 개막하는 CES에서 삼성전자는 첫 휴머노이드를, LG전자는 두 발로 걷는 클로이드를 선보일 예정이다. 소비자기술협회는 로봇·AI·헬스케어·모빌리티·우주를 5대 유망 기술로 꼽았고, 로봇·AI·디지털 헬스가 혁신상 출품작의 25%로 역대 최대다.",
+              "published": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/business/2026/12/11/humanoid-robots-shift-from-development-to-mass-production",
+                  "title": "Humanoid Robots Shift From Development to Mass Production at CES 2027"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

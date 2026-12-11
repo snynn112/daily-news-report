@@ -22,5 +22,16 @@
       "제외: 06:30 KST 이전 게시 기사(Costa EU 예산 협상 연기 Euronews 12/10 21:58 KST, 체르니히우 사상자 확정 Kyiv Independent 12/10, 튀르키예 기자 선고, 호주 골드코스트 가해자 정정 The Nightly 12/9, 국회 앞 분신 후속, 인도 코레일 합의 후속은 새 사실 약함). 헝가리 정보기관 불법 감시는 AP 재게재만 확인돼 제외. 임시국회 연장·감세법안 후속, 일본은행 12월 인상 전망, 서유럽 독일 연방의회 장기요양 개편 표결(오늘 17:00 KST 예정) 등은 본문 미확인·결과 미반영으로 제외. 인도네시아 부통령 선출 결과·12/11 코스피 마감값은 확인 못 함(장중 수치만 사용). 서유럽은 아침 이후 새 기사를 확인하지 못해 4개 그룹 모두 빈 그룹",
       "열리지 않은 주소(재시도 안 함): Nikkei·Bloomberg·Jiji·Yahoo 재게재(robots), nate.com, Tempo, BusinessWorld, ANI·franceinfo·CNews. 닛케이 링크는 검색 결과 제목 확인분이며 본문 수치는 8and.jp 본문 기준. 비주류 매체(8and, Statesman, ANI, h.ua, UNN, Fixed Income News)는 보강 매체 부재로 사용. 모든 섹션·그룹 note는 빈 문자열"
     ]
+  },
+  "part3": {
+    "status": "partial",
+    "startedAt": "2026-12-11T15:27:00+09:00",
+    "finishedAt": "2026-12-11T15:33:59+09:00",
+    "notes": [
+      "기준: reports/2026-12-11.json(Morning) generatedAt 06:30 KST. 금요일, 보조 에이전트 없이 extended 검색 36회(상한 40)",
+      "새 기사 6건, 업데이트 8건, 빈 그룹 3개(중남미·중동·아프리카 사회 및 문화). 그룹별: 중남미 3·2·0·2, 중동 1·1·0·1, 아프리카 1·1·0·2",
+      "제외: 06:30 KST 이전 게시 또는 Morning 기사와 같은 사실(바이도아 교전·레바논 헤즈볼라 시위·하레디 징집 협상 후속·아락치 바그다드 방문·라마포사 사퇴 일축·파라과이 폭풍·멕시코 관세 mañanera 요약(날짜 표기 불일치)·베네수엘라 5차 협상(게시 시각 불명)). 가자 지구 11일 공습 사망 2명은 단독 재게재 출처만 확인돼 제외. 페루 외무장관 불신임 표결 결과(현지 11일 09:00)와 쿠바 공산당 12차 전원회의(11~12일) 결과는 작성 시점 전이라 미반영",
+      "출처 메모: 콜롬비아 드론 공격 체포 소식은 Reuters 원문 주소를 확인하지 못해 El Espectador 기사를 전한 Pulzo를 사용. 유가는 Reuters 기사를 실은 Business Recorder 사용. 다르푸르 드론 공격은 Darfur24 단독 보도라 현지 취재원 표현으로 한정. 열리지 않은 주소: Khaleej Times 라이브(client_error), NPR(robots), Nation Africa(robots), Hiiraan(client_error), Mexico News Daily(날짜 불일치). 모든 섹션·그룹 note는 빈 문자열"
+    ]
   }
 }

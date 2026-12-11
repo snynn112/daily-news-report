@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-11",
+  "part1": {
+    "status": "partial",
+    "startedAt": "2026-12-11T14:31:00+09:00",
+    "finishedAt": "2026-12-11T14:40:55+09:00",
+    "notes": [
+      "새 기사 1건(중국 경제), 업데이트 1건(미국 경제 뉴욕증시 마감), 빈 그룹 6개. 그룹별: 중국 0·1·0·0, 미국 0·1·0·0",
+      "기준: reports/2026-12-11.json(Morning) generatedAt 06:30 KST. 금요일, extended 검색 15회(상한), 보조 에이전트 미사용",
+      "중국: SCMP 11일 오전장 마감 시점 시황(항셍 -1.0%, CSI300 -1.2%, STAR50 -3.6%)만 채택. 본토 마감(16:00 KST)은 작성 시점 전이라 미반영. 상무부 NDAA 대응 발언(12/10 저녁, 06:30 KST 이전 보도, 단독 출처 Thailand Business News)·CEWC 상세 해설(국영 Beijing Review·Xinhua 계열만)·TMGM(FXStreet 계열)·Finimize·thelibraryestate 시황·완커 후속(검색 결과가 2025년 기사뿐)은 제외. 정치·사회·사건사고는 Morning 이후 새 소식 확인 못 함",
+      "미국: 12/10 뉴욕증시 종가(Xinhua 12/11 06:40 KST 송고)는 Morning의 장중 낙폭 항목에 대한 마감 업데이트로 채택하고 트럼프 연준 비난 게시물(Mediaite, 04:59 KST 보도)을 함께 묶음. 종가는 Xinhua 단독 수치(Reuters 원문은 Yahoo 재게재라 제외, Quartz는 장중 기사, CNBC 열리지 않음). 상원 임시예산안 표결은 미 동부 12/11(금) 예정이라 결과 미반영(Al Jazeera 12/11 기사에 새 사실 없음). 사회·사건사고 12/10~11 새 소식 확인 못 함",
+      "열리지 않은 주소: cnbc.com 라이브, The Standard HK 척 사건 2건(PROVENANCE_REQUIRED·재시도 안 함: 미국 내 중국인 이민자 요리사 피살 후 트럼프-시진핑 통화 언급·장례 12/18 소식은 확인 못 해 제외), english.anhuinews.com·bjreview.com.cn(리다이렉트), futunn(JS). 모든 섹션·그룹 note는 빈 문자열"
+    ]
+  }
+}

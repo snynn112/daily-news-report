@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-11",
+  "edition": "evening",
+  "part": 1,
+  "generatedAt": "2026-12-11T14:40:55+09:00",
+  "sections": [
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "홍콩·중국 증시 11일 오전 동반 약세…STAR 50 3.6% 급락",
+              "title_orig": "Hong Kong stocks slide as turmoil in US equities underscores AI financing jitters",
+              "summary": "11일 오전장 마감 시점에 항셍지수는 1% 내린 22,190.36으로 11월 25일 이후 가장 낮은 종가를 향했고, 본토에서는 CSI 300이 1.2%, 과학혁신판 STAR 50이 3.6% 밀렸다. SCMP는 미국 증시의 급락, AI 인프라 투자가 지속될 수 있을지에 대한 의구심, 연준이 금리 인상을 이어갈 것이라는 기대를 낙폭의 배경으로 꼽았다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-11",
+              "figure": "항셍 22,190.36(-1.0%), CSI 300 -1.2%, STAR 50 -3.6% (12월 11일 오전장 마감 시점)",
+              "source": "South China Morning Post",
+              "links": [
+                {
+                  "outlet": "South China Morning Post",
+                  "url": "https://www.scmp.com/business/china-business/article/3377666/hong-kong-stocks-slide-turmoil-us-equities-underscores-ai-financing-jitters",
+                  "title": "Hong Kong stocks slide as turmoil in US equities underscores AI financing jitters"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "뉴욕증시 10일 3% 안팎 급락 마감…다우 1,586포인트↓, 트럼프는 연준 맹비난",
+              "title_orig": "U.S. stocks tumble as AI financing fears, rate worries hit Wall Street",
+              "summary": "아침 보도에서 장중 1,300포인트대 낙폭이던 다우지수는 10일 마감 기준 1,586.58포인트(3.13%) 내린 49,148.59로 끝났고, S&P 500은 2.91%, 나스닥은 3.03% 하락해 11개 업종이 모두 약세였다. 엔비디아 후원을 받는 데이터센터 업체 엔스케일이 웨스트버지니아 캠퍼스 공사를 줄이겠다고 밝히며 AI 투자 자금 조달 우려가 커졌고, 연준의 추가 인상 전망과 11월 물가도 부담이 됐다. 트럼프 대통령은 소셜미디어에 연준 금리 정책이 증시를 끌어내렸다며 '미친 짓'이라고 비난했다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-10",
+              "update": true,
+              "figure": "다우 49,148.59(-3.13%), S&P 500 7,046.57(-2.91%), 나스닥 23,334.34(-3.03%) (12월 10일 종가)",
+              "source": "Xinhua 집계",
+              "links": [
+                {
+                  "outlet": "Xinhua",
+                  "url": "https://english.news.cn/20261211/923eb13feb1a494c890b386ee78bd46e/c.html",
+                  "title": "U.S. stocks tumble as AI financing fears, rate worries hit Wall Street"
+                },
+                {
+                  "outlet": "Mediaite",
+                  "url": "https://www.mediaite.com/media/news/trump-blames-the-fed-for-driving-down-the-stock-market-claims-its-as-if-they-want-to-see-our-country-do-badly/",
+                  "title": "Trump Blames The Fed For Driving Down The Stock Market, Claims It's as if 'They Want To See Our Country Do Badly'"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

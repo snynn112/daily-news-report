@@ -12,5 +12,21 @@
       "열리지 않은 주소(재시도 안 함): ifeng 닝보 화재, harbin.gov.cn(robots), usnews·nbcnews·npr(robots), thehill·cnbc·washingtonpost·washingtontimes·france24, scotusblog·timeslive·govexec 일부·Al Jazeera 저작권청 기사(PROVENANCE_REQUIRED), asiasociety(robots), guancha. 모든 섹션·그룹 note는 빈 문자열",
       "후속 권장: 12-14~15 마이애미 G20과 15일 트럼프-시진핑 만찬·1-10 무역휴전 만료, 12-14 하원 규칙위원회 NDAA 재논의·항공안전법안 하원 처리, 상원 농업법 처리, 12-18 TPS 대법원 답변 기한, 12-12~15 중국 중동부 폭설·한파, 12-15 중국 11월 활동지표, 완커 사채 협상, 세르비아 폭발 원인 조사, 밀워키 총격 수사(혐오범죄 여부)"
     ]
+  },
+  "part2": {
+    "status": "partial",
+    "startedAt": "2026-12-13T04:49:00+09:00",
+    "finishedAt": "2026-12-13T05:06:27+09:00",
+    "notes": [
+      "3개 섹션(아태·동유럽·서유럽) 12개 그룹, 기사 34건, 링크 39개, 빈 그룹 1(동유럽 사회 및 문화). 그룹별: 아태 8·3·4·6, 동유럽 3·1·0·1, 서유럽 5·1·1·1. 3건 미만 그룹 6개(동유럽 경제·사회·사건사고, 서유럽 경제·사회·사건사고)라 status partial. 최다 도메인 news.ksb.co.jp 7링크(약 18%)로 25% 기준 충족",
+      "조사: 보조 에이전트 3개(일본 / 한국·나머지 아태·동유럽 / 서유럽) extended 각 35회 안팎, 본 작업 2차 extended 20회와 열람. 보조 에이전트 보고 중 본 작업이 본문을 직접 다시 연 것: 세르비아 폭발(CBS·ABC·Al Jazeera), 러·우 휴전(Al Jazeera 12-12), 프랑스 불신임(TRT Français·Echos Plus), 폴란드 G20(Notes from Poland), KSB 신주쿠 기사. 나머지(NHK·KSB·홋카이도신문·웨더뉴스·뉴스핌·시대일보·SBS Biz·NK News·JoongAng·Korea Times·Nippon.com·ABC 호주·Khaosod·Seoul Economic Daily·Hurriyet·Tagesspiegel·ITV·Euronews·연방의회·Irish Times)는 보조 에이전트가 본문을 열어 확인한 사실을 사용",
+      "일본: 다카이치 내각 지지율 조사는 12-11 이후 게시분을 찾지 못해 제외(최신은 JNN 12-5~6 조사로 기간 초과). 일은 정책회의(12-17~18)·11월 기업물가는 12-10 게시라 제외. 닛케이 평균 2,249엔 급락은 Tokyo News Media 단독이라 제외(닛케이·요미우리·지지는 robots 차단). 닛칸겐다이 역전 가결 비판 기사는 타블로이드성이라 제외. 겐다이·슈칸분슌 세키 문과상 의혹은 창 밖",
+      "한국: 연준 인상·한은 압박(Korea Times 12-10), 코레일 파업 타결(12-10), 리얼미터(12-7) 기간 초과로 제외. 한국 문화는 Medium 다이제스트뿐이라 제외. 코스피 기사의 외국인 순매도 수치는 매체별로 달라(비즈니스코리아 2.69조, SEDaily 2.7조) 본문에서 뺌",
+      "기타 아태(인도·동남아·대만·뉴질랜드·파키스탄)는 12-11 이후 신뢰 매체 기사를 찾지 못함. 호주 RBA 동결(12-8)·RBNZ 인상(12-9) 기간 초과. 호주 MYEFO 적자·성장률 수치는 투자정보 사이트에만 있어 제외",
+      "동유럽: 폴란드·체코·헝가리·루마니아 12-11 이후 개별 기사 거의 없음. 튀르키예 외즐 면책특권 해제 요청(Hurriyet 12-9), 에르도안 테러 없는 튀르키예(12-8), 중앙은행 36% 동결(Turkish Minute 12-10), Al Jazeera 평화협상(12-10) 기간 초과. RRI 루마니아 뉴스플래시(PNRR 20억 유로 보류 등)는 다이제스트 형식이라 제외. 키이우 차량 폭탄·자포리자 버스 드론 공격(25명 이상 사망)은 Al Jazeera 한 기사 안에만 있어 별도 항목으로 쓰지 않음",
+      "서유럽: ECB 17일 인상 전망은 Reuters 기사의 지역 라디오 재게재(WKZO)뿐이라 제외. BoE 로이터 조사(12-10)·네덜란드 예산(NOS 12-10)·와이어카드 구형(12-10)·독일 ARD-DeutschlandTrend(12-3)·YouGov 영국 지지율(12-8) 기간 초과. 유럽의회 14~17일 본회의 안내(12-10)는 기간 밖이라 제외. 바덴뷔르템베르크 호우 경보는 지역 매체 경보 기사라 제외. 푸지데몬·카나리아 이주민·프랑스 해군 코카인·음바페·EU 전자담배세는 Euronews 영상 페이지가 PROVENANCE_REQUIRED로 열리지 않아 제외. 영국 NHS·이민·교육, 프랑스 파업·물가, 독일 물가·주거는 12-11 이후 기사를 찾지 못함",
+      "열리지 않은 주소(재시도 안 함): RTE 세르비아, Morningstar, France 24·franceinfo·Ouest-France(robots), The Local(PROVENANCE_REQUIRED), Japan Times·Nikkei·Jiji·Yomiuri·Bloomberg 등. 모든 섹션·그룹 note는 빈 문자열",
+      "후속 권장: 14일 프랑스 국민의회 불신임안 표결, 14일 일본 참의원 본회의 소비 감세 법안 표결·13~15일 G20 마이애미, 14일 헌재 재판관회의(대법원장 탄핵), 14일 리얼미터·15~16일 러·우 포로 교환, 15일 아일랜드 워터퍼드 심리, 17일 ECB·BoE·BOJ(17~18일) 결정과 독일 연방의회 예비군법 표결, 세르비아 폭발 사망자 집계·원인 조사"
+    ]
   }
 }

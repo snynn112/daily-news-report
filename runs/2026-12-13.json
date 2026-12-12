@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-13",
+  "part1": {
+    "status": "partial",
+    "startedAt": "2026-12-13T04:13:00+09:00",
+    "finishedAt": "2026-12-13T04:29:36+09:00",
+    "notes": [
+      "2개 섹션(중국·미국) 8개 그룹, 기사 24건, 링크 27개, 빈 그룹 0. 그룹별: 중국 5·3·1·2, 미국 5·3·3·2. 3건 미만 그룹 1개: 중국 사회 및 문화(1). 최다 도메인 abcnews.com 3링크(약 11%)로 25% 기준 충족. status 는 3건 미만 그룹이 있어 partial 로 기록",
+      "조사: 보조 에이전트 2개(중국 / 미국·캐나다) extended 각 40회, 본 작업 2차 extended 20회와 열람 약 40회. 보조 에이전트 보고의 핵심 사실은 본 작업이 본문을 다시 열어 확인(Caixin·China Daily·21jingji·Yicai·ChinaNews·The Paper·CNA·Irish Times·Taipei Times·Sowetan·Business Recorder·Al Jazeera·PBS·ABC·Axios·Roll Call·IBTimes·Spokesman·Colorado Politics·Marshall Project·Fortune·Weather Channel 등)",
+      "중국: 완커 22MTN004 사채권자 투표 기사는 신뢰 매체 2026년 원문을 못 찾았고(열린 Yicai Global 기사는 2025-12-23자) 보조 에이전트가 낸 iux24·163 포털 기사는 2025년 건과 혼동 가능성이 있어 제외. 루샤오칭 조사는 Caixin·신화로, 중앙경제공작회의는 China Daily·Caixin(유료본문 일부만 확인)으로 확인하고 요약은 China Daily 사실과 분석가 발언 위주. 제외: 기율위 일주일 6명 조사(신랑 포털 재게재), 미 배터리 232 조사(지역 방송사 재게재뿐), 곡물 생산량·위안화 고시환율(다이제스트 단독), 중앙기상대·교통부 한파 대응(China Daily 국영 단독이라 제외), 트럼프-시진핑 마이애미 만찬·'포괄 합의 없음'(NationPress·IANS 재게재와 Reuters 원문 미열림), 닝보 화재 후속(ifeng 열리지 않음, 어제 보도), 대만 라이칭더 계획(중국 국내 뉴스 아님). 사회 및 문화는 고령화·보건·인권 12-11~13 신규 신뢰 매체 기사를 찾지 못해 1건만 사용. 하얼빈 병든 돼지 건은 시 당국 발표와 澎湃 보도 위주로 업체명 확인 못 함. 세르비아 폭발 중국인 피해는 알자지라(중국대사관 인용 14명)만 사용, 신화는 20여 명 부상으로 수치가 달라 제외",
+      "미국·캐나다: 12-11 상원 최종 82-14 통과는 IBTimes(Reuters 기반)에만 수치가 있고 PBS는 표수 미기재, 서명일은 PBS 기준 12-12(IBTimes는 12-11로 적어 불일치, PBS 따름). 저작권청 조항은 U.S. News·Al Jazeera 원문이 열리지 않아 IBTimes UK 단독. 제외: Emerson 트럼프 지지율 35%(12-10 게시, 48시간 초과; 12-11 이후 신규 여론조사 미확인), 하원 NDAA·FISA 규칙 197-224 수치(Center Square 재게재 Brushwood만), 트럼프-시진핑 만찬(원문 미열림), 베네수엘라 TPS 대법원 임시 정지(SCOTUSblog 미열림·2차 요약만), 밀워키 용의자 실명(미확인), 크리스마스이브 휴무 행정명령(govexec 미열림), 퀘벡 리비에르뒤루 화재·앨버타 오코톡스 충돌 사고(CTV 본문 없이 제목뿐), 트럼프 이란전 관련 하원 결의안(날짜 미확인), 캐나다 정치·경제·사회(12-11 이후 신규 기사 못 찾음, 카니 정보기관·BoC는 어제분 또는 기간 초과), 24/7 Wall St·Motley Fool·political.org·Around Prague(투자정보·요약 사이트). 유가 기사는 Reuters 기사를 실은 지역 신문(Lufkin Daily News)으로 확인. 항공안전법안 Roll Call 기사(12-10 저녁, 약 42시간 전)는 경계이나 사용",
+      "열리지 않은 주소(재시도 안 함): ifeng 닝보 화재, harbin.gov.cn(robots), usnews·nbcnews·npr(robots), thehill·cnbc·washingtonpost·washingtontimes·france24, scotusblog·timeslive·govexec 일부·Al Jazeera 저작권청 기사(PROVENANCE_REQUIRED), asiasociety(robots), guancha. 모든 섹션·그룹 note는 빈 문자열",
+      "후속 권장: 12-14~15 마이애미 G20과 15일 트럼프-시진핑 만찬·1-10 무역휴전 만료, 12-14 하원 규칙위원회 NDAA 재논의·항공안전법안 하원 처리, 상원 농업법 처리, 12-18 TPS 대법원 답변 기한, 12-12~15 중국 중동부 폭설·한파, 12-15 중국 11월 활동지표, 완커 사채 협상, 세르비아 폭발 원인 조사, 밀워키 총격 수사(혐오범죄 여부)"
+    ]
+  }
+}

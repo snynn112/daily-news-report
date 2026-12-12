@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-12",
+  "edition": "evening",
+  "part": 1,
+  "generatedAt": "2026-12-12T14:33:18+09:00",
+  "sections": [
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "중국 본토 증시 금요일 하락 마감… AI·반도체주 급락에 상하이종합 주간 0.3% 상승, CSI300은 0.4% 하락",
+              "title_orig": "China blue-chips register weekly loss as AI jitters hit tech",
+              "summary": "12월 11일 중국 증시는 미국 AI 업종의 자금조달 우려가 아시아 전반의 매도로 번지며 약세로 마감했다. 상하이종합지수는 0.7% 내린 3,629.10으로 마쳐 주간으로는 0.3% 올랐고, CSI300은 하루 0.7%·주간 0.4% 떨어졌다. 반도체 지수가 4% 급락하고 STAR50도 2.8% 내렸으며, 항셍지수는 0.9% 하락했으나 항셍테크지수는 0.3% 올랐다. 시티의 한 애널리스트는 이번 중앙경제공작회의가 '정책 푸시가 아닌 정책 풋'에 가깝다고 평가했다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-11",
+              "figure": "상하이종합 3,629.10 (-0.7%, 2026-12-11 종가)",
+              "source": "Reuters(Business Recorder 게재)",
+              "links": [
+                {
+                  "outlet": "Business Recorder",
+                  "url": "https://www.brecorder.com/news/40453267/china-blue-chips-register-weekly-loss-as-ai-jitters-hit-tech",
+                  "title": "China blue-chips register weekly loss as AI jitters hit tech"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "미 상원, 임시예산안 최종 가결 82대14… 셧다운 직전 통과, 내년 3월 19일까지 정부 재원 연장",
+              "title_orig": "Senate passes funding bill, averting government shutdown with hours to spare",
+              "summary": "아침 보도 이후 상원이 임시예산안 최종 표결에서 82대14로 법안을 가결해 자정 시한 직전에 셧다운을 피했다. 이 법안은 연방 정부 재원을 2027년 3월 19일까지 연장하고, 입법부·보훈 의료 등 일부 분야는 9월 30일까지 재원을 확정한다. 이제 트럼프 대통령의 서명만 남았으며, 서명 여부는 아직 보도되지 않았다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-11",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Fox News",
+                  "url": "https://www.foxnews.com/live-news/senate-house-votes-avoid-government-shutdown-midnight-deadline-12-11-26",
+                  "title": "Government shutdown averted as funding measure heads to Trump's desk"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,369 @@
+{
+ "date": "2026-12-12",
+ "edition": "evening",
+ "generatedAt": "2026-12-12T09:41:09+09:00",
+ "ok": 28,
+ "total": 28,
+ "dashboard": [
+  {
+   "id": "core",
+   "name": "해외투자(코어)",
+   "tables": [
+    {
+     "name": "시세",
+     "rows": [
+      {
+       "name": "SPYM · S&P500 (미국)",
+       "value": "$82.70",
+       "change": "+0.29% (+0.24)",
+       "period": "2026-12-11 종가",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/market-activity/etf/spym"
+      },
+      {
+       "name": "iShares S&P500 엔화헤지 (일본 상장·엔)",
+       "value": "367.7엔",
+       "change": "-3.03% (-11.5)",
+       "period": "2026-12-11 종가",
+       "source": "Yahoo!ファイナンス",
+       "url": "https://finance.yahoo.co.jp/quote/2563.T"
+      },
+      {
+       "name": "SPPE (독일 상장·유로)",
+       "source": "Deutsche Börse",
+       "url": "https://live.deutsche-boerse.com/en/etf/ie00byyw2v44",
+       "value": "17.19유로",
+       "change": "+0.00% (+0.00)",
+       "period": "2026-12-11 종가"
+      },
+      {
+       "name": "QQQM · 나스닥100 (미국)",
+       "value": "$263.72",
+       "change": "+1.23% (+3.21)",
+       "period": "2026-12-11 종가",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/market-activity/etf/qqqm"
+      },
+      {
+       "name": "SPMO · S&P500 모멘텀 (미국)",
+       "value": "$123.11",
+       "change": "+0.49% (+0.60)",
+       "period": "2026-12-11 종가",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/market-activity/etf/spmo"
+      },
+      {
+       "name": "SCHD · 미국 배당 (미국)",
+       "value": "$34.01",
+       "change": "-1.00% (-0.34)",
+       "period": "2026-12-11 종가",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/market-activity/etf/schd"
+      },
+      {
+       "name": "IDEV · 선진국 (미국)",
+       "value": "$84.94",
+       "change": "-0.01% (-0.01)",
+       "period": "2026-12-11 종가",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/market-activity/etf/idev"
+      },
+      {
+       "name": "IEMG · 신흥국 (미국)",
+       "value": "$70.05",
+       "change": "+0.49% (+0.34)",
+       "period": "2026-12-11 종가",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/market-activity/etf/iemg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hedge",
+   "name": "해외투자(헤지 및 방어)",
+   "tables": [
+    {
+     "name": "시세",
+     "rows": [
+      {
+       "name": "SGOV · 미국 초단기국채 0-3M (미국)",
+       "value": "$100.55",
+       "change": "+0.04% (+0.05)",
+       "period": "2026-12-11 종가",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/market-activity/etf/sgov"
+      },
+      {
+       "name": "VGLT · 미국 장기국채 (미국)",
+       "value": "$52.47",
+       "change": "+0.27% (+0.14)",
+       "period": "2026-12-11 종가",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/market-activity/etf/vglt"
+      },
+      {
+       "name": "금 99.99_1kg (KRX 금시장·원/g)",
+       "value": "156,960원/g",
+       "change": "-2.57% (-4,140)",
+       "period": "2026-12-11 종가",
+       "source": "네이버 증권(국내 금)",
+       "url": "https://m.stock.naver.com/marketindex/metals/M04020000"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "isa",
+   "name": "국내투자(ISA)",
+   "tables": [
+    {
+     "name": "시세",
+     "rows": [
+      {
+       "name": "TIGER 미국S&P500 (360750)",
+       "value": "23,095원",
+       "change": "-2.26% (-535)",
+       "period": "2026-12-11 종가",
+       "source": "네이버 증권",
+       "url": "https://finance.naver.com/item/main.naver?code=360750"
+      },
+      {
+       "name": "TIGER 미국나스닥100 (133690)",
+       "value": "151,275원",
+       "change": "-2.40% (-3,725)",
+       "period": "2026-12-11 종가",
+       "source": "네이버 증권",
+       "url": "https://finance.naver.com/item/main.naver?code=133690"
+      },
+      {
+       "name": "TIGER 미국배당다우존스 (458730)",
+       "value": "14,520원",
+       "change": "-1.39% (-205)",
+       "period": "2026-12-11 종가",
+       "source": "네이버 증권",
+       "url": "https://finance.naver.com/item/main.naver?code=458730"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reserve",
+   "name": "국내투자(예비자금)",
+   "tables": [
+    {
+     "name": "시세",
+     "rows": [
+      {
+       "name": "KODEX KOFR금리액티브(합성)",
+       "value": "110,790원",
+       "change": "+0.03% (+30)",
+       "period": "2026-12-11 종가",
+       "source": "네이버 증권",
+       "url": "https://finance.naver.com/item/main.naver?code=423160"
+      },
+      {
+       "name": "KODEX CD금리액티브(합성)",
+       "value": "1,074,400원",
+       "change": "+0.01% (+105)",
+       "period": "2026-12-11 종가",
+       "source": "네이버 증권",
+       "url": "https://finance.naver.com/item/main.naver?code=459580"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pension",
+   "name": "국내투자(연금저축)",
+   "tables": [
+    {
+     "name": "시세",
+     "rows": [
+      {
+       "name": "TIGER 미국배당다우존스 (458730)",
+       "value": "14,520원",
+       "change": "-1.39% (-205)",
+       "period": "2026-12-11 종가",
+       "source": "네이버 증권",
+       "url": "https://finance.naver.com/item/main.naver?code=458730"
+      },
+      {
+       "name": "TIGER 미국S&P500 (360750)",
+       "value": "23,095원",
+       "change": "-2.26% (-535)",
+       "period": "2026-12-11 종가",
+       "source": "네이버 증권",
+       "url": "https://finance.naver.com/item/main.naver?code=360750"
+      },
+      {
+       "name": "KIWOOM 미국S&P500모멘텀 (0137V0)",
+       "value": "9,045원",
+       "change": "-2.74% (-255)",
+       "period": "2026-12-11 종가",
+       "source": "네이버 증권",
+       "url": "https://finance.naver.com/item/main.naver?code=0137V0"
+      },
+      {
+       "name": "TIGER 미국나스닥100 (133690)",
+       "value": "151,275원",
+       "change": "-2.40% (-3,725)",
+       "period": "2026-12-11 종가",
+       "source": "네이버 증권",
+       "url": "https://finance.naver.com/item/main.naver?code=133690"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "irp",
+   "name": "국내투자(IRP)",
+   "tables": [
+    {
+     "name": "시세",
+     "rows": [
+      {
+       "name": "TIGER 미국배당다우존스 (458730)",
+       "value": "14,520원",
+       "change": "-1.39% (-205)",
+       "period": "2026-12-11 종가",
+       "source": "네이버 증권",
+       "url": "https://finance.naver.com/item/main.naver?code=458730"
+      },
+      {
+       "name": "TIGER 미국S&P500 (360750)",
+       "value": "23,095원",
+       "change": "-2.26% (-535)",
+       "period": "2026-12-11 종가",
+       "source": "네이버 증권",
+       "url": "https://finance.naver.com/item/main.naver?code=360750"
+      },
+      {
+       "name": "KIWOOM 미국S&P500모멘텀 (0137V0)",
+       "value": "9,045원",
+       "change": "-2.74% (-255)",
+       "period": "2026-12-11 종가",
+       "source": "네이버 증권",
+       "url": "https://finance.naver.com/item/main.naver?code=0137V0"
+      },
+      {
+       "name": "ACE 미국나스닥100미국채혼합50액티브 (438100)",
+       "value": "13,770원",
+       "change": "-0.86% (-120)",
+       "period": "2026-12-11 종가",
+       "source": "네이버 증권",
+       "url": "https://finance.naver.com/item/main.naver?code=438100"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "etf",
+   "name": "주요 ETF",
+   "tables": [
+    {
+     "name": "시세",
+     "rows": [
+      {
+       "name": "DTCR · 데이터센터·디지털 인프라 (미국)",
+       "value": "$23.36",
+       "change": "+0.67% (+0.16)",
+       "period": "2026-12-11 종가",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/market-activity/etf/dtcr"
+      },
+      {
+       "name": "GRID · 스마트 그리드 (미국)",
+       "value": "$152.38",
+       "change": "+0.29% (+0.43)",
+       "period": "2026-12-11 종가",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/market-activity/etf/grid"
+      },
+      {
+       "name": "URA · 우라늄 (미국)",
+       "value": "$28.66",
+       "change": "+0.67% (+0.19)",
+       "period": "2026-12-11 종가",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/market-activity/etf/ura"
+      },
+      {
+       "name": "FIW · 수자원 (미국)",
+       "value": "$115.81",
+       "change": "+0.66% (+0.75)",
+       "period": "2026-12-11 종가",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/market-activity/etf/fiw"
+      },
+      {
+       "name": "BOTZ · 로보틱스·AI (미국)",
+       "value": "$29.63",
+       "change": "+1.58% (+0.46)",
+       "period": "2026-12-11 종가",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/market-activity/etf/botz"
+      },
+      {
+       "name": "UFO · 우주 (미국)",
+       "value": "$39.26",
+       "change": "-0.36% (-0.14)",
+       "period": "2026-12-11 종가",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/market-activity/etf/ufo"
+      },
+      {
+       "name": "CIBR · 사이버보안 (미국)",
+       "value": "$106.09",
+       "change": "-0.05% (-0.06)",
+       "period": "2026-12-11 종가",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/market-activity/etf/cibr"
+      },
+      {
+       "name": "QTUM · 양자컴퓨팅 (미국)",
+       "value": "$122.92",
+       "change": "+0.60% (+0.73)",
+       "period": "2026-12-11 종가",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/market-activity/etf/qtum"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crypto",
+   "name": "가상화폐",
+   "tables": [
+    {
+     "name": "시세",
+     "rows": [
+      {
+       "name": "BTC · 비트코인 (USD)",
+       "value": "$47,237.37",
+       "change": "+0.76% (+354.42)",
+       "period": "2026-12-12 09:41 KST 기준 (24시간 변동)",
+       "source": "Coinbase",
+       "url": "https://www.coinbase.com/price/btc"
+      },
+      {
+       "name": "ETH · 이더리움 (USD)",
+       "value": "$1,452.83",
+       "change": "+0.31% (+4.49)",
+       "period": "2026-12-12 09:41 KST 기준 (24시간 변동)",
+       "source": "Coinbase",
+       "url": "https://www.coinbase.com/price/eth"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

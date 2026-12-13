@@ -1,0 +1,997 @@
+{
+  "date": "2026-12-14",
+  "part": 4,
+  "generatedAt": "2026-12-14T06:13:33+09:00",
+  "sections": [
+    {
+      "id": "headline",
+      "part": "1. 헤드라인",
+      "name": "헤드라인",
+      "groups": [
+        {
+          "name": "오늘의 헤드라인",
+          "items": [
+            {
+              "title_ko": "시진핑, G20 참석차 미국 마이애미 도착…트럼프와 회동 예정, 푸틴은 화상 참여",
+              "title_orig": "Xi arrives in Miami for G20 summit ahead of Trump dinner, with Putin on Zoom",
+              "summary": "시진핑 국가주석이 13일(현지시간) 마이애미에 도착했다. 왕이 외교부장과 허리펑 부총리 등이 수행했고, G20 기간 트럼프 대통령과 만찬 회동이 예정돼 있다. 의제는 무역·우크라이나 전쟁·이란 분쟁이며, 미국 당국자들은 큰 발표는 없을 것으로 본다고 전해졌다. SCMP는 올해 네 번째 양자 대면이라고 보도했다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "The Standard",
+                  "url": "https://www.thestandard.com.hk/world/article/351297/Xi-arrives-in-Miami-for-G20-summit-ahead-of-Trump-dinner-with-Putin-on-Zoom",
+                  "title": "Xi arrives in Miami for G20 summit ahead of Trump dinner, with Putin on Zoom"
+                },
+                {
+                  "outlet": "South China Morning Post",
+                  "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage",
+                  "title": "Xi Jinping lands in Miami for G20; fourth Trump meeting takes centre stage"
+                }
+              ]
+            },
+            {
+              "title_ko": "러·우 연말연시 휴전 합의…3,404명 교환, 벨라루스 영토서 다음 주 이뤄질 듯",
+              "title_orig": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+              "summary": "트럼프 대통령은 푸틴 대통령이 12월 31일~1월 2일, 1월 6~8일 휴전에 동의했고 12월 24~26일 휴전은 양측이 검토 중이라고 밝혔으며, 크렘린도 합의를 확인했다. 양측 각 1,702명, 모두 3,404명이 교환되는 이번 포로 교환은 벨라루스 국가보안위원회 위원장에 따르면 벨라루스 영토에서 다음 주 이뤄지며, 알자지라는 15~16일 잠정이라고 전했다. 키이우인디펜던트는 앞선 부활절·에너지 휴전을 러시아가 어겼다고 짚어 이번 휴전의 이행 여부가 관건임을 시사했다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+                  "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?"
+                },
+                {
+                  "outlet": "The Kyiv Independent",
+                  "url": "https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/",
+                  "title": "Trump, Zelensky announce 'largest' prisoner exchange of Russia's war"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘 아이젠코트 정부 신임안 58대 50 가결…네타냐후, 총리직 잃고 반정부 시위 촉구",
+              "title_orig": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
+              "summary": "크네셋은 10일 저녁 가디 아이젠코트 정부 신임안을 찬성 58, 반대 50, 기권 11로 가결했다. 120석 중 과반(61석)에 못 미치는 소수 정부이며, 아랍계 정당은 연정에 참여하지 않았다. 총리직에서 물러난 네타냐후는 새 정부를 \"사기와 거짓의 정부\"라 부르며 \"생각보다 훨씬 빨리\" 무너뜨리겠다고 말했다(당사자 주장). 국방은 리베르만, 외교는 라피드, 재무는 벤호린이 맡는다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot",
+                  "title": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot"
+                },
+                {
+                  "outlet": "Saudi Gazette",
+                  "url": "https://saudigazette.com.sa/article/666889/world/gadi-eisenkot-wins-confidence-vote-netanyahu-out-as-pm",
+                  "title": "Gadi Eisenkot wins confidence vote, Netanyahu out as PM"
+                }
+              ]
+            },
+            {
+              "title_ko": "국제유가 하루 6% 폭락, 브렌트 84.77달러…주간 7%대 급락",
+              "title_orig": "CLOSING THE WEEK: Oil Prices Plunge on Iran Peace Hopes — WTI and Brent Lose More Than 7% for the Week",
+              "summary": "12월 11일 뉴욕 WTI 1월물은 배럴당 77.20달러로 5.75%, 브렌트 2월물은 84.77달러로 6.00% 내렸고, 한 주 동안 각각 7.16%, 7.49% 하락했다. 로이터는 미 하원의 이란전 제한 표결과 네타냐후 총리 퇴진이 지정학적 위험 프리미엄을 덜어냈다고 전했다. 한국석유공사 기준 두바이유 현물도 79.10달러로 3.91달러 떨어졌다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "EnergyNow",
+                  "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/",
+                  "title": "CLOSING THE WEEK: Oil Prices Plunge on Iran Peace Hopes — WTI and Brent Lose More Than 7% for the Week"
+                },
+                {
+                  "outlet": "에너지신문",
+                  "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230559",
+                  "title": "이란 전쟁 완화 기대감에 12월11일 국제유가 하락"
+                },
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery",
+                  "title": "Wall St bounces back as oil price slump powers AI recovery"
+                }
+              ]
+            },
+            {
+              "title_ko": "코스피 5.36% 급락한 5,064.32 마감…외국인 2.7조원 순매도",
+              "title_orig": "[마감시황]코스피 5,064.32 마감…외국인·기관 동반 매도에 5.36% 급락",
+              "summary": "12월 11일 코스피는 286.77포인트 내린 5,064.32로, 코스닥은 3.53% 하락한 707.88로 마감했다. 외국인이 2조6,918억원, 기관이 5,392억원어치를 팔았고 개인은 2조3,549억원을 순매수했다. 삼성전자는 5.89%, SK하이닉스는 8.12% 떨어졌으며, 미국 물가 부담에 따른 긴축 장기화 우려와 AI 데이터센터 자금조달 부담이 원인으로 거론됐다.",
+              "published": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "서울신문",
+                  "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500209",
+                  "title": "[마감시황]코스피 5,064.32 마감…외국인·기관 동반 매도에 5.36% 급락"
+                },
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/finance/general-stock/6384191",
+                  "title": "코스피, 5.36% 하락한 5064.32 마감…코스닥 3.53%↓(2보)"
+                }
+              ]
+            },
+            {
+              "title_ko": "ECB, 17일 올해 세 번째 금리 인상 전망…25bp 인상 시 2.75%",
+              "title_orig": "ECB set to close tumultuous year with third rate hike",
+              "summary": "AFP는 유럽중앙은행이 17일 통화정책회의에서 기준금리를 0.25%포인트 올려 2.75%로 만들며 올해를 세 번째 인상으로 마무리할 것이라고 전했다. 11월 유로존 물가상승률은 3.7%로 목표 2%를 크게 웃돈다. ING의 브르제스키는 2027년에 추가 인상이 필요 없다고 보는 반면, 내년 2월 취임하는 파블로 에르난데스 데 코스 신임 총재가 존재감을 보이려 더 올릴 수 있다는 시각도 있다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/business/banking/ecb-set-to-close-tumultuous-year-with-third-rate-hike-1.500781829",
+                  "title": "ECB set to close tumultuous year with third rate hike"
+                }
+              ]
+            },
+            {
+              "title_ko": "캐나다·인도, 포괄적경제동반자협정 협상 타결…교역 95% 관세 철폐·인하",
+              "title_orig": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
+              "summary": "카니 총리는 모디 인도 총리의 오타와 방문 중 12일 인도와의 무역협정(CEPA) 협상 타결을 발표했다. 협정은 양국 교역의 95%에 대한 관세를 없애거나 낮추고, 인도는 캐나다산 렌틸콩 등 콩류를 일정 물량까지 무관세로 들인다. 법률 검토와 의회 토론을 거쳐 비준되며, 같은 날 기술·방위·민간항공 등 협정 11건도 서명됐다. 카니는 대미 의존을 줄이는 다변화의 핵심이라고 밝혔다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-12",
+              "figure": "양국 교역의 95%에 대한 관세 철폐·인하",
+              "source": "로이터 보도",
+              "links": [
+                {
+                  "outlet": "CBC",
+                  "url": "https://www.cbc.ca/news/politics/carney-canada-india-modi-bilateral-meeting-diplomatic-ties-9.7459282",
+                  "title": "Carney says Canada has concluded free trade negotiations with India as PM Modi visits"
+                },
+                {
+                  "outlet": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions.html",
+                  "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges"
+                }
+              ]
+            },
+            {
+              "title_ko": "세르비아 폭발물 공장 폭발 사망 13명으로 늘어…부상 1,700명 이상, 3일 애도",
+              "title_orig": "Death toll from Serbian blasts rises to 13, government seeks cause",
+              "summary": "베오그라드 남서쪽 약 20km 바리치의 국영 방산업체 Prva Iskra-Namenska Proizvodnja 폭발물 공장 폭발로 13일 시신 2구가 더 발견돼 사망자가 11명에서 13명으로 늘었고, 부상자는 1,700명 이상이며 약 240명이 입원했다. 정부는 3일간의 애도 기간을 선포하고 국가안보회의를 소집했으며 원인은 밝혀지지 않았다. 정부 인사 가시치는 사보타주 가능성을 포함해 어떤 가능성도 배제하지 않는다고 말했다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-12",
+              "links": [
+                {
+                  "outlet": "Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10967986",
+                  "title": "Death toll from Serbian blasts rises to 13, government seeks cause"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "economy",
+      "part": "3. 경제",
+      "name": "경제",
+      "dashboard": [
+        {
+          "id": "kr",
+          "name": "한국",
+          "en": "KOREA",
+          "tables": [
+            {
+              "name": "주요 거시경제 지표",
+              "rows": [
+                {
+                  "name": "기준금리",
+                  "value": "3.25%",
+                  "change": "인상 +0.25%p (직전 3.00%)",
+                  "period": "2026-11-26 금융통화위원회",
+                  "source": "한국은행 (서울신문 보도)",
+                  "url": "https://www.seoul.co.kr/news/economy/finance/2026/11/26/20261126500036"
+                },
+                {
+                  "name": "소비자물가 상승률(전년동월비)",
+                  "value": "2.7%",
+                  "change": "전월 2.8% (전월비 -0.3%)",
+                  "period": "2026년 11월 (12/2 발표)",
+                  "source": "국가데이터처 (헤럴드경제 보도)",
+                  "url": "https://biz.heraldcorp.com/article/10956011"
+                },
+                {
+                  "name": "근원물가(식료품·에너지 제외, 전년동월비)",
+                  "value": "2.9%",
+                  "change": "전월 2.8%",
+                  "period": "2026년 11월 (12/2 발표)",
+                  "source": "국가데이터처 (헤럴드경제 보도)",
+                  "url": "https://biz.heraldcorp.com/article/10956011"
+                },
+                {
+                  "name": "실질 GDP 성장률(전기비·잠정)",
+                  "value": "+1.1%",
+                  "change": "속보 +1.0%에서 0.1%p 상향. 전년동기비 +3.5%, 명목 GDP 전년동기비 +29.7%, 민간소비 -0.2%",
+                  "period": "2026년 3분기 (12/9 잠정)",
+                  "source": "한국은행 (파이낸셜뉴스 보도)",
+                  "url": "https://www.fnnews.com/news/202612090813028391"
+                },
+                {
+                  "name": "실업률(계절조정)",
+                  "value": "2.5%",
+                  "change": "전월 2.6%",
+                  "period": "2026년 10월 (11/11 발표, 11월분은 12/16 발표 예정)",
+                  "source": "국가데이터처 (파이낸셜뉴스 보도)",
+                  "url": "https://www.fnnews.com/news/202611111037248063"
+                },
+                {
+                  "name": "취업자 증감(전년동월비)",
+                  "value": "+13.9만 명",
+                  "change": "전월 +11.3만 명",
+                  "period": "2026년 10월 (11/11 발표, 11월분은 12/16 발표 예정)",
+                  "source": "국가데이터처 (파이낸셜뉴스 보도)",
+                  "url": "https://www.fnnews.com/news/202611111037248063"
+                },
+                {
+                  "name": "수출(금액)",
+                  "value": "1,216.4억 달러",
+                  "change": "전년동월비 +100.2% (10월 약 1,154억 달러)",
+                  "period": "2026년 11월 (12/1 발표, 잠정)",
+                  "source": "산업통상부 (헤럴드경제 보도)",
+                  "url": "https://biz.heraldcorp.com/article/10955002"
+                },
+                {
+                  "name": "무역수지",
+                  "value": "+486.1억 달러",
+                  "change": "전년동월 대비 +391.4억 달러 (수입 730.3억 달러, +42.4%)",
+                  "period": "2026년 11월 (12/1 발표, 잠정)",
+                  "source": "산업통상부 (이투데이 보도)",
+                  "url": "https://www.etoday.co.kr/news/view/2655232"
+                },
+                {
+                  "name": "반도체 수출",
+                  "value": "629.8억 달러",
+                  "change": "전년동월비 +264.9%, 전체 수출의 51.8% (역대 최대)",
+                  "period": "2026년 11월 (12/1 발표, 잠정)",
+                  "source": "산업통상부 (헤럴드경제 보도)",
+                  "url": "https://biz.heraldcorp.com/article/10955002"
+                },
+                {
+                  "name": "경상수지",
+                  "value": "+503.6억 달러",
+                  "change": "전월 +614.6억 달러 (역대 최대). 10월은 역대 2위, 상품수지 +500.2억·서비스수지 -29.5억·본원소득수지 +40.2억 달러",
+                  "period": "2026년 10월 (12/8 발표, 잠정)",
+                  "source": "한국은행 (헤럴드경제 보도)",
+                  "url": "https://biz.heraldcorp.com/article/10961926"
+                },
+                {
+                  "name": "전산업생산(전월비)",
+                  "value": "-2.1%",
+                  "change": "광공업 -3.6% (반도체 -7.4%, 자동차 -5.3%). 9월 +3.2% 기저효과",
+                  "period": "2026년 10월 (11/30 발표)",
+                  "source": "국가데이터처 (세계일보 보도)",
+                  "url": "https://www.segye.com/newsView/20261130516253"
+                },
+                {
+                  "name": "소매판매(전월비)",
+                  "value": "-4.2%",
+                  "change": "2020년 7월(-4.6%) 이후 최대 감소 폭. 내구재 -5.9%, 준내구재 -6.6%, 비내구재 -2.6%",
+                  "period": "2026년 10월 (11/30 발표)",
+                  "source": "국가데이터처 (세계일보 보도)",
+                  "url": "https://www.segye.com/newsView/20261130516253"
+                },
+                {
+                  "name": "설비투자(전월비)",
+                  "value": "-0.9%",
+                  "change": "기계류 -3.6%, 운송장비 +7.5%",
+                  "period": "2026년 10월 (11/30 발표)",
+                  "source": "국가데이터처 (세계일보 보도)",
+                  "url": "https://www.segye.com/newsView/20261130516253"
+                },
+                {
+                  "name": "12월 1~10일 수출(관세청 잠정)",
+                  "value": "377억 달러",
+                  "change": "전년 동기비 +83.4% (수입 265억 달러 +28.7%, 무역수지 +111억 달러)",
+                  "period": "2026-12-01~10 (12/11 발표)",
+                  "source": "관세청 (데일리안 보도)",
+                  "url": "https://www.dailian.co.kr/news/view/1726184/12%EC%9B%94-110%EC%9D%BC-%EC%88%98%EC%B6%9C-377%EC%96%B5-%EB%8B%AC%EB%9F%AC%EC%A0%84-2026"
+                },
+                {
+                  "name": "12월 1~10일 반도체 수출",
+                  "value": "181억 달러",
+                  "change": "전년 동기비 +243.8%, 수출 비중 48.1%",
+                  "period": "2026-12-01~10 (12/11 발표)",
+                  "source": "관세청 (데일리안 보도)",
+                  "url": "https://www.dailian.co.kr/news/view/1726184/12%EC%9B%94-110%EC%9D%BC-%EC%88%98%EC%B6%9C-377%EC%96%B5-%EB%8B%AC%EB%9F%AC%EC%A0%84-2026"
+                }
+              ]
+            },
+            {
+              "name": "주식시장·환율",
+              "rows": [
+                {
+                  "name": "코스피",
+                  "value": "5,064.32",
+                  "change": "-5.36% (-286.77)",
+                  "period": "2026-12-11 종가 (주간 -3.38%)",
+                  "source": "한국거래소 (서울신문 보도)",
+                  "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500209"
+                },
+                {
+                  "name": "코스닥",
+                  "value": "707.88",
+                  "change": "-3.53% (-25.90)",
+                  "period": "2026-12-11 종가",
+                  "source": "한국거래소 (서울신문 보도)",
+                  "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500209"
+                },
+                {
+                  "name": "원/달러 환율",
+                  "value": "1,327.7원",
+                  "change": "+0.49% (+6.5원, 원화 약세)",
+                  "period": "2026-12-11 15:30 종가",
+                  "source": "서울외환시장 (서울신문 보도)",
+                  "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500209"
+                },
+                {
+                  "name": "국고채 3년물 금리",
+                  "value": "3.555%",
+                  "change": "-7.3bp (전일 3.628%)",
+                  "period": "2026-12-11 종가",
+                  "source": "SBS Biz",
+                  "url": "https://biz.sbs.co.kr/article/20000352302"
+                }
+              ]
+            },
+            {
+              "name": "국내 유가",
+              "rows": [
+                {
+                  "name": "전국 평균 휘발유 판매가격(주간)",
+                  "value": "1,852.2원/L",
+                  "change": "전주 대비 -1.2원 (30주 연속 하락)",
+                  "period": "2026년 12월 둘째 주 (오피넷 집계, 12/12 보도)",
+                  "source": "한국석유공사 오피넷 (데일리안 보도)",
+                  "url": "https://www.dailian.co.kr/news/view/1726553/%EC%A0%84%EA%B5%AD-%EC%A3%BC%EC%9C%A0%EC%86%8C-%EA%B8%B0%EB%A6%84%EA%B0%92-30%EC%A3%BC%EC%A7%B8-%ED%95%98%EB%9D%BD%EC%84%9C%EC%9A%B8-2026"
+                },
+                {
+                  "name": "전국 평균 경유 판매가격(주간)",
+                  "value": "1,840.1원/L",
+                  "change": "전주 대비 -0.6원",
+                  "period": "2026년 12월 둘째 주 (오피넷 집계, 12/12 보도)",
+                  "source": "한국석유공사 오피넷 (데일리안 보도)",
+                  "url": "https://www.dailian.co.kr/news/view/1726553/%EC%A0%84%EA%B5%AD-%EC%A3%BC%EC%9C%A0%EC%86%8C-%EA%B8%B0%EB%A6%84%EA%B0%92-30%EC%A3%BC%EC%A7%B8-%ED%95%98%EB%9D%BD%EC%84%9C%EC%9A%B8-2026"
+                },
+                {
+                  "name": "석유 최고가격(상한) 휘발유·경유",
+                  "value": "1,724원 / 1,713원 (L당)",
+                  "change": "각 -60원 (13차, 조정 주기 4주에서 2주로 단축)",
+                  "period": "2026-12-12 0시부터 약 2주간 적용",
+                  "source": "정부 발표 (헤럴드경제 보도)",
+                  "url": "https://biz.heraldcorp.com/article/10967203"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us",
+          "name": "미국",
+          "en": "UNITED STATES",
+          "tables": [
+            {
+              "name": "주요 거시경제 지표",
+              "rows": [
+                {
+                  "name": "연방기금금리 목표 범위",
+                  "value": "4.00~4.25%",
+                  "change": "0.25%p 인상(직전 3.75~4.00%), 12-0 만장일치. 점도표 중간값 2027년 말 4.6%",
+                  "period": "2026-12-09 FOMC",
+                  "source": "연방준비제도 (Advisor Perspectives 정리)",
+                  "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026"
+                },
+                {
+                  "name": "CPI(전월비, 계절조정)",
+                  "value": "-0.1%",
+                  "change": "전월(10월) +0.4%. 휘발유 -8.6%",
+                  "period": "2026년 11월 (12/10 발표)",
+                  "source": "미 노동통계국(BLS) (HousingWire 보도)",
+                  "url": "https://www.housingwire.com/articles/november-cpi-gasoline-shelter/"
+                },
+                {
+                  "name": "근원 CPI(전월비, 계절조정)",
+                  "value": "+0.2%",
+                  "change": "전월(10월) +0.3%",
+                  "period": "2026년 11월 (12/10 발표)",
+                  "source": "미 노동통계국(BLS) (HousingWire 보도)",
+                  "url": "https://www.housingwire.com/articles/november-cpi-gasoline-shelter/"
+                },
+                {
+                  "name": "CPI(전년동월비)",
+                  "value": "+3.7%",
+                  "change": "휘발유 전년동월비 +22.2%",
+                  "period": "2026년 11월 (12/10 발표)",
+                  "source": "미 노동통계국(BLS) (HousingWire 보도)",
+                  "url": "https://www.housingwire.com/articles/november-cpi-gasoline-shelter/"
+                },
+                {
+                  "name": "근원 CPI(전년동월비)",
+                  "value": "+2.9%",
+                  "change": "시장 예상 대비 전월비 하회(근원 +0.2%)",
+                  "period": "2026년 11월 (12/10 발표)",
+                  "source": "미 노동통계국(BLS) (CEO Economy 보도)",
+                  "url": "https://ceoeconomy.com/article/us-cpi-2026-11"
+                },
+                {
+                  "name": "근원 PCE 물가(식품·에너지 제외, 전년동월비)",
+                  "value": "3.3%",
+                  "change": "시장 예상 3.2%, 헤드라인 PCE 전월비 +0.3%",
+                  "period": "2026년 10월 (11/25 발표)",
+                  "source": "미 경제분석국(BEA) (CME Group 보도)",
+                  "url": "https://www.cmegroup.com/videos/2026/11/25/core-pce-heats-up-as-q3-gdp-climbs-to-4-3-11-25-26.html"
+                },
+                {
+                  "name": "실질 GDP 성장률(전기비 연율)",
+                  "value": "+4.3%",
+                  "change": "직전 발표(속보) +3.4%",
+                  "period": "2026년 3분기 (잠정, 11/25 발표)",
+                  "source": "미 경제분석국(BEA) (CME Group 보도)",
+                  "url": "https://www.cmegroup.com/videos/2026/11/25/core-pce-heats-up-as-q3-gdp-climbs-to-4-3-11-25-26.html"
+                },
+                {
+                  "name": "실업률",
+                  "value": "4.0%",
+                  "change": "전월 4.1%",
+                  "period": "2026년 11월 (12/4 발표)",
+                  "source": "미 노동통계국(BLS)",
+                  "url": "https://www.bls.gov/news.release/pdf/empsit.pdf"
+                },
+                {
+                  "name": "비농업 고용 증감",
+                  "value": "-6,000명",
+                  "change": "전월 +14.4만 명 (수정치, 당초 +16.5만 명). 9월은 +3,000명으로 하향",
+                  "period": "2026년 11월 (12/4 발표)",
+                  "source": "미 노동통계국(BLS)",
+                  "url": "https://www.bls.gov/news.release/pdf/empsit.pdf"
+                },
+                {
+                  "name": "시간당 평균임금(민간 전체, 전월비)",
+                  "value": "+0.2% ($38.10)",
+                  "change": "전년동월비 +3.0%",
+                  "period": "2026년 11월 (12/4 발표)",
+                  "source": "미 노동통계국(BLS)",
+                  "url": "https://www.bls.gov/news.release/pdf/empsit.pdf"
+                },
+                {
+                  "name": "ISM 제조업 PMI",
+                  "value": "55.4",
+                  "change": "전월 55.5 (신규주문 56.9, 가격지수 70.2; 11개월 연속 확장)",
+                  "period": "2026년 11월 (12/1 발표)",
+                  "source": "공급관리협회(ISM)",
+                  "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html"
+                },
+                {
+                  "name": "JOLTS 구인 건수",
+                  "value": "773.9만 건",
+                  "change": "9월 752.5만 건 (수정), 시장 예상 746만 건",
+                  "period": "2026년 10월 (12/1 발표)",
+                  "source": "미 노동통계국(BLS) (Verified Investing 정리)",
+                  "url": "https://verifiedinvesting.com/blogs/us-economic-metrics/jolts-october-2026"
+                },
+                {
+                  "name": "ADP 민간고용 증감",
+                  "value": "+7.6만 명",
+                  "change": "시장 예상 약 8만 명 하회",
+                  "period": "2026년 11월 (12/2 발표)",
+                  "source": "ADP (ROIC.ai 보도)",
+                  "url": "https://www.roic.ai/news/adp-reports-76000-new-private-sector-jobs-in-november-missing-expectations-12-02-2026"
+                },
+                {
+                  "name": "ISM 서비스업 PMI",
+                  "value": "55.8",
+                  "change": "전월 54.5 (신규주문 61.9, 가격 68.5, 고용 48.9로 위축 전환)",
+                  "period": "2026년 11월 (12/3 발표)",
+                  "source": "공급관리협회(ISM)",
+                  "url": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html"
+                },
+                {
+                  "name": "미시간대 소비자심리지수(예비치)",
+                  "value": "55.7",
+                  "change": "전월 약 51.5 (1년 기대인플레이션 3.5%, 전월 3.7%; 시장 예상 53.4)",
+                  "period": "2026년 12월 (예비치, 12/4 발표, 최종치 12/18 예정)",
+                  "source": "미시간대 소비자조사센터 (Advisor Perspectives 보도)",
+                  "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/04/consumer-sentiment-university-michigan-december-2026-preliminary-report"
+                }
+              ]
+            },
+            {
+              "name": "주식시장",
+              "rows": [
+                {
+                  "name": "S&P 500",
+                  "value": "7,066.17",
+                  "change": "+0.28% (+19.60)",
+                  "period": "2026-12-11 종가 (주간 -3.16%)",
+                  "source": "AP (Yahoo Finance 게재)",
+                  "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
+                },
+                {
+                  "name": "다우존스",
+                  "value": "48,993.88",
+                  "change": "-0.31% (-154.71)",
+                  "period": "2026-12-11 종가",
+                  "source": "AP (Yahoo Finance 게재)",
+                  "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
+                },
+                {
+                  "name": "나스닥 종합",
+                  "value": "23,587.96",
+                  "change": "+1.09% (+253.62)",
+                  "period": "2026-12-11 종가",
+                  "source": "AP (Yahoo Finance 게재)",
+                  "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
+                },
+                {
+                  "name": "러셀 2000",
+                  "value": "2,646.16",
+                  "change": "-0.26% (-6.87)",
+                  "period": "2026-12-11 종가 (주간 -4.57%)",
+                  "source": "AP (Yahoo Finance 게재)",
+                  "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
+                },
+                {
+                  "name": "VIX",
+                  "value": "23.25",
+                  "change": "-11.36% (-2.98)",
+                  "period": "2026-12-11 종가",
+                  "source": "CEO Economy 마감 시황",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-11"
+                },
+                {
+                  "name": "미 국채 10년물 금리",
+                  "value": "4.88%",
+                  "change": "-0.05%p (전일 약 4.93%)",
+                  "period": "2026-12-11 종가",
+                  "source": "CEO Economy 마감 시황",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-11"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "name": "세계",
+          "en": "WORLD",
+          "tables": [
+            {
+              "name": "주요 거시경제 지표",
+              "rows": [
+                {
+                  "name": "유로존 소비자물가(HICP, 전년동월비·속보)",
+                  "value": "3.7%",
+                  "change": "전월 4.0%, 시장 예상(블룸버그 조사 중간값) 3.8%, 근원 2.4%",
+                  "period": "2026년 11월 (12/1 속보)",
+                  "source": "유로스타트 (Briefs 보도)",
+                  "url": "https://www.briefs.co/news/euro-area-inflation-cools-but-ecb-still-signals-more-hikes/"
+                },
+                {
+                  "name": "ECB 예금금리",
+                  "value": "2.50%",
+                  "change": "현행 수준, 12/17 회의에서 0.25%p 인상 전망",
+                  "period": "2026-12-01 기준 (12/17 회의 예정)",
+                  "source": "유럽중앙은행 (Briefs 보도)",
+                  "url": "https://www.briefs.co/news/euro-area-inflation-cools-but-ecb-still-signals-more-hikes/"
+                },
+                {
+                  "name": "중국 소비자물가(CPI, 전년동월비)",
+                  "value": "+0.6%",
+                  "change": "전월 +0.7%, 전월비 -0.2%",
+                  "period": "2026년 11월 (12/9 발표)",
+                  "source": "중국 국가통계국 (SMM 보도)",
+                  "url": "https://news.metal.com/newscontent/RBKUETTKJRHNKO4DPFFZP2OJBHGZ4VZ53KMIHRY-nbs-november-cpi-up-06-yoy-ppi-up-53-yoy"
+                },
+                {
+                  "name": "중국 생산자물가(PPI, 전년동월비)",
+                  "value": "+5.3%",
+                  "change": "전월 +5.7%, 전월비 -0.3% (직전 +0.7%에서 전환)",
+                  "period": "2026년 11월 (12/9 발표)",
+                  "source": "중국 국가통계국 (SMM 보도)",
+                  "url": "https://news.metal.com/newscontent/RBKUETTKJRHNKO4DPFFZP2OJBHGZ4VZ53KMIHRY-nbs-november-cpi-up-06-yoy-ppi-up-53-yoy"
+                },
+                {
+                  "name": "일본은행 정책금리",
+                  "value": "1.25%",
+                  "change": "12/17~18 회의에서 0.25%p 인상(1.50%) 전망",
+                  "period": "2026-12-08 기준 (12월 회의 전)",
+                  "source": "일본은행 (ICIS 보도)",
+                  "url": "https://www.icis.com/explore/resources/news/2026/12/08/11244919/japan-q3-gdp-contraction-revised-to-0-8-boj-rate-hike-still-on-track/"
+                },
+                {
+                  "name": "일본 실질 GDP 성장률(전기비·2차 속보)",
+                  "value": "-0.2%",
+                  "change": "연율 -0.8% (1차 속보 연율 -0.1%에서 하향)",
+                  "period": "2026년 3분기 (12/8 발표)",
+                  "source": "일본 내각부 (ICIS 보도)",
+                  "url": "https://www.icis.com/explore/resources/news/2026/12/08/11244919/japan-q3-gdp-contraction-revised-to-0-8-boj-rate-hike-still-on-track/"
+                },
+                {
+                  "name": "중국 11월 수출(전년동월비)",
+                  "value": "+30.2%",
+                  "change": "수입 +41.8%, 1~11월 무역흑자 1.16조 달러(사상 최대)",
+                  "period": "2026년 11월 (중국 해관, 12/8 발표)",
+                  "source": "중국 해관총서 (Reuters 보도, Money.it 게재)",
+                  "url": "https://en.money.it/china-november-imports-exports-trade-surplus-record"
+                }
+              ]
+            },
+            {
+              "name": "국제 유가·원자재",
+              "rows": [
+                {
+                  "name": "브렌트유(ICE 근월물)",
+                  "value": "84.77달러/배럴",
+                  "change": "-6.0% (-5.41달러), 주간 -7.49%",
+                  "period": "2026-12-11 정산가 (내년 2월물)",
+                  "source": "ICE 정산가 (EnergyNow 보도)",
+                  "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
+                },
+                {
+                  "name": "WTI(NYMEX 근월물)",
+                  "value": "77.20달러/배럴",
+                  "change": "-5.75% (-4.71달러), 주간 -7.16%",
+                  "period": "2026-12-11 정산가 (내년 1월물)",
+                  "source": "NYMEX 정산가 (EnergyNow 보도)",
+                  "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
+                },
+                {
+                  "name": "두바이유(현물)",
+                  "value": "79.10달러/배럴",
+                  "change": "-3.91달러 (전일 대비)",
+                  "period": "2026-12-11 현물가",
+                  "source": "한국석유공사 (에너지신문 보도)",
+                  "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230559"
+                },
+                {
+                  "name": "금 현물 가격",
+                  "value": "3,726.90달러/온스",
+                  "change": "+1.2% (주간 -1.7%)",
+                  "period": "2026-12-11 14:03 뉴욕 장 후반 시세(종가 아님)",
+                  "source": "The Nation (태국)",
+                  "url": "https://nationthailand.com/business/trading-investment/40074540"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "헤드라인",
+          "items": [
+            {
+              "title_ko": "국제유가 하루 6% 폭락, 브렌트 84.77달러…주간 7%대 급락",
+              "title_orig": "CLOSING THE WEEK: Oil Prices Plunge on Iran Peace Hopes — WTI and Brent Lose More Than 7% for the Week",
+              "summary": "12월 11일 뉴욕 WTI 1월물은 배럴당 77.20달러로 5.75%, 브렌트 2월물은 84.77달러로 6.00% 내렸고, 한 주 동안 각각 7.16%, 7.49% 하락했다. 로이터는 미 하원의 이란전 제한 표결과 네타냐후 총리 퇴진이 지정학적 위험 프리미엄을 덜어냈다고 전했다. 한국석유공사 기준 두바이유 현물도 79.10달러로 3.91달러 떨어졌다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "EnergyNow",
+                  "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/",
+                  "title": "CLOSING THE WEEK: Oil Prices Plunge on Iran Peace Hopes — WTI and Brent Lose More Than 7% for the Week"
+                },
+                {
+                  "outlet": "에너지신문",
+                  "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230559",
+                  "title": "이란 전쟁 완화 기대감에 12월11일 국제유가 하락"
+                },
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery",
+                  "title": "Wall St bounces back as oil price slump powers AI recovery"
+                }
+              ]
+            },
+            {
+              "title_ko": "한은, 15일 물가목표 점검 발표…마이크론·오라클 실적과 중앙은행 회의 줄줄이",
+              "title_orig": "BOK Checks Prices as Micron Earnings Draw Focus",
+              "summary": "한국은행은 12월 15일 물가안정목표 점검 결과를 내놓고 신현송 총재가 기자회견을 연다. 같은 날 직전 금통위 의사록과 11월 수출입물가도 공개된다. 이어 16일 한국 11월 고용동향과 미국 소매판매, 17일 ECB·영란은행, 18일 일본은행 결정이 예정돼 있고, 오라클(한국시간 15일)과 마이크론(18일) 실적이 한국 반도체주 향방을 가를 변수로 꼽힌다.",
+              "published": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/economy/2026/12/13/bok-price-review-in-focus-as-markets-weigh-further",
+                  "title": "BOK Checks Prices as Micron Earnings Draw Focus"
+                }
+              ]
+            },
+            {
+              "title_ko": "엔비디아 지원 네스케일, 앤트로픽용 데이터센터 공사 중단…AI 자금조달 우려 확산",
+              "title_orig": "Nscale's Anthropic data center stall exposes the weakest link in Nvidia's AI financing empire",
+              "summary": "엔비디아가 투자한 영국 네오클라우드 업체 네스케일이 앤트로픽 수요를 겨냥해 짓던 웨스트버지니아 데이터센터 공사를 프로젝트 금융 마무리 전까지 멈췄다. 회사는 2027년 1분기에 금융이 완료될 것이라고 밝혔다. 엔비디아는 소형 클라우드업체의 차입을 위해 최대 95억 달러 규모 신용보강을 제공하고 있어, 분석가들은 지원이 줄면 코어위브·네비우스 등도 차입비용 부담이 커질 수 있다고 본다. 네오클라우드 ETF는 이 소식에 8% 가까이 내렸다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-09",
+              "links": [
+                {
+                  "outlet": "Fortune",
+                  "url": "https://fortune.com/2026/12/12/nscale-data-center-stall-nvidia-financing-ai-boom-outlook/",
+                  "title": "Nscale's Anthropic data center stall exposes the weakest link in Nvidia's AI financing empire"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "한국 주식시장",
+          "items": [
+            {
+              "title_ko": "코스피 5.36% 급락한 5,064.32 마감…외국인 2.7조원 순매도",
+              "title_orig": "[마감시황]코스피 5,064.32 마감…외국인·기관 동반 매도에 5.36% 급락",
+              "summary": "12월 11일 코스피는 286.77포인트 내린 5,064.32로, 코스닥은 3.53% 하락한 707.88로 마감했다. 외국인이 2조6,918억원, 기관이 5,392억원어치를 팔았고 개인은 2조3,549억원을 순매수했다. 삼성전자는 5.89%, SK하이닉스는 8.12% 떨어졌으며, 미국 물가 부담에 따른 긴축 장기화 우려와 AI 데이터센터 자금조달 부담이 원인으로 거론됐다.",
+              "published": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "서울신문",
+                  "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500209",
+                  "title": "[마감시황]코스피 5,064.32 마감…외국인·기관 동반 매도에 5.36% 급락"
+                },
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/finance/general-stock/6384191",
+                  "title": "코스피, 5.36% 하락한 5064.32 마감…코스닥 3.53%↓(2보)"
+                }
+              ]
+            },
+            {
+              "title_ko": "반도체 수출 신기록에도 외국인, 하루에 삼성전자·SK하이닉스 1.8조원 순매도",
+              "title_orig": "반도체 수출 신기록에도…외국인, 하루에 삼전·닉스 1.8조 던졌다",
+              "summary": "12월 11일 외국인은 SK하이닉스 약 9,466억원, 삼성전자 약 8,986억원어치를 순매도해 두 종목에서만 1조8,000억원 넘게 팔았다. 같은 날 관세청이 발표한 12월 1~10일 반도체 수출은 181억 달러로 전년 동기보다 243.8% 늘며 초순 기준 최대를 기록했지만 주가에는 힘이 되지 못했다. 다른 매체는 자사주 매입과 저가 매수가 들어왔으나 매도 물량을 소화하기엔 부족했다고 전했다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "시사저널",
+                  "url": "https://www.sisajournal.com/news/articleView.html?idxno=397367",
+                  "title": "반도체 수출 신기록에도…외국인, 하루에 삼전·닉스 1.8조 던졌다"
+                },
+                {
+                  "outlet": "글로벌이코노믹",
+                  "url": "https://www.g-enews.com/article/Economy/2026/12/202612111609344512923c501012_1",
+                  "title": "자사주 매입·저가 매수도 역부족…외국인, 삼전·닉스 1.8조 '팔자'"
+                }
+              ]
+            },
+            {
+              "title_ko": "다음 주 코스피 5,000~5,900 전망…오라클·마이크론 실적, 미 PPI 변수",
+              "title_orig": "[주간증시전망] 美·中 정상회담·PPI 주목…\"다음주 코스피 5000~5900선 전망\"",
+              "summary": "NH투자증권은 다음 주 코스피 예상 범위를 5,000~5,900으로 제시했다. 지난주 코스피는 5,241.55에서 5,064.32로 3.38% 내렸고 외국인은 약 5조7,800억원을 순매도했다. 15일 미국 11월 PPI, 오라클 실적, 한국시간 18일 마이크론 실적과 같은 날 미 선물·옵션 만기가 증시 변수로 꼽혔다.",
+              "published": "2026-12-12",
+              "links": [
+                {
+                  "outlet": "이투데이",
+                  "url": "https://www.etoday.co.kr/news/view/2659961",
+                  "title": "[주간증시전망] 美·中 정상회담·PPI 주목…\"다음주 코스피 5000~5900선 전망\""
+                },
+                {
+                  "outlet": "브릿지경제",
+                  "url": "https://www.viva100.com/article/20261212500223",
+                  "title": "[주간증시전망] 5000선 초반까지 밀린 코스피…미중 정상회담·마이크론 실적 주목"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "미국 주식시장",
+          "items": [
+            {
+              "title_ko": "뉴욕증시, 유가 급락에 AI 반도체 반등…나스닥 1.09% 상승, 다우 소폭 하락",
+              "title_orig": "Wall St bounces back as oil price slump powers AI recovery",
+              "summary": "12월 11일 S&P 500은 0.28% 오른 7,066.17, 나스닥은 1.09% 오른 23,587.96, 다우는 0.31% 내린 48,993.88(AP 기준)로 마감했다. 유가 급락으로 항공주가 10% 안팎 급등한 반면 엑슨모빌·셰브런 등 에너지주는 5% 넘게 빠졌다. 전날 AI 매도세로 3% 가까이 떨어졌던 반도체주는 브로드컴·마이크론 중심으로 반등했다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery",
+                  "title": "Wall St bounces back as oil price slump powers AI recovery"
+                },
+                {
+                  "outlet": "investingLive",
+                  "url": "https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/",
+                  "title": "Nasdaq rebounds, but U.S. stocks fall for the week"
+                }
+              ]
+            },
+            {
+              "title_ko": "국장 문 닫자 터진 미국 반도체 반등…필라델피아 반도체지수 4.24% 급등",
+              "title_orig": "\"하이닉스 8% 폭락에 못 버티고 팔았는데\"… 국장 문 닫자 터진 美 반도체의 잔인한 대반전 [머니시그널]",
+              "summary": "한국 증시가 SK하이닉스 8.12%, 삼성전자 5.89% 급락으로 마감한 뒤 열린 미국장에서 필라델피아 반도체지수는 4.24% 올랐다. 엔비디아는 전날 5% 넘게 빠진 뒤 1.45% 반등했고 나스닥은 1.09%, S&P 500은 0.28% 상승했다. 한국 투자자가 저점에서 팔았다는 점을 꼬집은 기사다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612121318516103",
+                  "title": "\"하이닉스 8% 폭락에 못 버티고 팔았는데\"… 국장 문 닫자 터진 美 반도체의 잔인한 대반전 [머니시그널]"
+                }
+              ]
+            },
+            {
+              "title_ko": "미 증시 주간 낙폭 확대…러셀 2000 -4.57%, 다우 -3.47%, S&P 500 -3.16%",
+              "title_orig": "Nasdaq rebounds, but U.S. stocks fall for the week",
+              "summary": "12월 11일로 끝난 한 주 동안 주요 5개 지수가 모두 하락했고 소형주 러셀 2000이 4.57%로 가장 크게 밀렸다. 나스닥 종합은 2.48%, 나스닥100은 2.17% 내렸다. S&P 500은 주간 230.90포인트 하락했고 VIX는 금요일 23.25로 11% 넘게 내려 마감했다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "investingLive",
+                  "url": "https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/",
+                  "title": "Nasdaq rebounds, but U.S. stocks fall for the week"
+                },
+                {
+                  "outlet": "CEO Economy",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-11",
+                  "title": "S&P 500 rises 0.28% to 7,066.17 Friday but posts 3.16% weekly loss"
+                }
+              ]
+            },
+            {
+              "title_ko": "월가 한 주 전망: 오라클·마이크론 실적, S&P 500은 고점 대비 9.6% 아래",
+              "title_orig": "Wall St Week Ahead: Investors look to tech earnings after bruising week",
+              "summary": "S&P 500은 금요일 10월 6일 사상 최고치보다 9.6% 낮게 마감했고 올해 상승률은 3.2%로 줄었다. 연준의 금리 인상 후 추가 인상 가능성과 AI 투자 우려가 겹친 탓이다. 투자자들은 월요일 오라클의 클라우드 매출과 데이터센터 자금조달, 목요일 마이크론의 마진과 수주잔고를 주시하며, 수요일 소매판매가 심리 전환의 계기가 될 수 있다는 분석이 나왔다.",
+              "published": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "Business Standard (Reuters)",
+                  "url": "https://www.business-standard.com/amp/markets/news/wall-st-week-ahead-investors-look-to-tech-earnings-after-bruising-week-126121300190_1.html",
+                  "title": "Wall St week ahead: Investors look to tech earnings after bruising week"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "주요 기업",
+          "items": [
+            {
+              "title_ko": "브로드컴·마이크론·메타 급등, 코어위브·네비우스 급락…AI 종목 희비",
+              "title_orig": "Nasdaq rebounds, but U.S. stocks fall for the week",
+              "summary": "12월 11일 브로드컴은 8.72%, 마이크론은 6.62%, 메타는 5.85% 올랐다. 반면 AI 인프라 업체 코어위브는 7.24%, 네비우스는 6.58% 내렸다. 유가 급락 영향으로 유나이티드항공은 10% 넘게, 아메리칸·사우스웨스트·델타도 6% 이상 올랐고 엑슨모빌과 셰브런은 5% 안팎 하락했다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "investingLive",
+                  "url": "https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/",
+                  "title": "Nasdaq rebounds, but U.S. stocks fall for the week"
+                },
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery",
+                  "title": "Wall St bounces back as oil price slump powers AI recovery"
+                }
+              ]
+            },
+            {
+              "title_ko": "SK하이닉스 8.12%·삼성전자 5.89% 급락…반도체 투톱에 외국인 매도 집중",
+              "title_orig": "[마감시황]코스피 5,064.32 마감…외국인·기관 동반 매도에 5.36% 급락",
+              "summary": "12월 11일 SK하이닉스는 8.12% 떨어진 116만5,000원, 삼성전자는 5.89% 하락한 17만5,900원에 마감했다. 외국인이 두 종목에서 1조8,000억원 이상을 순매도했고, 자사주 매입과 기타법인 매수가 있었지만 하락을 막지 못했다. SK하이닉스 자사주 매입이 이르면 다음 주 종료될 수 있다는 전망도 부담으로 언급됐다.",
+              "published": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "서울신문",
+                  "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500209",
+                  "title": "[마감시황]코스피 5,064.32 마감…외국인·기관 동반 매도에 5.36% 급락"
+                },
+                {
+                  "outlet": "글로벌이코노믹",
+                  "url": "https://www.g-enews.com/article/Economy/2026/12/202612111609344512923c501012_1",
+                  "title": "자사주 매입·저가 매수도 역부족…외국인, 삼전·닉스 1.8조 '팔자'"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "tech",
+      "part": "5. 기술과학",
+      "name": "기술과학",
+      "groups": [
+        {
+          "name": "주요 기사",
+          "items": [
+            {
+              "title_ko": "중국 오픈웨이트 AI 모델의 가중치에서 엔비디아 칩 사용 흔적 포착",
+              "title_orig": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
+              "summary": "독립 AI 연구자 윌 디퓨는 모델 초기화에 쓰인 난수 시드가 GPU 스레드 배치에 따라 메모리에 다르게 남는다는 점을 이용해 학습에 쓰인 칩 종류를 추정하는 방법을 제시했다. 중국 주요 오픈웨이트 모델 6종을 조사한 결과 딥시크, 문샷AI, 미니맥스, 앤트그룹 모델 4종에서 엔비디아 블랙웰급 칩의 패턴이 확인됐고, 미국 싱크탱크 IFP 등이 검증했다고 한다. 기사는 미국이 원격 접속을 제한한 시점(2026년 11월) 이전 학습이라 불법으로 단정할 수 없고, 방법이 공개돼 기업이 흔적을 지울 수 있다는 한계도 짚었다.",
+              "published": "2026-12-12",
+              "links": [
+                {
+                  "outlet": "IEEE Spectrum",
+                  "url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
+                  "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models"
+                }
+              ]
+            },
+            {
+              "title_ko": "싱가포르 메가스피드 엔비디아 칩 유용 의혹, 추적한 비영리 C4ADS \"빙산의 일각\"",
+              "title_orig": "The quiet DC outfit that helped crack open Megaspeed says it's 'just the tip of the iceberg'",
+              "summary": "워싱턴 비영리 조사단체 C4ADS는 9월 보고서에서 싱가포르 업체 메가스피드가 2022~2025년 약 46억 달러어치 엔비디아 제품을 수입했고, 대학 경유, 베트남·인도·말레이시아를 거친 환적 등 세 경로로 제한 칩이 중국 쪽으로 흘렀을 가능성을 추적했다고 밝혔다. 다만 보고서는 칩이 중국에 도달했다고 단정하지는 않으며, 메가스피드는 혐의를 부인하고 엔비디아도 불법 이전 증거를 찾지 못했다고 밝혔다. C4ADS는 폭스콘 계열 중개 업체들도 추가 조사 대상이라고 말했다.",
+              "published": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+                  "title": "The quiet DC outfit that helped crack open Megaspeed says it's 'just the tip of the iceberg'"
+                }
+              ]
+            },
+            {
+              "title_ko": "AI가 수학 난제를 잇달아 돌파 중, 일부 증명은 아직 비공개",
+              "title_orig": "The AI Avalanche Continues to Sweep Over Math",
+              "summary": "콴타 매거진은 12월 초부터 AI가 주요 미해결 수학 문제에서 성과를 내고 있다고 전했다. 앤트로픽이 불변 부분공간 문제의 반례를, 오픈AI가 4차원 매끄러운 푸앵카레 추측을 반박하는 도형을 찾았다고 알려졌고, 앤트로픽 소속 수학자는 abc 추측 증명을 주장했지만 증명 자체는 아직 공개하지 않았다. 테렌스 타오 등 전문가는 의미 있는 결과로 평가하는 한편 발표 속도에 수학계가 당혹해한다고 기사는 전했으며, 일부는 아직 검증 전 주장이다.",
+              "published": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "Quanta Magazine",
+                  "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+                  "title": "The AI Avalanche Continues to Sweep Over Math"
+                }
+              ]
+            },
+            {
+              "title_ko": "마이크로소프트 IIS에 또 치명적 제로데이, 'NemesIIS' 공격 계속",
+              "title_orig": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+              "summary": "마이크로소프트는 12월 10일 IIS 접근 제한을 우회할 수 있는 치명적 결함(CVE-2026-105519)이 실제 공격에 악용되고 있다며 긴급 보안 업데이트를 내놨고, CISA는 이를 악용 취약점 목록에 올렸다. 앞서 패치된 .NET·IIS 원격코드실행 결함 'NemesIIS'(CVE-2026-142748)는 9일부터 대규모 공격을 받아 헌트레스는 약 3,100대 서버가 영향을 받았다고 집계했다. 훔친 machineKey는 패치 후에도 유효해 키 재생성이 필요하다는 보안업체 분석도 나왔다.",
+              "published": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "The Register",
+                  "url": "https://tollbit.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
+                  "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS"
+                },
+                {
+                  "outlet": "Help Net Security",
+                  "url": "https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/",
+                  "title": "Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748)"
+                }
+              ]
+            },
+            {
+              "title_ko": "미국 NIH 연구비 갱신 지연 급증, 정치적 '기피어' 포함 과제에서 두드러져",
+              "title_orig": "Surge in delayed grant renewals at NIH linked to political screening",
+              "summary": "JAMA Health Forum에 실린 분석에 따르면 NIH 연구비 비경쟁 갱신 중 30일 넘게 지연된 비율이 2025년 이전 4.9%에서 2025년 1월~2026년 6월 18.7%로 뛰었다. '기후변화', '다양성' 등 235개 용어 가운데 기피 대상으로 분류된 표현이 들어간 과제는 지연율이 34.1%로 다른 과제(17.1%)의 약 두 배였다. NIH는 특정 단어로 금지하거나 자금 결정을 하지 않는다고 밝혔고, 이번 분석에는 답하지 않았다.",
+              "published": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "Nature",
+                  "url": "https://www.nature.com/articles/d41586-026-04062-3",
+                  "title": "Surge in delayed grant renewals at NIH linked to political screening"
+                }
+              ]
+            },
+            {
+              "title_ko": "오픈AI, 지난 모델 혹평 뒤 GPT-6.3 Astra 공개",
+              "title_orig": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+              "summary": "오픈AI가 12월 11일 GPT-6.3 Astra를 ChatGPT, Codex, API로 내놨다. 소리와 영상을 직접 처리하는 인식 기능과 Codex·Responses API에서 수 시간에서 24시간 넘게 자율 작업하는 Persistent 모드가 핵심이며, API 가격은 GPT-6.2 Astra와 같은 입력 100만 토큰당 8달러, 출력 40달러다. 벤치마크 수치는 대부분 오픈AI가 제시한 것으로, 기사는 종합 지수에서 Anthropic의 Claude Fable 5.2가 근소하게 앞선다고 전했다.",
+              "published": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "VentureBeat",
+                  "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+                  "title": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

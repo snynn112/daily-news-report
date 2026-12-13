@@ -1,8 +1,8 @@
-2026-12-13T08:16:35+09:00 evening
+2026-12-14T06:17:26+09:00 morning
 FAIL spym yahoo:SPYM HTTPError: HTTP Error 429: Too Many Requests
 FAIL spym nasdaq-info:SPYM ValueError: 종가 표시 없음(장중이거나 형식 변경)
 OK   spym  nasdaq:SPYM $82.69 2026-12-11 종가
-FAIL jp_h yahoojp:2563.T HTTPError: HTTP Error 500: Internal Server Error
+OK   jp_h  yahoojp:2563.T 367.7엔 2026-12-11 종가
 OK   sppe  boerse-frankfurt 17.19유로 2026-12-11 종가
 FAIL qqqm yahoo:QQQM HTTPError: HTTP Error 429: Too Many Requests
 FAIL qqqm nasdaq-info:QQQM ValueError: 종가 표시 없음(장중이거나 형식 변경)
@@ -63,6 +63,6 @@ OK   cibr  nasdaq:CIBR $106.08 2026-12-11 종가
 FAIL qtum yahoo:QTUM HTTPError: HTTP Error 429: Too Many Requests
 FAIL qtum nasdaq-info:QTUM ValueError: 종가 표시 없음(장중이거나 형식 변경)
 OK   qtum  nasdaq:QTUM $122.82 2026-12-11 종가
-OK   btc   coinbase-24h $47,489.11 2026-12-13 08:16 KST 기준 (24시간 변동)
-OK   eth   coinbase-24h $1,454.05 2026-12-13 08:16 KST 기준 (24시간 변동)
--> prices/2026-12-13-evening.json ok=27/28
+OK   btc   coinbase-24h $47,929.81 2026-12-14 06:17 KST 기준 (24시간 변동)
+OK   eth   coinbase-24h $1,477.60 2026-12-14 06:17 KST 기준 (24시간 변동)
+-> prices/2026-12-14.json ok=28/28

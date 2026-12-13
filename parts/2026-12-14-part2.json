@@ -1,0 +1,661 @@
+{
+  "date": "2026-12-14",
+  "part": 2,
+  "generatedAt": "2026-12-14T05:07:48+09:00",
+  "sections": [
+    {
+      "id": "asia-pacific",
+      "part": "2. 권역별 뉴스",
+      "name": "1) 아시아-태평양",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "일본 여당, 연장 국회서 중의원 의원정수 31석 삭감법안 성립 고수…참의원 심의는 미착수",
+              "title_orig": "Current Diet Session Extended until Dec. 23",
+              "summary": "자민당과 일본유신회 연립은 중의원 비례대표 31석을 줄이는 법안을 12월 23일까지 연장된 이번 국회에서 성립시키겠다는 방침이다. 이 법안은 유신회가 최우선 과제로 꼽는 것인데, 참의원에서는 아직 심의가 시작되지 않아 통과 전망이 서지 않은 상태다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "nippon.com",
+                  "url": "https://www.nippon.com/en/articles/-/58818",
+                  "title": "Current Diet Session Extended until Dec. 23"
+                }
+              ]
+            },
+            {
+              "title_ko": "대법원장 탄핵 대치에 국회 사실상 멈춰…법안 150건 계류, 기촉법 25일 시한",
+              "title_orig": "Key laws near expiry with Assembly deadlocked over impeachment",
+              "summary": "대법원장 탄핵소추 가결 이후 국민의힘이 인사청문회를 뺀 국회 일정에 협조하지 않으면서, 법사위를 통과하고도 본회의에 오르지 못한 법안이 150건 쌓였다. 기업구조조정촉진법은 25일, 청해·아크·동명·한빛부대 파견 연장 동의안과 예금자보호법 등 8건은 31일이 시한이다. 더불어민주당은 22일과 29일 본회의를 열 계획이고, 국민의힘은 필리버스터로 맞서는 방안을 검토하고 있다.",
+              "published": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10967865",
+                  "title": "Key laws near expiry with Assembly deadlocked over impeachment"
+                },
+                {
+                  "outlet": "이투데이",
+                  "url": "https://www.etoday.co.kr/news/view/2660176",
+                  "title": "탄핵 대치에 소상공인·공정거래법 등 150건 발 묶여…기촉법은 25일 시한"
+                },
+                {
+                  "outlet": "SBS",
+                  "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890147",
+                  "title": "'대법원장 탄핵'에 국회 사실상 스톱…여야, 대국민 여론전에 연말 대치 격화"
+                }
+              ]
+            },
+            {
+              "title_ko": "대법원장 탄핵 반대 성명 78개 대학으로 확산…고려대 대자보 훼손",
+              "title_orig": "Opposition to chief justice's impeachment spreads across campuses",
+              "summary": "온라인 집계 기준으로 13일 현재 78개 대학이 대법원장 탄핵소추에 반대하는 성명을 냈고, 15개 대학 학생회는 12일 긴급회의를 열어 공동 행동을 논의했다. 서울대·고려대·연세대·중앙대·한양대 총학생회도 반대 입장이며, 고려대의 반대 대자보는 12일 저녁 훼손됐고 이화여대·건국대에는 찬성 대자보가 붙었다. 민주당은 12일 '겸허히 경청하겠다'고 하면서 사법 독립을 침해할 의도는 없다고 밝혔다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-12",
+              "links": [
+                {
+                  "outlet": "Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10967858",
+                  "title": "Opposition to chief justice's impeachment spreads across campuses"
+                }
+              ]
+            },
+            {
+              "title_ko": "이 대통령, G20 참석차 마이애미 출국…이후 페루 공식 방문",
+              "title_orig": "Lee leaves for Miami to attend G20 summit",
+              "summary": "이 대통령은 13일 14~15일 열리는 G20 정상회의 참석을 위해 미국 마이애미로 출국했다. 14일 첫 세션에서 성장과 규제 완화를, 15일 별도 세션에서 에너지를 주제로 발언하고, 16일부터 이틀간 페루를 공식 방문해 후지모리 대통령과 국방산업 협력과 핵심광물 공급망을 논의한다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "Korea Times",
+                  "url": "https://www.koreatimes.co.kr/southkorea/politics/20261213/lee-leaves-for-miami-to-attend-g20-summit",
+                  "title": "Lee leaves for Miami to attend G20 summit"
+                }
+              ]
+            },
+            {
+              "title_ko": "호주 뉴스폴, 노동당 1차 지지율 25%로 역대 최저…연합·원네이션 26%로 3당 접전",
+              "title_orig": "Tide turns for Coalition as Labor hits new low in poll",
+              "summary": "뉴스폴(The Australian 게재) 조사에서 자유·국민 연합은 26%로 4%포인트 올랐고, 원네이션당은 26%, 노동당은 25%로 2%포인트 떨어져 조사 이래 최저를 기록했다. 녹색당은 15%다. 앨버니지 총리의 순지지율은 -31로 이전과 같은 사상 최저권이며, 더 나은 총리로는 연합 테일러 대표 44%, 앨버니지 39%가 꼽혔다. 조사는 지난주 월~목 온라인으로 유권자 1,232명을 대상으로 이뤄졌다.",
+              "published": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "The New Daily",
+                  "url": "https://thenewdaily.com.au/news/politics/australian-politics/2026/12/14/labor-hits-new-low-in-poll",
+                  "title": "Tide turns for Coalition as Labor hits new low in poll"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "미 증시 하락·원화 강세에 한국 개인 해외투자자 타격…원·달러 1,327원",
+              "title_orig": "Falling US stocks, strengthening won cut deep into Korean retail investors",
+              "summary": "원·달러 환율은 7월 1일 1,554.9원에서 11일 1,327.7원으로 14.6% 내렸고(원화 강세), 7일에는 1,310.4원으로 2024년 9월 이후 최저를 기록했다. 개인은 7~11월 미국 주식을 185.8억 달러 순매수해 보유액이 사상 최고인 1,637.7억 달러에 이르러 주가 하락과 환차손의 이중 부담을 안게 됐다. 한편 11월 수출은 1,216.4억 달러로 역대 최대였고 반도체가 절반 이상을 차지했으며, 외국인은 11월 한국 증권을 152.5억 달러 순매도해 10개월 연속 순매도를 이어 갔다.",
+              "published": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10967852",
+                  "title": "Falling US stocks, strengthening won cut deep into Korean retail investors"
+                }
+              ]
+            },
+            {
+              "title_ko": "서울 아파트값 140주 만에 하락 전환…송파 -0.58%로 낙폭 최대",
+              "title_orig": "15억 아파트 7억까지 떨어지나…서울 집값 낙폭 5배",
+              "summary": "한국부동산원 12월 첫째 주 조사에서 서울 아파트 매매가격은 -0.05%(전주 -0.01%)로 2주 연속 내려 140주 만에 마이너스로 돌아섰다. 송파구는 -0.58%로 2022년 12월 이후 가장 크게 떨어졌고 강남구 -0.38%, 분당구는 92주 만에 -0.02%로 하락했다. 서울 아파트 경매 낙찰가율은 94.4%, 평균 응찰자는 4.0명으로 2022년 11월 이후 최저였다.",
+              "published": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "세계일보",
+                  "url": "https://www.segye.com/newsView/20261213500630",
+                  "title": "15억 아파트 7억까지 떨어지나…서울 집값 낙폭 5배"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본 쌀 소매가격 5kg 2,704엔, 5주 연속 원가 지표 밑돌아",
+              "title_orig": "米の店頭価格下落続く ２７０４円で５週連続コスト割れ",
+              "summary": "농림수산성이 11일 공표한 11월 30일~12월 6일 주 슈퍼 평균가는 5kg(세금 포함) 2,704엔으로 전주보다 36엔(1.3%) 내렸다. 생산에서 소매까지의 비용을 합산한 지표 2,816엔을 5주 연속 밑돌았고, 판매량은 전년보다 13.9% 늘었으며 민간 재고는 사상 최대 수준이다. 향후 3개월 전망 지수는 46으로 추가 하락을 시사한다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "日本農業新聞",
+                  "url": "https://www.agrinews.co.jp/news/index/425177",
+                  "title": "米の店頭価格下落続く ２７０４円で５週連続コスト割れ"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "롯데온 등 유통업계 해킹 잇따라…하반기 개인정보 1,180만 건 노출",
+              "title_orig": "Korean retailers reel as hacks expose 11.8m records",
+              "summary": "코리아헤럴드는 올 하반기 한국 유통·식품 업체에서 발생한 해킹으로 개인정보 약 1,180만 건이 노출됐다고 정리했다. 롯데온이 약 714만 명으로 가장 많고 헬리스 276만, 지마켓 90만, 풀무원 57만, LF몰 15만 건 이상이 뒤를 잇는다. 개인정보보호위원회에 접수된 침해 신고는 1~10월에만 1,019건으로 지난해 전체 477건의 두 배를 넘는다.",
+              "published": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10967830",
+                  "title": "Korean retailers reel as hacks expose 11.8m records"
+                }
+              ]
+            },
+            {
+              "title_ko": "호주 ANU 조사, 재정적 스트레스 사상 최고…연방정부 신뢰 26.3%",
+              "title_orig": "Albanese contemplates a political reset as new poll paints stark picture",
+              "summary": "호주국립대 ANUpoll(10~11월, 3,574명)에서 연방정부에 대한 신뢰는 26.3%로 2019~20년 산불 '블랙 서머' 때의 27.3%보다 낮았다. 재정적 스트레스를 겪는다는 응답은 35.9%로 조사 이래 최고였고, 이민을 더 받아야 한다는 응답은 22.3%로 2018년 30.4%에서 줄었다. 노동당 호감도는 4.09로 총선 때의 5.25에서 크게 떨어져 원네이션당(4.10)과 비슷해졌다.",
+              "published": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "ABC News",
+                  "url": "https://abc.net.au/news/2026-12-14/anupoll-dissatisfaction-grows/107494582",
+                  "title": "Albanese contemplates a political reset as new poll paints stark picture"
+                }
+              ]
+            },
+            {
+              "title_ko": "도시샤국제고 헤노코 전복 사고 학부모 설명회, 해임된 전 교장 출석…8시간 가까이 공방",
+              "title_orig": "前校長、保護者説明会に出席 辺野古転覆で同志社国際高",
+              "summary": "올해 3월 오키나와 나고시 헤노코 앞바다에서 배가 뒤집혀 이 학교 17세 학생이 숨진 사고와 관련해, 12일 오후 3시경부터 밤 11시 40분경까지 승선 학생 학부모 설명회가 열렸다. 해임된 전 교장이 처음 출석해 답변했으며, 그는 형사 고소를 당한 상태라고 보도됐다. 학교는 사고 후 안전관리 내부 검증 결과를 공표하지 않겠다고 했다가 학부모들이 반발하자 내부에서 다시 논의하기로 했다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-12",
+              "links": [
+                {
+                  "outlet": "東奥日報",
+                  "url": "https://www.toonippo.co.jp/articles/-/2423453",
+                  "title": "前校長、保護者説明会に出席 辺野古転覆で同志社国際高"
+                },
+                {
+                  "outlet": "北海道新聞",
+                  "url": "https://www.hokkaido-np.co.jp/article/1426063/",
+                  "title": "前校長、保護者説明会に出席 辺野古転覆で同志社国際高"
+                }
+              ]
+            },
+            {
+              "title_ko": "오키나와현 인플루엔자 주의보 발령…학년·학급 폐쇄 잇따라",
+              "title_orig": "沖縄県がインフルエンザ注意報 学年・学級閉鎖も 県「さらに拡大する恐れ」",
+              "summary": "오키나와현은 11일 인플루엔자 주의보를 발령했다. 11월 30일~12월 6일 주 의료기관당 환자 수가 13.18명으로 기준(10명)을 넘었고, 11월 20일 주의보 해제 이후 3주 연속 늘었다. 야에야마가 18.33명으로 가장 높고 12월 7~11일 학년 폐쇄 3건·학급 폐쇄 6건이 있었으며, 현은 연말연시에 정점이 올 것으로 보고 있다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "琉球新報",
+                  "url": "https://ryukyushimpo.jp/national/entry-5635417.html",
+                  "title": "沖縄県がインフルエンザ注意報 学年・学級閉鎖も 県「さらに拡大する恐れ」"
+                }
+              ]
+            },
+            {
+              "title_ko": "오스프리 나고 추락 10년…사고 불안 여전한데 오키나와 지사는 용인으로 선회",
+              "title_orig": "事故の不安払拭されず オスプレイ安部墜落１０年 知事容認に転換、波紋も",
+              "summary": "2016년 12월 13일 오키나와 나고시 아베 앞바다에서 오스프리가 추락한 지 10년이 됐다. 류큐신보는 추락 이후에도 미군이 오스프리 운용을 계속했고 일본 정부도 안전성을 유지 평가해 왔다고 짚었다. 기획 기사는 지사가 오스프리를 용인하는 쪽으로 돌아선 데 따른 파문과 가시지 않는 불안을 다룬다.",
+              "published": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "琉球新報",
+                  "url": "https://ryukyushimpo.jp/politics/entry-5637184.html",
+                  "title": "事故の不安払拭されず オスプレイ安部墜落１０年 知事容認に転換、波紋も"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "서울 약수역 보행자 2명 사망 사고 운전자 구속…법원 '도망 염려'",
+              "title_orig": "[속보]보행자 2명 사망 약수역사거리 사고 운전자 구속···\"도주 우려\"",
+              "summary": "서울 중구 약수역 사거리에서 11일 60대 운전자가 급가속해 인도의 보행자들을 잇달아 들이받아 50대 남성과 60대 여성이 숨지고 70대 여성이 골절상을 입었다. 서울중앙지법은 13일 도망할 염려가 있다며 운전자에게 구속영장을 발부했고, 혐의는 교통사고처리특례법 위반(치사) 등이다. 운전자는 처음 급발진을 주장하다 입장을 바꿨으며 병력이나 약물 정황은 확인되지 않았다고 보도됐다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "경향신문",
+                  "url": "https://www.khan.co.kr/article/202612131637001",
+                  "title": "[속보]보행자 2명 사망 약수역사거리 사고 운전자 구속···\"도주 우려\""
+                }
+              ]
+            },
+            {
+              "title_ko": "광주서 술자리 뒤 귀가하던 직장 동료 차도로 밀어 숨지게 한 50대 긴급체포",
+              "title_orig": "직장 동료 차도로 밀어 숨지게 한 50대 긴급체포···구속영장 신청",
+              "summary": "11일 밤 9시 48분경 광주 서구 농성동 인도에서 술자리를 마치고 귀가하던 60대 직장 동료를 50대 남성이 차도로 밀었고, 피해자는 지나던 차량에 치여 병원에서 숨졌다. 경찰은 교통사고 수사 중 확보한 CCTV로 피의자를 특정해 12일 자택에서 살인 혐의로 긴급체포하고 13일 구속영장을 신청했다. 피의자는 술 때문에 기억이 나지 않는다며 혐의를 부인하고 있다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "경향신문",
+                  "url": "https://www.khan.co.kr/article/202612132030001/",
+                  "title": "직장 동료 차도로 밀어 숨지게 한 50대 긴급체포···구속영장 신청"
+                }
+              ]
+            },
+            {
+              "title_ko": "인도네시아 서자바서 군 헬기 추락, 군인 6명 사망·1명 중상",
+              "title_orig": "Indonesia Military Helicopter Crash in Java Kills Six, Injures One",
+              "summary": "13일 오후 인도네시아 서자바주 반둥 일대 산악 지대에서 군 헬기가 훈련 중 추락해 탑승자 7명 가운데 6명이 숨지고 1명이 다쳐 병원으로 옮겨졌다. 육군 대변인은 사고 원인을 규정에 따라 조사하겠다고 밝혔다. 신화통신은 사고 헬기가 육군항공센터 소속이며 사망자가 대위 2명, 중위 2명, 하사관 2명이라고 전했다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/world/asia/indonesia-military-helicopter-crash-kills-six-during-exercise-1.500782215",
+                  "title": "Indonesia Military Helicopter Crash in Java Kills Six, Injures One"
+                },
+                {
+                  "outlet": "Xinhua",
+                  "url": "https://english.news.cn/20261213/0a4fd6c2c5c24fe8aada41f3f7b76549/c.html",
+                  "title": "6 soldiers killed in military helicopter crash in Indonesia's West Java"
+                }
+              ]
+            },
+            {
+              "title_ko": "아오모리현 산노헤초 주택 전소, 1명 사망…고령 거주자와 연락 안 돼",
+              "title_orig": "青森 三戸町で住宅全焼する火事 1人死亡",
+              "summary": "13일 오전 7시 40분경 아오모리현 산노헤초 주택에서 불이 나 오후 1시 5분경 꺼졌고, 목조 일부 2층 약 180㎡가 전소된 현장에서 시신 1구가 발견됐다. 이 집에 사는 85세 어머니와 연락이 닿지 않아 산노헤경찰서가 신원을 확인하고 있다. 60세 아들은 외출 중이었고 화재 원인은 확인되지 않았다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261213de90859",
+                  "title": "青森 三戸町で住宅全焼する火事 1人死亡"
+                },
+                {
+                  "outlet": "東奥日報",
+                  "url": "https://www.toonippo.co.jp/articles/-/2423629",
+                  "title": "住宅全焼1人死亡　住人の高齢女性か／三戸"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-east",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (1) 동유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "러·우 연말연시 휴전 합의…3,404명 교환, 벨라루스 영토서 다음 주 이뤄질 듯",
+              "title_orig": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+              "summary": "트럼프 대통령은 푸틴 대통령이 12월 31일~1월 2일, 1월 6~8일 휴전에 동의했고 12월 24~26일 휴전은 양측이 검토 중이라고 밝혔으며, 크렘린도 합의를 확인했다. 양측 각 1,702명, 모두 3,404명이 교환되는 이번 포로 교환은 벨라루스 국가보안위원회 위원장에 따르면 벨라루스 영토에서 다음 주 이뤄지며, 알자지라는 15~16일 잠정이라고 전했다. 키이우인디펜던트는 앞선 부활절·에너지 휴전을 러시아가 어겼다고 짚어 이번 휴전의 이행 여부가 관건임을 시사했다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+                  "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?"
+                },
+                {
+                  "outlet": "The Kyiv Independent",
+                  "url": "https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/",
+                  "title": "Trump, Zelensky announce 'largest' prisoner exchange of Russia's war"
+                }
+              ]
+            },
+            {
+              "title_ko": "튀르키예 법원, 이마모을루 이스탄불 시장 사촌 구속…건축허가 위반 혐의",
+              "title_orig": "Turkish court jails İmamoğlu's cousin in construction investigation",
+              "summary": "터키시 미닛에 따르면 튀르키예 법원은 11일 에크렘 이마모을루 이스탄불 시장의 사촌 메블뤼트 이마모을루를 베이릭뒤쥐 구 4개 프로젝트의 건축허가 위반·부당이득 혐의로 재판 전 구금했다. 검찰은 점검업체를 동원해 위반 사실을 덮었다고 보고 있다. 에크렘 이마모을루 시장은 2025년 3월부터 구금 중이며 혐의를 부인하고 있다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "Turkish Minute",
+                  "url": "https://turkishminute.com/2026/12/12/turkish-court-jails-imamoglus-cousin-in-construction-investigation/",
+                  "title": "Turkish court jails İmamoğlu's cousin in construction investigation"
+                }
+              ]
+            },
+            {
+              "title_ko": "헝가리 마자르 총리와 포르스토퍼 국회의장, 구급헬기 기지 이전 놓고 공개 이견",
+              "title_orig": "Public disagreement again between PM Magyar and Speaker Forsthoffer",
+              "summary": "마자르 총리와 보건장관은 12일 발라톤퓌레드의 헬기 구급 기지를 2027년 상반기 파파로 옮기겠다고 발표했다. 해당 지역구 의원인 포르스토퍼 국회의장은 13일 페이스북에서 파파 기지는 지지하되 발라톤퓌레드 기지도 유지하라고 요구했으며, 이 기지의 연간 출동은 약 600건이다. 데일리뉴스헝가리는 의장이 총리와 공개적으로 이견을 낸 것은 2010년 이후 처음이라고 평가했다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "Daily News Hungary",
+                  "url": "https://dailynewshungary.com/disagreement-between-forsthoffer-magyar/",
+                  "title": "Public disagreement again between PM Magyar and Speaker Forsthoffer"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "우크라이나 대부분 지역 24시간 계획 정전…러시아 전력망 공격 지속",
+              "title_orig": "Ukraine faces widespread power outages as Russia continues targeting energy infrastructure",
+              "summary": "우크레네르고는 13일 러시아의 전력 시스템 공격 여파로 대부분 지역에 하루 종일 계획 정전을 적용한다고 밝혔다. 산업 소비자는 사용이 제한되고 다른 소비자는 1~3개 그룹별 시간대 정전을 겪으며, 키이우 여러 구역에서는 순환 정전이 보고됐고 체르니히우주에서는 공격 뒤 약 6만 7천 소비자의 전기가 끊겼다. 에너지 당국은 잦은 공습 경보로 수리가 늦어지고 있다고 설명했다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "The Kyiv Independent",
+                  "url": "https://kyivindependent.com/ukraine-faces-widespread-power-outages-as-russia-continues-targeting-energy-infrastructure/",
+                  "title": "Ukraine faces widespread power outages as Russia continues targeting energy infrastructure"
+                },
+                {
+                  "outlet": "Ukrinform",
+                  "url": "https://www.ukrinform.net/rubric-economy/4194636-power-outage-schedules-to-be-in-effect-in-most-ukrainian-regions-on-sunday.html",
+                  "title": "Power outage schedules to be in effect in most Ukrainian regions on Sunday"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "베를린에 폴란드 2차대전 희생자 기념비…14m 유리 탑 설계 선정",
+              "title_orig": "Design chosen for Berlin memorial to Polish WWII victims",
+              "summary": "독일 베를린에 세울 폴란드 2차대전 희생자 기념비 설계로 폴란드 건축가 나탈리아 로믹의 높이 14m 유리 탑이 선정됐다. 크롤 오페라 부지에 2027년 착공해 2028년 완공할 예정이며 독일 연방정부가 건설비 500만 유로를 낸다. 독일 문화장관은 폴란드인 500만 명 이상이 숨졌다고 말했고, 전쟁 배상 문제는 여전히 쟁점으로 남아 나브로츠키 대통령이 계속 요구하고 있다.",
+              "published": "2026-12-12",
+              "links": [
+                {
+                  "outlet": "Notes from Poland",
+                  "url": "https://notesfrompoland.com/2026/12/12/design-chosen-for-berlin-memorial-to-polish-wwii-victims/",
+                  "title": "Design chosen for Berlin memorial to Polish WWII victims"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "세르비아 폭발물 공장 폭발 사망 13명으로 늘어…부상 1,700명 이상, 3일 애도",
+              "title_orig": "Death toll from Serbian blasts rises to 13, government seeks cause",
+              "summary": "베오그라드 남서쪽 약 20km 바리치의 국영 방산업체 Prva Iskra-Namenska Proizvodnja 폭발물 공장 폭발로 13일 시신 2구가 더 발견돼 사망자가 11명에서 13명으로 늘었고, 부상자는 1,700명 이상이며 약 240명이 입원했다. 정부는 3일간의 애도 기간을 선포하고 국가안보회의를 소집했으며 원인은 밝혀지지 않았다. 정부 인사 가시치는 사보타주 가능성을 포함해 어떤 가능성도 배제하지 않는다고 말했다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-12",
+              "links": [
+                {
+                  "outlet": "Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10967986",
+                  "title": "Death toll from Serbian blasts rises to 13, government seeks cause"
+                }
+              ]
+            },
+            {
+              "title_ko": "러시아 공습에 자포리자 버스 등 25명 사망…키이우 차량 폭탄으로 우크라이나 장성 포함 4명 숨져",
+              "title_orig": "Vladimir Putin and Volodymyr Zelenskyy agree to ceasefire after Russian bus strikes kill 29",
+              "summary": "ABC에 따르면 우크라이나 남동부 자포리자에서 버스가 공격을 받아 20명이 숨지고 11명이 다쳤으며, 앞서 같은 도시의 다른 대중교통 차량 공격으로 5명이 숨져 사망자는 모두 25명이다. 키이우에서는 차량 폭탄으로 북부작전사령부 부사령관 세르히 시르첸코 준장 등 군인 4명이 숨졌고, 키이우 지역에는 탄도미사일 16발이 날아들어 2명이 숨지고 7명이 다쳤다. 이런 피해 속에 푸틴·젤렌스키 두 대통령이 각각 트럼프 대통령과 통화한 뒤 휴전에 동의했다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "ABC News",
+                  "url": "https://www.abc.net.au/news/2026-12-12/russian-bus-strikes-kill-25-in-kyiv/107491690",
+                  "title": "Vladimir Putin and Volodymyr Zelenskyy agree to ceasefire after Russian bus strikes kill 29"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-west",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (2) 서유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "벨기에 국왕, 더 베버 총리 사표 수리…예산 교착으로 연립정부 붕괴",
+              "title_orig": "Belgian government collapses as king accepts prime minister's resignation",
+              "summary": "바르트 더 베버 총리가 12일 사표를 다시 제출했고 필리프 국왕이 이를 수리해 정부는 일상 업무만 맡는 관리내각이 됐다. 2029년까지 100억 유로를 줄이는 예산안을 두고 의료비 삭감과 부가세 인상안에 노조와 연립 5당 중 하나인 Vooruit가 반발하며 교착이 이어졌고, 재정적자는 GDP의 5%를 넘는다. 브뤼셀타임스는 Vooruit를 Anders로 바꾸는 연정 재편과 2027년 초 조기총선 가능성을 함께 전망했다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-12",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king",
+                  "title": "Belgian government collapses as king accepts prime minister's resignation"
+                },
+                {
+                  "outlet": "The Brussels Times",
+                  "url": "https://www.brusselstimes.com/belgium/2447454/whats-next-now-that-de-wevers-government-has-resigned/",
+                  "title": "What's next now that De Wever's government has resigned?"
+                }
+              ]
+            },
+            {
+              "title_ko": "프랑스 녹색당, 당원 투표로 멜랑숑 지지 확정…2027 대선 좌파 결집",
+              "title_orig": "Présidentielle 2027 : les Écologistes se rangent derrière Mélenchon",
+              "summary": "프랑스 녹색당(에콜로지스트)은 당원 투표에서 약 67%의 찬성으로 '불복하는 프랑스(LFI)'와의 연대와 2027년 대선에서 장뤼크 멜랑숑 지지를 확정했다. 협정에는 LFI 정부가 들어설 경우 녹색당 장관 참여, 총선 95개 선거구 후보 공천, 대선 상호 배타 지지가 담겼다. 여론조사 지지율 1~2%의 마린 토들리에는 출마를 철회했고, 좌파 단일화를 모색하던 글뤼크스만 측 구상은 힘이 빠졌다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://fr.euronews.com/2026/12/13/presidentielle-2027-les-ecologistes-se-rangent-derriere-melenchon",
+                  "title": "Présidentielle 2027 : les Écologistes se rangent derrière Mélenchon"
+                }
+              ]
+            },
+            {
+              "title_ko": "프랑스 사회보장예산 불신임안 14일 2건 표결…11일 1차 불신임안은 부결",
+              "title_orig": "Budget de la Sécurité sociale : pourquoi deux nouvelles motions de censure lundi 14 décembre ?",
+              "summary": "11일 LFI·녹색당·공산당 불신임안은 125표, 사회당 불신임안은 172표에 그쳐 가결 기준 288표에 못 미쳐 부결됐다. 국민연합(RN)은 연금 부분 지수연동 해제 포기에 만족해 찬성하지 않았고, 르코르뉘 총리는 곧바로 사회보장예산 2부에 두 번째 49.3을 발동했다. 이에 따라 14일에는 좌파 의원 118명이 서명한 안과 사회당 61명이 서명한 안 등 2건이 다시 표결에 부쳐진다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "Politique Matin",
+                  "url": "https://www.politiquematin.fr/plfss-2027-motions-censure-14-decembre",
+                  "title": "Budget de la Sécurité sociale : pourquoi deux nouvelles motions de censure lundi 14 décembre ?"
+                },
+                {
+                  "outlet": "LCP",
+                  "url": "https://lcp.fr/actualites/budget-de-la-securite-sociale-les-motions-de-censure-de-gauche-rejetees-par-l-assemblee",
+                  "title": "Budget de la Sécu: les motions de censure de gauche rejetées par l'Assemblée, Sébastien Lecornu annonce un nouveau 49.3"
+                }
+              ]
+            },
+            {
+              "title_ko": "독일 INSA 조사 AfD 29%·연합 19%…총리 직접 선택 가상 조사서 메르츠 8%",
+              "title_orig": "Umfrage-Schock für Merz: Gegen Weidel und Schwesig wäre der Kanzler völlig chancenlos",
+              "summary": "빌트 의뢰로 12월 7~11일 1,204명을 조사한 INSA 여론조사에서 AfD는 29%, CDU/CSU는 19%로 10%포인트 격차를 보였고 SPD 15%, 녹색당 14%, 좌파당 10%가 뒤를 이었다. 총리를 직접 뽑는 가상 질문에서는 AfD의 바이델 25%, SPD의 슈베지히 22%, 메르츠 총리 8%였고 아무도 선택하지 않겠다는 응답이 35%였다. 연합 지지층 안에서도 메르츠 29%, 슈베지히 20%로 나타났다.",
+              "published": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "t-online",
+                  "url": "https://t-online.de/nachrichten/deutschland/innenpolitik/id_101574856/umfrage-merz-waere-gegen-schwesig-und-weidel-chancenlos.html",
+                  "title": "Umfrage-Schock für Merz: Gegen Weidel und Schwesig wäre der Kanzler völlig chancenlos"
+                }
+              ]
+            },
+            {
+              "title_ko": "영국 입소스 조사 노동당 31% 선두 유지…번햄 총리 불만족 52%로 상승",
+              "title_orig": "Labour maintains steady lead in vote intention but dissatisfaction with Burnham rises",
+              "summary": "입소스가 12월 3~10일 영국 성인 1,460명을 온라인 패널로 조사한 결과 노동당 31%(10월 대비 -1), 개혁당 23%(+3), 보수당 21%(-3), 녹색당 10%(+2), 자민당 8%(-1)였다. 번햄 총리에 대한 만족은 36%, 불만족은 52%로 불만이 7%포인트 늘어 순지지는 -16이 됐고, 8월과 비교하면 불만이 22%포인트 늘었다.",
+              "published": "2026-12-12",
+              "links": [
+                {
+                  "outlet": "Ipsos",
+                  "url": "https://www.ipsos.com/en-uk/labour-maintains-steady-lead-vote-intention-dissatisfaction-burnham-rises",
+                  "title": "Labour maintains steady lead in vote intention but dissatisfaction with Burnham rises"
+                }
+              ]
+            },
+            {
+              "title_ko": "스페인 PP·Vox, 정부 구성 협상 가속…23일 의회 개원 전 합의 목표",
+              "title_orig": "PP y Vox aceleran las negociaciones para intentar cerrar acuerdos concretos esta semana",
+              "summary": "스페인 인민당(PP)과 극우 Vox는 11월 29일 총선 이후 이어 온 정부 구성 협상을 가속해 이번 주 구체적 합의를 끌어내려 하고 있다. 12월 23일 새 의회 개원과 상·하원 의장 선출이 사실상의 마감선으로, PP는 그전에 정책 합의를 원하고 Vox는 속도보다 결과를 우선한다는 입장이다. Vox는 자국민 우선, 이민, 치안, 규제 완화를 필수 조건으로 내걸었고 입각 여부는 정해지지 않았다.",
+              "published": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "Infobae (EFE)",
+                  "url": "https://www.infobae.com/espana/agencias/2026/12/13/pp-y-vox-aceleran-las-negociaciones-para-intentar-cerrar-acuerdos-concretos-esta-semana/",
+                  "title": "PP y Vox aceleran las negociaciones para intentar cerrar acuerdos concretos esta semana"
+                }
+              ]
+            },
+            {
+              "title_ko": "푸이그데몬, 9년 만에 바르셀로나 귀국…체포 위협 사라져",
+              "title_orig": "Puigdemont returns to Barcelona a free man as Catalan independence movement loses momentum",
+              "summary": "카탈루냐 독립운동 지도자인 63세 카를레스 푸이그데몬은 대법원이 11월 사면을 적용하고 체포영장이 철회된 뒤 9년간의 망명을 끝내고 12일 바르셀로나로 돌아왔다. 그가 이끄는 Junts는 11월 29일 총선에서 7석에서 5석으로 줄었고, PP와 Vox가 Junts 없이 다수를 구성할 전망이다. 본인은 자신의 귀국을 스페인의 '패배'라고 표현했다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-12",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/12/puigdemont-returns-to-barcelona-a-free-man-as-catalan-independence-movement-loses-momentum",
+                  "title": "Puigdemont returns to Barcelona a free man as Catalan independence movement loses momentum"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "ECB, 17일 올해 세 번째 금리 인상 전망…25bp 인상 시 2.75%",
+              "title_orig": "ECB set to close tumultuous year with third rate hike",
+              "summary": "AFP는 유럽중앙은행이 17일 통화정책회의에서 기준금리를 0.25%포인트 올려 2.75%로 만들며 올해를 세 번째 인상으로 마무리할 것이라고 전했다. 11월 유로존 물가상승률은 3.7%로 목표 2%를 크게 웃돈다. ING의 브르제스키는 2027년에 추가 인상이 필요 없다고 보는 반면, 내년 2월 취임하는 파블로 에르난데스 데 코스 신임 총재가 존재감을 보이려 더 올릴 수 있다는 시각도 있다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/business/banking/ecb-set-to-close-tumultuous-year-with-third-rate-hike-1.500781829",
+                  "title": "ECB set to close tumultuous year with third rate hike"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "로마 대규모 시위서 경찰·시위대 충돌…물대포 동원",
+              "title_orig": "Italian police fire water cannon as clashes erupt at Rome protest",
+              "summary": "노조 USB가 주도한 로마 시위에서 콜로세움 인근 충돌이 벌어져 경찰이 물대포를 쐈고, 주최 측은 수만 명이 참가했다고 주장했다. 라 레푸블리카를 인용한 보도로는 경찰 8명이 다쳤고 17세 학생 등 시위대 일부도 부상했으며, 최소 2명이 구금되고 22명의 신원이 확인됐다. 참가자들은 임금 인상, 저렴한 주거, 국방비보다 생활비 지출을 요구하며 멜로니 정부 퇴진을 촉구했다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-12",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest",
+                  "title": "Italian police fire water cannon as clashes erupt at Rome protest"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "아일랜드 슬라이고 외딴 오두막서 부자 숨진 채 발견…석궁도 발견, 경찰 수사",
+              "title_orig": "Gardaí remain at scene where 'quiet, reserved' father and son died in Sligo",
+              "summary": "아일랜드 슬라이고 클로나쿠리의 오두막에서 70대 아버지와 40대 아들이 숨진 채 발견됐고, 현장에서는 석궁도 함께 발견됐다. 아일랜드 경찰(가르다이)은 10일 밤 시신이 발견된 뒤 현장에 남아 수사 중이며, 두 사람 중 한 명은 며칠 전에 숨졌을 가능성이 있다고 보도됐다. 경찰은 1차 부검 결과를 공개하지 않았다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "The Irish Times",
+                  "url": "https://irishtimes.com/crime-law/2026/12/13/gardai-remain-at-scene-where-quiet-reserved-father-and-son-died-in-sligo",
+                  "title": "Gardaí remain at scene where 'quiet, reserved' father and son died in Sligo"
+                }
+              ]
+            },
+            {
+              "title_ko": "빈 도나우강변서 행인 공격한 22세 남성, 경찰 총격에 사망",
+              "title_orig": "Polizei erschießt Mann nach Angriff auf Passanten",
+              "summary": "12일 정오경 빈 플로리츠도르프 구의 도나우강변 산책로에서 22세 오스트리아 남성이 행인들을 공격했고, 출동한 경찰관마저 공격하자 경찰이 총기를 사용해 남성이 숨졌다. ORF 보도 기준으로 행인 3명과 경찰관 1명이 다쳤으며 동기는 밝혀지지 않았다. 총기 사용은 내무부 산하 조사기관 EBM이 법에 따라 조사한다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-12",
+              "links": [
+                {
+                  "outlet": "ORF Wien",
+                  "url": "https://wien.orf.at/stories/3383458/",
+                  "title": "Polizei erschießt Mann nach Angriff auf Passanten"
+                },
+                {
+                  "outlet": "Der Standard",
+                  "url": "https://www.derstandard.at/story/3000000353885/22-jaehriger-in-wien-floridsdorf-von-polizei-angeschossen-und-getoetet",
+                  "title": "Passanten attackiert: Polizei erschießt 22-Jährigen in Wien-Floridsdorf"
+                }
+              ]
+            },
+            {
+              "title_ko": "이탈리아 산세베로 44세 여성 발코니 추락사…파트너 살인 혐의 수사",
+              "title_orig": "Donna precipita dal balcone e muore, l'ipotesi del femminicidio",
+              "summary": "이탈리아 포자 현 산세베로에서 12월 6일 세 아이의 어머니인 44세 여성이 아파트 3층 발코니에서 떨어져 숨졌다. ANSA는 현지 신문 보도를 인용해 45세 파트너가 고의살인 혐의로 수사를 받고 있으나 구속된 상태는 아니라고 전했다. 검찰은 부검과 휴대전화 분석을 지시했으며 여성혐오 살인(페미사이드) 여부는 확인되지 않은 가설이다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-06",
+              "links": [
+                {
+                  "outlet": "ANSA",
+                  "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/donna-precipita-dal-balcone-e-muore-lipotesi-del-femminicidio_51d86495-c41e-4ad9-94b1-9d2096cccf6d.html",
+                  "title": "Donna precipita dal balcone e muore, l'ipotesi del femminicidio"
+                }
+              ]
+            },
+            {
+              "title_ko": "독일 헤센 크리스마스 마켓서 폭연 사고…3명 안면 화상",
+              "title_orig": "Weihnachtsmarkt in Hessen: Verpuffung verletzt drei Menschen",
+              "summary": "12일 밤 9시 50분경 독일 헤센주 카르벤의 크리스마스 마켓에서 폭연이 일어나 3명이 안면에 화상을 입었다. 36세 요리사는 병원으로 옮겨졌고 39세와 44세 피해자는 가벼운 부상을 입었으며, 원인은 확인되지 않아 경찰이 조사 중이다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-12",
+              "links": [
+                {
+                  "outlet": "t-online",
+                  "url": "https://www.t-online.de/nachrichten/panorama/menschen-schicksale/id_101574614/weihnachtsmarkt-in-hessen-verpuffung-verletzt-drei-menschen.html",
+                  "title": "Weihnachtsmarkt in Hessen: Verpuffung verletzt drei Menschen"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,868 @@
+{
+  "date": "2026-12-13",
+  "edition": "evening",
+  "title": "2026. 12. 13. Daily News Report · Evening",
+  "since": "2026-12-13T06:06:14+09:00",
+  "generatedAt": "2026-12-13T16:54:51+09:00",
+  "status": "partial",
+  "counts": {
+    "items": 24,
+    "emptyGroups": 25
+  },
+  "notes": [],
+  "sections": [
+    {
+      "id": "headline",
+      "part": "1. 헤드라인",
+      "name": "헤드라인",
+      "groups": [
+        {
+          "name": "오늘의 헤드라인",
+          "items": [
+            {
+              "title_ko": "다카이치 총리, G20 출발…방위비 증액 직접 설명해 트럼프 이해 구할 방침",
+              "title_orig": "高市総理がG20に出発へ 防衛費をトランプ氏に説明か",
+              "summary": "아침 보도가 '출발 예정, 방위비 협의가 초점'이라는 수준이었다면, 낮 보도에서는 총리가 방위비 증액 계획을 트럼프 대통령에게 직접 설명하고 이해를 구하려 한다는 구체적 방침이 나왔다. 측근들은 트럼프의 비판을 피하는 것이 목표라고 전했고, 증액 폭은 미국이 동맹국에 요구해 온 GDP 대비 3.5%에는 못 미친다. 정부는 12월 1일 중국·북한 정상회담 이후 김정은의 메시지가 시진핑을 거쳐 트럼프에게 전달될 가능성도 주시하고 있다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-13",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "KSB",
+                  "url": "https://news.ksb.co.jp/ann/article/17128916",
+                  "title": "高市総理がG20に出発へ 防衛費をトランプ氏に説明か"
+                }
+              ]
+            },
+            {
+              "title_ko": "대법원장 탄핵 후폭풍…범여권 5당 공동 간담회, 국민의힘 14일 의총·17일 인천 장외집회",
+              "title_orig": "'曺 탄핵'에 들썩이는 여론…민심 쟁탈전 나선 여야",
+              "summary": "아침 이후 범여권 5당(민주·조국혁신·진보·기본소득·사회민주)이 13일 공동 기자간담회를 열어 탄핵 추진 입장을 밝혔고, 양부남 민주당 탄핵소추추진단장은 대법원장에게 여러 차례 기회를 줬다고 말했다. 국민의힘은 장동혁 대표가 탄핵을 '내란'이라 규정한 가운데 14일 의원총회와 17일 인천 장외집회를 예고했으며, 일부 의원이 총사퇴론을 폈지만 당내 공감대는 없는 것으로 전해졌다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-13",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612131239219136",
+                  "title": "'曺 탄핵'에 들썩이는 여론…민심 쟁탈전 나선 여야"
+                }
+              ]
+            },
+            {
+              "title_ko": "네타냐후 '투쟁 개시' 선언…텔아비브 친네타냐후 시위 폭력화, 30명 체포",
+              "title_orig": "Netanyahu declares start of 'struggle' against new Israeli government amid rival protests",
+              "summary": "아침 이후 12일 밤 텔아비브 집회가 폭력 시위로 번졌다는 보도가 나왔다. 네타냐후 지지 시위대가 아얄론 고속도로를 막아 경찰이 물대포와 섬광탄을 썼고, 경찰은 30명을 체포했으며 경찰관 5명이 다쳤다(알자지라는 24명 체포로 집계). 네타냐후는 '이스라엘을 유대 민족에게 돌려놓을 투쟁을 오늘 밤 시작한다'고 했고, 신정부의 골란 국가안보장관은 '아랍인 죽어라' 구호를 넘어선 안 될 선이라고 비판했다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-12",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/news/mena/2026/12/13/netanyahu-declares-start-of-struggle-against-new-israeli-government-amid-rival-protests/",
+                  "title": "Netanyahu declares start of 'struggle' against new Israeli government amid rival protests"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government",
+                  "title": "Israelis hold rival rallies for and against Eisenkot's new government"
+                }
+              ]
+            },
+            {
+              "title_ko": "후티, 리야드·제다 항구·송유관 공격 주장…사우디 연합군 공습에 사다 교도소 55명 사망 주장",
+              "title_orig": "Middle East conflict: IRGC warns US after downing another drone, Houthis claim Saudi attacks",
+              "summary": "아침 이후 예멘 전선이 더 확대됐다. 후티는 리야드, 제다 항구, 동서 송유관 펌프장과 가스시설을 공격해 화재를 일으켰다고 주장했고(독립 확인 안 됨), 후티 측은 사다 교도소 공습 사망자를 55명, 24시간 사망자를 72명이라고 밝혔다. 한편 이란 혁명수비대는 남부 부셰르 상공에서 미군 MQ-9 무인기를 격추했다고 주장하며 개전 후 59번째라고 했다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-12",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835",
+                  "title": "Middle East conflict: IRGC warns US after downing another drone, Houthis claim Saudi attacks"
+                },
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/world/gulf/middle-east-war-houthis-threaten-jeddah-port-and-riyadh-towers-gaza-strikes-kill-10-1.500780930",
+                  "title": "Middle East Tensions Escalate: Houthis Target Jeddah and Riyadh Amid Gaza Strikes"
+                }
+              ]
+            },
+            {
+              "title_ko": "쿠바 디아스카넬 '최대 대가 치르겠다' 거부…트럼프 '당장은 군사행동 생각 안 해'",
+              "title_orig": "El dictador cubano Miguel Díaz-Canel desafió a EEUU: \"No haremos concesiones; estamos dispuestos a pagar el máximo precio\"",
+              "summary": "아침 이후 쿠바와 미국 양측이 공개 반응을 내놨다. 디아스카넬 대통령은 12일 공산당 중앙위 총회에서 어떤 외국 세력도 쿠바를 통치하지 못한다며 양보는 없다고 했고, 압박 없는 대화는 열려 있다고 덧붙였다. 트럼프 대통령은 같은 날 플로리다에서 기자들에게 '지금은 군사행동을 생각하지 않지만 머지않아 쿠바에 무슨 일이 일어날 것'이라고 말했다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-12",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/cuba/2026/12/13/el-dictador-cubano-miguel-diaz-canel-desafio-a-eeuu-no-haremos-concesiones-estamos-dispuestos-a-pagar-el-maximo-precio/",
+                  "title": "El dictador cubano Miguel Díaz-Canel desafió a EEUU: \"No haremos concesiones; estamos dispuestos a pagar el máximo precio\""
+                },
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/estados-unidos/2026/12/13/trump-aseguro-que-por-ahora-no-considera-llevar-adelante-una-accion-militar-contra-el-regimen-de-cuba/",
+                  "title": "Trump aseguró que por ahora no considera llevar adelante una acción militar contra el régimen de Cuba"
+                }
+              ]
+            },
+            {
+              "title_ko": "미 무역대표부, 멕시코 제조업 정책 '301조상 조치 가능' 판정…관세는 아직 미제안",
+              "title_orig": "Section 301 Investigation of Mexico: Structural Excess Capacity and Production in Manufacturing Sectors",
+              "summary": "미국 무역대표부(USTR)가 11일 멕시코의 수출 위주 산업정책, 임금 억제, 중국산 수입·투자 대응 부족이 부당하며 미국 통상에 부담이라고 판정해 통상법 301조에 따른 조치 대상으로 삼았다. 구체적 관세는 이번 고시에 없고 조치 여부와 수위는 이후 절차에서 정한다. 멕시코 산업단체 콘카민은 판정에 놀랐다며 셰인바움 대통령의 대응을 지지했고, 14~15일 마이애미 G20에서 미·멕시코 통상 합의는 예정돼 있지 않다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-11",
+              "figure": "2025년 미국의 대멕시코 상품수지 적자 1,970억 달러",
+              "source": "USTR",
+              "links": [
+                {
+                  "outlet": "USTR",
+                  "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/Structural%20Excess%20Capacity%20and%20Production%20301%20Mexico%20FRN%20(121126).pdf",
+                  "title": "Structural Excess Capacity and Production Section 301 Mexico notice"
+                },
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/mexico/2026/12/13/concamin-expresa-sorpresa-por-investigacion-comercial-de-eeuu-y-respalda-a-sheinbaum-en-defensa-de-mexico/",
+                  "title": "Concamin expresa sorpresa por investigación comercial de EEUU y respalda a Sheinbaum en defensa de México"
+                }
+              ]
+            },
+            {
+              "title_ko": "아티쿠 암살 시도 주장 후속…집권 APC '범인 체포·기소' 촉구, 경찰은 '유세 평화롭게 끝났다'",
+              "title_orig": "ADC Alleges Assassination Attempt on Atiku in Rivers, APC Calls for Arrests",
+              "summary": "아침 이후 나이지리아 집권 APC 대선캠프가 아티쿠 후보 측이 주장한 공격을 규탄하고 책임자 체포·기소를 보안당국에 촉구했다. 리버스주 경찰청장은 사건을 공식적으로 알지 못하며 유세는 평화롭게 끝났다고 밝혔다. 아티쿠의 러닝메이트 아마이치는 경찰이 길을 막고 최루탄을 쐈다고 주장했고, 야권은 지지자 2명이 숨졌다고 주장하고 있으나 독립적 검증은 나오지 않았다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-12",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "ThisDay",
+                  "url": "https://www.thisdaylive.com/2026/12/13/adc-alleges-assassination-attempt-on-atiku-in-rivers-apc-calls-for-arrests/",
+                  "title": "ADC Alleges Assassination Attempt on Atiku in Rivers, APC Calls for Arrests"
+                }
+              ]
+            },
+            {
+              "title_ko": "가나 중부 제마서 LPG 탱크로리 폭발…2명 사망·200여 명 부상",
+              "title_orig": "Jema tanker explosion kills 2, injures over 200 people",
+              "summary": "가나 중동부 보노이스트주 킨탐포사우스군 제마에서 12일 낮 액화석유가스(LPG) 탱크로리가 폭발해 2명이 숨지고 200명 넘게 다쳤다. 소방 당국은 누출을 안 운전자가 상태를 살피다 불길이 번졌다는 예비 설명을 내놨고, 인근 시장 상점과 주유소의 차량 여러 대가 파손됐다. 부상자는 제마와 테치만의 병원으로 옮겨졌다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-12",
+              "links": [
+                {
+                  "outlet": "Citi Newsroom",
+                  "url": "https://www.citinewsroom.com/2026/12/gas-explosion-kills-two-injures-about-200-at-jema/",
+                  "title": "Gas explosion kills two, injures about 200 at Jema"
+                },
+                {
+                  "outlet": "GhanaWeb",
+                  "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Jema-tanker-explosion-kills-2-injures-over-200-people-2065742",
+                  "title": "Jema tanker explosion kills 2, injures over 200 people"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "asia-pacific",
+      "part": "2. 권역별 뉴스",
+      "name": "1) 아시아-태평양",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "다카이치 총리, G20 출발…방위비 증액 직접 설명해 트럼프 이해 구할 방침",
+              "title_orig": "高市総理がG20に出発へ 防衛費をトランプ氏に説明か",
+              "summary": "아침 보도가 '출발 예정, 방위비 협의가 초점'이라는 수준이었다면, 낮 보도에서는 총리가 방위비 증액 계획을 트럼프 대통령에게 직접 설명하고 이해를 구하려 한다는 구체적 방침이 나왔다. 측근들은 트럼프의 비판을 피하는 것이 목표라고 전했고, 증액 폭은 미국이 동맹국에 요구해 온 GDP 대비 3.5%에는 못 미친다. 정부는 12월 1일 중국·북한 정상회담 이후 김정은의 메시지가 시진핑을 거쳐 트럼프에게 전달될 가능성도 주시하고 있다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-13",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "KSB",
+                  "url": "https://news.ksb.co.jp/ann/article/17128916",
+                  "title": "高市総理がG20に出発へ 防衛費をトランプ氏に説明か"
+                }
+              ]
+            },
+            {
+              "title_ko": "대법원장 탄핵 후폭풍…범여권 5당 공동 간담회, 국민의힘 14일 의총·17일 인천 장외집회",
+              "title_orig": "'曺 탄핵'에 들썩이는 여론…민심 쟁탈전 나선 여야",
+              "summary": "아침 이후 범여권 5당(민주·조국혁신·진보·기본소득·사회민주)이 13일 공동 기자간담회를 열어 탄핵 추진 입장을 밝혔고, 양부남 민주당 탄핵소추추진단장은 대법원장에게 여러 차례 기회를 줬다고 말했다. 국민의힘은 장동혁 대표가 탄핵을 '내란'이라 규정한 가운데 14일 의원총회와 17일 인천 장외집회를 예고했으며, 일부 의원이 총사퇴론을 폈지만 당내 공감대는 없는 것으로 전해졌다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-13",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612131239219136",
+                  "title": "'曺 탄핵'에 들썩이는 여론…민심 쟁탈전 나선 여야"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "니가타현 독감 경보 기준 임박…감염 대책 철저 당부",
+              "title_orig": "新潟県内インフルエンザ警報基準迫る 感染対策徹底を",
+              "summary": "니가타현에서 의료기관 한 곳당 주간 독감 환자 수가 계속 늘어, 현 전체가 경보 기준인 30명에 가까워졌다고 NHK가 전했다. 현은 손 씻기와 마스크 착용 등 기본적인 감염 대책을 철저히 해 달라고 당부했다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261213de90810",
+                  "title": "新潟県内インフルエンザ警報基準迫る 感染対策徹底を"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "파타야 콘도 시신 사건, 한국인 용의자 체포…피해자 한국인 여성으로 잠정 확인",
+              "title_orig": "Korean man arrested in Thailand after woman's heavily decomposed body found in Pattaya condo",
+              "summary": "아침 이후 피해자가 여권 등을 근거로 한국인 여성으로 잠정 확인됐고, 사망 시점은 발견 최소 2주 전으로 추정된다는 보도가 나왔다. 현장에서는 혈흔과 몸싸움 흔적이 확인됐으며, 20대 한국인 용의자는 달아났다가 약 23km 떨어진 저수지 근처에서 붙잡혔다. 용의자는 피해자가 주사한 약물로 과다복용해 숨졌다고 진술했으나 사인은 부검 중이며, 수사팀은 용의자 책임 가능성을 배제하지 않고 있다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-11",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Korea JoongAng Daily",
+                  "url": "https://www.koreajoongangdaily.com/korea/korean-man-arrested-in-thailand-after-womans-heavily-decomposed-body-found-in-pattaya-condo/13019807",
+                  "title": "Korean man arrested in Thailand after woman's heavily decomposed body found in Pattaya condo"
+                }
+              ]
+            },
+            {
+              "title_ko": "서울 구로·강서구서 주말 아침 잇따라 화재…2명 화상",
+              "title_orig": "주말 아침 서울 구로·강서구서 잇따라 화재…2명 화상으로 병원 이송",
+              "summary": "13일 오전 8시 58분쯤 서울 구로구 구로동에서 불이 났고 강서구에서도 화재가 발생했다. 50대와 40대 남성 2명이 화상을 입어 병원으로 옮겨졌으며, 불은 진압된 것으로 보인다. 화재 원인과 피해 규모는 조사 중이다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/society/incident-accident/6385066",
+                  "title": "주말 아침 서울 구로·강서구서 잇따라 화재…2명 화상으로 병원 이송"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-east",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (1) 동유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-west",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (2) 서유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "latam",
+      "part": "2. 권역별 뉴스",
+      "name": "5) 중남미",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "쿠바 디아스카넬 '최대 대가 치르겠다' 거부…트럼프 '당장은 군사행동 생각 안 해'",
+              "title_orig": "El dictador cubano Miguel Díaz-Canel desafió a EEUU: \"No haremos concesiones; estamos dispuestos a pagar el máximo precio\"",
+              "summary": "아침 이후 쿠바와 미국 양측이 공개 반응을 내놨다. 디아스카넬 대통령은 12일 공산당 중앙위 총회에서 어떤 외국 세력도 쿠바를 통치하지 못한다며 양보는 없다고 했고, 압박 없는 대화는 열려 있다고 덧붙였다. 트럼프 대통령은 같은 날 플로리다에서 기자들에게 '지금은 군사행동을 생각하지 않지만 머지않아 쿠바에 무슨 일이 일어날 것'이라고 말했다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-12",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/cuba/2026/12/13/el-dictador-cubano-miguel-diaz-canel-desafio-a-eeuu-no-haremos-concesiones-estamos-dispuestos-a-pagar-el-maximo-precio/",
+                  "title": "El dictador cubano Miguel Díaz-Canel desafió a EEUU: \"No haremos concesiones; estamos dispuestos a pagar el máximo precio\""
+                },
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/estados-unidos/2026/12/13/trump-aseguro-que-por-ahora-no-considera-llevar-adelante-una-accion-militar-contra-el-regimen-de-cuba/",
+                  "title": "Trump aseguró que por ahora no considera llevar adelante una acción militar contra el régimen de Cuba"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "미 무역대표부, 멕시코 제조업 정책 '301조상 조치 가능' 판정…관세는 아직 미제안",
+              "title_orig": "Section 301 Investigation of Mexico: Structural Excess Capacity and Production in Manufacturing Sectors",
+              "summary": "미국 무역대표부(USTR)가 11일 멕시코의 수출 위주 산업정책, 임금 억제, 중국산 수입·투자 대응 부족이 부당하며 미국 통상에 부담이라고 판정해 통상법 301조에 따른 조치 대상으로 삼았다. 구체적 관세는 이번 고시에 없고 조치 여부와 수위는 이후 절차에서 정한다. 멕시코 산업단체 콘카민은 판정에 놀랐다며 셰인바움 대통령의 대응을 지지했고, 14~15일 마이애미 G20에서 미·멕시코 통상 합의는 예정돼 있지 않다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-11",
+              "figure": "2025년 미국의 대멕시코 상품수지 적자 1,970억 달러",
+              "source": "USTR",
+              "links": [
+                {
+                  "outlet": "USTR",
+                  "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/Structural%20Excess%20Capacity%20and%20Production%20301%20Mexico%20FRN%20(121126).pdf",
+                  "title": "Structural Excess Capacity and Production Section 301 Mexico notice"
+                },
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/mexico/2026/12/13/concamin-expresa-sorpresa-por-investigacion-comercial-de-eeuu-y-respalda-a-sheinbaum-en-defensa-de-mexico/",
+                  "title": "Concamin expresa sorpresa por investigación comercial de EEUU y respalda a Sheinbaum en defensa de México"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "멕시코 군, 에스타도데메히코에서 할리스코 신세대 카르텔 지역 책임자 '아파' 체포",
+              "title_orig": "Cae el \"Apá\" del CJNG en autopista, controlaba zona de Estado de México",
+              "summary": "멕시코 국방부(Sedena)는 12일 멕시코-파추카 고속도로 테카막 구간에서 할리스코 신세대 카르텔(CJNG)의 지역 책임자로 지목된 '훌리오'(별칭 아파·발락)와 남성 2명을 체포했다고 밝혔다. 이들은 네사우알코요틀·찰코 등 주변 지역에서 활동한 것으로 알려졌으며, 총기 탄창·실탄·마약과 차량이 압수됐다. 작전에는 국가방위군 특수부대와 주 보안당국이 참여했다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-12",
+              "links": [
+                {
+                  "outlet": "Yucatán (EFE)",
+                  "url": "https://www.yucatan.com.mx/mexico/2026/12/12/cae-el-apa-del-cjng-en-autopista-controlaba-zona-de-estado-de-mexico.html",
+                  "title": "Cae el \"Apá\" del CJNG en autopista, controlaba zona de Estado de México"
+                },
+                {
+                  "outlet": "Código QRO",
+                  "url": "https://codigoqro.mx/nota/region-4/2026/12/12/detienen-a-lider-regional-del-cjng-en-el-estado-de-mexico",
+                  "title": "Detienen a líder regional del CJNG en el Estado de México"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "middle-east",
+      "part": "2. 권역별 뉴스",
+      "name": "6) 중동",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "네타냐후 '투쟁 개시' 선언…텔아비브 친네타냐후 시위 폭력화, 30명 체포",
+              "title_orig": "Netanyahu declares start of 'struggle' against new Israeli government amid rival protests",
+              "summary": "아침 이후 12일 밤 텔아비브 집회가 폭력 시위로 번졌다는 보도가 나왔다. 네타냐후 지지 시위대가 아얄론 고속도로를 막아 경찰이 물대포와 섬광탄을 썼고, 경찰은 30명을 체포했으며 경찰관 5명이 다쳤다(알자지라는 24명 체포로 집계). 네타냐후는 '이스라엘을 유대 민족에게 돌려놓을 투쟁을 오늘 밤 시작한다'고 했고, 신정부의 골란 국가안보장관은 '아랍인 죽어라' 구호를 넘어선 안 될 선이라고 비판했다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-12",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/news/mena/2026/12/13/netanyahu-declares-start-of-struggle-against-new-israeli-government-amid-rival-protests/",
+                  "title": "Netanyahu declares start of 'struggle' against new Israeli government amid rival protests"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government",
+                  "title": "Israelis hold rival rallies for and against Eisenkot's new government"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "후티, 리야드·제다 항구·송유관 공격 주장…사우디 연합군 공습에 사다 교도소 55명 사망 주장",
+              "title_orig": "Middle East conflict: IRGC warns US after downing another drone, Houthis claim Saudi attacks",
+              "summary": "아침 이후 예멘 전선이 더 확대됐다. 후티는 리야드, 제다 항구, 동서 송유관 펌프장과 가스시설을 공격해 화재를 일으켰다고 주장했고(독립 확인 안 됨), 후티 측은 사다 교도소 공습 사망자를 55명, 24시간 사망자를 72명이라고 밝혔다. 한편 이란 혁명수비대는 남부 부셰르 상공에서 미군 MQ-9 무인기를 격추했다고 주장하며 개전 후 59번째라고 했다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-12",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835",
+                  "title": "Middle East conflict: IRGC warns US after downing another drone, Houthis claim Saudi attacks"
+                },
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/world/gulf/middle-east-war-houthis-threaten-jeddah-port-and-riyadh-towers-gaza-strikes-kill-10-1.500780930",
+                  "title": "Middle East Tensions Escalate: Houthis Target Jeddah and Riyadh Amid Gaza Strikes"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "africa",
+      "part": "2. 권역별 뉴스",
+      "name": "7) 아프리카",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "아티쿠 암살 시도 주장 후속…집권 APC '범인 체포·기소' 촉구, 경찰은 '유세 평화롭게 끝났다'",
+              "title_orig": "ADC Alleges Assassination Attempt on Atiku in Rivers, APC Calls for Arrests",
+              "summary": "아침 이후 나이지리아 집권 APC 대선캠프가 아티쿠 후보 측이 주장한 공격을 규탄하고 책임자 체포·기소를 보안당국에 촉구했다. 리버스주 경찰청장은 사건을 공식적으로 알지 못하며 유세는 평화롭게 끝났다고 밝혔다. 아티쿠의 러닝메이트 아마이치는 경찰이 길을 막고 최루탄을 쐈다고 주장했고, 야권은 지지자 2명이 숨졌다고 주장하고 있으나 독립적 검증은 나오지 않았다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-12",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "ThisDay",
+                  "url": "https://www.thisdaylive.com/2026/12/13/adc-alleges-assassination-attempt-on-atiku-in-rivers-apc-calls-for-arrests/",
+                  "title": "ADC Alleges Assassination Attempt on Atiku in Rivers, APC Calls for Arrests"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "가나 중부 제마서 LPG 탱크로리 폭발…2명 사망·200여 명 부상",
+              "title_orig": "Jema tanker explosion kills 2, injures over 200 people",
+              "summary": "가나 중동부 보노이스트주 킨탐포사우스군 제마에서 12일 낮 액화석유가스(LPG) 탱크로리가 폭발해 2명이 숨지고 200명 넘게 다쳤다. 소방 당국은 누출을 안 운전자가 상태를 살피다 불길이 번졌다는 예비 설명을 내놨고, 인근 시장 상점과 주유소의 차량 여러 대가 파손됐다. 부상자는 제마와 테치만의 병원으로 옮겨졌다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-12",
+              "links": [
+                {
+                  "outlet": "Citi Newsroom",
+                  "url": "https://www.citinewsroom.com/2026/12/gas-explosion-kills-two-injures-about-200-at-jema/",
+                  "title": "Gas explosion kills two, injures about 200 at Jema"
+                },
+                {
+                  "outlet": "GhanaWeb",
+                  "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Jema-tanker-explosion-kills-2-injures-over-200-people-2065742",
+                  "title": "Jema tanker explosion kills 2, injures over 200 people"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "economy",
+      "part": "3. 경제",
+      "name": "경제",
+      "groups": [
+        {
+          "name": "헤드라인",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "한국 주식시장",
+          "items": [
+            {
+              "title_ko": "2주 연속 '검은 금요일'에 코스피 5,000선 턱걸이…다음 주 오라클·마이크론 실적에 시선",
+              "title_orig": "2주 연속 '검은 금요일' 코스피 5000선 턱걸이…다음 주 마이크론에 쏠린 눈 [선데이 머니카페]",
+              "summary": "11일 코스피는 5.36% 급락한 5,064.32에 마감했고, 외국인은 이번 주 SK하이닉스와 삼성전자를 합쳐 약 4.3조 원어치 순매도했다. 엔스케일의 미국 데이터센터 건설 중단 등 AI 인프라 투자 불안이 낙폭을 키웠으며, 다음 주에는 오라클·마이크론 실적과 미 11월 생산자물가(15일)가 반등 여부를 가를 변수로 꼽힌다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-11",
+              "figure": "코스피 5,064.32 (-5.36%, 2026-12-11 종가)",
+              "source": "한국거래소",
+              "links": [
+                {
+                  "outlet": "서울경제",
+                  "url": "https://m.sedaily.com/article/20125919",
+                  "title": "2주 연속 '검은 금요일' 코스피 5000선 턱걸이…다음 주 마이크론에 쏠린 눈 [선데이 머니카페]"
+                }
+              ]
+            },
+            {
+              "title_ko": "[주간 증시 전망] 코스피 5,000 버티기…오라클·마이크론에 쏠린 눈",
+              "title_orig": "[주간증시전망] 코스피 5000 버티기…오라클·마이크론에 쏠린 눈",
+              "summary": "지난주 코스피는 전주보다 3.38% 내린 5,064.32로 마감했고, AI 투자 지속성에 대한 의구심과 미국의 추가 긴축 우려가 하락 원인으로 거론됐다. 이번 주에는 오라클(14일)·마이크론(17일) 실적, 미 PPI(15일)와 소매판매(16일), ECB·영란은행·일본은행 회의가 변수다. 증권가에서는 악재가 상당 부분 반영됐다는 시각과 외국인 매도가 이어지면 회복이 어렵다는 시각이 엇갈린다.",
+              "published": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "EBN",
+                  "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734476",
+                  "title": "[주간증시전망] 코스피 5000 버티기…오라클·마이크론에 쏠린 눈"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "미국 주식시장",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "주요 기업",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": "",
+      "dashboard": [
+        {
+          "id": "kr",
+          "name": "한국",
+          "en": "KOREA",
+          "tables": [
+            {
+              "name": "주식시장·환율",
+              "rows": [
+                {
+                  "name": "코스피",
+                  "value": "5,064.32",
+                  "change": "-5.36% (-286.77)",
+                  "period": "2026-12-11 종가 (12일 휴장)",
+                  "source": "한국거래소 (서울신문 보도)",
+                  "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500209"
+                },
+                {
+                  "name": "코스닥",
+                  "value": "707.88",
+                  "change": "-3.53% (-25.90)",
+                  "period": "2026-12-11 종가 (12일 휴장)",
+                  "source": "한국거래소 (서울신문 보도)",
+                  "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500209"
+                },
+                {
+                  "name": "원/달러 환율",
+                  "value": "1,327.7원",
+                  "change": "+0.49% (+6.5원, 원화 약세)",
+                  "period": "2026-12-11 15:30 종가",
+                  "source": "서울외환시장 (서울신문 보도)",
+                  "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500209"
+                },
+                {
+                  "name": "국고채 3년물 금리",
+                  "value": "3.555%",
+                  "change": "-7.3bp (전일 3.628%)",
+                  "period": "2026-12-11 종가",
+                  "source": "스페셜타임스",
+                  "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=497327"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us",
+          "name": "미국",
+          "en": "UNITED STATES",
+          "tables": [
+            {
+              "name": "주식시장",
+              "rows": [
+                {
+                  "name": "S&P 500",
+                  "value": "7,066.17",
+                  "change": "+0.28% (+19.60)",
+                  "period": "2026-12-11 종가",
+                  "source": "더페어 (AP 마감 보도 교차 확인)",
+                  "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97416"
+                },
+                {
+                  "name": "다우존스",
+                  "value": "48,993.88",
+                  "change": "-0.31% (-154.71)",
+                  "period": "2026-12-11 종가",
+                  "source": "더페어 (AP 마감 보도 교차 확인)",
+                  "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97416"
+                },
+                {
+                  "name": "나스닥 종합",
+                  "value": "23,587.96",
+                  "change": "+1.09% (+253.62)",
+                  "period": "2026-12-11 종가",
+                  "source": "더페어 (AP 마감 보도 교차 확인)",
+                  "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97416"
+                },
+                {
+                  "name": "러셀 2000",
+                  "value": "2,646.16",
+                  "change": "-0.26% (-6.87)",
+                  "period": "2026-12-11 종가",
+                  "source": "AP (Yahoo Finance 게재)",
+                  "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
+                },
+                {
+                  "name": "VIX",
+                  "value": "23.25",
+                  "change": "-11.36% (-2.98)",
+                  "period": "2026-12-11 종가",
+                  "source": "Yahoo Finance 시세 (AP 마감 기사 페이지)",
+                  "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
+                },
+                {
+                  "name": "미 국채 10년물 금리",
+                  "value": "4.88%",
+                  "change": "-0.05%p (전일 4.93%)",
+                  "period": "2026-12-11 종가",
+                  "source": "Yahoo Finance 시세 (AP 마감 기사 페이지)",
+                  "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stocks",
+      "part": "4. 주식",
+      "name": "주식",
+      "groups": [],
+      "note": "",
+      "dashboard": [
+        {
+          "id": "core",
+          "name": "해외투자(코어)",
+          "tables": []
+        },
+        {
+          "id": "hedge",
+          "name": "해외투자(헤지 및 방어)",
+          "tables": []
+        },
+        {
+          "id": "isa",
+          "name": "국내투자(ISA)",
+          "tables": []
+        },
+        {
+          "id": "reserve",
+          "name": "국내투자(예비자금)",
+          "tables": []
+        },
+        {
+          "id": "pension",
+          "name": "국내투자(연금저축)",
+          "tables": []
+        },
+        {
+          "id": "irp",
+          "name": "국내투자(IRP)",
+          "tables": []
+        },
+        {
+          "id": "etf",
+          "name": "주요 ETF",
+          "tables": []
+        },
+        {
+          "id": "crypto",
+          "name": "가상화폐",
+          "tables": []
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "part": "5. 기술과학",
+      "name": "기술과학",
+      "groups": [
+        {
+          "name": "주요 기사",
+          "items": [
+            {
+              "title_ko": "브루클린 예술공간 파이오니어 웍스, 팔란티어 연말 파티 대관에 \"깊이 사과\"",
+              "title_orig": "Brooklyn's Pioneer Works says it's 'deeply sorry' for hosting Palantir party",
+              "summary": "브루클린의 예술·공연 공간 파이오니어 웍스가 방산 기술기업 팔란티어의 연말 파티를 대관한 일로 논란이 커지자 중대한 실책이었다며 사과했다. 이 일로 출연 예술가들이 빠지고 한 페스티벌이 취소됐으며, 파티를 취재하던 기자가 팔란티어 측 경비원에게 폭행당했다는 주장이 나와 경비원이 체포됐다. 공간은 대관료 8만 5천 달러 전액을 지역 비영리단체 두 곳에 기부하기로 했다.",
+              "published": "2026-12-12",
+              "links": [
+                {
+                  "outlet": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+                  "title": "Brooklyn's Pioneer Works says it's 'deeply sorry' for hosting Palantir party"
+                }
+              ]
+            },
+            {
+              "title_ko": "자율주행 실험실이 신소재 발굴 방식을 바꾼다",
+              "title_orig": "Self-driving labs will revolutionize how new materials are discovered",
+              "summary": "로봇과 AI를 결합해 실험 설계·수행·분석·다음 실험 계획을 닫힌 고리로 돌리는 자율 실험실이 신소재 탐색에 쓰이고 있다. Radical AI는 합금 약 1,200개를 만들어 새 물질 300여 종을 찾았고, Atinary는 촉매의 로듐 사용량을 97% 줄였다. 다만 학습용 실험 데이터의 부정확성과 실패 사례 누락, 대부분 단순한 1단계 합성에만 적용된다는 한계도 지적된다.",
+              "published": "2026-12-12",
+              "links": [
+                {
+                  "outlet": "Knowable Magazine",
+                  "url": "https://knowablemagazine.org/content/article/technology/2026/the-rise-of-autonomous-labs-in-materials-science",
+                  "title": "Self-driving labs will revolutionize how new materials are discovered"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

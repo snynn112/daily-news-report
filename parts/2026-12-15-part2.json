@@ -1,0 +1,624 @@
+{
+  "date": "2026-12-15",
+  "part": 2,
+  "generatedAt": "2026-12-15T05:02:07+09:00",
+  "sections": [
+    {
+      "id": "asia-pacific",
+      "part": "2. 권역별 뉴스",
+      "name": "1) 아시아-태평양",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "다카이치 총리, 5년간 방위비 66.3조 엔 표명…법인세 인상 검토",
+              "title_orig": "防衛費5年間で66兆3000億円規模に 総理が表明 GDP3％相当、財源として法人増税検討",
+              "summary": "다카이치 총리가 11일 밤 내년도부터 5년간 방위비를 약 66.3조 엔 규모로 하겠다고 밝혔다. 방위성 요구(70~80조 엔)와 재무성안(50조 엔대 초반)의 중간이며, 관련 경비까지 합치면 5년간 약 90조 엔, 최종연도 GDP의 약 3%에 해당한다. 2031년도에 필요한 추가 재원 약 4.6조 엔 중 약 9천억 엔은 법인세 증세를 포함한 세제 조치로 충당하는 방향이며, 총리는 여당 세제조사회에 내년 말을 향해 검토하라고 지시했다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-11",
+              "figure": "66.3조 엔(5년간, 2027년도~)",
+              "source": "총리 발표",
+              "links": [
+                {
+                  "outlet": "ANN",
+                  "url": "https://news.ksb.co.jp/ann/article/17127740",
+                  "title": "防衛費5年間で66兆3000億円規模に 総理が表明 GDP3％相当、財源として法人増税検討"
+                }
+              ]
+            },
+            {
+              "title_ko": "NHK 12월 여론조사, 다카이치 내각 지지 51%·불지지 34%…자민당 34.9%",
+              "title_orig": "高市内閣支持率51％ 不支持34％ NHK世論調査",
+              "summary": "NHK가 14일 공개한 12월 여론조사에서 다카이치 내각을 지지한다는 응답은 51%, 지지하지 않는다는 응답은 34%였다. 11월 조사보다 지지는 2%p 내리고 불지지는 2%p 올랐다. 정당 지지율은 자민당 34.9%, 지지 정당 없음 39.8%, 입헌민주당 4.4%, 일본유신회 3.0%, 국민민주당 2.7%, 공명당 2.3%, 참정당 1.8%였다.",
+              "published": "2026-12-14",
+              "figure": "내각 지지 51%·불지지 34%, 자민당 34.9% (NHK 12월 조사)",
+              "source": "NHK",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261214de91071",
+                  "title": "高市内閣支持率51％ 不支持34％ NHK世論調査"
+                },
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261214de91077",
+                  "title": "各党支持率「自民党」34.9％「支持なし」39.8％ NHK世論調査"
+                }
+              ]
+            },
+            {
+              "title_ko": "자민·유신 간부 회담…의원정수 삭감법안 등 회기 내 성립 위해 결속",
+              "title_orig": "自民と維新の幹部が会談 定数削減法案など成立に向け結束確認",
+              "summary": "자민당과 연립 파트너인 일본유신회 간부가 14일 회담을 열어, 연장된 임시국회에서 의원정수 삭감법안 등 남은 법안을 회기 안에 성립시키기 위해 결속하기로 했다. 정수삭감 법안은 12월 1일 중의원을 통과한 상태이고, 임시국회 회기는 23일까지 연장돼 있다.",
+              "published": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261214de91298",
+                  "title": "自民と維新の幹部が会談 定数削減法案など成立に向け結束確認"
+                }
+              ]
+            },
+            {
+              "title_ko": "고이즈미 방위상, '사적 훈련' 자위대원 사망 사건에 특별방위감찰 표명",
+              "title_orig": "小泉防衛相 陸自隊員死亡事件受け特別防衛監察の実施を表明",
+              "summary": "고이즈미 방위상이 14일 육상자위대 20대 초급 간부가 9월 24일 숨진 사건과 관련해 특별방위감찰을 실시하겠다고 밝혔다. 숨진 대원은 전직 자위관이 주최한 나가노현 마쓰모토 산악 훈련(9월 19~22일)에 참가한 뒤 사망했다. 방위상은 9월 25일 첫 보고에서 '격투기 행사'로 들었다며 은폐 의혹을 부인했고, 발표가 늦은 것은 수사기관 협조 등 때문이라고 설명했다.",
+              "published": "2026-12-14",
+              "event_date": "2026-09-24",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261214de91375",
+                  "title": "小泉防衛相 陸自隊員死亡事件受け特別防衛監察の実施を表明"
+                },
+                {
+                  "outlet": "nippon.com",
+                  "url": "https://www.nippon.com/en/articles/-/58910",
+                  "title": "Koizumi Initially Misinformed over GSDF Member's Death"
+                }
+              ]
+            },
+            {
+              "title_ko": "리얼미터 이 대통령 지지율 33.2%, 취임 후 최저…국민의힘 45.0%·민주당 31.5%",
+              "title_orig": "[속보] 李대통령 지지율 33.2%·취임 후 최저…민주 31.5%·국힘 45.0%[리얼미터]",
+              "summary": "리얼미터가 아시아경제 의뢰로 12월 7~11일 전국 18세 이상 2,515명을 조사한 결과(±2.0%p, 응답률 3.1%) 이재명 대통령의 국정수행 긍정 평가는 33.2%로 전주보다 2.1%p 내려 3주 연속 하락하며 취임 후 최저를 기록했다. 부정 평가는 64.3%였다. 12월 10~11일 정당 지지도(1,012명, ±3.1%p)는 국민의힘 45.0%, 더불어민주당 31.5%로 격차가 13.5%p였고, 민주당은 현 정부 출범 후 최저였다.",
+              "published": "2026-12-14",
+              "figure": "긍정 33.2%·부정 64.3% (리얼미터, 2026-12-07~11, 무선 ARS)",
+              "source": "리얼미터",
+              "links": [
+                {
+                  "outlet": "세계일보",
+                  "url": "https://www.segye.com/newsView/20261214502426",
+                  "title": "[속보] 李대통령 지지율 33.2%·취임 후 최저…민주 31.5%·국힘 45.0%[리얼미터]"
+                }
+              ]
+            },
+            {
+              "title_ko": "트럼프 \"이 대통령과 만나기로 돼 있어…좋은 관계\", G20 계기 한미 정상회담 주목",
+              "title_orig": "트럼프 \"이재명 대통령과 만나기로 돼 있어…우린 좋은 관계\"",
+              "summary": "트럼프 대통령이 현지시간 12일 이재명 대통령과 만나기로 돼 있다며 좋은 관계라고 밝혔다. 이 대통령은 14~15일 일정으로 미국 마이애미 G20 정상회의에 참석 중이다. 회담이 성사되면 핵추진잠수함과 전시작전통제권 전환 문제가 의제로 거론된다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-12",
+              "links": [
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/world/usa-canada/6385306",
+                  "title": "트럼프 \"이재명 대통령과 만나기로 돼 있어…우린 좋은 관계\""
+                }
+              ]
+            },
+            {
+              "title_ko": "라훌 간디 \"나는 타밀인\"…선거구 재획정 놓고 국민회의·DMK 공방",
+              "title_orig": "'I Am A Tamilian': Rahul Gandhi, M K Stalin Trade Barbs Over Delimitation",
+              "summary": "인도 하원 야당 대표 라훌 간디가 BJP·RSS가 선거구 재획정으로 타밀나두의 권리를 훼손하지 못하게 하겠다고 하자, DMK 대표 스탈린은 DMK의 압박 덕에 타밀나두가 59석을 확보했다고 맞받았다. 국민회의 의원은 재획정 시 타밀나두 39→59석, 우타르프라데시 80→120석으로 격차가 41석에서 61석으로 벌어진다고 주장했고, 국민회의는 현행 543석 유지를 원한다. 이 수치는 각 정당의 주장이다.",
+              "published": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "ETV Bharat",
+                  "url": "https://www.etvbharat.com/en/bharat/rahul-gandhi-m-k-stalin-trade-barbs-over-delimitation-enn26121303898",
+                  "title": "'I Am A Tamilian': Rahul Gandhi, M K Stalin Trade Barbs Over Delimitation"
+                }
+              ]
+            },
+            {
+              "title_ko": "대만 입법원 국방예산 대치…지방선거 뒤 커진 유권자 압력",
+              "title_orig": "Voters put pressure on legislature",
+              "summary": "대만 11월 지방선거에서 민진당 단체장은 5곳에서 10곳으로 늘고 국민당은 14곳에서 11곳으로 줄었다. 내년 국방예산은 사상 최대인 1.12조 대만달러인데, 국민당 의원이 266건의 삭감·동결안을 냈고 위원회가 약 215억 대만달러를 임시 동결했다. 타이베이타임스 사설은 올해 예산이 8월 14일에야 통과돼 266일 지연된 점을 들어 입법원이 유권자 압력을 받고 있다고 짚었다.",
+              "published": "2026-12-14",
+              "figure": "내년 국방예산 1.12조 대만달러",
+              "source": "타이베이타임스 사설",
+              "links": [
+                {
+                  "outlet": "Taipei Times",
+                  "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/14/2003869409",
+                  "title": "Voters put pressure on legislature"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "코스피 '검은 금요일' 이튿날 반등한 5,131…원/달러 1,322.3원",
+              "title_orig": "[마감시황] '검은 금요일' 딛고 반등한 증시…외국인은 1조 넘게 팔았다",
+              "summary": "14일 코스피는 1.32% 오른 5,131.24로 마감해, 12월 11일 5.36% 급락(5,064.32)을 일부 만회했다. 11일에는 AI 불안이 다시 불거지며 개장 직후 매도 사이드카가 발동됐다. 외국인은 7거래일 연속 순매도했지만 원/달러 환율은 5.4원 내린 1,322.3원에 마감했고, 중동 긴장 완화 기대로 유가가 하락한 점이 거론됐다. 외국인 순매도 규모는 매체별 집계가 달라 1조 원 안팎이다.",
+              "published": "2026-12-14",
+              "figure": "코스피 5,131.24(+1.32%), 원/달러 1,322.3원 (2026-12-14 마감)",
+              "source": "뉴스핌·뉴스1 마감 시황",
+              "links": [
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261214001063",
+                  "title": "[마감시황] '검은 금요일' 딛고 반등한 증시…외국인은 1조 넘게 팔았다"
+                },
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/finance/market-exr/6386304",
+                  "title": "달러·원 환율 1322.3원…외인 7거래일 연속 매도에도 '하락'(종합)"
+                }
+              ]
+            },
+            {
+              "title_ko": "식료품 소비세 1%, 내년 4월부터 2년…외식은 10% 유지",
+              "title_orig": "食料品の消費税率1％に 来年4月から2年間 影響は？",
+              "summary": "식료품 소비세율을 내년 4월부터 2년간 1%로 낮추는 법이 성립한 가운데, 외식은 세율 10%가 유지돼 손님이 줄 수 있다는 우려가 나온다. NHK는 외식 체인이 테이크아웃을 강화하는 움직임을 전했다.",
+              "published": "2026-12-14",
+              "figure": "식료품 소비세율 1%(2027년 4월~2년간)",
+              "source": "NHK",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261214de91174",
+                  "title": "食料品の消費税率1％に 来年4月から2年間 影響は？"
+                }
+              ]
+            },
+            {
+              "title_ko": "베트남, 미국산 공산품 관세 0%로…트럼프, G20 계기 무역합의 서명 예정",
+              "title_orig": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says",
+              "summary": "미국 무역대표부 수장이 베트남이 미국산 공산품에 대한 관세를 0%로 낮출 것이라고 밝혔다. 백악관은 트럼프 대통령이 마이애미 도랄 리조트에서 열리는 G20 정상회의 기간에 베트남과의 무역합의에 서명할 예정이라고 했다.",
+              "published": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "Nikkei Asia",
+                  "url": "https://asia.nikkei.com/economy/trade/vietnam-to-cut-tariffs-on-us-industrial-goods-to-zero-us-trade-chief-says",
+                  "title": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "호주 빅토리아주 경찰, 방화·화기 사용 단속 강화…'실드 작전'",
+              "title_orig": "After deliberately lit fires in Victoria, police are cracking down with patrols",
+              "summary": "호주 빅토리아주 경찰은 12월 7일 시작한 '실드 작전'으로 방화와 불법 캠프파이어·소각, 용접기·절단기 등의 위험한 사용을 단속하며 방화 범죄에 무관용 원칙을 적용하고 있다. 그램피언스 지역에서 의심스러운 방화가 여러 건 있었고, 모어불·헤프번·골든플레인스 지역의 순찰이 늘었다. 이 지역들은 2027년 5월까지 화재 위험 기간이어서 대부분의 야외 화기 사용이 금지되거나 허가가 필요하다.",
+              "published": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "ABC News(호주)",
+                  "url": "https://www.abc.net.au/news/2026-12-14/fire-danger-period-crackdown-on-offenders-victoria/107495752",
+                  "title": "After deliberately lit fires in Victoria, police are cracking down with patrols"
+                }
+              ]
+            },
+            {
+              "title_ko": "오사카부, 무허가 모스크·토지 개발 단속 강화",
+              "title_orig": "Osaka Cracks Down on Unauthorized Mosque and Land Development",
+              "summary": "오사카부가 이즈미시의 모스크 건물과 가와치나가노시의 대규모 토지 개발이 같은 인물과 관련된 것으로 드러난 뒤 무허가 건축 단속을 강화하고 있다. 요시무라 지사는 이 모스크가 도시계획법·건축기준법을 어기고 건축이 원칙적으로 금지된 지역에 지어졌다고 밝히며 종교와는 무관한 조치라고 설명했다. 시정되지 않으면 행정대집행이나 형사고발을 검토하며, 국토교통성도 전국의 무허가 건축 사례를 조사할 계획이다.",
+              "published": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "NEWS ON JAPAN",
+                  "url": "https://newsonjapan.com/article/151712.php",
+                  "title": "Osaka Cracks Down on Unauthorized Mosque and Land Development"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "평창 초등학교에 승용차 돌진…74세 운전자 사망, 초등생 2명 부상",
+              "title_orig": "승용차 초등학교로 돌진…운전자 숨지고 초등생 2명 중경상",
+              "summary": "14일 오후 4시 27분께 강원 평창군의 한 초등학교에서 74세 운전자가 몬 승용차가 교내 구조물을 들이받아 운전자가 숨졌다. 8세 여학생은 이마와 발 등을 크게 다쳐 병원으로 옮겨졌으나 생명에는 지장이 없는 것으로 알려졌고, 7세 여학생은 가벼운 상처를 입었다. CCTV상 차량은 군청 쪽에서 빠르게 달려와 학교로 돌진했으며 경찰이 경위를 조사 중이다.",
+              "published": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "아이뉴스24",
+                  "url": "https://m.inews24.com/v/2037284",
+                  "title": "승용차 초등학교로 돌진…운전자 숨지고 초등생 2명 중경상"
+                },
+                {
+                  "outlet": "스페셜타임스",
+                  "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=498312",
+                  "title": "평창군 초등학교 차량 돌진 사고로 70대 운전자 숨지고 초등학생 2명 부상"
+                }
+              ]
+            },
+            {
+              "title_ko": "광주서 여성 2명 살해한 50대 구속영장…과거 교제폭력 신고 8차례",
+              "title_orig": "여친 지인 2명 살해하고 여친에 중상 입힌 50대 구속영장",
+              "summary": "경찰이 12월 13일 광주 북구에서 여자친구의 지인 여성 2명을 살해하고 여자친구에게 중상을 입힌 혐의로 50대 남성의 구속영장을 신청했다. 이들은 처음 만난 술자리에서 사건이 벌어진 것으로 알려졌다. 이 남성은 과거 교제폭력으로 수사를 받은 적이 있고, 관련 신고가 8차례 접수된 것으로 전해졌다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "서울신문",
+                  "url": "https://seoul.co.kr/news/society/accident/2026/12/13/20261213500102",
+                  "title": "광주 여성 2명 살해한 50대, 과거 교제 폭력 수사받아"
+                },
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/local/gwangju-jeonnam/6385942",
+                  "title": "여친 지인 2명 살해하고 여친에 중상 입힌 50대 구속영장"
+                },
+                {
+                  "outlet": "남도일보",
+                  "url": "https://www.namdonews.com/news/articleView.html?idxno=932259",
+                  "title": "‘술자리서 2명 살해’ 50대 구속영장…교제폭력 신고만 8차례"
+                }
+              ]
+            },
+            {
+              "title_ko": "미야기 오사키시 주택 전소…불탄 자리에서 1명 시신 발견",
+              "title_orig": "宮城 大崎で住宅全焼 焼け跡から1人が遺体で見つかる",
+              "summary": "14일 오전 미야기현 오사키시에서 주택 1동이 전소했고, 불탄 자리에서 시신 1구가 발견됐다. 이 집에 사는 94세 남성과 연락이 닿지 않고 있어 경찰이 신원을 확인하고 있다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261214de91371",
+                  "title": "宮城 大崎で住宅全焼 焼け跡から1人が遺体で見つかる"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-east",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (1) 동유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "푸틴, G20 화상 연설서 \"우크라 헌재 정당성 확인돼야 국민투표·평화협정 가능\"",
+              "title_orig": "Putin sets another peace deal condition as he questions Ukraine's leadership legitimacy",
+              "summary": "푸틴 대통령이 14일 마이애미 G20 정상회의에 화상으로 연설하며, 평화협정에 앞서 우크라이나 헌법재판소의 정당성이 확인돼야 하고 그렇지 않으면 국민투표도 협정도 불가능하다고 새 조건을 내걸었다. 러시아가 무조건 휴전 제안을 계속 거부하는 상황에서 나온 말이다. 젤렌스키 대통령은 G20에 초청받지 못했고, 우크라이나 헌법은 계엄 중 대선을 허용하지 않는다.",
+              "published": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/putin-sets-new-peace-deal-condition-as-he-questions-ukraines-leadership-legitimacy/",
+                  "title": "Putin sets another peace deal condition as he questions Ukraine's leadership legitimacy"
+                }
+              ]
+            },
+            {
+              "title_ko": "러시아 국방부, 성탄·신년 휴전 확인…1월 7일까지 3개 구간",
+              "title_orig": "Ukraine war latest: Russia confirms ceasefire for Christmas, New Year holidays",
+              "summary": "러시아 국방부가 성탄·신년 연휴 휴전을 공식 확인했다. 키이우 시간 기준 1월 7일까지 3개 구간으로 나뉘며, 12월 11일 트럼프-푸틴 통화 이후의 후속 조치다. 같은 날 우크라이나 총참모부는 러시아 타간로그의 아틀란트 에어로 드론 공장 타격을 확인했고, 보도는 러시아가 과거 휴전을 어긴 전례도 상기시켰다.",
+              "published": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/",
+                  "title": "Ukraine war latest: Russia confirms ceasefire for Christmas, New Year holidays"
+                }
+              ]
+            },
+            {
+              "title_ko": "카친스키(PiS) \"정부 남용에 저항할 무장 조직 필요\" 발언 파문",
+              "title_orig": "Polish opposition leader calls for \"armed formation\" that could \"resist\" government abuses",
+              "summary": "폴란드 야당 법과정의당(PiS)의 카친스키 대표가 12일 당 행사에서 정부의 남용에 맞설 수 있는 '물리적·무장 조직'이 필요하다고 말해 파문이 일었다. PiS가 집권하면 이런 '대체물'을 만들어야 한다는 취지의 발언도 했다고 한다. 콘페데라치아의 보삭 공동대표는 14일 RMF 방송에서 이를 '이상하고 무책임한 발언'이라고 비판했다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-12",
+              "links": [
+                {
+                  "outlet": "Notes from Poland",
+                  "url": "https://notesfrompoland.com/2026/12/14/polish-opposition-leader-calls-for-armed-formation-that-could-resist-government-abuses/",
+                  "title": "Polish opposition leader calls for \"armed formation\" that could \"resist\" government abuses"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "헝가리 의회, 마자르 정부 2027년 예산 137대 48 가결…적자 GDP 4.9% 목표",
+              "title_orig": "Döntött a parlament: megszavazták Magyar Péter kormányának egyik legfontosabb tervét",
+              "summary": "헝가리 의회가 14일 마자르 페테르 정부의 핵심 과제인 2027년 예산을 찬성 137, 반대 48로 통과시켰다. 수입 42.593조 포린트, 지출 47.696조 포린트로, GDP 대비 재정적자를 올해 7.5%에서 4.9%로 낮추는 것이 목표이며 중앙은행은 4.9%가 달성 가능하나 자체 전망은 5%라고 평가했다. 최저연금 인상, 가족수당 2배, 공공부문 임금 인상, 보건 예산 증액이 담겼고 고소득자·대기업·고액 자산에 대한 과세는 늘린다.",
+              "published": "2026-12-14",
+              "figure": "재정적자 GDP 대비 7.5%(올해)→4.9%(2027년 목표)",
+              "source": "헝가리 정부 예산안",
+              "links": [
+                {
+                  "outlet": "Index.hu",
+                  "url": "https://index.hu/gazdasag/2026/12/14/karman-andras-penzugyminiszterium-kormany-koltsegvetes",
+                  "title": "Döntött a parlament: megszavazták Magyar Péter kormányának egyik legfontosabb tervét"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "폴란드 국민 과반, 낙태 완화법 거부권에 반대…IBRiS 62.5% \"완화 찬성\"",
+              "title_orig": "Majority of Poles oppose president's decision to veto liberalisation of abortion laws",
+              "summary": "폴란드 대통령이 11월 말 낙태 완화 법안 2건(2020년 헌재 판결 되돌리기, 낙태 조력 비범죄화)에 거부권을 행사한 데 대해 SW Research(Onet, 12월 3일) 조사에서 53.7%가 반대, 30%가 찬성했다. IBRiS(WP 의뢰, 12월 13일 공개) 조사에서는 62.5%가 낙태법 완화에 찬성했고 현행 유지는 24.6%, 전면 금지는 7.5%였다. 연정 지지층에서는 91%가 거부권에 반대했다.",
+              "published": "2026-12-14",
+              "figure": "낙태법 완화 찬성 62.5% (IBRiS, WP 의뢰, 12월 13일 공개)",
+              "source": "IBRiS·SW Research",
+              "links": [
+                {
+                  "outlet": "Notes from Poland",
+                  "url": "https://notesfrompoland.com/2026/12/14/majority-of-poles-oppose-presidents-decision-to-veto-liberalisation-of-abortion-laws/",
+                  "title": "Majority of Poles oppose president's decision to veto liberalisation of abortion laws"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "러, 드론 123대로 우크라 열차·병원·에너지 시설 타격…우크라, 타간로그·보로네시 보복",
+              "title_orig": "Russia hits trains, hospitals in Ukraine; Ukraine strikes depots in Taganrog, Voronezh",
+              "summary": "러시아가 드론 123대를 띄워 우크라이나를 공격했고 우크라이나군은 93대를 격추하거나 교란했지만 21곳이 피격됐다. 드니프로 근교열차 공격으로 사상자가 나왔고, 에너지기업 DTEK 시설이 공격받아 드니프로 일부가 정전됐다. 우크라이나는 로스토프주 타간로그의 항공기 공장·군용 비행장·창고와 보로네시의 합성고무 공장을 타격했다.",
+              "published": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/14/russia-hits-trains-hospitals-in-ukraine-ukraine-strikes-depots-in-taganrog-voronezh",
+                  "title": "Russia hits trains, hospitals in Ukraine; Ukraine strikes depots in Taganrog, Voronezh"
+                }
+              ]
+            },
+            {
+              "title_ko": "세르비아 폭발 사망 14명·부상 1,700여 명…군·방산시설 경계 강화",
+              "title_orig": "Serbia bolsters security at military facilities following deadly blast",
+              "summary": "세르비아 폭발 공장 참사의 사망자가 최소 14명으로 늘었고 부상자는 1,727명 이상으로 집계됐다. 인근 마을 주민 약 6,000명이 집을 떠났으며, 당국은 군사·방위산업 시설의 보안을 강화하고 사보타주 가능성을 포함해 모든 원인을 검토하고 있다고 밝혔다. 내무부 관계자는 공장 안에서 작은 폭발이 이어지고 있다고 전했다.",
+              "published": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast",
+                  "title": "Serbia bolsters security at military facilities following deadly blast"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-west",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (2) 서유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "프랑스 좌파 불신임안 4건 모두 부결…르코르뉘, 49.3 추가 발동",
+              "title_orig": "Budget 2027: les quatre motions de censure de gauche repoussées, deux nouveaux 49.3 déclenchés par le gouvernement",
+              "summary": "프랑스 국민의회가 14일 좌파가 낸 예산 관련 불신임안 4건을 모두 부결했다. 사회당이 낸 안은 166~172표에 그쳐 가결선(288표)에 크게 못 미쳤고, 르코르뉘 총리는 사회보장예산 3부와 국가예산 2부에 표결 없이 채택하는 헌법 49조 3항을 추가로 발동했다. 국민연합(RN)은 '나쁜 예산이 예산 없는 것보다 낫다'며 불신임에 동참하지 않았고, 사회당은 정부가 RN 요구에 굴복했다고 비판했다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "LCP",
+                  "url": "https://lcp.fr/actualites/budget-2027-les-quatre-motions-de-censure-de-gauche-repoussees-deux-nouveaux-493",
+                  "title": "Budget 2027 : les quatre motions de censure de gauche repoussées, deux nouveaux 49.3 déclenchés par le gouvernement"
+                },
+                {
+                  "outlet": "Toute l'Europe",
+                  "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/budget-2027-sebastien-lecornu-surmonte-quatre-nouvelles-motions-de-censure-et-declenche-deux-nouveaux-49-3/",
+                  "title": "Budget 2027 : Sébastien Lecornu surmonte quatre nouvelles motions de censure et déclenche deux nouveaux 49.3"
+                }
+              ]
+            },
+            {
+              "title_ko": "벨기에 정부 붕괴 이틀 뒤…사회주의 Vooruit \"구매력·의료·고액자산 기여 보장하면 복귀\"",
+              "title_orig": "Crise gouvernementale : Conner Rousseau fixe ses conditions pour un retour de l'Arizona",
+              "summary": "벨기에 드 베버 총리가 예산 협상 결렬로 사임하고 국왕이 이를 수리해 정부는 일상업무만 맡는 상태다. 정부는 2029년까지 100억 유로 규모의 재정 노력을 목표로 했고 적자는 GDP의 5%를 넘는다. 사회주의 계열 Vooruit의 루소 대표는 14일 구매력·의료 보호와 대자산가의 추가 기여가 보장되면 '아리조나 연정'에 복귀할 수 있다는 조건을 내놓았다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-12",
+              "links": [
+                {
+                  "outlet": "21news.be",
+                  "url": "https://www.21news.be/crise-gouvernementale-conner-rousseau-fixe-ses-conditions-pour-un-retour-de-larizona/",
+                  "title": "Crise gouvernementale : Conner Rousseau fixe ses conditions pour un retour de l'Arizona"
+                },
+                {
+                  "outlet": "La Libre",
+                  "url": "https://www.lalibre.be/dernieres-depeches/2026/12/12/chute-du-gouvernement-belge-faute-daccord-sur-le-budget-AJYN36WY4ZA5NL7T46POKBLGT4/",
+                  "title": "Chute du gouvernement belge, faute d'accord sur le budget"
+                }
+              ]
+            },
+            {
+              "title_ko": "독일 작센안할트, AfD 소속 주총리 선출 후 전국 항의 집회",
+              "title_orig": "Nationwide protests take place after far right takes power in German state",
+              "summary": "작센안할트 주의회가 12월 8일 2차 투표에서 AfD 소속 울리히 지그문트(36)를 주총리로 선출했고, 나치 시대 이후 극우 정당 출신 주정부 수반은 처음이라고 AP는 전했다. 주최 측은 베를린·함부르크·뮌헨 등 독일 40여 곳에서 항의 집회가 열렸다고 밝혔다. 메르츠 총리는 지그문트에게 축하 서한을 보내 사안 중심 협력을 언급하면서도 이번 선거를 독일의 중대한 전환점이라고 평가했다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-08",
+              "links": [
+                {
+                  "outlet": "ABC News",
+                  "url": "https://abcnews.com/International/wireStory/nationwide-protests-place-after-takes-power-german-state-138870606",
+                  "title": "Nationwide protests take place after far right takes power in German state"
+                },
+                {
+                  "outlet": "ZDFheute",
+                  "url": "https://www.zdfheute.de/politik/deutschland/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-liveblog-100.html",
+                  "title": "AfD-Politiker Siegmund zum Ministerpräsidenten gewählt - die Reaktionen im Liveblog"
+                }
+              ]
+            },
+            {
+              "title_ko": "독일 연방의회, 예비군 강화법 17일 표결 예정",
+              "title_orig": "Abstimmung über das Reservestärkungsgesetz",
+              "summary": "독일 연방의회가 평시에도 예비군을 의무 소집할 수 있는 범위를 넓히는 '예비군 강화법'을 17일 13시에 표결한다. 법안은 소집 연령 상한을 높이고 단기 소집을 허용하며, 30일 이상 훈련하는 직원 249명 이하 기업에 500유로를 정액 지원하는 내용을 담았다. 10일로 잡혔던 표결은 취소됐고, 전문가 다수는 찬성했으나 법의 복잡성과 위헌 소지를 지적하는 의견도 있었다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "독일 연방의회",
+                  "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-reservestaerkungsgesetz-1244638",
+                  "title": "Abstimmung über das Reservestärkungsgesetz"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "영란은행 목요일 금리 결정 앞두고 인상 vs 동결 박빙",
+              "title_orig": "Bank of England set to hike interest rates in knife-edge vote",
+              "summary": "영란은행이 17일 통화정책 결정에서 기준금리를 4.00%에서 4.25%로 올릴지가 박빙이다. 인상되면 2023년 4월 이후 처음 4%를 넘는다. 도이치뱅크는 인상 확률을 근소한 51%로 봤고 제프리스는 5대 4 동결을 예상했으며, 11월 물가는 전년 대비 3.7%로 전망됐다.",
+              "published": "2026-12-14",
+              "figure": "기준금리 4.00%(현행), 11월 물가 전망 3.7%",
+              "source": "City A.M.(도이치뱅크·제프리스 전망)",
+              "links": [
+                {
+                  "outlet": "City A.M.",
+                  "url": "https://www.cityam.com/bank-of-england-set-to-hike-interest-rates-in-knife-edge-vote/",
+                  "title": "Bank of England set to hike interest rates in knife-edge vote"
+                }
+              ]
+            },
+            {
+              "title_ko": "네덜란드 신생업체, 암스테르담~파리 19유로 열차 개통…유로스타 독점 종식",
+              "title_orig": "Eurostar loses Amsterdam-Paris monopoly as €19 rival launches",
+              "summary": "네덜란드 신생 철도업체 GoVolta가 14일 암스테르담 중앙역과 파리 북역을 잇는 직통 열차를 하루 1왕복으로 시작했다. 헤이그·로테르담·앤트워프·헨트에 서고 브뤼셀은 거치지 않아 7시간 넘게 걸리지만 편도 19유로부터로, 유로스타 최저 35유로(3시간 20분)보다 싸다. 3월 개통한 암스테르담~베를린 노선은 3개월 만에 9만 명 넘게 실어 날랐다.",
+              "published": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/14/eurostar-loses-amsterdam-paris-monopoly-as-19-rival-launches",
+                  "title": "Eurostar loses Amsterdam-Paris monopoly as €19 rival launches"
+                }
+              ]
+            },
+            {
+              "title_ko": "올해 유럽 IPO 125건, 미국 109건 앞섰지만 조달액은 크게 뒤져(EY)",
+              "title_orig": "Europe hosted more IPOs than the US in 2026 but raised far less money, EY says",
+              "summary": "EY 집계에 따르면 올해 유럽 IPO는 125건으로 미국의 109건보다 많았지만 조달액은 약 157억 달러로 미국(약 2,590억 달러)에 크게 못 미쳤다. 세계 조달액은 약 4,100억 달러로 두 배 넘게 늘었고, Anthropic(935억 달러)과 SpaceX(863억 달러) 두 건이 약 44%를 차지했다. 독일은 11건으로 늘었으나 조달액은 26% 줄어 약 8.75억 유로였다.",
+              "published": "2026-12-14",
+              "figure": "유럽 125건·157억 달러 vs 미국 109건·약 2,590억 달러 (2026년)",
+              "source": "EY IPO 바로미터",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/14/europe-hosted-more-ipos-than-the-us-in-2026-but-raised-far-less-money-ey-says",
+                  "title": "Europe hosted more IPOs than the US in 2026 but raised far less money, EY says"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "EU 집행위, 프랑스 15세 미만 SNS 제한 수정법 막지 않기로",
+              "title_orig": "European Commission will not block French plans for social media ban for under-15s",
+              "summary": "EU 집행위원회가 14일 프랑스가 9월에 제출한 15세 미만 SNS 제한 수정안을 막지 않겠다고 밝혔다. 수정안은 13세 미만의 특정 앱 이용을 전면 금지하고 13~14세는 부모 동의를 받은 '미니 계정'만 허용하며 연령 확인을 의무화한다. 프랑스는 2027년 봄 시행을 목표로 하며 의회에서 새로 표결해야 한다. 앞서 8월 헌법위원회는 표현의 자유 침해를 이유로 이전 안을 위헌으로 판단했다.",
+              "published": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "The Connexion",
+                  "url": "https://www.connexionfrance.com/news/european-commission-will-not-block-french-plans-for-social-media-ban-for-under-15s/835221",
+                  "title": "European Commission will not block French plans for social media ban for under-15s"
+                }
+              ]
+            },
+            {
+              "title_ko": "영국 정부, 부유한 지역에 망명 신청자 더 배치 추진…번햄 \"HMO 브리튼\" 해소",
+              "title_orig": "Andy Burnham Plans to House More Asylum Seekers in Wealthier Areas to End 'HMO Britain' North-South Divide",
+              "summary": "영국 정부가 망명 신청자·노숙 가정·위탁 아동을 배치하는 기준 공식을 바꿔 부유한 지역이 더 큰 몫을 맡게 하는 방안을 준비 중이다. 내무부 자료상 잉글랜드 북동부·북서부의 망명 지원 수혜 비율은 전국 평균의 약 2배이며, 세부안은 봄 이전에 나올 것으로 보인다. 자유민주당은 지역사회를 서로 대립시킨다고, 보수당은 '악의적'이라며 유럽인권협약 탈퇴를 요구했다.",
+              "published": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "IBTimes UK",
+                  "url": "https://www.ibtimes.co.uk/burnham-plan-spread-asylum-housing-uk-1838472",
+                  "title": "Andy Burnham Plans to House More Asylum Seekers in Wealthier Areas to End 'HMO Britain' North-South Divide"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "파리 남부 그리니 15층 아파트 화재…8명 병원 이송, 3명 위중",
+              "title_orig": "Essonne : huit blessés dans l'incendie d'un immeuble à Grigny",
+              "summary": "12월 13일 밤~14일 새벽 프랑스 에손주 그리니의 15층 건물 공용부에서 불이 나 약 60명이 대피했다. 8명이 병원으로 옮겨졌고, 승강기에 갇혀 연기를 마신 3명은 '응급 최상위' 상태다. 시장은 공용부의 불법 점거 공간에서 매트리스에 불이 붙어 시작됐다고 말했으나 공식 결론은 아니다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "Europe 1",
+                  "url": "https://www.europe1.fr/faits-divers/essonne-huit-blesses-dans-lincendie-dun-immeuble-a-grigny-1257770",
+                  "title": "Essonne : huit blessés dans l'incendie d'un immeuble à Grigny"
+                }
+              ]
+            },
+            {
+              "title_ko": "스페인 도로 사망자 1,003명…주말 12명 숨져",
+              "title_orig": "Las carreteras españolas suman 1.003 muertos, cinco de ellos en Galicia durante el fin de semana",
+              "summary": "스페인 교통총국(DGT) 집계로 12월 13일까지 올해 도로 사망자는 1,003명으로 작년 같은 시기(1,081명)보다 78명(7%) 적다. 지난 주말에는 9건의 사고로 12명이 숨졌고 보행자 2명이 포함됐다. 갈리시아에서만 5명이 숨졌다.",
+              "published": "2026-12-14",
+              "figure": "올해 도로 사망자 1,003명(12월 13일까지, 전년 동기 1,081명)",
+              "source": "스페인 교통총국(DGT)",
+              "links": [
+                {
+                  "outlet": "La Región",
+                  "url": "https://www.laregion.es/espana/carreteras-suman-1-003-muertos-galicia-rubia-barro-accidentes-trafico_1_20261214-4530800.html",
+                  "title": "Las carreteras españolas suman 1.003 muertos, cinco de ellos en Galicia durante el fin de semana"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

@@ -11,5 +11,18 @@
       "열리지 않은 주소(재시도 안 함): ANI 12-14 기사, local10, usnews(robots) 2건, nst.com.my(robots), France 24 2건, ecns.cn(리디렉션 반복)",
       "후속 권장: 12-14 베트남 무역합의 서명, 12-14~15 G20 정상회의·시진핑-트럼프 만찬(15일), 1-10 무역휴전 만료 협상, 12-15 중국 11월 활동지표"
     ]
+  },
+  "part2": {
+    "status": "partial",
+    "startedAt": "2026-12-14T14:59:00+09:00",
+    "finishedAt": "2026-12-14T15:05:27+09:00",
+    "notes": [
+      "Morning(06:13:52 KST) 이후 새 소식: 새 기사 14건, 업데이트 5건, 빈 그룹 6개(동유럽 경제·사회 및 문화, 서유럽 4개 그룹 전부). 보조 에이전트 3개(일본/나머지 아태/유럽), 검색 extended 약 91회(일본 31·아태 30·유럽 30; 상한 90회 1회 초과)",
+      "일본: Nikkei·Jiji·Chunichi·Yahoo 등 robots로 열리지 않음. 소비세 감세법은 NHK 속보 제목(검색 결과)으로 확인, 표수(요미우리 126-117)는 Yahoo 재게재 제목뿐이라 미기재. Reuters 기사는 Investing.com 경유라 링크 제외. 내각 지지율(JNN 12월 조사)은 재게재뿐이라 제외. 일본은행 18일 금융정책결정회의 인상 관측은 열리지 않은 제목뿐이라 제외. 루피 사건 판결(와타나베, 도쿄지법 14일) 결과 미확인 → 후속 확인 권장",
+      "아태: 코스피·코스닥 15:30 마감값은 검색에 없어 11:20 장중 값만 사용(마감은 evening-part4 담당). 헌재 재판관회의 결과 미확인(회의 전 기사). 제외: Bernama 다이제스트, Taipei Times 사설, 서울신문 12-13 22:38 기사(Morning 이전)",
+      "동유럽: 휴전 기사(Korea Times 게재, AP 기사)는 게시일이 12-13이라 Morning 이전이나 Morning에 없던 새 사실(귀환일·추가 휴전)이 있어 update로 포함. 제외: Kyiv Independent 키이우 차량폭탄 소유자 기사(12-12)·자포리자 사망 27명(같은 12-13 AP 기사)·튀르키예·헝가리·폴란드는 새 기사 없음. 세르비아 사망자는 ABC 14명, 알자지라 13명으로 엇갈림",
+      "서유럽: 프랑스 사회보장예산·국가예산 불신임안 4건 14일 오전 9시·정오(파리) 표결은 결과 기사 없음. AFP 기사가 Boursorama(금융 포털 재게재)뿐이라 제외 → 17:00 KST 이후 결과 확인 권장. 독일 클링바일 SPD 대표 불출마(12-11)는 48시간 경과로 제외. 영국·스페인·이탈리아·ECB·벨기에는 Morning 이후 새 사실 없음",
+      "열리지 않은 주소(재시도 안 함): 373news, jiji.com, nikkei.com·asia.nikkei.com, chunichi.co.jp, bloomberg.com/jp, japantoday.com, news.yahoo.co.jp, cbc.ca, washingtonpost.com, vrt.be, franceinfo.fr, france24.com, rte.ie, m.news.nate.com, islandsbusiness.com"
+    ]
   }
 }

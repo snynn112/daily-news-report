@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-14",
+  "edition": "evening",
+  "part": 1,
+  "generatedAt": "2026-12-14T14:34:24+09:00",
+  "sections": [
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "시진핑, 마이애미서 EU 정상들과 회동…\"다변화가 탈중국화 되어선 안 돼\"",
+              "title_orig": "China's Xi meets EU's Costa and von der Leyen in Miami",
+              "summary": "시진핑 주석이 G20 정상회의에 앞서 13일(현지 일요일) 마이애미에서 코스타 유럽이사회 의장, 폰데어라이엔 집행위원장을 만났다. 시 주석은 EU의 무역 다변화가 '탈중국화'로 이어져선 안 되며 무역 마찰은 대화로 풀어야 한다는 취지로 말한 것으로 보도됐다. EU 측은 보다 균형 잡힌 관계가 장기적으로 필수적이라며 중국이 우크라이나 평화를 위한 믿을 만한 길을 지지해 달라고 촉구했다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "ThePrint",
+                  "url": "https://theprint.in/world/chinas-xi-meets-eus-costa-and-von-der-leyen-in-miami/3125721",
+                  "title": "China's Xi meets EU's Costa and von der Leyen in Miami"
+                },
+                {
+                  "outlet": "U.S. News & World Report",
+                  "url": "https://www.usnews.com/news/world/articles/2026-12-13/chinas-xi-meets-eus-costa-and-von-der-leyen-in-miami",
+                  "title": "China's Xi Meets EU's Costa and Von Der Leyen in Miami"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "G20 정상들 마이애미 속속 도착…월·화 회의, 시진핑-트럼프 만찬은 화요일",
+              "title_orig": "World leaders arrive for Trump-hosted G20, Putin to join on Zoom",
+              "summary": "아침 리포트 이후 일정이 구체화돼, 시진핑-트럼프 소규모 양자 만찬이 정상회의 폐막 뒤인 화요일로 잡혔고 미국 당국자들은 별다른 발표는 없을 것으로 본다고 전해졌다. 시 주석과 라브로프 러시아 외무장관, 셰인바움 멕시코 대통령 등이 일요일 플로리다에 도착했고, 푸틴 대통령은 화상으로 참여한다. 회의는 월·화 이틀간이며 월요일 밤 마라라고 만찬이 예정돼 있으나 뇌우로 차질이 생길 수 있다.",
+              "update": true,
+              "published": "2026-12-14",
+              "event_date": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/world/20261214/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom",
+                  "title": "World leaders arrive for Trump-hosted G20, Putin to join on Zoom"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "베트남, 미국산 공산품 관세 전면 철폐…트럼프, G20서 월요일 무역합의 서명 예정",
+              "title_orig": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says",
+              "summary": "그리어 美무역대표부(USTR) 대표가 폭스뉴스 선데이에서 베트남이 미국산 공산품 관세를 모두 0으로 낮추고 거의 모든 미국산 농산물의 관세도 없앨 것이라고 밝혔다. 백악관은 트럼프 대통령이 월요일 마이애미 인근 도럴 리조트의 G20 회의 중 또 럼 베트남 국가주석과 합의에 서명한다고 발표했다. 그리어 대표는 베트남산 제품에 매길 미국 관세율은 밝히지 않았고, 협상이 서명으로 끝날지도 분명하지 않다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "GMA News Online",
+                  "url": "https://www.gmanetwork.com/news/money/economy/1012540/vietnam-to-cut-tariffs-on-us-industrial-goods-to-zero-us-trade-chief-says/story/",
+                  "title": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

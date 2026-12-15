@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-15",
+  "edition": "evening",
+  "part": 1,
+  "generatedAt": "2026-12-15T14:35:03+09:00",
+  "sections": [
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "note": "",
+          "items": [
+            {
+              "title_ko": "중국 11월 소매판매 0.5%·산업생산 4.6%, 모두 예상 하회…고정자산투자 낙폭 확대",
+              "title_orig": "China retail, industrial figures miss forecasts in November",
+              "summary": "국가통계국이 15일 발표한 11월 지표에서 소매판매는 전년 동월보다 0.5%, 산업생산은 4.6% 늘어 시장 예상(블룸버그 조사 각각 0.8%·5.0%)에 못 미쳤다. 1~11월 고정자산투자는 8.9% 감소해 1~10월(8.1% 감소)보다 낙폭이 커졌다. 통계국은 경제가 안정적이라면서도 대외 환경이 복잡하고 엄중하다며 내수 확대와 적극적 거시정책을 주문했다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "figure": "소매판매 +0.5%, 산업생산 +4.6% (2026년 11월, 전년동월비); 고정자산투자 -8.9% (1~11월 누계)",
+              "source": "중국 국가통계국",
+              "links": [
+                {
+                  "outlet": "Free Malaysia Today",
+                  "url": "https://www.freemalaysiatoday.com/category/business/2026/12/15/china-retail-industrial-figures-miss-forecasts-in-november",
+                  "title": "China retail, industrial figures miss forecasts in November"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "note": "",
+          "items": [
+            {
+              "title_ko": "간쑤 후이닝 지진 수색 사실상 종료…사망 62명, 영하 날씨 속 이재민 구호",
+              "title_orig": "China earthquake kills at least 62 in Gansu province",
+              "update": true,
+              "summary": "당국이 두 차례 수색을 마치고 구조 작업이 사실상 끝났다고 밝혔고, 사망자는 간쑤 60명·닝샤 2명 등 62명으로 집계됐다. 부상자는 100여 명이며 라오쥔포진에서만 1,020가구를 수색해 455명을 대피시키고 73명을 구조했다. 영하의 날씨 속에 중앙재정 1억 4천만 위안과 구호물자가 투입됐고, 시진핑 주석은 겨울나기 대책까지 챙기라고 지시했다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-14",
+              "figure": "사망 62명 (간쑤 60·닝샤 2, 14일 17시 20분 기준), 규모 5.8(중국 발표)",
+              "source": "중국 당국 발표(신화통신 보도)",
+              "links": [
+                {
+                  "outlet": "21经济网(新华网 전재)",
+                  "url": "https://www.21jingji.com/article/20261215/herald/a5c25895b81f0c08b7547bfbfa52b883.html",
+                  "title": "全力投入救援救治 切实保障群众生活——各地各部门贯彻落实习近平总书记重要指示精神全力开展会宁5.8级地震抢险救灾"
+                },
+                {
+                  "outlet": "Weather.com",
+                  "url": "https://weather.com/2026/12/14/news/china-deadly-earthquake-gansu-province-huining",
+                  "title": "China earthquake kills at least 62 in Gansu province"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "note": "",
+          "items": [
+            {
+              "title_ko": "상원, 농업법 절차표결 83대 6 통과…SNAP 주정부 분담 2년 유예, 이번 주 최종 표결 목표",
+              "title_orig": "US Senate advances farm bill toward passage",
+              "update": true,
+              "summary": "예고됐던 상원 절차표결이 14일 밤 찬성 83표, 반대 6표로 통과해 법안이 최종 표결 단계로 넘어갔다. 존 튠 원내대표는 크리스마스 휴회 전인 이번 주 안에 처리하겠다는 뜻을 밝혔다. 법안은 2025년 세법에 담긴 SNAP(식품보조) 주정부 분담 의무를 2년 늦추고 연중 E15 휘발유 판매를 허용하며, 상원을 통과하면 트럼프 대통령 서명만 남는다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-14",
+              "figure": "83대 6 (상원 절차표결)",
+              "source": "미 상원",
+              "links": [
+                {
+                  "outlet": "The Spokesman-Review",
+                  "url": "https://spokesman.com/stories/2026/dec/14/us-senate-advances-farm-bill-toward-passage",
+                  "title": "US Senate advances farm bill toward passage"
+                }
+              ]
+            },
+            {
+              "title_ko": "G20 첫날 푸틴 화상 연설 \"종전 위해 미·유럽과 협력 용의\"…트럼프, 성탄 휴전 발표",
+              "title_orig": "Trump signs 2 trade deals, Putin addresses world leaders as Day 1 of G20 summit wraps up in Doral",
+              "update": true,
+              "summary": "개막 이후 첫날 일정이 끝나며 푸틴 대통령이 화상으로 연설해 거의 5년째인 우크라이나 전쟁을 끝내기 위해 미국·유럽과 협력할 용의가 있다고 밝히고 트럼프 대통령의 역할을 평가했다. 초청받지 못한 젤렌스키 대통령을 대신해 유럽 정상들이 발언했고, 폰데어라이엔 집행위원장은 푸틴에게 전쟁은 그의 선택이었다고 직접 말했다. 트럼프 대통령은 성탄절 휴전을 새로 발표했다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "WSVN 7News",
+                  "url": "https://wsvn.com/news/politics/trump-signs-india-vietnam-trade-deals/",
+                  "title": "Trump signs 2 trade deals, Putin addresses world leaders as Day 1 of G20 summit wraps up in Doral"
+                },
+                {
+                  "outlet": "The Hill",
+                  "url": "https://thehill.com/homenews/administration/6277812-live-updates-trump-g20-senate-house/",
+                  "title": "Live updates: G20 leaders push back on Putin; Trump signs trade deals; House panel advances NDAA"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "경제",
+          "note": "",
+          "items": [
+            {
+              "title_ko": "트럼프, G20서 베트남·인도와 무역합의 서명…인도 합의 \"5천억 달러 규모\"",
+              "title_orig": "Trump signs 2 trade deals, Putin addresses world leaders as Day 1 of G20 summit wraps up in Doral",
+              "summary": "트럼프 대통령이 G20 첫날인 14일 도랄 리조트에서 베트남·인도와 각각 무역합의에 서명했다. 베트남 합의는 미국산 상품에 대한 거의 모든 관세를 없애는 내용이라고 보도됐고, 트럼프는 인도 합의를 5천억 달러 규모의 돌파구라고 소개했다. 구체적인 관세율 등 세부 조건은 아직 공개되지 않았다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "WSVN 7News",
+                  "url": "https://wsvn.com/news/politics/trump-signs-india-vietnam-trade-deals/",
+                  "title": "Trump signs 2 trade deals, Putin addresses world leaders as Day 1 of G20 summit wraps up in Doral"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

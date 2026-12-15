@@ -1,8 +1,8 @@
 {
  "date": "2026-12-16",
  "edition": "morning",
- "generatedAt": "2026-12-16T00:27:42+09:00",
- "ok": 25,
+ "generatedAt": "2026-12-16T00:40:26+09:00",
+ "ok": 26,
  "total": 28,
  "dashboard": [
   {
@@ -62,11 +62,11 @@
       },
       {
        "name": "IDEV · 선진국 (미국)",
-       "value": "확인 불가",
-       "change": "",
-       "period": "최신값 확인 못함",
-       "source": "",
-       "url": ""
+       "value": "$84.15",
+       "change": "-0.91% (-0.77)",
+       "period": "2026-12-14 종가",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/market-activity/etf/idev"
       },
       {
        "name": "IEMG · 신흥국 (미국)",
@@ -89,19 +89,19 @@
      "rows": [
       {
        "name": "SGOV · 미국 초단기국채 0-3M (미국)",
-       "value": "확인 불가",
-       "change": "",
-       "period": "최신값 확인 못함",
-       "source": "",
-       "url": ""
+       "value": "$100.56",
+       "change": "+0.01% (+0.01)",
+       "period": "2026-12-14 종가",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/market-activity/etf/sgov"
       },
       {
        "name": "VGLT · 미국 장기국채 (미국)",
-       "value": "확인 불가",
-       "change": "",
-       "period": "최신값 확인 못함",
-       "source": "",
-       "url": ""
+       "value": "$52.80",
+       "change": "+0.61% (+0.32)",
+       "period": "2026-12-14 종가",
+       "source": "Nasdaq",
+       "url": "https://www.nasdaq.com/market-activity/etf/vglt"
       },
       {
        "name": "금 99.99_1kg (KRX 금시장·원/g)",
@@ -280,19 +280,19 @@
       },
       {
        "name": "GRID · 스마트 그리드 (미국)",
-       "value": "$151.26",
-       "change": "-0.68% (-1.03)",
-       "period": "2026-12-14 종가",
-       "source": "Nasdaq",
-       "url": "https://www.nasdaq.com/market-activity/etf/grid"
+       "value": "확인 불가",
+       "change": "",
+       "period": "최신값 확인 못함",
+       "source": "",
+       "url": ""
       },
       {
        "name": "URA · 우라늄 (미국)",
-       "value": "$28.72",
-       "change": "+0.17% (+0.05)",
-       "period": "2026-12-14 종가",
-       "source": "Nasdaq",
-       "url": "https://www.nasdaq.com/market-activity/etf/ura"
+       "value": "확인 불가",
+       "change": "",
+       "period": "최신값 확인 못함",
+       "source": "",
+       "url": ""
       },
       {
        "name": "FIW · 수자원 (미국)",
@@ -312,8 +312,8 @@
       },
       {
        "name": "UFO · 우주 (미국)",
-       "value": "$39.17",
-       "change": "-0.20% (-0.08)",
+       "value": "$39.19",
+       "change": "-0.15% (-0.06)",
        "period": "2026-12-14 종가",
        "source": "Nasdaq",
        "url": "https://www.nasdaq.com/market-activity/etf/ufo"
@@ -347,17 +347,17 @@
      "rows": [
       {
        "name": "BTC · 비트코인 (USD)",
-       "value": "$44,862.31",
-       "change": "-3.80% (-1,771.83)",
-       "period": "2026-12-16 00:27 KST 기준 (24시간 변동)",
+       "value": "$44,940.32",
+       "change": "-3.63% (-1,693.82)",
+       "period": "2026-12-16 00:40 KST 기준 (24시간 변동)",
        "source": "Coinbase",
        "url": "https://www.coinbase.com/price/btc"
       },
       {
        "name": "ETH · 이더리움 (USD)",
-       "value": "$1,381.45",
-       "change": "-4.91% (-71.26)",
-       "period": "2026-12-16 00:27 KST 기준 (24시간 변동)",
+       "value": "$1,381.16",
+       "change": "-4.93% (-71.55)",
+       "period": "2026-12-16 00:40 KST 기준 (24시간 변동)",
        "source": "Coinbase",
        "url": "https://www.coinbase.com/price/eth"
       }

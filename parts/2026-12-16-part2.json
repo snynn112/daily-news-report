@@ -1,0 +1,714 @@
+{
+  "date": "2026-12-16",
+  "part": 2,
+  "generatedAt": "2026-12-16T05:20:00+09:00",
+  "sections": [
+    {
+      "id": "asia-pacific",
+      "part": "2. 권역별 뉴스",
+      "name": "1) 아시아-태평양",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "일본 참의원, 식품 소비세 8%→1% 2년 인하 법안 가결",
+              "title_orig": "(Update) Japan Diet OKs Bill for 1st-Ever Consumption Tax Cut",
+              "summary": "일본 국회는 14일 참의원 본회의에서 음식료품 소비세율을 2027년 4월부터 2년간 8%에서 1%로 낮추는 법안을 가결해 성립시켰다. 1989년 소비세 도입 후 첫 인하이며 다카이치 정권이 이번 임시국회에서 최우선으로 밀어 온 법안이다. 참의원 특별위원회에서는 20대 19로 부결됐지만 본회의에서는 여당 의원 119명에 일본보수당·무소속 일부가 찬성했다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-14",
+              "figure": "식품 소비세율 8%→1%(2027년 4월부터 2년)",
+              "source": "참의원 본회의 표결",
+              "links": [
+                {
+                  "outlet": "nippon.com",
+                  "url": "https://www.nippon.com/en/articles/-/58900",
+                  "title": "(Update) Japan Diet OKs Bill for 1st-Ever Consumption Tax Cut"
+                }
+              ]
+            },
+            {
+              "title_ko": "NHK 여론조사: 다카이치 내각 지지율 51%, 자민당 지지 34.9%",
+              "title_orig": "高市内閣支持率51％ 不支持34％ NHK世論調査",
+              "summary": "NHK의 12월 여론조사에서 다카이치 내각 지지율은 51%로 11월보다 2%포인트 내렸고, 지지하지 않는다는 응답은 34%로 2%포인트 올랐다. 정당 지지율은 자민당 34.9%, 입헌민주당 4.4%, 일본유신회 3.0%, 국민민주당 2.7%였고, 지지 정당이 없다는 응답이 39.8%였다.",
+              "published": "2026-12-14",
+              "figure": "내각 지지 51%(-2%p), 부지지 34%(+2%p), 자민당 34.9%",
+              "source": "NHK 12월 조사",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261214de91071",
+                  "title": "高市内閣支持率51％ 不支持34％ NHK世論調査"
+                },
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261214de91077",
+                  "title": "各党支持率「自民党」34.9％「支持なし」39.8％ NHK世論調査"
+                }
+              ]
+            },
+            {
+              "title_ko": "중의원 비례 31석 감축법안, 참의원 심의 착수 여야 합의…회기 23일까지",
+              "title_orig": "定数削減法案 参議院での審議入り 与野党が合意",
+              "summary": "15일 참의원 여야 국회대책위원장들이 중의원 비례대표 31석을 줄이는 법안을 정치개혁특별위원회에서 심의하기로 합의했다. 여당과 국민민주당이 공동 제출한 법안이며, 자민당 측은 23일까지 표결이 이뤄질 것으로 내다봤다. 이에 앞서 입헌민주당·공명당이 낸 기업·단체 헌금 규제법안을 먼저 다루고, 16일 오전 취지 설명과 정치자금 관련 질의가 예정돼 있다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "figure": "중의원 비례 31석 감축",
+              "source": "참의원 국회대책위원장 합의",
+              "links": [
+                {
+                  "outlet": "ANN(KSB)",
+                  "url": "https://news.ksb.co.jp/ann/article/17135381",
+                  "title": "定数削減法案 参議院での審議入り 与野党が合意"
+                }
+              ]
+            },
+            {
+              "title_ko": "이재명 대통령 지지율 취임 후 최저…리얼미터 33.2%, 갤럽 35%",
+              "title_orig": "이 대통령 지지율 33.2%, 취임 후 최저…‘한준호 청문회 다음날’ 일간집계 20%대 첫 기록도[리얼미터]",
+              "summary": "리얼미터 조사에서 이 대통령의 국정 지지율은 33.2%로 전주보다 2.1%p 내려 3주 연속 하락하며 취임 후 최저를 기록했고, 부정 평가는 64.3%였다. 한국갤럽(12월 8~10일)도 긍정 35%·부정 54%로 취임 후 최저였다. 정당 지지도는 리얼미터에서 국민의힘 45.0%, 민주당 31.5%, 갤럽에서는 민주당 34%, 국민의힘 30%로 조사마다 달랐고, 대법원장 탄핵 추진과 인사 논란이 하락 배경으로 거론됐다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-11",
+              "figure": "리얼미터 33.2%(-2.1%p), 갤럽 긍정 35%·부정 54%",
+              "source": "리얼미터(아시아경제 의뢰), 한국갤럽",
+              "links": [
+                {
+                  "outlet": "경향신문",
+                  "url": "https://www.khan.co.kr/article/202612140930001/",
+                  "title": "이 대통령 지지율 33.2%, 취임 후 최저…‘한준호 청문회 다음날’ 일간집계 20%대 첫 기록도[리얼미터]"
+                },
+                {
+                  "outlet": "주간경향",
+                  "url": "https://weekly.khan.co.kr/article/202612111040001/",
+                  "title": "한국갤럽 데일리 오피니언"
+                }
+              ]
+            },
+            {
+              "title_ko": "대법원장 탄핵소추 가결 후폭풍…국민의힘 보이콧에 국회 공전, 연말 만료 법안 지연",
+              "title_orig": "DP tells foreign correspondents that chief justice impeachment will 'protect separation of powers'",
+              "summary": "국회는 10일 민주당 주도로 조희대 대법원장 탄핵소추안을 찬성 169표로 가결했고, 헌정 사상 처음인 대법원장 탄핵은 헌법재판소 심판으로 넘어갔다. 민주당은 15일 외신 간담회에서 사법부가 계엄 때 독립을 지키지 못했다고 주장했고, 국민의힘은 인사청문회 외 국회 일정을 보이콧하며 기각을 요구하고 있다. 이 때문에 12월 25일 기한인 기업구조조정촉진법과 31일 기한인 해외파병 동의안 처리가 막혔으며, 민주당은 22일·29일 본회의를 노린다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-10",
+              "figure": "탄핵소추안 찬성 169표, 민주당 161석(필리버스터 종결 180석)",
+              "source": "국회 표결(12월 10일)",
+              "links": [
+                {
+                  "outlet": "Korea JoongAng Daily",
+                  "url": "https://www.koreajoongangdaily.com/korea/dp-tells-foreign-correspondents-that-chief-justice-impeachment-will-protect-separation-of-powers/13023739",
+                  "title": "DP tells foreign correspondents that chief justice impeachment will 'protect separation of powers'"
+                },
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10967865",
+                  "title": "Assembly deadlocked over impeachment as key laws near expiry"
+                }
+              ]
+            },
+            {
+              "title_ko": "대만 입법원 국방예산 일부 동결…정부는 드론 약 322억 대만달러 구매 추진",
+              "title_orig": "Taiwan to spend NT$32bn on drones",
+              "summary": "대만 국방부는 5종 드론 2,299세트에 약 321.9억 대만달러를 배정했고 공격형 4종이 80% 넘는다. 입찰은 1월 15일에 열린다. 입법원은 내년도 국방예산 1차 심사에서 약 215.8억 대만달러를 동결하고 1.84억 대만달러를 삭감했으며, 야당 국민당 의원이 낸 40건은 여야 협상으로 넘어갔다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "figure": "드론 NT$321.9억, 동결 NT$215.8억",
+              "source": "대만 국방부·입법원",
+              "links": [
+                {
+                  "outlet": "Taipei Times",
+                  "url": "https://www.taipeitimes.com/News/front/archives/2026/12/15/2003869476",
+                  "title": "Taiwan to spend NT$32bn on drones"
+                }
+              ]
+            },
+            {
+              "title_ko": "호주 뉴스폴: 노동당 1차 지지율 25%로 역대 최저",
+              "title_orig": "Labor hits all-time low in poll — as tide turns for Coalition",
+              "summary": "The Australian의 뉴스폴(1,232명 온라인 조사)에서 노동당 1차 지지율은 25%로 2점 하락해 집계 시작 후 최저를 기록했다. 연합 26%(+4), 원네이션 26%(-1), 녹색당 15%이며, 선호 총리는 테일러 연합 대표 44%, 앨버니지 총리 39%였다. 총리가 G20 참석으로 본다이 테러 1주기 추모행사에 불참한 점도 비판받았다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-14",
+              "figure": "노동당 25%, 연합 26%, 원네이션 26%, 녹색당 15%",
+              "source": "뉴스폴(The Australian)",
+              "links": [
+                {
+                  "outlet": "The New Daily",
+                  "url": "https://www.thenewdaily.com.au/news/politics/australian-politics/2026/12/14/labor-hits-new-low-in-poll",
+                  "title": "Labor hits all-time low in poll — as tide turns for Coalition"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "일본은행 12월 단칸, 대기업 제조업 업황 +27로 7분기 연속 개선",
+              "title_orig": "日銀短観 大企業の製造業は7期連続の改善 AI・半導体関連の旺盛な需要反映",
+              "summary": "일본은행이 14일 발표한 12월 단칸에서 대기업 제조업 업황판단지수(DI)는 +27로 직전보다 3포인트 올라 7분기 연속 개선됐다. AI·반도체 관련 수요가 호조를 이끌었다고 NHK는 전했다. 12월 17~18일 금융정책결정회합에서 추가 금리 인상이 점쳐지는 가운데 이를 뒷받침하는 재료로 해석된다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-14",
+              "figure": "대기업 제조업 DI +27(+3p)",
+              "source": "일본은행 단칸",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261214de91033",
+                  "title": "日銀短観 大企業の製造業は7期連続の改善 AI・半導体関連の旺盛な需要反映"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본은행, 17~18일 회합서 정책금리 1.5%로 인상 전망",
+              "title_orig": "BOJ Seen to Raise Policy Rate to 1.5 Pct Next Week",
+              "summary": "지지통신 보도에 따르면 일본은행은 12월 17~18일 회합에서 정책금리를 0.25%포인트 올려 1.5%로 할 전망이다. 올해 세 번째 인상으로, 연간 인상 횟수로는 1989년 이후 가장 많다. 결정은 9월처럼 다수결로 이뤄질 것으로 보이며, 엔화가 달러당 161엔대로 약해 회합 결과와 우에다 총재 발언이 환율 변수로 꼽힌다.",
+              "published": "2026-12-10",
+              "event_date": "2026-12-18",
+              "figure": "정책금리 1.25%→1.5% 전망",
+              "source": "지지통신 보도",
+              "links": [
+                {
+                  "outlet": "nippon.com",
+                  "url": "https://www.nippon.com/en/articles/-/58732",
+                  "title": "BOJ Seen to Raise Policy Rate to 1.5 Pct Next Week"
+                }
+              ]
+            },
+            {
+              "title_ko": "한은 총재, 물가목표 2% 유지…물가 장기간 목표 상회 전망, 추가 인상 여지",
+              "title_orig": "BOK holds 2% inflation target, signals prolonged monetary tightening",
+              "summary": "신현송 한은 총재는 15일 기자회견에서 물가안정목표 2%를 다음 점검 시점인 2027년 6월까지 유지한다고 밝혔다. 올해 세 차례 금리를 올렸으며 물가가 상당 기간 목표를 웃돌 것으로 보고 추가 인상 여지를 열어뒀다. 근원물가는 2027년 상반기 2.8%, 하반기 2.4%, 2028년 2.2%로 내려갈 것으로 전망했다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "figure": "물가목표 2%, 올해 3차례 인상",
+              "source": "한국은행 총재 기자회견",
+              "links": [
+                {
+                  "outlet": "Korea JoongAng Daily",
+                  "url": "https://www.koreajoongangdaily.com/business/bok-holds-2-inflation-target-signals-prolonged-monetary-tightening/13022473",
+                  "title": "BOK holds 2% inflation target, signals prolonged monetary tightening"
+                }
+              ]
+            },
+            {
+              "title_ko": "원/달러 환율 22.1원 급등한 1,344.4원…강달러·외국인 이탈",
+              "title_orig": "Korean Won Tumbles 22 Won as Exporter Dollar Sales Dry Up",
+              "summary": "15일 원/달러 환율은 종가 1,344.4원으로 전 거래일보다 22.1원 올라 11월 30일 이후 처음 1,340원대에 들어섰다. 미국 기술주 급락과 연준 인상 가능성으로 달러 지수가 106을 넘었고, 외국인 주식 매도와 연말 수출업체 달러 매도 감소가 겹쳤다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "figure": "1,344.4원(+22.1원)",
+              "source": "서울외환시장 종가",
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/economy/2026/12/15/korean-won-tumbles-22-won-as-exporter-dollar-sales-dry-up",
+                  "title": "Korean Won Tumbles 22 Won as Exporter Dollar Sales Dry Up"
+                }
+              ]
+            },
+            {
+              "title_ko": "내년 표준 단독주택 공시가격 2.83% 상승, 5년 만에 최대…서울 5.45%",
+              "title_orig": "Official Home Prices Post Biggest Rise in Five Years",
+              "summary": "국토교통부가 15일 발표한 표준 단독주택 공시가격 변동률은 전국 2.83%로 5년 만에 가장 크고, 표준지 공시지가는 3.64% 올랐다. 서울이 5.45%로 가장 높았고 성동구 9.36%, 용산구 8.79% 등 한강변이 두드러진 반면 제주(-0.84%)와 경남(-0.47%)은 내렸다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "figure": "전국 +2.83%, 서울 +5.45%",
+              "source": "국토교통부",
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/realestate/2026/12/15/official-home-prices-post-biggest-rise-in-five-years",
+                  "title": "Official Home Prices Post Biggest Rise in Five Years"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "NHK 조사: 아동 SNS 이용 '연령으로 규제해야' 66%",
+              "title_orig": "子どものSNS利用「年齢で規制すべき」66％ NHK世論調査",
+              "summary": "NHK 여론조사에서 아동의 SNS 이용을 연령으로 규제해야 한다는 응답이 66%, 규제가 필요 없다는 응답이 22%였다. 한편 어린이가정청은 일률적인 연령 제한 대신 SNS 사업자에게 이용자 연령 확인 의무를 부과하는 방안을 검토 중인 것으로 전해졌다.",
+              "published": "2026-12-15",
+              "figure": "규제해야 66%, 불필요 22%",
+              "source": "NHK 12월 조사",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261214de91078",
+                  "title": "子どものSNS利用「年齢で規制すべき」66％ NHK世論調査"
+                }
+              ]
+            },
+            {
+              "title_ko": "본다이 테러 1주기, 호주 총기 규제 개혁은 '반쪽'에 그쳐",
+              "title_orig": "Inside the failed push to reform national gun laws after Bondi",
+              "summary": "2025년 12월 본다이 해변 테러 직후 연방·주 정부는 강력한 총기 규제를 약속했지만, 전국 총기 환매 사업에는 뉴사우스웨일스와 수도준주만 참여했다. 면허 정보 공유만 전국에서 채택됐고 1인당 총기 보유 상한은 두 지역에서만 도입됐다. 전국 총기 등록제는 2028년 중반에야 가동되며, 호주범죄정보위원회는 불법 시장 총기를 약 32만 3천 정으로 추산한다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-14",
+              "figure": "불법 시장 총기 약 32만 3천 정",
+              "links": [
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2026-12-16/inside-the-failed-push-to-reform-national-gun-laws-after-bondi/107502472",
+                  "title": "Inside the failed push to reform national gun laws after Bondi"
+                }
+              ]
+            },
+            {
+              "title_ko": "시드니 본다이 테러 1주기 추모…16명 숨진 호주 최악의 테러",
+              "title_orig": "A year after Bondi, pain lingers as mourners call for rejection of hate",
+              "summary": "유대인 하누카 행사를 노린 총격으로 16명이 숨진 본다이 해변 테러 1주기 추모가 14일 열렸다. 시민들은 촛불을 켜고 혐오를 거부한다고 말했으며 유대인 사회의 불안은 여전하다. 반유대주의·사회통합 왕립위원회의 최종 보고서는 18일 공개될 예정이다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-14",
+              "figure": "사망 16명",
+              "links": [
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2026-12-15/mourners-remember-victims-of-bondi-attack-and-reject-hate/107499556",
+                  "title": "A year after Bondi, pain lingers as mourners call for rejection of hate"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "평창 초등학교 후문에 승용차 돌진…70대 운전자 사망, 초등생 중상",
+              "title_orig": "Car Crashes into Elementary School: Driver in 70s Dead, Student Seriously Injured",
+              "summary": "14일 오후 4시 30분쯤 강원 평창의 한 초등학교 후문 근처에서 70대 남성이 몬 승용차가 제동 없이 직진해 석조 구조물을 들이받았다. 운전자는 병원에 이송됐으나 숨졌고 근처를 걷던 9세 학생이 중상, 7세 아동이 경상을 입었다. 소방 당국은 CCTV상 차량이 브레이크 없이 달린 것으로 확인했다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "SBS News",
+                  "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008892951",
+                  "title": "Car Crashes into Elementary School: Driver in 70s Dead, Student Seriously Injured"
+                }
+              ]
+            },
+            {
+              "title_ko": "HD현대삼호 하청 노동자 사망, 국과수 '이산화탄소 질식 가능성'…노조 중대재해 인정 요구",
+              "title_orig": "HD현대삼호 노동자 사망 \"질식사 가능성\" 부검 소견",
+              "summary": "HD현대삼호 조선소에서 용접 준비 중 숨진 하청 노동자에 대해 국립과학수사연구소는 이산화탄소 축적에 의한 질식사 가능성을 고려해야 한다는 소견을 냈다. 금속노조 광주전남지부는 15일 현장 이산화탄소 농도가 10%를 넘었다고 주장하며 사고 당일 작업허가서에는 산소 20.7% 기록만 있었다고 지적했다. 노조는 중대재해 인정과 원청 책임 조사를 요구하고 있고 경찰이 수사 중이다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261215000869",
+                  "title": "HD현대삼호 노동자 사망 \"질식사 가능성\" 부검 소견"
+                }
+              ]
+            },
+            {
+              "title_ko": "육상자위대 3위 '사적 훈련' 후 사망…고이즈미 방위상 특별방위감찰 표명",
+              "title_orig": "小泉防衛相「特別防衛監察」表明「私的訓練」後に自衛官死亡で",
+              "summary": "지난 9월 나가노현의 산에서 열린 '사적 훈련'에 참가한 육상자위대 20대 3위가 이후 숨졌고, 나가노현 경찰이 상해치사 적용을 검토하며 수사 중이다. 고이즈미 방위상은 14일 방위성 직원과 전 자위대원을 대상으로 특별방위감찰을 하겠다고 밝혔고, 15일에는 방위성·자위대의 정보 공유 방식에 과제가 있다고 인정했다. 당초 보고에는 격투기 행사 참가 후 사망으로 되어 있었으며, 병원이 수상히 여겨 경찰에 검시를 의뢰한 것이 계기라고 NHK는 전했다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261214de91479",
+                  "title": "小泉防衛相「特別防衛監察」表明「私的訓練」後に自衛官死亡で"
+                },
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261215de92064",
+                  "title": "自衛官死亡 病院が検視依頼"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-east",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (1) 동유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "우크라-러시아 역대 최대 포로 교환 시작…미 특사 위트코프·쿠슈너 16일 참관 예정",
+              "title_orig": "Ukraine war latest: 500 Ukrainian POWs returned from Russian captivity as multiple-stage swap starts",
+              "summary": "우크라이나는 15일 교환 첫날 러시아에서 포로 500명을 돌려받았고 러시아도 500명을 받았다. 트럼프 대통령은 양측 1,702명씩 총 3,404명 규모라고 밝혔으며, 위트코프·쿠슈너 특사는 16일 교환 현장에 참석할 예정이다. 평화협상은 교착 상태이고 크렘린은 연내 3자 회담 계획이 없다고 밝혔다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "figure": "총 3,404명(양측 1,702명씩), 첫날 500명씩",
+              "source": "트럼프 대통령 발표",
+              "links": [
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/ukraine-war-latest-500-ukrainian-pows-returned-from-russian-captivity-as-multiple-stage-swap-starts/",
+                  "title": "Ukraine war latest: 500 Ukrainian POWs returned from Russian captivity as multiple-stage swap starts"
+                },
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/exclusive-trumps-envoys-expected-to-attend-major-ukraine-russia-pow-exchange-on-dec-16/",
+                  "title": "Exclusive: Trump's envoys expected to attend major Ukraine-Russia POW exchange on Dec. 16"
+                }
+              ]
+            },
+            {
+              "title_ko": "헝가리 여론조사: 티서 71%, 피데스 18%…피데스 지지 1997년 이후 최저",
+              "title_orig": "Závecz: a Tisza 71, a Fidesz 18 százalékon áll a biztos szavazó pártválasztók között",
+              "summary": "자베츠 리서치(12월 4~11일, 18세 이상 1,000명, 오차 ±3.2%p)에서 투표 확실층 가운데 마자르 정부 여당 티서는 71%, 피데스-KDNP는 18%, 미 하자눔은 9%였다. 전체 유권자 기준으로는 티서 57%, 피데스 14%로 두 달 새 피데스 지지자가 50만 명 넘게 줄었다. 국가 방향이 올바르다는 응답은 64%, 잘못됐다는 응답은 28%였다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-11",
+              "figure": "티서 71%, 피데스 18%, 미 하자눔 9%(투표 확실층)",
+              "source": "자베츠 리서치(12월 4~11일)",
+              "links": [
+                {
+                  "outlet": "Telex",
+                  "url": "https://telex.hu/belfold/2026/12/14/zavecz-research-partpreferenciak-december-fidesz-tisza",
+                  "title": "Závecz: a Tisza 71, a Fidesz 18 százalékon áll a biztos szavazó pártválasztók között"
+                }
+              ]
+            },
+            {
+              "title_ko": "튀르키예 외젤 신당, 쿠르드 평화위원회 불참 고수…복직한 마르딘 시장 방문",
+              "title_orig": "Özel visits reinstated Mardin mayor, defends boycott of Kurdish peace panel",
+              "summary": "외즈귀르 외젤 신당 대표는 15일 복직한 마르딘 시장을 방문해 PKK 무장해제 후속 입법을 감독하는 의회 위원회에 불참하는 결정을 유지한다고 밝혔다. 내무부는 10일 마르딘과 시이르트 시장을 복직시켰다. 신당은 CHP 전당대회 무효 판결 뒤 7월 창당됐고, 대통령 후보로 거론되는 이마모을루는 2025년 3월부터 구금 중이다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "Turkish Minute",
+                  "url": "https://turkishminute.com/2026/12/15/ozel-visits-reinstated-mardin-mayor-defends-boycott-of-kurdish-peace-panel/",
+                  "title": "Özel visits reinstated Mardin mayor, defends boycott of Kurdish peace panel"
+                }
+              ]
+            },
+            {
+              "title_ko": "폴란드 우파 통합 가능한가…KO 32%·PiS 22% 선두 구도, 2027 가을 총선 앞 분열",
+              "title_orig": "Can the Polish right unite?",
+              "summary": "2027년 가을 총선을 앞두고 폴란드 우파가 분열돼 있다. 정치 여론조사 종합치에서 투스크의 KO가 32%, PiS 22%, 콘페데라치아 14%, 브라운의 왕관당 8%이고 모라비에츠키의 신당은 문턱 5% 안팎이다. 7월 모라비에츠키 주도로 PiS 의원 약 40명이 이탈했고, 필자는 우파가 의회 과반을 노릴 수 있지만 문턱과 동트식 때문에 단일화가 내년 봄 전에는 정리되기 어렵다고 본다.",
+              "published": "2026-12-15",
+              "figure": "KO 32%, PiS 22%, 콘페데라치아 14%, 왕관당 8%",
+              "source": "Politico Europe 여론조사 종합",
+              "links": [
+                {
+                  "outlet": "Notes from Poland",
+                  "url": "https://notesfrompoland.com/2026/12/15/can-the-polish-right-unite/",
+                  "title": "Can the Polish right unite?"
+                }
+              ]
+            },
+            {
+              "title_ko": "폴란드, G20 정상회의 첫 참석…나브로츠키 대통령 연설, 정회원 가입 희망",
+              "title_orig": "Poland attends G20 summit for first time",
+              "summary": "폴란드가 미국 마이애미에서 열린 G20 정상회의에 처음으로 초청국 자격으로 참석했고, 투스크 총리가 아닌 트럼프 대통령과 가까운 나브로츠키 대통령이 대표로 나섰다. 나브로츠키는 4분가량 연설에서 공산체제 붕괴 이후 1인당 GDP가 3배로 늘었다고 강조하고 러시아 제재 유지·강화를 촉구했다. 정회원 가입에는 기존 회원국 만장일치가 필요해 먼 일로 평가되며, 룰라 브라질 대통령은 남아공이 초청되지 않은 점을 문제 삼았다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "Notes from Poland",
+                  "url": "https://notesfrompoland.com/2026/12/15/poland-attends-g20-summit-for-first-time/",
+                  "title": "Poland attends G20 summit for first time"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "헝가리 의회, 마자르 정부 첫 2027년 예산 통과…재정적자 GDP 4.9% 목표",
+              "title_orig": "Hungary's Parliament Passes 2027 Budget With 4.9% Deficit Target",
+              "summary": "헝가리 의회는 14일 2027년 예산안을 찬성 137, 반대 48로 가결했다. 재정적자 목표는 EU 회계 기준 GDP의 4.9%로, 수정된 2026년 예산의 7.5%에서 낮아진다. 정부는 2027년 성장률을 2.4%로 전망한다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-14",
+              "figure": "찬성 137·반대 48, 적자 GDP 4.9%, 성장률 전망 2.4%",
+              "source": "헝가리 의회 표결",
+              "links": [
+                {
+                  "outlet": "Budapest Business Journal",
+                  "url": "https://bbj.hu/politics/domestic/parliament/hungarys-parliament-passes-2027-budget-with-4-9-deficit-target/",
+                  "title": "Hungary's Parliament Passes 2027 Budget With 4.9% Deficit Target"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "러시아, 드니프로 철도·키이우 탄도미사일 공격…하루 5명 사망 46명 부상",
+              "title_orig": "Russian attacks kill 5, injure 46 across Ukraine over past day as Russian forces launch deadly strike on railway infrastructure in Dnipro",
+              "summary": "14~15일 하루 동안 러시아 공격으로 우크라이나 전역에서 5명이 숨지고 46명이 다쳤다. 드니프로에서는 철도 시설을 노린 드론 공격으로 3명이 숨졌고, 15일 새벽 러시아가 드론 131대를 발사해 113대가 요격됐다. 15일 밤에는 포로 교환이 진행되는 가운데 키이우에 탄도미사일 공습이 있었다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "figure": "사망 5명, 부상 46명, 드론 131대(요격 113대)",
+              "links": [
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/russian-attacks-kill-5-injure-46-across-ukraine-over-past-day-as-russian-forces-launch-deadly-strike-on-railway-infrastructure-in-dnipro/",
+                  "title": "Russian attacks kill 5, injure 46 across Ukraine over past day as Russian forces launch deadly strike on railway infrastructure in Dnipro"
+                },
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/",
+                  "title": "Russian ballistic missiles slam Kyiv in massive attack as prisoner exchange underway"
+                }
+              ]
+            },
+            {
+              "title_ko": "체코 내무부 대규모 사이버 공격…바비시 총리 '국가 마비 직전' 경고",
+              "title_orig": "PM Babiš calls cyberattack on Interior Ministry “major threat to the state”",
+              "summary": "체코 내무부는 지난 목요일 사이버 공격을 감지해 시스템을 차단했고, 신분증·여권·운전면허 발급 등이 한때 중단됐다. 바비시 총리는 15일 기자회견에서 국가가 은행권까지 영향이 미칠 수 있는 마비에서 몇 시간 거리였다고 말했고, 배후는 밝히지 않았다. 당국은 공격자가 오래전부터 침투해 있었을 가능성을 거론하며 '체계적 실패'라고 인정했으며 대부분 서비스는 복구됐다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-10",
+              "source": "체코 정부 발표",
+              "links": [
+                {
+                  "outlet": "Radio Prague International",
+                  "url": "https://english.radio.cz/pm-babis-calls-cyberattack-interior-ministry-major-threat-state-8905220",
+                  "title": "PM Babiš calls cyberattack on Interior Ministry “major threat to the state”"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-west",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (2) 서유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "프랑스 르코르뉘 총리, 2027 예산 지출안 49.3조로 강행…좌파 불신임안 4건 모두 부결",
+              "title_orig": "Budgets : les motions de censure s'enchaînent sans succès, Lecornu finalise sa copie",
+              "summary": "르코르뉘 총리는 14일 2027년 국가예산 지출 부문을 헌법 49.3조로 표결 없이 통과시켰고, 좌파 정당들이 낸 불신임안 4건은 모두 과반(289표)에 약 100표 모자라 부결됐다. 극우 RN이 불신임에 동참하지 않았기 때문이다. 정부는 연금 물가연동 복원 등 양보안을 내놨으며 16일 추가 불신임 표결과 상원 재심의를 거쳐 18일 최종 채택을 목표로 한다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-14",
+              "figure": "불신임안 각 약 100표 부족(과반 289표)",
+              "source": "프랑스 국회 표결",
+              "links": [
+                {
+                  "outlet": "Imaz Press",
+                  "url": "https://imazpress.com/france-monde/budget-lecornu-politique-3",
+                  "title": "Budgets : les motions de censure s'enchaînent sans succès, Lecornu finalise sa copie"
+                }
+              ]
+            },
+            {
+              "title_ko": "독일 포르사 여론조사: AfD 29% 사상 최고, 연합 19%로 처음 20% 아래",
+              "title_orig": "Neuer Höchstwert: Umfrage sieht AfD im Bund bei 29 Prozent - Union verliert",
+              "summary": "포르사(RTL/ntv 트렌드바로미터, 12월 8~14일, 2,501명) 조사에서 AfD는 전주보다 3%p 오른 29%로 최고치를 기록했다. 연합(CDU/CSU)은 2%p 내린 19%로 이 조사에서 처음 20% 아래로 떨어졌고, 녹색당 16%, 사민당 14%, 좌파당 11%, FDP 3%였다.",
+              "published": "2026-12-15",
+              "figure": "AfD 29%, 연합 19%, 녹색 16%, SPD 14%, 좌파 11%",
+              "source": "포르사(RTL/ntv) 12월 8~14일",
+              "links": [
+                {
+                  "outlet": "Tagesspiegel",
+                  "url": "https://www.tagesspiegel.de/politik/neuer-hochstwert-umfrage-sieht-afd-im-bund-bei-29-prozent--union-verliert-16411008.html",
+                  "title": "Neuer Höchstwert: Umfrage sieht AfD im Bund bei 29 Prozent - Union verliert"
+                }
+              ]
+            },
+            {
+              "title_ko": "벨기에 데 베버 연정 붕괴…총리 사임 수리, 연정 4당은 재가동 모색",
+              "title_orig": "Belgian government collapses over budget deadlock, yet coalition partners eye immediate relaunch",
+              "summary": "N-VA·MR·레장가제·CD&V·보오루트 5당 연정이 약 100억 유로 규모 중기 긴축 예산을 두고 교착되며 무너졌다. 보오루트가 11일 총리의 최종안을 거부했고 12일 국왕이 데 베버 총리의 사표를 수리했다. 사임 내각은 임시 예산으로 운영되며, N-VA는 하원의 해산 동의안에 반대해 재결합 여지를 남겼고 야당은 조기 총선을 요구한다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-12",
+              "figure": "중기 긴축 약 100억 유로",
+              "links": [
+                {
+                  "outlet": "Brussels Signal",
+                  "url": "https://brusselssignal.eu/2026/12/belgian-government-collapses-over-budget-deadlock-yet-coalition-partners-eye-immediate-relaunch/",
+                  "title": "Belgian government collapses over budget deadlock, yet coalition partners eye immediate relaunch"
+                }
+              ]
+            },
+            {
+              "title_ko": "스페인 산체스 사임 총리-야당 페이호 정권 이양 회동…PP-복스 협상 진행",
+              "title_orig": "Sánchez y Feijóo abren el traspaso de poderes: dos horas en La Moncloa y el pacto con Vox de fondo",
+              "summary": "11월 29일 총선에서 패한 산체스 총리와 승자인 페이호 PP 대표가 14일 두 시간 넘게 정권 이양 일정을 논의했다. PP는 각료회의 사전 통지, 비상 지출 금지 등 93개 요구가 담긴 문서를 가져갔고 정부는 이를 시선 돌리기라고 비판했다. PP는 극우 복스와 정책 합의를 위해 협상 중이며 23일 새 의회가 구성되고 취임 투표 시점은 정해지지 않았다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-14",
+              "figure": "PP 요구 93개",
+              "links": [
+                {
+                  "outlet": "Que.es",
+                  "url": "https://www.que.es/2026/12/14/traspaso-poderes-sanchez-feijoo-2/",
+                  "title": "Sánchez y Feijóo abren el traspaso de poderes: dos horas en La Moncloa y el pacto con Vox de fondo"
+                }
+              ]
+            },
+            {
+              "title_ko": "EU, 16일 우크라이나 단독 정상 모임…스페인 정권 교체로 예산·우크라 대출 협상 1월로 연기",
+              "title_orig": "EU leaders to hold short summit on 16 December with Ukraine as sole agenda item",
+              "summary": "코스타 상임의장은 사임 총리 신분의 산체스가 예산 결정을 할 수 없다는 점을 들어 17~18일 정상회의를 취소하고, 16일 저녁 우크라이나만 다루는 짧은 회의로 대체했다. 2028~2034 EU 중기 예산과 450억 유로 우크라이나 지원 대출 논의는 1월로 미뤄졌다. 젤렌스키 대통령은 17일 브뤼셀에서 코스타 의장과 폰데어라이엔 집행위원장을 만날 예정이다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-16",
+              "figure": "우크라이나 지원 대출 450억 유로",
+              "links": [
+                {
+                  "outlet": "Eurointegration",
+                  "url": "https://www.eurointegration.com.ua/eng/news/2026/12/14/7252105",
+                  "title": "EU leaders to hold short summit on 16 December with Ukraine as sole agenda item"
+                },
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/10/costa-cancels-key-eu-budget-talks-in-summit-after-caretaker-spanish-pm-sanchez-seeks-delay",
+                  "title": "Costa cancels key EU budget talks in summit after caretaker Spanish PM Sánchez seeks delay"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "영국 실업률 4.7%로 상승, 임금 상승률 둔화…17일 영란은행 결정 앞두고 관심",
+              "title_orig": "UK unemployment rose to 4.7% in three months to October",
+              "summary": "영국 통계청에 따르면 8~10월 실업률은 4.7%로 직전 분기(4.6%)보다 올랐고 정기 임금 상승률은 3.4%로 둔화했다. 물가를 감안한 실질 임금 증가는 사실상 0이다. 영란은행은 17일 통화정책 결정을 내리며 11월 소비자물가는 16일 발표된다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "figure": "실업률 4.7%(전기 4.6%), 정기임금 +3.4%",
+              "source": "영국 통계청(ONS)",
+              "links": [
+                {
+                  "outlet": "LBC",
+                  "url": "https://www.lbc.co.uk/article/uk-unemployment-rise-47-october-5HjdpTS_2/",
+                  "title": "UK unemployment rose to 4.7% in three months to October"
+                }
+              ]
+            },
+            {
+              "title_ko": "폭스바겐 노사 2차 협상 난항…임금 동결·무급 근로 연장 요구, 1월부터 파업 가능",
+              "title_orig": "Volkswagen faces showdown with German workers",
+              "summary": "폭스바겐과 IG메탈은 15일 2차 협상에서 비용 절감안을 놓고 맞섰다. 사측은 2년 임금 동결과 필요 시 무급 장시간 근로를 요구하고, 노조는 독일 공장 약속 위반이라며 반발해 1월 1일부터 파업이 가능하다. 다음 협상은 1월 7일 하노버로 잡혀 연내 타결은 어려워 보이며, 폭스바겐은 앞서 약 35억 유로의 구조조정 비용을 반영했다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "figure": "구조조정 비용 약 35억 유로",
+              "source": "로이터",
+              "links": [
+                {
+                  "outlet": "TimesLIVE (Reuters)",
+                  "url": "https://www.timeslive.co.za/motoring/2026-12-15-volkswagen-faces-showdown-with-german-workers/",
+                  "title": "Volkswagen faces showdown with German workers"
+                },
+                {
+                  "outlet": "just-auto",
+                  "url": "https://just-auto.com/news/volkswagen-flags-e3-5bn-job-cut-hit",
+                  "title": "Volkswagen flags €3.5bn job cut hit"
+                }
+              ]
+            },
+            {
+              "title_ko": "이탈리아 2027 예산법 수정안: 건축 사면, 보건 기금 증액, 교원 감축 철회",
+              "title_orig": "Manovra 2027, emendamenti del governo alla Legge di Bilancio: novità e quali sono",
+              "summary": "하원 예산위원회가 15일 정부·보고위원 수정안 표결에 들어갔다. 쟁점은 건축 사면(약 86억 유로 수입 추정, 야당 반발), 국가보건기금 6억 유로 추가, 교직원 약 7천 명 감축 철회다. 30세 미만 정규직 채용에는 소득세 과세 표준 30% 감면이 제안됐고, 위원회는 18~19일 마무리해 이번 주 본회의 처리를 목표로 한다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "figure": "건축 사면 약 86.3억 유로, 보건기금 6억 유로 추가",
+              "links": [
+                {
+                  "outlet": "Sky TG24",
+                  "url": "https://tg24.sky.it/economia/2026/12/15/manovra-2027-emendamenti-governo-legge-di-bilancio",
+                  "title": "Manovra 2027, emendamenti del governo alla Legge di Bilancio: novità e quali sono"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "파리 근교 철도 노조 파업 사흘째…SNCF 자회사 이관 반발, 리뉴 L선·RER A 차질",
+              "title_orig": "Le trafic de la ligne L et du RER A encore perturbé ce mardi par une grève contre la concurrence",
+              "summary": "프랑스 철도 노조 5곳이 13일 시작한 파업이 15일까지 사흘째 이어지며 파리 생라자르 발 트랜실리앵 L선은 열차 3대 중 1대꼴로만 운행됐다. L선이 13일 SNCF의 새 자회사로 넘어가면서 근로시간 연장과 근무표 악화, 인력 부족 우려가 커졌기 때문이다. RER A선도 4편 중 3편만 달렸고 종료 시점은 정해지지 않았다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-13",
+              "figure": "L선 열차 약 1/3 운행, 영향 근로자 약 800명",
+              "source": "노조 5곳(SUD-Rail·CGT·UNSA·CFDT·FO)",
+              "links": [
+                {
+                  "outlet": "France 3 Paris Île-de-France",
+                  "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/le-trafic-de-la-ligne-l-et-du-rer-a-encore-perturbe-ce-mardi-par-une-greve-contre-la-concurrence-3466346.html",
+                  "title": "Le trafic de la ligne L et du RER A encore perturbé ce mardi par une grève contre la concurrence"
+                },
+                {
+                  "outlet": "Sortiraparis",
+                  "url": "https://www.sortiraparis.com/en/news/in-paris/articles/361174-strike-on-the-l-line-and-rer-a-this-tuesday-december-15-what-service-should-passengers-expect",
+                  "title": "Strike on the L line and RER A this Tuesday, December 15: what service should passengers expect?"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "네덜란드 도르드레흐트 직업학교서 흉기 사건, 1명 사망·용의자 2명 체포",
+              "title_orig": "Two arrested after fatal stabbing at Dordrecht college",
+              "summary": "14일 오전 도르드레흐트의 다빈치 칼리지(학생 약 7,000명)에서 흉기 사건으로 1명이 숨지고 용의자 2명이 체포됐다. 현지 방송은 피해자와 용의자가 모두 10대 청소년이라고 전했다. 레처트 교육장관은 학생과 교직원에게 큰 충격이라고 밝혔고 학교는 당일 휴교했다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "DutchNews.nl",
+                  "url": "https://www.dutchnews.nl/2026/12/two-arrested-after-fatal-stabbing-at-dordrecht-college/",
+                  "title": "Two arrested after fatal stabbing at Dordrecht college"
+                }
+              ]
+            },
+            {
+              "title_ko": "파리 10구서 남성이 사냥총 쏴 경찰관·행인 경상…범인 숨진 채 발견",
+              "title_orig": "Police officer and passer-by injured after man opens fire in Paris",
+              "summary": "14일 밤 파리 10구 포부르 생드니 거리에서 한 남성이 파트너의 집에 사냥총을 들고 갔고 여성은 창문으로 뛰어내려 피했다. 남성은 차로 달아나며 순찰 경찰에게 총을 쐈고, 경찰이 응사한 뒤 인근 차량 안에서 총상으로 숨진 그가 발견됐다. 경찰관과 행인이 파편에 경상을 입었으며 동기는 확인되지 않았다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "The Local France",
+                  "url": "https://thelocal.fr/20261215/police-officer-and-passer-by-injured-after-man-opens-fire-in-paris",
+                  "title": "Police officer and passer-by injured after man opens fire in Paris"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

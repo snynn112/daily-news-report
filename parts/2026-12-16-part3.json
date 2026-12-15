@@ -1,0 +1,721 @@
+{
+  "date": "2026-12-16",
+  "part": 3,
+  "generatedAt": "2026-12-16T05:33:00+09:00",
+  "sections": [
+    {
+      "id": "latam",
+      "part": "2. 권역별 뉴스",
+      "name": "5) 중남미",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "칠레 카스트 대통령 지지율 22%로 취임 후 최저, 고용 위기 단기 대책 추진",
+              "title_orig": "Cadem: Aprobación de Kast es de un 22%, su registro más bajo desde que es Presidente",
+              "summary": "여론조사업체 Cadem 조사에서 카스트 대통령 지지율은 22%로 7%p 떨어져 취임 후 최저였고 불지지는 73%였다. 취임 1주년을 맞아 카스트는 실책을 인정하며 약 10%에 이른 실업을 최우선 과제로 꼽았고, 중소기업 고용보조금과 노동 유연화를 담은 단기 대책을 다음 주 내놓을 예정이다. 여권 일부에서는 내각 개편을 3월 이전으로 앞당기라는 압박도 나온다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-13",
+              "figure": "지지율 22%(-7%p), 불지지 73% (Cadem Plaza Pública, 2026-12-13 발표)",
+              "source": "Cadem",
+              "links": [
+                {
+                  "outlet": "Cooperativa",
+                  "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/cadem-aprobacion-de-kast-es-de-un-22-su-registro-mas-bajo-desde-que/2026-12-13/215631.html",
+                  "title": "Cadem: Aprobación de Kast es de un 22%, su registro más bajo desde que es Presidente"
+                },
+                {
+                  "outlet": "El Dínamo",
+                  "url": "https://www.eldinamo.cl/politica/2026/12/15/kast-busca-salir-de-crisis-del-empleo-con-agenda-de-corto-plazo/",
+                  "title": "Con profunda autocrítica, Kast busca sacudirse del letargo y salir de la crisis del empleo con agenda de \"corto plazo\""
+                }
+              ]
+            },
+            {
+              "title_ko": "베네수엘라 로드리게스 임시 대통령, 사면 법령 서명… EU는 제재 해제 표결 연기",
+              "title_orig": "Venezuela pardons 1,200 as Kallas pushes for sanctions relief",
+              "summary": "델시 로드리게스 임시 대통령이 14일 정치 관련 혐의자 1,000명 이상을 대상으로 한 사면 법령에 서명했고, 본인은 이를 역대 최대 사면이라고 불렀다. 인권단체 Foro Penal은 아직 구금된 사람이 추정치인 약 320명보다 많을 수 있다고 본다. EU 외교정책 수장 카야 칼라스는 제재 일부 해제가 추가 석방 대화에 도움이 된다는 입장이지만, 스페인의 요청으로 외무이사회 표결은 미뤄졌다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/15/venezuela-pardons-1200-as-kallas-pushes-for-sanctions-relief",
+                  "title": "Venezuela pardons 1,200 as Kallas pushes for sanctions relief"
+                }
+              ]
+            },
+            {
+              "title_ko": "아르헨티나 하원, 2027년 PASO 중지·Ficha Limpia 선거개혁안 표결 앞둬",
+              "title_orig": "El Gobierno afronta una semana clave en el Congreso para avanzar con la reforma electoral y el Presupuesto 2027",
+              "summary": "하원은 16일 정오 본회의를 열어 상원이 43대 29로 통과시킨 선거개혁안을 첫 안건으로 다룬다. 2027년 예비선거(PASO)를 중지하고 전력자 출마를 막는 Ficha Limpia를 도입하는 내용으로, 통과에는 129표가 필요하다. 밀레이 여당은 PRO·UCR 등 동맹의 지지를 기대하지만 범페론주의 진영과 좌파, 시민연합은 반대할 전망이며, 상원은 17일 2027년 예산안을 다룰 예정이다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-16",
+              "figure": "통과 필요 129표(하원), 상원 43대 29 통과(11월 26일)",
+              "source": "의회 보도",
+              "links": [
+                {
+                  "outlet": "La Unión Digital",
+                  "url": "https://www.launion.digital/politica/el-gobierno-afronta-una-semana-clave-congreso-avanzar-reforma-electoral-presupuesto-2027-n247961",
+                  "title": "El Gobierno afronta una semana clave en el Congreso para avanzar con la reforma electoral y el Presupuesto 2027"
+                },
+                {
+                  "outlet": "Perfil",
+                  "url": "https://perfil.com/politica/diputados-debate-la-reforma-politica-en-comision-aT40q5x6pL3Q",
+                  "title": "Diputados: el Gobierno logró firmar dictamen para suspender las PASO y sancionar Ficha Limpia en diciembre"
+                }
+              ]
+            },
+            {
+              "title_ko": "브라질 룰라 대통령, 차기 정부 내각 인선 윤곽… 추가 발표는 다음 주로",
+              "title_orig": "Apesar de adiar anúncio, Lula já definiu \"cozinha\" do Planalto e deu sinalização sobre Camilo",
+              "summary": "브라질 언론 보도에 따르면 룰라 대통령은 재무장관과 신설 공안부 장관 인선을 확정했지만, 12일로 잡았던 추가 발표를 G20 일정 때문에 다음 주로 미뤘다. 대통령궁 핵심 보좌진 구성도 거론되나 공식 확인은 없다. 중도 정당에는 정당별로 부처 두 개씩을 나누는 방식이 논의되고 있다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-12",
+              "links": [
+                {
+                  "outlet": "O Povo",
+                  "url": "https://www.opovo.com.br/noticias/politica/2026/12/14/apesar-de-adiar-anuncio-lula-ja-definiu-cozinha-do-planalto-e-deu-sinalizacao-sobre-camilo.html",
+                  "title": "Apesar de adiar anúncio, Lula já definiu \"cozinha\" do Planalto e deu sinalização sobre Camilo"
+                }
+              ]
+            },
+            {
+              "title_ko": "쿠바 디아스카넬 \"2027년도 올해만큼 어렵다\"… 176개 경제개혁 가속 촉구",
+              "title_orig": "Díaz-Canel advierte que 2027 será tan difícil para Cuba como este año y urgió a acelerar 176 reformas económicas",
+              "summary": "디아스카넬 주석은 공산당 중앙위 전원회의 폐막 연설에서 2027년도 올해만큼 어려울 것이라며, 3분기에 승인한 176개 시장 확대 조치가 너무 느리게 진행된다고 지적했다. 마레로 총리는 11월 기준 민간 중소기업이 1만8천여 개라고 보고했고 올해 승인된 외국인 투자는 40건, 약 20억 달러였다. 디아스카넬은 베네수엘라 석유 공급 중단과 미국의 봉쇄가 어려움의 일부일 뿐 내부 비효율도 있다고 인정했다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-12",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/cuba/2026/12/14/diaz-canel-advierte-que-2027-sera-tan-dificil-para-cuba-como-este-ano-y-urgio-a-acelerar-176-reformas-economicas/",
+                  "title": "Díaz-Canel advierte que 2027 será tan difícil para Cuba como este año y urgió a acelerar 176 reformas económicas"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "아르헨티나 11월 물가 1.5%로 둔화, 올해 누적 28.3%",
+              "title_orig": "Fuerte desaceleración: la inflación de noviembre fue del 1,5% y acumuló un 28,3% en lo que va de 2026",
+              "summary": "통계청 INDEC은 11월 월간 물가상승률이 1.5%로 10월의 2.2%에서 크게 내려, 밀레이 정부 들어 가장 낮은 수준과 같다고 발표했다. 1~11월 누적은 28.3%, 최근 12개월은 31.9%다. 주거·수도·전기·가스가 3.5%로 가장 많이 올랐고 식품·비알코올 음료는 0.1%에 그쳤다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "figure": "11월 월간 1.5%(10월 2.2%), 1~11월 누적 28.3%",
+              "source": "INDEC",
+              "links": [
+                {
+                  "outlet": "Los Andes",
+                  "url": "https://www.losandes.com.ar/economia/fuerte-desaceleracion-la-inflacion-noviembre-fue-del-15-y-acumulo-un-283-lo-que-va-2026-n6018032",
+                  "title": "Fuerte desaceleración: la inflación de noviembre fue del 1,5% y acumuló un 28,3% en lo que va de 2026"
+                }
+              ]
+            },
+            {
+              "title_ko": "아르헨티나 국가위험지수 971로 상승, 블루달러 사상 최고",
+              "title_orig": "Con el riesgo país cerca de 1.000 puntos, el mercado espera una señal de Estados Unidos",
+              "summary": "14일 국가위험지수가 31포인트 올라 971bp가 됐고, 암시장(블루) 달러는 1,700페소로 사상 최고를 기록했다. 중앙은행은 사흘 연속 달러를 사들이지 못했다. 시장은 마이애미 G20에서 카푸토 경제장관과 베선트 미 재무장관이 만나 어떤 신호를 내놓을지 주시하고 있으며, 1월에는 43억 달러가 넘는 채무 만기가 돌아온다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-14",
+              "figure": "국가위험지수 971bp(+31), 블루달러 1,700페소 (2026-12-14 마감)",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/economia/2026/12/15/con-el-riesgo-pais-cerca-de-1000-puntos-el-mercado-espera-una-senal-de-estados-unidos/",
+                  "title": "Con el riesgo país cerca de 1.000 puntos, el mercado espera una señal de Estados Unidos"
+                }
+              ]
+            },
+            {
+              "title_ko": "멕시코·미국, G20서 잠정 무역합의 불발… 다음 주 협상 재개",
+              "title_orig": "Mexico and U.S. fail to reach trade deal ahead of G20",
+              "summary": "셰인바움 대통령은 미국과 지금은 서명하지 않고 협상을 계속하기로 했다고 밝혔고, 협상은 다음 주 에브라르드 경제장관 주도로 재개된다. 멕시코는 자동차 관세를 25%에서 15%로 낮추고 철강·알루미늄 50% 관세 완화를 요구하는 반면, 미국은 대미 흑자 축소와 북미 역내 부품 비율 75%→80% 상향을 거론한다. 분석가들은 멕시코가 관세 일부 인하 정도만 얻을 것으로 본다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "PBS NewsHour",
+                  "url": "https://www.pbs.org/newshour/world/mexico-and-u-s-fail-to-reach-trade-deal-ahead-of-g20",
+                  "title": "Mexico and U.S. fail to reach trade deal ahead of G20"
+                }
+              ]
+            },
+            {
+              "title_ko": "칠레 중앙은행, 올해 마지막 금리 회의… 침체 우려 속 동결 전망",
+              "title_orig": "Desaceleración y alta inflación: el panorama que complica al Banco Central en última reunión de 2026",
+              "summary": "칠레 중앙은행은 15일 올해 마지막 통화정책 회의를 열었고 결과는 현지시간 18시경 발표될 예정이었다. 기준금리는 2025년 12월부터 4.5%이며, 11월 물가는 4.8%로 올랐고 3분기 경제활동은 전년 대비 1.1% 위축되고 투자는 6.7% 줄었다. 전문가들은 물가와 경기 둔화 사이에서 동결을 권고했다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "figure": "정책금리 4.5%, 11월 물가 4.8%, 3분기 GDP 전년비 -1.1%",
+              "source": "칠레 중앙은행·INE",
+              "links": [
+                {
+                  "outlet": "BioBioChile",
+                  "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/15/desaceleracion-y-alta-inflacion-el-panorama-que-complica-al-banco-central-en-ultima-reunion-de-2026.shtml",
+                  "title": "Desaceleración y alta inflación: el panorama que complica al Banco Central en última reunión de 2026"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "브라질 하원, 연말 표결 안건 조율… 형사책임 연령 16세·여성혐오 범죄화 논의",
+              "title_orig": "Maioridade e misoginia: Câmara define últimas votações de 2026",
+              "summary": "형사책임 연령을 18세에서 16세로 낮추는 헌법개정안은 특별위원회를 22대 7로 통과했으며 본회의에서는 308표가 필요하다. 여성혐오를 인종차별법에 준해 처벌하는 법안은 상원이 3월에 통과시켜 하원 표결을 기다린다. 다만 하원 지도부 일부는 개정안이 이번 주 안건에 없다고 말해 표결 여부는 확정되지 않았다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "Metrópoles",
+                  "url": "https://www.metropoles.com/brasil/maioridade-e-misoginia-camara-define-ultimas-votacoes-de-2026",
+                  "title": "Maioridade e misoginia: Câmara define últimas votações de 2026"
+                }
+              ]
+            },
+            {
+              "title_ko": "멕시코 이라푸아토서 상인 '엘 세라스', SNS 생중계 중 총격 피살",
+              "title_orig": "Asesinan a \"El Seras\", comerciante de Irapuato, mientras transmitía en vivo; era fanático del Cruz Azul",
+              "summary": "과나후아토주 이라푸아토에서 모자 가게를 운영하던 카를로스 아길라르(별칭 '엘 세라스', 팔로워 약 2만 명)가 13일 가게에서 페이스북 생중계를 하던 중 총에 맞아 숨졌다. 다른 남성 한 명도 병원으로 옮겨졌고, 며칠 전에도 이 가게에 총격이 있었다. 주 검찰이 수사 중이며 체포나 동기는 확인되지 않았다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "El Financiero",
+                  "url": "https://www.elfinanciero.com.mx/estados/2026/12/14/asesinan-a-el-seras-comerciante-de-irapuato-mientras-transmitia-en-vivo-era-fanatico-del-cruz-azul/",
+                  "title": "Asesinan a \"El Seras\", comerciante de Irapuato, mientras transmitía en vivo; era fanático del Cruz Azul"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "콜롬비아-베네수엘라 국경 군 대대에 드론 공격, 군인 6명 사망",
+              "title_orig": "Ataque con drones deja seis militares muertos en Colombia",
+              "summary": "13~14일 새벽 노르테데산탄데르주 아브레고의 육군 대대가 폭발물을 실은 드론 공격을 받아 군인 6명이 숨지고 4명이 다쳤다. 국방부는 국제인도법 위반이라고 규탄했으며 범행 주체는 확인되지 않았다. 데 라 에스프리에야 대통령도 공격을 비난했고, 시민단체는 겨울철 드론 공격이 더 늘 것으로 전망했다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "La Jornada",
+                  "url": "https://www.jornada.com.mx/2026/12/14/mundo/023n1mun?partner=rss",
+                  "title": "Ataque con drones deja seis militares muertos en Colombia"
+                }
+              ]
+            },
+            {
+              "title_ko": "에콰도르, 범죄 폭력 억제 위해 7개 주에 60일 예외상태 재선포",
+              "title_orig": "Ecuador vuelve a recurrir al estado de excepción para contener la violencia criminal en siete provincias",
+              "summary": "노보아 대통령은 과야스·로스리오스·마나비·산타엘레나·산토도밍고·에스메랄다스·엘오로 7개 주에 60일간 예외상태를 선포했다. 영장 없는 가택 진입과 통신 접근이 허용되며 야간통행금지는 없고, 이전 대상이던 피친차는 빠졌다. 해당 지역의 의도적 살인 피해자는 404명이고 헌법재판소가 법령을 검토한다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/america/america-latina/2026/12/15/ecuador-vuelve-a-recurrir-al-estado-de-excepcion-para-contener-la-violencia-criminal-en-siete-provincias/",
+                  "title": "Ecuador vuelve a recurrir al estado de excepción para contener la violencia criminal en siete provincias"
+                }
+              ]
+            },
+            {
+              "title_ko": "브라질 연방경찰, '컴플라이언스 제로' 12차 작전… 5개 지역 압수수색",
+              "title_orig": "PF deflagra 12ª fase da Operação Compliance Zero",
+              "summary": "브라질 연방경찰은 연방대법원(STF)이 발부한 압수수색 영장 11건을 피아우이·상파울루·미나스제라이스·마라냥·연방구에서 집행했다. 부패, 자금세탁, 범죄조직, 금융시스템 범죄 혐의를 수사하는 작전이다. 공개된 자료에는 대상자 이름과 금액, 체포 여부가 담기지 않았다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "브라질 연방경찰(PF)",
+                  "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-12a-fase-da-operacao-compliance-zero",
+                  "title": "PF deflagra 12ª fase da Operação Compliance Zero"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "middle-east",
+      "part": "2. 권역별 뉴스",
+      "name": "6) 중동",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "이스라엘, 아이젠코트 신정부 출범 후 첫 레바논 공습… 베카 계곡 헤즈볼라 시설 타격",
+              "title_orig": "Israel strikes Lebanon in first attack under new Eisenkot government",
+              "summary": "이스라엘군은 14일 레바논 동부 베카 계곡의 헤즈볼라 지하 시설을 공습했고, 무기 생산 능력 재건을 막기 위한 조치라고 밝혔다. 사전 대피 경고와 사상자 보고는 없었으며, 현지 언론은 아이젠코트 총리와 리베르만 국방장관이 승인했다고 전했다. 이스라엘군은 남부 레바논 약 10km 깊이의 구역을 계속 점령하고 있고 헤즈볼라는 무장해제를 거부하고 있다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government",
+                  "title": "Israel strikes Lebanon in first attack under new Eisenkot government"
+                }
+              ]
+            },
+            {
+              "title_ko": "아이젠코트 내각, 10·7 국가조사위원회 만장일치 승인",
+              "title_orig": "Eisenkot's cabinet unanimously approves state inquiry into October 7 massacre; Netanyahu had refused to do so",
+              "summary": "이스라엘 내각은 10·7 공격 1,164일 만에 국가조사위원회 설치를 만장일치로 승인했다. 조사 범위는 2014년 8월부터 2026년 1월까지이며 위원은 5명, 중간보고는 1년 안에, 최종 보고는 2년 안에 나온다. 네타냐후 전 총리는 그동안 조사위 설치를 거부해 왔고, 여론조사에서는 70% 이상이 찬성한다고 보도됐다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre/",
+                  "title": "Eisenkot's cabinet unanimously approves state inquiry into October 7 massacre"
+                }
+              ]
+            },
+            {
+              "title_ko": "하마스, 평화위원회의 무기 파기 계획에 난색",
+              "title_orig": "Hamas balking at Board of Peace plan to destroy weapons it hands over — sources",
+              "summary": "소식통 3명에 따르면 하마스는 넘겨주는 무기를 보관하는 데는 동의했지만 파기에는 반대하며 이 입장을 이집트·튀르키예·카타르 중재국에 전했다. 평화위원회 계획은 무기를 팔레스타인 기술관료 위원회에 넘겨 사용 불능 상태로 만든다는 것이다. 국제안정화군은 내년 2월 5일까지 라파에서 배치를 시작할 계획이다.",
+              "published": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/hamas-balking-at-board-of-peace-plan-to-destroy-weapons-it-hands-over-sources/",
+                  "title": "Hamas balking at Board of Peace plan to destroy weapons it hands over — sources"
+                }
+              ]
+            },
+            {
+              "title_ko": "이란 \"호르무즈서 유조선 8척 기뢰 피격\" 주장… 미국은 \"안전하다\" 반박",
+              "title_orig": "Iran war live: Rezaei threatens to hit any location used for US attacks",
+              "summary": "이란군은 지난 하루 동안 호르무즈 해협에서 유조선 8척이 기뢰에 부딪혔다고 주장했고, 미국의 안전하다는 주장을 부인했다. 이란 안보 책임자 모흐센 레자이는 미국·이스라엘이 공격에 쓰는 어떤 장소도 타격하겠다고 위협했다. 트럼프 대통령은 마이애미 G20 자리에서 이란 문제를 끝내고 싶다고 말했다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks",
+                  "title": "Iran war live: Rezaei threatens to hit any location used for US attacks"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "이스라엘 11월 소비자물가 전월비 -0.2%, 연 1.4%",
+              "title_orig": "CPI down in November but home prices resume rise",
+              "summary": "중앙통계청 발표에 따르면 11월 소비자물가는 전월 대비 0.2% 내렸고 최근 12개월 상승률은 10월 1.1%에서 1.4%로 올랐다. 이는 중앙은행 목표 범위 1~3% 안이다. 9~10월 주택가격지수는 앞선 두 달 하락 뒤 0.2% 올랐다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "figure": "11월 CPI 전월비 -0.2%, 12개월 1.4% (2026년 11월)",
+              "source": "이스라엘 중앙통계청(CBS)",
+              "links": [
+                {
+                  "outlet": "Globes",
+                  "url": "https://en.globes.co.il/en/article-cpi-down-in-november-but-home-prices-resume-rise-1001567678",
+                  "title": "CPI down in November but home prices resume rise"
+                }
+              ]
+            },
+            {
+              "title_ko": "신임 재무장관, 투자자 취득세 인하 전망에 이스라엘 부동산주 최대 8% 급등",
+              "title_orig": "Real estate stocks surge after \"Globes\" reports purchase tax may fall",
+              "summary": "Globes는 신임 재무장관이 투자자 대상 취득세 인하를 허용할 것이라고 보도했고, 이 소식에 텔아비브 증시 부동산주가 최대 약 8% 올랐다. 현행 8%·10% 세율은 2027년 2월 10일까지 한시 조치이며 입법 없이 만료되면 5%부터의 구간으로 돌아간다. 10월 말 기준 미분양 신축은 약 8만 4,600가구로 집계돼 애널리스트는 아직 낙관하기 이르다고 말했다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "Globes",
+                  "url": "https://en.globes.co.il/en/article-real-estate-stocks-surge-after-globes-reports-purchase-tax-may-fall-1001567521",
+                  "title": "Real estate stocks surge after \"Globes\" reports purchase tax may fall"
+                }
+              ]
+            },
+            {
+              "title_ko": "이집트, IMF 최종 점검 통과로 23억 달러 추가 인출",
+              "title_orig": "Egypt unlocks another $2.3 billion IMF loan after 'restoring' economic stability",
+              "summary": "IMF가 확대신용(EFF) 15억 달러와 회복·지속가능성기금(RSF) 8억 달러 등 23억 달러를 승인해 두 프로그램 누적 지원액이 95억 달러가 됐다. IMF는 2025/26 회계연도 실질성장률을 5.1%로 평가했고 11월 인플레이션 14.1%가 연말 약 15%까지 오른 뒤 내려갈 것으로 본다. 이 프로그램은 후속 없이 마무리된다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-11",
+              "figure": "IMF 승인 23억 달러, 11월 인플레이션 14.1%",
+              "source": "IMF",
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/business/2026/12/12/egypt-unlocks-another-23-billion-imf-loan-after-restoring-economic-stability/",
+                  "title": "Egypt unlocks another $2.3 billion IMF loan after 'restoring' economic stability"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "초정통파 징집 기피자 체포에 예루살렘 도로·경전철 봉쇄 시위",
+              "title_orig": "Police disperse haredi protesters blocking Jerusalem roads, light rail over draft evasion arrest",
+              "summary": "신학교 학생 한 명이 13일 징집 기피로 체포되자 14일 초정통파 시위대가 예루살렘 대로와 경전철 선로를 막았고, 경찰은 시위대가 물건을 던졌다며 해산시켰다. 통합토라유대교는 징집 면제법 제정과 신학교생 제재 중단을 연정 참여 조건으로 내걸고 있어 이번 체포는 아이젠코트 정부와의 마찰 요인이 될 수 있다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "The Jerusalem Post",
+                  "url": "https://jpost.com/israel-news/article-918195",
+                  "title": "Police disperse haredi protesters blocking Jerusalem roads, light rail over draft evasion arrest"
+                }
+              ]
+            },
+            {
+              "title_ko": "텔아비브서 네타냐후 지지자 집회와 인질광장 맞불 집회… 도로 봉쇄·체포",
+              "title_orig": "Benjamin Netanyahu supporters protest Gadi Eisenkot government on Tel Aviv's Kaplan Street",
+              "summary": "12일 밤 텔아비브 카플란 거리에서 네타냐후 지지자들이 아이젠코트 정부에 항의하는 집회를 열었고, 인질광장에서는 유가족과 예비군이 맞불 집회를 열었다. 일부 시위대가 아얄론 고속도로를 막자 경찰이 물대포와 섬광탄을 쓰며 해산시켰다. 체포자 수는 예루살렘포스트가 16명, 알자지라가 32명으로 서로 다르게 전했다.",
+              "published": "2026-12-13",
+              "event_date": "2026-12-12",
+              "links": [
+                {
+                  "outlet": "The Jerusalem Post",
+                  "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917951",
+                  "title": "Benjamin Netanyahu supporters protest Gadi Eisenkot government on Tel Aviv's Kaplan Street"
+                }
+              ]
+            },
+            {
+              "title_ko": "베이루트 법원 앞에서 헤즈볼라 지지자 농성",
+              "title_orig": "Hezbollah protesters stage sit-in at Beirut courthouse",
+              "summary": "수백 명이 베이루트 법원 청사 앞에서 농성하며 정부가 폭발물 트럭 사건을 판결이 최종적인 사법위원회로 넘긴 데 항의하고 구금자 석방을 요구했다. 10월 베이루트 동쪽에서 압수된 이 트럭은 헤즈볼라가 자기 것이라고 밝힌 것이며 13명이 기소됐다. 시위 과정에서 수십 명이 다쳤다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/15/hezbollah-protesters-stage-sit-in-at-beirut-courthouse",
+                  "title": "Hezbollah protesters stage sit-in at Beirut courthouse"
+                }
+              ]
+            },
+            {
+              "title_ko": "가자 겨울 폭풍·연료난 속 사망 누적… 휴전 후 1,783명",
+              "title_orig": "Palestine Weekly: Eisenkot takes office, but few changes on the ground",
+              "summary": "가자 보건부 집계로 14일까지 2025년 10월 휴전 이후 1,783명, 2023년 10월 이후 7만 4,903명이 숨졌다. 겨울 폭풍으로 최소 15명이 사망했고, 보건부는 주요 병원의 연료가 며칠 안에 바닥날 것이라고 경고했다. 아이젠코트 취임 뒤 3일간 사망자는 21명으로 취임 전 3일간 7명보다 늘었다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-14",
+              "figure": "휴전 후 사망 1,783명, 2023년 10월 이후 74,903명 (2026-12-14 기준)",
+              "source": "가자 보건부",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/15/palestine-weekly-eisenkot-takes-office-but-few-changes-on-the-ground",
+                  "title": "Palestine Weekly: Eisenkot takes office, but few changes on the ground"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "후티 투사체, 리야드 고층 건물 타격… 13명 부상",
+              "title_orig": "\"Our government will keep us safe,\" says Riyadh attack witness",
+              "summary": "사우디 리야드의 한 고층 건물이 후티 측 투사체에 맞아 7개국 국적 13명이 다쳤고 건물에도 물적 피해가 났다. 사우디 주도 연합은 이후 리야드를 겨냥한 드론과 탄도미사일을 요격했다고 밝혔다. 투사체 종류는 확인 중이다.",
+              "published": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "Arab News",
+                  "url": "https://www.arabnews.com/saudi-arabia/our-government-will-keep-us-safe-says-riyadh-attack-witness-3016322",
+                  "title": "\"Our government will keep us safe,\" says Riyadh attack witness"
+                }
+              ]
+            },
+            {
+              "title_ko": "호르무즈·오만 인근 유조선 잇단 피격… 쿠웨이트, 이란 드론 요격",
+              "title_orig": "US-Israel-Iran-Saudi Arabia-Yemen war live updates, December 14, 2026",
+              "summary": "이란은 호르무즈에서 유조선 5척이 기뢰에 맞았다고 주장했고 미국은 이를 부인했으며, 오만 연안 유조선 사고로 인도인 선원 3명이 다치고 2명이 실종됐다. 쿠웨이트군은 적대적 드론을 요격했다고 밝혔는데 11월 26일 이후 처음이며, 이란 혁명수비대는 쿠웨이트 내 통신센터를 겨냥했다고 주장했다. 쿠웨이트는 이를 위험한 확전이라고 규탄했다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "Khaleej Times",
+                  "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-14-2026",
+                  "title": "US-Israel-Iran-Saudi Arabia-Yemen war live updates, December 14, 2026"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘 아랍계 마을 카프르 카라서 남성 2명 총격 사망",
+              "title_orig": "Liveblog December 14, 2026 (Times of Israel)",
+              "summary": "이스라엘 북부 아랍계 마을 카프르 카라에서 30세 안팎 남성 2명이 총에 맞아 숨졌다고 구급대가 확인했고, 경찰은 범죄 연루 동기로 보고 있다. 용의자는 아직 체포되지 않았다. 시민단체 아브라함 이니셔티브는 올해 이스라엘 아랍계 피살자를 219명으로 집계했다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog-december-14-2026/",
+                  "title": "Liveblog December 14, 2026"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "africa",
+      "part": "2. 권역별 뉴스",
+      "name": "7) 아프리카",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "세네갈 파예 대통령, 의회 우회해 2027년 예산을 포고령으로 시행",
+              "title_orig": "Senegal's Faye bypasses parliament to enact 2027 budget for IMF bailout",
+              "summary": "파예 대통령은 의회가 두 달 가까이 처리하지 못한 2027년 재정법을 포고령으로 발효시켰고, 한 달쯤 전에는 수정 2026년 예산도 같은 방식으로 시행했다. 두 예산은 9월 합의한 3년 22억 달러 규모 IMF 프로그램의 선결조건이다. IMF는 과거 부채 허위보고 면제를 위해 추가 조치가 필요하다고 했고, 의회 다수당 파스테프의 우스만 손코 의장은 부채 재조정을 요구한 IMF를 비판했다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout",
+                  "title": "Senegal's Faye bypasses parliament to enact 2027 budget for IMF bailout"
+                }
+              ]
+            },
+            {
+              "title_ko": "DR콩고 치세케디 국정연설, 르완다군 즉각 철수 촉구",
+              "title_orig": "Félix Tshisekedi trace ses priorités sécuritaires et politiques sur l'état de la nation",
+              "summary": "치세케디 대통령은 양원 합동회의 연설에서 유엔 전문가 패널 보고를 근거로 르완다군의 즉각적이고 무조건적인 철수를 요구했다. 미국의 대르완다 제재와 2027년 1월 1일부터 르완다를 AGOA에서 제외한다는 결정을 환영했고, 도하 프로세스는 취약하다고 평가했다. 첫 국채 발행 자금으로 도로와 공항 5개 사업을 추진한다는 계획도 밝혔다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "Journal de Kinshasa",
+                  "url": "https://www.journaldekinshasa.com/felix-tshisekedi-trace-ses-priorites-securitaires-et-politiques-sur-letat-de-la-nation/",
+                  "title": "Félix Tshisekedi trace ses priorités sécuritaires et politiques sur l'état de la nation"
+                }
+              ]
+            },
+            {
+              "title_ko": "이란, 말리·부르키나파소·니제르 군정과 '전략적 파트너십' 출범",
+              "title_orig": "Iran, Sahel juntas launch 'strategic partnership'",
+              "summary": "아락치 이란 외무장관은 아프리카 순방 중 니제르 니아메에서 사헬국가연합(AES) 3국과 공동성명을 내고 대테러와 치안 협력을 강화하는 전략적 파트너십을 수립했다. 아락치는 AES의 독립과 안보 노력을 지지한다고 밝혔고 전날에는 리비아를 방문했다. 이란은 올해 2월 미국·이스라엘 공습 이후 외교적 고립에서 벗어나려 하고 있다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "Arab News",
+                  "url": "https://www.arabnews.com/middle-east/iran-sahel-juntas-launch-strategic-partnership-3016459",
+                  "title": "Iran, Sahel juntas launch 'strategic partnership'"
+                }
+              ]
+            },
+            {
+              "title_ko": "아프리카연합 의장, G20 마이애미 회의서 남아공 배제에 유감 표명",
+              "title_orig": "African Union 'regrets' South Africa G20 absence in Miami",
+              "summary": "AU 의장인 부룬디 은다이시미예 대통령은 마이애미 G20 회의에서 남아공이 참석하지 못한 데 유감을 표했다. 트럼프 대통령이 주최한 이번 회의에는 미국과 갈등을 빚은 남아공 대신 폴란드가 초청됐다. 회의는 도럴 골프장에서 월요일 만찬과 화요일 일정으로 열린다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "eNCA",
+                  "url": "https://www.enca.com/news-top-stories/african-union-regrets-south-africa-g20-absence-miami",
+                  "title": "African Union 'regrets' South Africa G20 absence in Miami"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "나이지리아 11월 물가상승률 13.92%, 6개월 연속 둔화",
+              "title_orig": "Nigeria's inflation rate marginally drops to 13.9% as food prices surge",
+              "summary": "국가통계국(NBS)은 11월 연간 인플레이션이 13.92%로 10월 14.06%보다 낮아졌고 2025년 11월 17.33%보다 3.41%p 낮다고 발표했다. 반면 월간 상승률은 0.43%에서 1.10%로 올랐고 식품 물가는 전년 대비 17.94%였다. 나이지리아 대선은 내년 1월 16일로 예정돼 있다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "figure": "11월 연간 13.92%(10월 14.06%), 월간 1.10%",
+              "source": "나이지리아 국가통계국(NBS)",
+              "links": [
+                {
+                  "outlet": "TheCable",
+                  "url": "https://www.thecable.ng/breaking-nigerias-inflation-rate-marginally-drops-to-13-9/",
+                  "title": "Nigeria's inflation rate marginally drops to 13.9% as food prices surge"
+                }
+              ]
+            },
+            {
+              "title_ko": "단고테 정유소, 보츠와나 증시 상장… 나이로비·라고스에 이어",
+              "title_orig": "Dangote Refinery Lists on Botswana Stock Exchange",
+              "summary": "단고테 정유소가 예탁증서 약 2,594만 주를 주당 5.85풀라에 보츠와나 증권거래소에 상장했으며 3,200건 넘는 청약이 들어왔다. 12월 8일 나이로비 증시 상장에 이어 세 번째 거래소 상장이다. 나이지리아 IPO는 20억 달러가 넘는 자금을 모아 목표를 웃돌았다고 보도됐다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "TheCable",
+                  "url": "https://www.thecable.ng/dangote-refinery-lists-on-botswana-stock-exchange/",
+                  "title": "Dangote Refinery Lists on Botswana Stock Exchange"
+                }
+              ]
+            },
+            {
+              "title_ko": "카메룬 크리비, 2,440억 CFA프랑 석유 허브 첫 삽",
+              "title_orig": "Cameroun : après quinze ans d'attente, Kribi pose la première pierre d'un hub pétrolier de 244 milliards de FCFA",
+              "summary": "카메룬 크리비에서 15년을 기다린 탄화수소 터미널과 항만 사업이 총 2,440억 CFA프랑 규모로 착공됐고 총리가 기공식을 주재했다. 1단계는 액체 탄화수소 14만 m³와 LPG 1만 2천 톤을 저장하고 차드·중앙아프리카공화국 등 내륙국 연료 공급에도 쓰인다. 준공 시기는 공개되지 않았으며 일부 매체는 사업비가 2,777억 CFA프랑으로 늘었다고 전한다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-12",
+              "links": [
+                {
+                  "outlet": "Financial Afrik",
+                  "url": "https://www.financialafrik.com/2026/12/14/cameroun-apres-quinze-ans-dattente-kribi-pose-la-premiere-pierre-dun-hub-petrolier-de-244-milliards-de-fcfa/",
+                  "title": "Cameroun : après quinze ans d'attente, Kribi pose la première pierre d'un hub pétrolier de 244 milliards de FCFA"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "가나 의회, 반LGBTQ+ 법안 다시 통과… 마하마 대통령 서명만 남아",
+              "title_orig": "'Anti-LGBTQ+ Bill' passed again, heads to President Mahama for assent",
+              "summary": "가나 의회는 14일 구두 표결로 반LGBTQ+ 법안을 다시 가결해 대통령 서명 절차만 남겼다. 법안은 LGBTQ+ 정체성 표방에 벌금이나 2~3년 징역, 관련 단체 결성에 3~5년 징역을 규정한다. 5월 통과 후 11월 수정안과 최종본 불일치로 철회됐다가 12월 1일 2차 심의에서 형량 조항이 바뀌었다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "Graphic Online",
+                  "url": "https://www.graphic.com.gh/news/politics/anti-lgbtq-bill-passed-again-heads-to-president-mahama-for-assent.html",
+                  "title": "'Anti-LGBTQ+ Bill' passed again, heads to President Mahama for assent"
+                }
+              ]
+            },
+            {
+              "title_ko": "우간다 군 총사령관, 반동성애법 폐지 지지하면서 군 내 동성애자엔 위협",
+              "title_orig": "Uganda army chief calls for repeal of anti-gay law but threatens security personnel",
+              "summary": "무세베니 대통령의 아들인 무호지 카이네루가바 군 총사령관이 X에 올린 글에서 반동성애법 폐지를 지지하며 먼저 공론화 절차를 거치겠다고 했다. 같은 글에서 보안군 내 동성애자는 참수하겠다고 위협해 논란이 됐다. 2023년 서명된 이 법은 동성애에 종신형을 규정하며 정부의 공식 입장은 나오지 않았다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "bne IntelliNews",
+                  "url": "https://www.intellinews.com/uganda-army-chief-calls-for-repeal-of-anti-gay-law-but-threatens-security-personnel/",
+                  "title": "Uganda army chief calls for repeal of anti-gay law but threatens security personnel"
+                }
+              ]
+            },
+            {
+              "title_ko": "남아공 임시 경찰장관, 경찰 조직 범죄 침투 \"돌이킬 수 없게 될 수도\"",
+              "title_orig": "Infiltration 'beyond remedy' and criminalised politics — protect SA now, warns Cachalia",
+              "summary": "피로즈 카찰리아 임시 경찰장관은 마들랑가 위원회에서 살인 사건 해결률이 2012년 31%에서 2025년 9.5%로 떨어졌다고 밝히며 범죄 조직의 경찰 침투가 곧 돌이킬 수 없게 될 수 있다고 경고했다. 능력 기반 인사와 화기 관리 디지털화, 특수범죄수사국 개편 등을 제안했다. 위원회 청문회는 내년 1월 13일 재개되고 보고서는 1월 25일까지 대통령에게 제출된다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "figure": "살인 해결률 31%(2012년)→9.5%(2025년)",
+              "source": "카찰리아 임시 경찰장관 증언",
+              "links": [
+                {
+                  "outlet": "Daily Maverick",
+                  "url": "https://www.dailymaverick.co.za/article/2026-12-15-cachalia-warns-criminal-infiltration-of-sa-policing-may-soon-be-beyond-remedy/",
+                  "title": "Infiltration 'beyond remedy' and criminalised politics — protect SA now, warns Cachalia"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "수단군, 다르푸르 니알라 RSF 사령부 폭격… 군 관계자 \"최소 150명 사망\"",
+              "title_orig": "Sudan's army bombs RSF paramilitary headquarters in Nyala",
+              "summary": "수단군이 서다르푸르 니알라의 신속지원군(RSF) 사령부를 폭격했고, 군 고위 관계자는 RSF 병력 최소 150명이 숨졌다고 주장했다. 독립적 검증은 없고 RSF는 즉각 논평하지 않았다. 같은 기사에서는 RSF가 남코르도판 마을을 습격해 민간인 14명이 숨졌고 청나일에서 약 10만 명이 피란했다고 전한다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala",
+                  "title": "Sudan's army bombs RSF paramilitary headquarters in Nyala"
+                }
+              ]
+            },
+            {
+              "title_ko": "나이지리아 오순주서 이틀 연속 납치 공격… 2명 사망·다수 피랍",
+              "title_orig": "Two killed, several abducted in Osun double kidnapping attacks",
+              "summary": "13일 저녁 오순주 이페북 지역에서 승객 1명이 총에 맞아 숨지고 5명이 납치됐으며, 이페다요 지역에서는 상용 버스가 막혀 승객 7명이 끌려가고 목동 2명이 총에 숨졌다. 경찰은 2명 사망과 다수 납치를 확인하고 수색 중이다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "Vanguard",
+                  "url": "https://www.vanguardngr.com/2026/12/two-killed-several-abducted-in-osun-double-kidnapping-attacks/",
+                  "title": "Two killed, several abducted in Osun double kidnapping attacks"
+                }
+              ]
+            },
+            {
+              "title_ko": "남아공 경찰, 케미 세바 석방 위한 5만 달러 뇌물 시도 적발",
+              "title_orig": "South African police foil alleged $50,000 bid to secure Kemi Seba's release",
+              "summary": "남아공 정예 수사대 호크스는 이민법 위반으로 구금된 베냉계 범아프리카주의자 케미 세바와 아들의 석방을 위해 치안판사에게 뇌물을 주려 한 혐의로 변호사 등 3명을 체포했다. 함정수사로 5만 달러 전달 현장을 덮쳤다. 세바는 체류 기간 초과로 체포됐고 다음 재판은 2월 3일이며 망명을 신청하겠다는 입장이다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "Africanews",
+                  "url": "https://www.africanews.com/2026/12/15/south-african-police-foil-alleged-50000-bid-to-secure-kemi-sebas-release/",
+                  "title": "South African police foil alleged $50,000 bid to secure Kemi Seba's release"
+                }
+              ]
+            },
+            {
+              "title_ko": "DR콩고 에볼라 확진 1만 3천 명 넘어… 분쟁이 방역 방해",
+              "title_orig": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
+              "summary": "유엔 뉴스에 따르면 5월 발병 이후 누적 확진은 13,037명, 사망은 6,495명이며 신규 확진의 98%가 이투리와 북키부에서 나온다. 이투리 피란민 캠프 인근 교전으로 병원에서 민간인 18명이 다쳤고 보건소 최소 10곳이 문을 닫거나 옮겼다. 테드로스 WHO 사무총장은 안보리에 6개월 인도적 휴전을 요청했다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-10",
+              "figure": "누적 확진 13,037명, 사망 6,495명 (2026-12-10 기준)",
+              "source": "WHO·유엔",
+              "links": [
+                {
+                  "outlet": "UN News",
+                  "url": "https://news.un.org/en/story/2026/12/1168991",
+                  "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

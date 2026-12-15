@@ -1,0 +1,508 @@
+{
+  "date": "2026-12-16",
+  "part": 1,
+  "generatedAt": "2026-12-16T04:48:00+09:00",
+  "sections": [
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "시진핑·트럼프, 올해 네 번째 회동…관세 휴전 만료 앞두고 '큰 합의' 불투명",
+              "title_orig": "‘Containment dressed up as deal-making’: Trump, Xi set for 4th meet of 2026",
+              "summary": "트럼프 대통령이 15일 마이애미 도랄 리조트에서 시진핑 주석에게 만찬을 베푼다. 알자지라에 따르면 부산 합의로 정한 관세 휴전은 내년 1월 10일 끝나는데, 트럼프는 연장을 시사했지만 중국 외교부는 '관련 당국에 문의하라'며 확인하지 않았고 미국은 중국산에 최대 20% 관세를 제안해 1월 25일 공청회가 열린다. 시 주석은 14일 G20 연설에서 보호주의와 경제의 '과도한 안보화'에 반대했다고 CCTV가 전했다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer",
+                  "title": "‘Containment dressed up as deal-making’: Trump, Xi set for 4th meet of 2026"
+                },
+                {
+                  "outlet": "South China Morning Post",
+                  "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage",
+                  "title": "Trump sidesteps question on China trade truce as Xi arrives in Miami for G20"
+                },
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/news/us/2026/12/15/trump-xi-g20-miami/",
+                  "title": "Trump to press G20 leaders on energy and AI ahead of dinner with Xi"
+                },
+                {
+                  "outlet": "CCTV",
+                  "url": "https://news.cctv.com/2026/12/15/ARTIPlyXJKnZYyFYl5KISsTq261215.shtml",
+                  "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话"
+                }
+              ]
+            },
+            {
+              "title_ko": "대만 140억 달러 무기 패키지 동결…마이애미 미중 회담에 그림자",
+              "title_orig": "Taiwan's frozen $14bn US arms deal hangs over Trump-Xi talks in Miami",
+              "summary": "미국의 대만 무기 판매 패키지(약 140억 달러, PAC-3 MSE·NASAMS 등)가 5월 트럼프-시진핑 베이징 정상회담 직후 동결된 채 미중 회담의 변수로 남았다고 인텔리뉴스가 전했다. 트럼프는 12월 4일 '결정하겠다'고만 말했고, 빅터 차 CSIS 석좌는 일부가 2027년에 승인될 것으로 내다봤다. 시 주석은 대만 문제를 잘못 다루면 충돌이 일어날 수 있다고 경고했다.",
+              "published": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "bne IntelliNews",
+                  "url": "https://www.intellinews.com/taiwans-frozen-14bn-us-arms-deal-hangs-over-trump-xi-talks-in-miami/",
+                  "title": "Taiwan's frozen $14bn US arms deal hangs over Trump-Xi talks in Miami"
+                }
+              ]
+            },
+            {
+              "title_ko": "전 장시성 당 상무위원 루샤오칭(58) 낙마…올해 중앙관리 간부 64번째",
+              "title_orig": "从药企临时工到省委常委 58岁江西女高官卢小青落马",
+              "summary": "중앙기율위가 12월 12일 장시성 당 상무위원을 지낸 루샤오칭(58)에 대해 심각한 기율·법 위반 혐의로 조사에 착수했다고 발표했다. 차이신은 제약사 임시직으로 출발해 성 지도부까지 오른 경력을 조명하며, 올해 낙마한 중앙관리 간부가 이로써 64명이라고 집계했다. 루 전 상무위원은 11월 정년으로 직에서 물러난 상태였다.",
+              "published": "2026-12-12",
+              "event_date": "2026-12-12",
+              "links": [
+                {
+                  "outlet": "Caixin",
+                  "url": "https://china.caixin.com/2026-12-12/102514852.html",
+                  "title": "从药企临时工到省委常委 58岁江西女高官卢小青落马"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "중국 11월 소매판매 0.5%·산업생산 4.6%, 모두 예상 하회…1~11월 고정투자 8.9%↓",
+              "title_orig": "China retail, industrial figures miss forecasts in November",
+              "summary": "국가통계국에 따르면 11월 산업생산은 전년 동월보다 4.6% 늘어 블룸버그 예상(5%)에 못 미쳤고, 소매판매는 0.5% 증가해 예상(0.8%)을 밑돌았다. 1~11월 고정자산투자는 8.9% 줄어 1~10월(8.1%↓)보다 낙폭이 커졌으며, 21세기경제보도는 부동산 개발투자가 22.1% 감소했다고 전했다. 올해 성장 목표는 4.5~5%이고 한 관계자는 신화통신에 '약 4.6%'를 예상한다고 밝혔다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "figure": "소매판매 +0.5%, 산업생산 +4.6% (2026년 11월, 전년동월비)",
+              "source": "중국 국가통계국",
+              "links": [
+                {
+                  "outlet": "Free Malaysia Today (AFP)",
+                  "url": "https://www.freemalaysiatoday.com/category/business/2026/12/15/china-retail-industrial-figures-miss-forecasts-in-november",
+                  "title": "China retail, industrial figures miss forecasts in November"
+                },
+                {
+                  "outlet": "21世纪经济报道",
+                  "url": "https://m.21jingji.com/article/20261215/herald/21dab6615602398722e7fae27bfc186c.html",
+                  "title": "国家统计局：11月社会消费品零售总额44096亿元，同比增长0.5%"
+                }
+              ]
+            },
+            {
+              "title_ko": "중국 11월 신규주택 가격 전월 대비 0.1%↓…1선 도시는 상승",
+              "title_orig": "China's home prices slide again despite big-city gains",
+              "summary": "로이터 집계로 11월 신규주택 가격은 전월보다 0.1% 내려 10월과 같은 낙폭을 보였고 전년 동월보다는 2.2% 하락했다(10월 2.4%↓). 베이징·상하이 등 1선 도시 신규주택은 전월·전년 모두 올랐지만, 1선 도시 중고주택은 전월 0.2% 내렸다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "figure": "신규주택 가격 -0.1%(전월비), -2.2%(전년비) (2026년 11월)",
+              "source": "중국 국가통계국",
+              "links": [
+                {
+                  "outlet": "MarketScreener (Reuters)",
+                  "url": "https://www.marketscreener.com/news/china-s-home-prices-slide-again-despite-big-city-gains-ce7850dedf89f425",
+                  "title": "China's home prices slide again despite big-city gains"
+                },
+                {
+                  "outlet": "The Standard (Hong Kong)",
+                  "url": "https://www.thestandard.com.hk/finance/article/351392/Chinas-new-home-prices-fall-again-in-November-despite-big-city-gains",
+                  "title": "China's new home prices fall again in November despite big-city gains"
+                }
+              ]
+            },
+            {
+              "title_ko": "중앙경제공작회의, 2027년 '내수 확대' 1순위…금리·지준율 인하 여지",
+              "title_orig": "明年经济怎么干？中央圈定六件大事：扩内需是首位，有望全面降息降准",
+              "summary": "12월 9~10일 열린 중앙경제공작회의는 내년 6대 과제 가운데 내수 육성·확대를 맨 앞에 두고, 재정은 '더 적극적이고 효과적으로', 통화는 '적당히 완화' 기조를 이어가기로 했다고 21세기경제보도가 전했다. 부동산은 신규 공급 통제와 재고 해소를 내세웠고 분석가들은 지준율·금리 인하를 전망했지만 이는 공식 발표가 아니다. ING는 이번 회의가 부진하게 끝나는 올해에서 2027년으로 초점을 옮겼다고 평가했다.",
+              "published": "2026-12-11",
+              "event_date": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "21世纪经济报道",
+                  "url": "https://m.21jingji.com/article/20261211/herald/340ee0b8f3a66a056b02aa1e2f5ec60d.html",
+                  "title": "明年经济怎么干？中央圈定六件大事：扩内需是首位，有望全面降息降准"
+                },
+                {
+                  "outlet": "ING Think",
+                  "url": "https://think.ing.com/articles/china-sets-sights-on-2027-as-2026-comes-to-a-sluggish-close",
+                  "title": "China shifts focus to 2027 as the year comes to a sluggish close"
+                },
+                {
+                  "outlet": "Xinhua",
+                  "url": "https://english.news.cn/20261210/8acf553143a2427c956584511b4420f4/c.html",
+                  "title": "Update: China holds Central Economic Work Conference to map out 2027 priorities"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "간쑤 지진 이재민 7000여 명, 영하 15도 한파 속 임시 거처",
+              "title_orig": "Thousands displaced by earthquake in northwest China face extreme cold",
+              "summary": "간쑤성 후이닝현 지진으로 7000명 넘는 주민이 집을 떠나 일부는 텐트, 일부는 친척 집에서 지내고 있다. 기온은 화요일 영하 4도 안팎에서 앞으로 사흘간 영하 15도까지 내려갈 전망이며, 끊겼던 전력은 복구되고 산사태로 막힌 도로도 다시 열렸다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold",
+                  "title": "Thousands displaced by earthquake in northwest China face extreme cold"
+                }
+              ]
+            },
+            {
+              "title_ko": "중국 중앙·국무원, 기초교육 고품질 발전 의견 발표…2030년까지 무상교육 확대",
+              "title_orig": "基础教育新政，释放哪些信号？",
+              "summary": "중앙·국무원 판공청이 「기초교육 고품질 발전 심화 추진에 관한 의견」을 내놓았다. 5개 분야 17개 과제를 담았고 2030년까지 의무교육의 질 균형, 무상교육 확대, 고교 정원 확대를 제시했으며, 입학생 수가 2029년 정점을 찍는 점을 감안해 소규모 학급 전환을 질서 있게 추진한다. 목표는 2035년 세계 선도 수준의 기초교육 체계 구축이다.",
+              "published": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "中国新闻网",
+                  "url": "https://www.chinanews.com.cn/edu/2026/12-14/10748102.shtml",
+                  "title": "基础教育新政，释放哪些信号？"
+                }
+              ]
+            },
+            {
+              "title_ko": "CCTV 고발 뒤 쑤저우·바오터우 약국 조사…프레가발린 무처방 판매",
+              "title_orig": "央视曝光后，苏州市、包头市连夜通报",
+              "summary": "CCTV가 13일 방송에서 일부 약국이 처방전 없이 프레가발린을 판매한 사실을 보도하자 쑤저우 우장구 약국 1곳과 바오터우 약국 3곳에 대해 시장감독·공안 당국이 현장 점검 후 입건했다. 올해 약품 당국 등은 프레가발린을 마약류에 준해 관리하도록 요구했고 온라인 판매도 금지돼 있다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "光明网",
+                  "url": "https://m.gmw.cn/2026-12/14/content_1304594842.htm",
+                  "title": "央视曝光后，苏州市、包头市连夜通报"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "중국 간쑤 후이닝 규모 5.8 지진, 62명 사망…시진핑 '총력 구조' 지시",
+              "title_orig": "All the buildings just collapsed in an instant: Earthquake kills 62, injures almost 150 in China's freezing north-west",
+              "summary": "14일 새벽 5시 13분 간쑤성 후이닝현에서 발생한 지진(중국 측정 5.8, 미 USGS 5.4)으로 간쑤 60명, 닝샤 2명 등 최소 62명이 숨지고 150명 가까이 다쳤다. 구조 인력 921명과 차량 202대, 구조견 26마리가 투입됐고 구호금 약 2억8000만 위안이 책정됐으며, 신화통신은 오후에 현장 수색이 '기본 종료'됐다고 전했다. 시진핑 주석은 총력 구조를 지시했고 현지는 영하 7도까지 내려갔다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "Malay Mail (AFP)",
+                  "url": "https://www.malaymail.com/news/world/2026/12/15/all-the-buildings-just-collapsed-in-an-instant-earthquake-kills-62-injures-almost-150-in-chinas-freezing-north-west/247205",
+                  "title": "All the buildings just collapsed in an instant: Earthquake kills 62, injures almost 150 in China's freezing north-west"
+                },
+                {
+                  "outlet": "Taipei Times",
+                  "url": "https://www.taipeitimes.com/News/front/archives/2026/12/15/2003869478",
+                  "title": "Earthquake in northwest China kills at least 62"
+                }
+              ]
+            },
+            {
+              "title_ko": "저장 장산 205국도 터널 입구서 버스·트럭 충돌, 2명 사망 6명 부상",
+              "title_orig": "浙江江山发生一起交通事故致2死6伤，警方通报",
+              "summary": "14일 오전 10시쯤 저장성 장산시 205국도 황징컹 터널 입구에서 대형 버스가 실선 구간에서 차선을 바꿔 추월하다 반대편 대형 트레일러와 부딪혀 버스 기사와 승객 1명(68)이 숨지고 승객 6명이 다쳤다. 경찰은 두 운전자의 음주·약물 운전 혐의는 배제했으며 사고 경위를 계속 조사 중이다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "中国新闻网",
+                  "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749192.shtml",
+                  "title": "浙江江山发生一起交通事故致2死6伤，警方通报"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "G20 마이애미서 트럼프 '젤렌스키·푸틴 직접 만나라'…서방, 푸틴 화상연설 반박",
+              "title_orig": "Trump says Zelenskyy and Putin should meet for talks on ending Ukraine war",
+              "summary": "트럼프 대통령은 15일 G20 정상회의 자리에서 젤렌스키와 푸틴이 직접 만나야 한다며 양측이 '매우 가깝다'고 말했다. 앞서 14일 푸틴이 화상 연설에서 서방 제재를 비판하고 침공을 부인하자 마크롱 프랑스 대통령 등이 전쟁을 끝내라고 반박했다. 포로 500명씩의 1단계 교환은 15일 마무리됐고 2단계는 16일로 예상된다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/15/trump-says-zelenskyy-and-putin-should-meet-for-talks-on-ending-ukraine-war",
+                  "title": "Trump says Zelenskyy and Putin should meet for talks on ending Ukraine war"
+                },
+                {
+                  "outlet": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
+                  "title": "Western leaders confront Putin over Ukraine war at Trump's G20 summit"
+                }
+              ]
+            },
+            {
+              "title_ko": "트럼프 지지율 32%, 사상 최저 부근 유지…'미국은 분열' 52%",
+              "title_orig": "Trump Approval Holds Near Career Low, Americans See a Divided Nation, Reuters/Ipsos Poll Finds",
+              "summary": "로이터/입소스가 12월 11~14일 성인 1,514명을 온라인으로 조사한 결과 트럼프 대통령 국정 지지율은 32%로, 최근 6차례 조사에서 같은 수치를 유지했다(10월 중순 최저 31%). 미국이 더 분열됐다는 응답이 52%, 더 통합됐다는 응답이 44%였고, 이민자가 적을수록 좋다는 응답은 48%(공화당 지지층 80%, 민주당 지지층 23%)였다. 에머슨 대학 조사(12월 6~7일)는 지지 35%, 불지지 57%로 에머슨 기준 최저였다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-14",
+              "figure": "32% (로이터/입소스, 2026년 12월 11~14일, 성인 1,514명)",
+              "source": "Reuters/Ipsos",
+              "links": [
+                {
+                  "outlet": "U.S. News (Reuters)",
+                  "url": "https://www.usnews.com/news/world/articles/2026-12-14/trump-approval-holds-near-career-low-americans-see-a-divided-nation-reuters-ipsos-poll-finds",
+                  "title": "Trump Approval Holds Near Career Low, Americans See a Divided Nation, Reuters/Ipsos Poll Finds"
+                },
+                {
+                  "outlet": "Emerson College Polling",
+                  "url": "https://emersoncollegepolling.com/december-2026-national-poll/",
+                  "title": "December 2026 National Poll: President Trump Ends Year with 35% Job Approval"
+                }
+              ]
+            },
+            {
+              "title_ko": "상원, 5개년 농업법안 83-6으로 절차 진행 동의…크리스마스 전 서명 목표",
+              "title_orig": "Senate advances farm bill toward passage in test vote",
+              "summary": "상원은 14일(월) 5개년 농업법안의 심의 진행을 83대 6으로 의결했고, 하원은 지난 11일 376대 43으로 법안을 처리했다. 법안에는 연중 E15 판매 허용과 푸드스탬프(SNAP) 주정부 분담 조항의 2년 유예가 담겼다. 튠 원내대표는 상원이 휴회하는 이번 주 안에 최종 표결을 마쳐 트럼프 대통령이 성탄절 전에 서명하도록 한다는 계획이며, 상원이 수정하면 하원이 다시 표결해야 한다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "The Denver Gazette (Reuters)",
+                  "url": "https://www.denvergazette.com/2026/12/15/senate-advances-farm-bill-toward-passage-in-test-vote/",
+                  "title": "Senate advances farm bill toward passage in test vote"
+                },
+                {
+                  "outlet": "RFD-TV",
+                  "url": "https://www.rfdtv.com/boozman-says-farm-bill-nearing-the-finish-line-as-house-version-moves-toward-monday-senate-vote",
+                  "title": "Boozman Says Farm Bill Nearing the Finish Line as House Version Moves Toward Monday Senate Vote"
+                }
+              ]
+            },
+            {
+              "title_ko": "카니 총리 지지율 63%, 자유당 42%·보수당 33%",
+              "title_orig": "Federal Tracker: Liberals Lead by Nine; Carney Approval at 63%",
+              "summary": "캐나다 여론조사 기관 리에종 스트래티지스가 11월 29일~12월 12일 1,000명(자동응답, 오차 ±3.1%p)을 조사한 결과 자유당 42%, 보수당 33%, 신민주당 14%, 블록 케베쿠아 6%였고 카니 총리 지지는 63%, 불지지는 29%였다. 12월 10일 발표된 팔라스 조사는 자유당 47%, 보수당 31%로 격차가 더 컸다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-12",
+              "figure": "자유 42%·보수 33%·카니 지지 63% (리에종, 2026년 11월 29일~12월 12일)",
+              "source": "Liaison Strategies",
+              "links": [
+                {
+                  "outlet": "Liaison Strategies",
+                  "url": "https://press.liaisonstrategies.ca/federal-tracker-liberals-lead-by-nine-carney-63-december-14-2026/",
+                  "title": "Federal Tracker: Liberals Lead by Nine; Carney Approval at 63%"
+                },
+                {
+                  "outlet": "Pallas Data",
+                  "url": "https://pallas-data.ca/2026/12/10/pallas-federal-poll-liberal-47-conservative-31-ndp-11-bloc-7-green-2/",
+                  "title": "Pallas Federal Poll: Liberal 47, Conservative 31, NDP 11, Bloc 7, Green 2"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "미·인도, G20 계기 5천억 달러 규모 무역합의…베트남과도 합의 발표",
+              "title_orig": "Trump and Modi unveil $500B trade deal on G20 sidelines",
+              "summary": "트럼프 대통령은 14일 G20 마이애미 정상회의 계기에 모디 인도 총리와 5천억 달러 이상 규모의 무역합의를 발표했으며 인도의 보잉 항공기 구매가 포함됐다. 베트남과의 합의도 알려졌으나 최종 미국 관세율은 확정되지 않았다. 2027년 G20 의장국은 영국으로 넘어간다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "Fox News",
+                  "url": "https://www.foxnews.com/live-news/g20-summit-miami-trump-putin-ukraine-december-14",
+                  "title": "G20 summit Miami: Trump, Putin, Ukraine (December 14)"
+                },
+                {
+                  "outlet": "Fox News",
+                  "url": "https://www.foxnews.com/live-news/trump-g20-india-miami-china-december-15",
+                  "title": "Trump G20 Miami: India, China (December 15)"
+                }
+              ]
+            },
+            {
+              "title_ko": "의회, 셧다운 직전 임시예산안 처리…상원 82-14, 대부분 3월 19일까지",
+              "title_orig": "Congress averts shutdown, extends transportation funding",
+              "summary": "상원이 82대 14로 처리한 임시 세출 법안에 트럼프 대통령이 12월 12일 서명해 연방정부 셧다운을 피했다. 대부분 연방 예산은 3월 19일까지, 군 건설·입법부·보훈부 등 일부는 9월 30일까지 재원이 마련됐으며, 2021년 인프라법의 선지급 368억 달러는 갱신되지 않았다. 의회는 하원 17일, 상원 18일 휴회에 들어간다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-12",
+              "links": [
+                {
+                  "outlet": "Transport Topics",
+                  "url": "https://ttnews.com/articles/congress-no-shutdown-2026",
+                  "title": "Congress averts shutdown, extends transportation funding"
+                }
+              ]
+            },
+            {
+              "title_ko": "카니 총리 '미국과 무역협상 진전 없어'…캐나다산 자동차 관세 50% 인상 위협",
+              "title_orig": "No progress in trade talks with United States since November, Carney says",
+              "summary": "카니 총리는 15일 G20 회의장에서 11월 중순 APEC(선전) 정상 간 만남 이후 관세 완화 협상이 '앞으로도 뒤로도 가지 않았다'며 몇 차례 더 협상이 필요하다고 밝혔다. 앞서 10일 주캐나다 미국대사는 캐나다산 자동차·부품 관세를 25%에서 50%로 올리는 방안이 1월 1일 시행될 가능성이 높다고 말했다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "BNN Bloomberg",
+                  "url": "https://bnnbloomberg.ca/business/politics/2026/12/15/no-progress-in-trade-talks-with-united-states-since-november-carney-says",
+                  "title": "No progress in trade talks with United States since November, Carney says"
+                },
+                {
+                  "outlet": "CP24",
+                  "url": "https://www.cp24.com/news/canada/2026/12/10/high-probability-us-ambassador-says-increased-auto-tariffs-are-coming-in-january/",
+                  "title": "'High probability': U.S. ambassador says increased auto tariffs are coming in January"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "연방판사, 가나로 추방된 여성의 미국 복귀 추진…ICE 가석방 승인",
+              "title_orig": "Colorado judge: 'Good news' as woman's return from Ghana advances",
+              "summary": "덴버 연방법원의 윌리엄 마르티네스 판사는 14일 가나로 추방된 여성 I.D.의 귀환 절차가 진전됐다며 '좋은 소식'이라고 말했다. 덴버 ICE 지부 대행은 재입국 가석방 신청을 승인했고 본부 심사에 약 72시간, 이후 여행서류 발급까지 1~2주를 예상한다고 밝혔다. 판사는 16일 다시 점검 회의를 연다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "The Denver Gazette (Colorado Politics)",
+                  "url": "https://denvergazette.com/2026/12/14/colorado-judge-good-news-as-womans-return-from-ghana-advances",
+                  "title": "Colorado judge: 'Good news' as woman's return from Ghana advances"
+                }
+              ]
+            },
+            {
+              "title_ko": "판사, 멕시코로 추방된 남성 복귀 명령 시사…'ICE 정보 미제출 용납 못 해'",
+              "title_orig": "State Supreme Court to hear arguments, judges probe ICE (Court Crawl)",
+              "summary": "콜로라도 연방법원의 니나 왕 판사는 자신의 명령을 어기고 멕시코로 추방된 남성을 미국으로 데려오도록 정부에 명령할 가능성이 높다고 밝혔다. 판사는 ICE가 관련 정보를 내놓지 않은 것을 '전혀 용납할 수 없다'고 했다. 같은 날 판사들이 이민 사건 처리 방식을 따져 묻는 사례가 잇따랐다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "The Gazette (Colorado Politics)",
+                  "url": "https://gazette.com/2026/12/14/state-supreme-court-to-hear-arguments-judges-probe-ice-court-crawl",
+                  "title": "State Supreme Court to hear arguments, judges probe ICE"
+                }
+              ]
+            },
+            {
+              "title_ko": "샌프란시스코 연방판사, ICE 체포영장 소급 작성 의혹 심리",
+              "title_orig": "San Francisco federal judge questions ICE tactics in arrests of undocumented immigrants",
+              "summary": "샌프란시스코 연방법원의 빈스 차브리아 판사는 12월 초 ICE에 체포된 4명의 석방을 명령하면서 영장 시각이 체포보다 30분 넘게 앞서 있어 ICE가 체포 후 영장을 만들어 법원을 오도했을 수 있다고 지적했다. 14일 열린 심리에서 ICE 요원들은 신원 오인 등을 실수라고 설명하며 인종 프로파일링 주장을 부인했다. DHS도 인종 프로파일링을 부인한다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "NBC Bay Area",
+                  "url": "https://www.nbcbayarea.com/news/local/sf-federal-judge-ice-arrests/4185706/",
+                  "title": "San Francisco federal judge questions ICE tactics in arrests of undocumented immigrants"
+                },
+                {
+                  "outlet": "Newsline Local (The Center Square)",
+                  "url": "https://www.newslinelocal.com/2026/12/14/judge-in-san-francisco-hears-high-profile-cases-about-ice/",
+                  "title": "Judge in San Francisco hears high-profile cases about ICE"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "미 중부·남부 겨울폭풍…빙판길 사고 속출, 플로리다는 호우·홍수 경보",
+              "title_orig": "Midwest, South snowstorm causes accidents on slick roads",
+              "summary": "15일 아칸소·미주리에서 미시간에 이르는 남부·중서부에 최대 약 23cm(9인치)의 눈이 내려 차량이 미끄러지거나 전복되는 사고가 이어졌다. 플로리다 일부에는 7~15cm 폭우와 홍수 감시가 발령됐고, 북부 로키산맥에도 눈이 예보됐다. 기상 매체는 이 폭풍계가 아직 끝나지 않았다고 전했다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "The Weather Channel",
+                  "url": "https://weather.com/2026/12/15/news/weather/video/winter-storm-snow-hits-south-midwest",
+                  "title": "Midwest, South snowstorm causes accidents on slick roads"
+                },
+                {
+                  "outlet": "Voz",
+                  "url": "https://voz.us/en/society/261214/1001342/winter-storm-and-heavy-rains-threaten-the-country-warnings-issued-for-snowfall-flooding-an.html",
+                  "title": "Winter storm and heavy rains threaten the country"
+                }
+              ]
+            },
+            {
+              "title_ko": "인디애나 블루밍턴 쇼핑몰 총격으로 19세 사망, 용의자 수배",
+              "title_orig": "19-year-old victim of College Mall shooting identified",
+              "summary": "13일 인디애나주 블루밍턴 칼리지몰에서 발생한 총격으로 숨진 19세 그레고리 베이커 주니어의 신원이 확인됐다. 경찰은 같은 19세의 용의자를 살인 혐의로 수배했으며, 사건 당시 인디애나대에 비상 경보가 발령됐다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "Indiana Public Media",
+                  "url": "https://ipm.org/news/2026-12-15/19-year-old-victim-of-college-mall-shooting-identified",
+                  "title": "19-year-old victim of College Mall shooting identified"
+                }
+              ]
+            },
+            {
+              "title_ko": "시카고 주말 총격으로 5명 사망·14명 부상",
+              "title_orig": "5 dead, 14 hurt in Chicago weekend shootings, according to CPD",
+              "summary": "시카고 경찰 집계로 12월 11~14일 주말 동안 총격으로 5명이 숨지고 14명이 다쳤다.",
+              "published": "2026-12-14",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "CBS News Chicago",
+                  "url": "https://www.cbsnews.com/chicago/news/chicago-weekend-shootings-dec-11-to-14/",
+                  "title": "5 dead, 14 hurt in Chicago weekend shootings, according to CPD"
+                }
+              ]
+            },
+            {
+              "title_ko": "뉴펀들랜드 포고섬, 얼음 폭풍으로 전선 30여 개 끊겨 나흘째 정전",
+              "title_orig": "‘I've never seen anything like it’: Storm devastates N.L. island's power grid",
+              "summary": "캐나다 뉴펀들랜드래브라도주 포고섬에서 겨울 폭풍으로 얼음이 쌓여 전선 30여 개가 끊겼다. 수백 명이 나흘째 전기 없이 지내고 있으며 복구 팀은 대규모 정리 작업에 직면했다. 인명 피해는 보도되지 않았다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "CTV News",
+                  "url": "https://ctvnews.ca/canada/newfoundland-and-labrador/article/ive-never-seen-anything-like-it-storm-devastates-nl-islands-power-grid",
+                  "title": "‘I've never seen anything like it’: Storm devastates N.L. island's power grid"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

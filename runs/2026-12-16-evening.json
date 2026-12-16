@@ -35,9 +35,16 @@
     ]
   },
   "part4": {
-    "status": "",
+    "status": "partial",
     "startedAt": "2026-12-16T16:46:00+09:00",
-    "finishedAt": "",
-    "notes": []
+    "finishedAt": "2026-12-16T17:02:01+09:00",
+    "notes": [
+      "Morning(06:27:22 KST) 이후 새 소식: 헤드라인 8건(evening part1~3 업데이트·신규 중 선별), 경제 기사 8건(업데이트 6·신규 2), 기술과학 4건, 시세표 한국 3행·미국 6행. 보조 에이전트 2개, extended 검색 합계 약 54회(상한 60회)",
+      "한국 표: 코스피·코스닥·원/달러 15:30 종가는 디지털타임스(헤럴드경제·서울경제 동일 수치). 국고채 3년물 12/16 마감은 네이트뉴스 기사(20261216n15946) robots 차단으로 열람 못 해 행을 뺌(제목상 3.5% 하회, 12/15은 3.531%). 환율 잡포스트 1,356.40원은 장중 고가대로 보여 미사용(15:30 종가 1,350.0원 채택)",
+      "미국 표: 12/15(미 동부) 종가는 이투데이·톱스타뉴스·CBC뉴스(한국 매체 보도) 기준. VIX는 서울신문 24.75·재경일보 24.79(마감 직후 스냅샷)와 달리 CBC뉴스·ad-hoc-news 25.40(+3.21%)로 일치해 25.40 채택. 10년물 4.83%(-1bp)는 이투데이 보도로, Morning(12/14 4.85%, -5bp) 기준과 단위·시점 차이 가능성 있음. Reuters·CNBC 원문은 열리지 않음. 12/16 미국 선물·개장 전 동향은 신뢰 기사를 못 찾아 미국 주식시장 그룹은 1건",
+      "기술과학: 8건 목표에 4건. 기준 시각(06:30 KST) 이후 확인한 기사가 적고 보조 에이전트가 후반부터 WebFetch PROVENANCE_REQUIRED로 막힘. 미개봉 후보(후속 권장): TechCrunch 'A new kind of cyberattack is targeting coding agents', 'Nvidia ... first open weight decision model', The Register VMware vCenter 원문. 굿파이어 기사는 TechCrunch 원문을 열지 못하고 TheOutpost 요약(NEA 주도·평가액·설립일)으로 사실 확인. VMware 건은 Cyber Security News로 확인(The Register 원문 미열람). 우주·바이오·반도체 분야는 새 기사 확인 못함",
+      "경제 기사에서 Investing.com 계열(영국 11월 CPI 3.6%, 샤프-르네사스 850억 엔)은 '쓰지 않는 출처' 경고로 제외. 열리지 않은 주소(재시도 안 함): nate.com 2건, cnbc 12/16 기사, TechCrunch 3건·The Register(PROVENANCE_REQUIRED), SpaceNews(robots)",
+      "evening part1~3이 없는 권역은 없음. 미국·아프리카·서유럽 등 빈 그룹 21개는 part1~3 사유 참조(status partial)"
+    ]
   }
 }

@@ -1,0 +1,443 @@
+{
+  "date": "2026-12-16",
+  "edition": "evening",
+  "part": 4,
+  "generatedAt": "2026-12-16T17:01:45+09:00",
+  "sections": [
+    {
+      "id": "headline",
+      "part": "1. 헤드라인",
+      "name": "헤드라인",
+      "groups": [
+        {
+          "name": "오늘의 헤드라인",
+          "items": [
+            {
+              "title_ko": "시진핑·트럼프 마이애미 만찬 2시간 반…중국 측 \"칩 협력 합의\", 대만 정책 불변 확인",
+              "title_orig": "Xi-Trump private dinner lasts 2½ hours; US, China agree on chip cooperation",
+              "update": true,
+              "summary": "아침 리포트 이후 15일 밤(현지) 도랄 만찬이 끝났고, 신화통신 발표에 따르면 두 정상은 '건설적 전략적 안정' 관계를 유지하기로 했으며 트럼프 대통령은 미국이 중국에 칩을 더 수출할 용의가 있고 양측이 칩 분야에서 협력하기로 했다고 밝혔다. 중국 측 발표는 트럼프가 대만 정책은 변함없고 대만 지도자의 구상과 행동을 지지하지 않는다고 말했다고 전했으며, 일본과 한반도 문제도 의견을 나눴다고 했다. 1월 10일 만료되는 무역휴전 연장 여부는 발표에 언급이 없었고 외교부는 회담 정보를 추후 공개하겠다고 밝혔다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-15",
+              "source": "신화통신(중국 측 발표)",
+              "links": [
+                {
+                  "outlet": "WION",
+                  "url": "https://www.wionews.com/world/xi-trump-private-dinner-lasts-2-hours-us-china-agree-on-chip-cooperation-1797397747710",
+                  "title": "Xi-Trump private dinner lasts 2½ hours; US, China agree on chip cooperation"
+                },
+                {
+                  "outlet": "JKN(재경일보)",
+                  "url": "https://news.jkn.co.kr/editions/english/post/1170133",
+                  "title": "Trump and Xi conclude dinner summit in Miami"
+                },
+                {
+                  "outlet": "신화망",
+                  "url": "https://www.news.cn/politics/leaders/20261216/b51109534d244e708bb92932a5710b8e/c.html",
+                  "title": "习近平出席美国总统特朗普举行的晚宴"
+                }
+              ]
+            },
+            {
+              "title_ko": "젤렌스키 \"내가 걸림돌이면 사퇴 용의\"…트럼프는 G20 폐막 회견서 \"푸틴은 합의 원하고 젤렌스키는 아냐\"",
+              "title_orig": "Volodymyr Zelenskyy says he is willing to step down if it will help end war",
+              "update": true,
+              "summary": "아침 이후 젤렌스키 대통령이 로이터 인터뷰에서 종전에 도움이 된다면 물러나고 재선에도 나서지 않겠다고 밝혔다. 다만 선거는 최소 60~90일 휴전과 미국이 보증하는 안전보장이 전제돼야 하며, 중립국에서 푸틴을 만날 용의는 있지만 미국이 요청한 모스크바 방문은 거절했다고 한다. 트럼프 대통령은 마이애미 G20 폐막 회견에서 푸틴은 합의를 원하고 젤렌스키는 그렇지 않다고 주장하며 전시 선거를 요구했고, G20 참가국이 서명한 선언은 러시아의 전쟁을 명시하지 않았다.",
+              "published": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://abc.net.au/news/2026-12-16/volodymyr-zelenskyy-willing-to-step-down/107505300",
+                  "title": "Volodymyr Zelenskyy says he is willing to step down if it will help end war"
+                },
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/trump-claims-putin-wants-a-peace-deal-zelensky-doesnt-as-g20-summit-concludes/",
+                  "title": "Trump claims Putin wants a peace deal, Zelensky doesn't, as G20 summit concludes"
+                }
+              ]
+            },
+            {
+              "title_ko": "키이우 탄도미사일 공습 사망 7명으로 늘어…어린이 4명 포함 부상 최대 20명",
+              "title_orig": "Seven killed, 20 injured in Russian missile attack on Kyiv on Dec 15",
+              "update": true,
+              "summary": "아침 리포트 이후 15일 러시아의 탄도미사일 공격으로 키이우에서 숨진 사람이 초기 4명에서 7명으로 늘었다. 키이우 시 당국은 부상자를 처음 10명(어린이 4명 포함)으로 발표했다가 20명으로 정정했다. 오볼론스키 구에서는 승용차와 정류장에 불이 나고 인근 건물이 파손됐다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-15",
+              "source": "키이우 시 당국 발표",
+              "links": [
+                {
+                  "outlet": "Ukrinform",
+                  "url": "https://www.ukrinform.net/rubric-ato/4195702-seven-killed-at-least-10-injured-in-russian-missile-attack-on-kyiv-on-dec-15.html",
+                  "title": "Seven killed, 20 injured in Russian missile attack on Kyiv on Dec 15"
+                }
+              ]
+            },
+            {
+              "title_ko": "한미 정상회담 현지 18일 오후 마러라고서 개최…이재명 대통령 귀국 21일로 연장",
+              "title_orig": "Korea-U.S. Summit Set for Dec. 18 as Lee Extends Trip",
+              "summary": "위성락 국가안보실장은 이재명 대통령과 트럼프 대통령의 별도 정상회담이 현지 18일 오후(한국시간 19일 새벽) 플로리다 마러라고에서 열린다고 밝혔다. 트럼프 대통령의 제안에 따라 G20과 페루 공식 방문 뒤 밴쿠버를 거쳐 귀국하려던 일정이 바뀌어 순방 기간은 13~19일에서 13~21일로 늘었다.",
+              "published": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/politics/2026/12/16/korea-us-summit-set-for-dec-18-as-lee-extends-trip",
+                  "title": "Korea-U.S. Summit Set for Dec. 18 as Lee Extends Trip"
+                }
+              ]
+            },
+            {
+              "title_ko": "헌재, 17일 조희대 대법원장 탄핵심판 첫 평의…22일까지 증거목록 제출 요구",
+              "title_orig": "헌재, 내일 조희대 탄핵심판 첫 평의…22일까지 증거목록 요구(종합)",
+              "update": true,
+              "summary": "아침 이후 헌법재판소가 17일 전원재판부 평의를 열어 수명재판관의 준비 상황 보고를 듣는다고 밝히고, 국회와 조 대법원장 측에 22일까지 증거 계획과 목록을 내라고 요구했다. 조 대법원장 측은 소추권 남용을 주장하며 가처분·기피 신청을 검토 중인 것으로 전해졌다.",
+              "published": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/society/court-prosecution/6388719",
+                  "title": "헌재, 내일 조희대 탄핵심판 첫 평의…22일까지 증거목록 요구(종합)"
+                }
+              ]
+            },
+            {
+              "title_ko": "칠레 중앙은행, 동결 전망 깨고 기준금리 4.75%로 25bp 인상",
+              "title_orig": "Banco Central decidió subir la tasa de interés ante \"la mayor inflación proyectada\"",
+              "update": true,
+              "summary": "아침에 예고된 칠레 중앙은행의 올해 마지막 금리 회의에서 시장의 동결 전망과 달리 기준금리가 25bp 오른 4.75%로 결정됐다. 1년 만의 인상이며, 중앙은행은 더 높게 잡은 물가 전망을 이유로 들면서 인플레이션이 목표치 3%에 닿는 시점을 2028년 중반으로 내다봤다. 표결에서 코스타 총재 등 4명은 25bp 인상, 나우돈 부총재는 50bp 인상을 주장했다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "Cooperativa",
+                  "url": "https://www.cooperativa.cl/noticias/economia/banco-central/tasa-de-interes/banco-central-decidio-subir-la-tasa-de-interes-ante-la-mayor-inflacion/2026-12-15/181202.html",
+                  "title": "Banco Central decidió subir la tasa de interés ante \"la mayor inflación proyectada\""
+                },
+                {
+                  "outlet": "The Clinic",
+                  "url": "https://www.theclinic.cl/2026/12/15/banco-central-sorprende-y-sube-a-475-la-tasa-de-interes-proyecta-que-inflacion-en-3-llegaria-a-mediados-de-2028",
+                  "title": "Banco Central sorprende y sube a 4,75 la tasa de interés: Proyecta que inflación en 3% llegaría a mediados de 2028"
+                }
+              ]
+            },
+            {
+              "title_ko": "육상자위대원 '사적 훈련' 사망 후속…유족 \"참가 발설했다고 금전 요구\", 다카이치 \"방위성 보고 방식 반성·개선해야\"",
+              "title_orig": "「“訓練”参加を口外で隊員に金銭要求」遺族が防衛省に伝える",
+              "update": true,
+              "summary": "아침 이후 NHK는 숨진 25세 육상자위대원의 유족이 '사적 훈련' 참가를 입 밖에 냈다는 이유로 주최 측이 금전을 요구했다고 사망 당일 방위성에 전했다고 보도했다. 다카이치 총리는 특별방위감찰로 실태를 신속히 파악하겠다며, 총리 보고 방식을 포함해 방위성이 반성하고 개선해야 한다는 취지로 말했다.",
+              "published": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261216de92291",
+                  "title": "「“訓練”参加を口外で隊員に金銭要求」遺族が防衛省に伝える"
+                },
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261216de92228",
+                  "title": "高市首相“防衛省 報告含め反省 改善すべき”陸自隊員死亡事件"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "economy",
+      "part": "3. 경제",
+      "name": "경제",
+      "dashboard": [
+        {
+          "id": "kr",
+          "name": "한국",
+          "en": "KOREA",
+          "tables": [
+            {
+              "name": "주식시장·환율",
+              "rows": [
+                {
+                  "name": "코스피",
+                  "value": "5,039.69",
+                  "change": "+0.59% (+29.65)",
+                  "period": "2026-12-16 종가",
+                  "source": "한국거래소 (디지털타임스 보도)",
+                  "url": "https://www.dt.co.kr/article/12100990"
+                },
+                {
+                  "name": "코스닥",
+                  "value": "732.52",
+                  "change": "-1.08% (-8.00)",
+                  "period": "2026-12-16 종가",
+                  "source": "한국거래소 (디지털타임스 보도)",
+                  "url": "https://www.dt.co.kr/article/12100990"
+                },
+                {
+                  "name": "원/달러 환율",
+                  "value": "1,350.0원",
+                  "change": "+5.6원",
+                  "period": "2026-12-16 15:30 종가",
+                  "source": "서울외환시장 (디지털타임스 보도)",
+                  "url": "https://www.dt.co.kr/article/12100990"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us",
+          "name": "미국",
+          "en": "UNITED STATES",
+          "tables": [
+            {
+              "name": "주식시장",
+              "rows": [
+                {
+                  "name": "S&P 500",
+                  "value": "6,893.46",
+                  "change": "-1.30% (-91.12)",
+                  "period": "2026-12-15 종가",
+                  "source": "이투데이 보도",
+                  "url": "https://www.etoday.co.kr/news/view/2661383"
+                },
+                {
+                  "name": "다우존스 산업평균",
+                  "value": "47,713.51",
+                  "change": "-1.62% (-786.04)",
+                  "period": "2026-12-15 종가",
+                  "source": "이투데이 보도",
+                  "url": "https://www.etoday.co.kr/news/view/2661383"
+                },
+                {
+                  "name": "나스닥 종합",
+                  "value": "23,106.43",
+                  "change": "-0.87% (-202.32)",
+                  "period": "2026-12-15 종가",
+                  "source": "이투데이 보도",
+                  "url": "https://www.etoday.co.kr/news/view/2661383"
+                },
+                {
+                  "name": "러셀 2000",
+                  "value": "2,585.55",
+                  "change": "-1.34% (-35.03)",
+                  "period": "2026-12-15 종가",
+                  "source": "톱스타뉴스 보도",
+                  "url": "https://www.topstarnews.net/news/articleView.html?idxno=16301841"
+                },
+                {
+                  "name": "VIX",
+                  "value": "25.40",
+                  "change": "+3.21% (+0.79)",
+                  "period": "2026-12-15 종가",
+                  "source": "CBC뉴스 보도",
+                  "url": "https://cbci.co.kr/news/articleView.html?idxno=636742"
+                },
+                {
+                  "name": "미 국채 10년물 금리",
+                  "value": "4.83%",
+                  "change": "-1bp",
+                  "period": "2026-12-15 마감",
+                  "source": "이투데이 보도",
+                  "url": "https://www.etoday.co.kr/news/view/2661383"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "헤드라인",
+          "items": [
+            {
+              "title_ko": "외환당국, 달러·원 선도은행 선정에서 주간 거래 제외…심야 거래 가중치 3배",
+              "title_orig": "외환당국, 달러·원 선도은행 선정 때 주간거래 제외…심야 가중치 3배",
+              "summary": "기획재정부와 한국은행은 달러·원 선도은행을 뽑을 때 주간 외환거래 실적은 평가에서 빼고 밤 11시부터 새벽 2시 사이 거래에는 최대 3배 가중치를 주기로 했다. 24시간 외환시장 개장 뒤 거래량이 9.2% 늘고 야간 비중이 24%에 이른 점이 배경으로 제시됐다. 한은 국제 네트워크는 내년 1월 18일 가동을 목표로 하며 역외 원화 거래 제한도 완화될 예정이다.",
+              "published": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/economy/trend/6388910",
+                  "title": "외환당국, 달러·원 선도은행 선정 때 주간거래 제외…심야 가중치 3배"
+                }
+              ]
+            },
+            {
+              "title_ko": "국제유가 소폭 반등…미 원유 재고 예상 밖 감소, 브렌트 83.58달러",
+              "title_orig": "Oil prices edge higher after unexpected decline in US stockpiles",
+              "update": true,
+              "summary": "아침 보도에서 4개월 최저권으로 내려갔던 유가가 16일 아시아 시간대에 소폭 반등해 브렌트유 83.58달러(+0.49%), WTI 76.34달러(+0.34%)를 기록했다. 미 석유협회(API) 집계로 12월 11일 주 원유 재고가 143만 배럴 줄어 증가 예상을 뒤집었다. 다만 반등 폭이 작아 전날의 하락 흐름이 바뀌었다고 보기는 어렵다.",
+              "published": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "Business Standard (Reuters)",
+                  "url": "https://www.business-standard.com/markets/commodities/oil-prices-edge-higher-after-unexpected-decline-in-us-stockpiles-126121600098_1.html",
+                  "title": "Oil prices edge higher after unexpected decline in US stockpiles"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "한국 주식시장",
+          "items": [
+            {
+              "title_ko": "코스피, 장 초반 4,900선 붕괴 딛고 5,039.69 마감…삼성전자·SK하이닉스 반등",
+              "title_orig": "코스피, 장 초반 4900선 붕괴 딛고 5030선 마감…삼전·하이닉스 반등 [투자360]",
+              "update": true,
+              "summary": "코스피는 2.5%대 하락 출발해 장중 4,862.12까지 밀렸다가 오전 11시 46분쯤 상승 전환해 5,039.69(+0.59%)로 마감하며 전일 급락을 일부 만회했다. 외국인이 9,418억원 순매도했고 기관이 2,156억원 순매수했다. 삼성전자는 1.34%, SK하이닉스는 1.82% 올랐고 하락 종목(562개)이 상승 종목(299개)보다 많았다.",
+              "published": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "헤럴드경제",
+                  "url": "https://biz.heraldcorp.com/article/10971588",
+                  "title": "코스피, 장 초반 4900선 붕괴 딛고 5030선 마감…삼전·하이닉스 반등 [투자360]"
+                }
+              ]
+            },
+            {
+              "title_ko": "코스피 5000선·삼성전자 시총 1000조 사수…외국인 9거래일 연속 순매도 뚫고 반전",
+              "title_orig": "코스피 5000·삼전 시총 1000조 사수… 외인 9연속 매도 뚫고 ‘반전 성공’ [이런국장 저런주식]",
+              "update": true,
+              "summary": "외국인이 코스피에서 9,413억원어치를 팔아 9거래일 연속 순매도를 이어 갔지만 기관 매수에 힘입어 5,000선을 지켰다. 삼성전자는 장중 16만6,700원까지 내려 시총 1,000조원을 잠시 밑돌았으나 17만4,000원에 마감해 약 1,017조원을 회복했다. 한미반도체(+5.16%)·LG화학(+4.70%)·HD현대일렉트릭(+4.34%)이 올랐고 코스닥에서는 SFA반도체가 15.57% 뛴 반면 레인보우로보틱스는 8.05% 내렸다.",
+              "published": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "서울경제",
+                  "url": "https://m.sedaily.com/article/20127482",
+                  "title": "코스피 5000·삼전 시총 1000조 사수… 외인 9연속 매도 뚫고 ‘반전 성공’ [이런국장 저런주식]"
+                }
+              ]
+            },
+            {
+              "title_ko": "코스피, 반도체 반등에 5000선 사수…원·달러 환율 1350원 마감",
+              "title_orig": "코스피, 반도체 반등에 5000선 사수…원·달러환율 1350원 마감",
+              "update": true,
+              "summary": "코스피 장중 변동폭은 4,862.12(-2.95%)에서 5,079.62(+1.39%) 사이였다. 원/달러 환율은 오후 3시 30분 기준 1,350.0원으로 전일보다 5.6원 올랐고 장중 고점은 1,356.7원이었다. 코스닥은 732.52로 8.00포인트(-1.08%) 내렸으며 외국인이 3,132억원, 기관이 535억원 순매도했다.",
+              "published": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "디지털타임스",
+                  "url": "https://www.dt.co.kr/article/12100990",
+                  "title": "코스피, 반도체 반등에 5000선 사수…원·달러환율 1350원 마감"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "미국 주식시장",
+          "items": [
+            {
+              "title_ko": "S&P500 6,893, 12월 들어 6.9% 하락…장중 7,025 찍고 저점에서 마감",
+              "title_orig": "S&P500 6,893…12월 들어 6.9% 빠졌다, 장중 7,025 찍고 저점에서 마감",
+              "update": true,
+              "summary": "15일 미 증시에서 S&P500은 장중 7,025까지 올랐다가 하락 전환해 6,893.46(-1.30%)로 마감했다. 러셀2000은 2,585.55(-1.34%)였고 VIX는 25.40(+3.21%)으로 이달 10일(26.23) 이후 가장 높았다. 아침 보도에 없던 러셀2000·VIX 마감값과 12월 누적 낙폭이 새로 확인됐다.",
+              "published": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "CBC뉴스",
+                  "url": "https://cbci.co.kr/news/articleView.html?idxno=636742",
+                  "title": "S&P500 6,893…12월 들어 6.9% 빠졌다, 장중 7,025 찍고 저점에서 마감"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "주요 기업",
+          "items": [
+            {
+              "title_ko": "SK하이닉스 20조 자사주 매입 소진 임박…코스피 방파제 사라지나",
+              "title_orig": "20조 방파제 사라진다…코스피 누가 받치나",
+              "update": true,
+              "summary": "SK하이닉스는 10월 29일부터 12월 15일까지 약 1,555만주(약 19.13조원)를 사들여 20조원 한도의 95.6%를 소진했고 약 8,820억원이 남았다. 종료 시한(2027년 1월 28일)보다 43일가량 일찍 끝날 전망이다. 12월 4~15일 외국인이 약 10.55조원을 순매도한 가운데 국민연금·증시안정기금 등이 대안으로 거론되며, 하이닉스 배당 약 14.1조원이 12월 30일까지 지급될 예정이다.",
+              "published": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "엠에스투데이",
+                  "url": "https://www.mstoday.co.kr/news/articleView.html?idxno=200812",
+                  "title": "20조 방파제 사라진다…코스피 누가 받치나"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "tech",
+      "part": "5. 기술과학",
+      "name": "기술과학",
+      "groups": [
+        {
+          "name": "주요 기사",
+          "items": [
+            {
+              "title_ko": "CISA, 실제 공격에 악용 중인 VMware vCenter 치명적 인증 우회 취약점 경고",
+              "title_orig": "CISA Warns of Critical VMware vCenter Vulnerability Exploited in Attacks",
+              "summary": "미국 CISA가 12월 15일 vCenter의 vmdir(디렉터리 서비스) 인증 우회 취약점 CVE-2026-123903(CVSS 9.8)을 악용 확인 취약점 목록에 추가하고 연방 기관에 12월 18일까지 패치하라고 했다. 공격자가 네트워크로 접근해 관리자 계정을 만들 수 있고, 한 침해 사례에서는 SSO 서명용 비공개 키까지 탈취된 것으로 보고됐다. 우회 방법이 없어 vCenter 9.1.2, 9.0.2.0300, 8.0 U3m 등 수정 버전으로 올려야 하며 관리자 계정 변동 점검이 권고된다.",
+              "published": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "Cyber Security News",
+                  "url": "https://cybersecuritynews.com/vmware-vcenter-vulnerability-cve-2026-123903/",
+                  "title": "CISA Warns of Critical VMware vCenter Vulnerability Exploited in Attacks"
+                }
+              ]
+            },
+            {
+              "title_ko": "올스테이트, 11월 대규모 전산 장애는 'AI 기반 사이버 공격' 때문이라고 SEC 공시",
+              "title_orig": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+              "summary": "미국 보험사 올스테이트가 새 SEC 제출 서류에서 11월 장애를 AI를 이용한 사이버 공격으로 보고 있다고 밝혔다. 회사는 11월 18일부터 수상한 활동을 확인했고 일부 애플리케이션과 시스템 접근을 차단했으며, 사고 범위를 계속 조사 중이고 재무에 중대한 영향은 없을 것으로 본다고 했다. 대리점에는 1인당 500~15,000달러(평균 약 2,000달러)의 운영비 지원을 제안했으며 법 집행기관과 협력하고 규제 당국 문의에 응하고 있다.",
+              "published": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+                  "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks"
+                }
+              ]
+            },
+            {
+              "title_ko": "오픈AI 안전성 감사 협력사 굿파이어, NEA 주도 2억 달러 투자 유치…기업가치 21억 달러",
+              "title_orig": "Goodfire, one of OpenAI's safety auditors, raises $200M at $2.1B valuation",
+              "summary": "AI 모델이 왜 그렇게 동작하는지 신경망 내부를 역설계해 설명하는 해석 가능성 스타트업 굿파이어가 NEA 주도 시리즈 C에서 2억 달러를 모았다. 평가액은 21억 달러로 2월의 12억 5,000만 달러보다 약 68% 올랐다. 2024년 6월 샌프란시스코에서 설립된 회사로, 오픈AI의 안전성 감사 협력사 중 하나로 소개됐다.",
+              "published": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+                  "title": "Goodfire, one of OpenAI's safety auditors, raises $200M at $2.1B valuation"
+                }
+              ]
+            },
+            {
+              "title_ko": "연구자, 애플이 고치지 않은 iOS 샌드박스 탈출 취약점 공개",
+              "title_orig": "Frustrated Researcher Shares iOS Exploit Apple Hasn't Fixed",
+              "summary": "보안 연구자 lostfnm이 애플에 제보한 뒤 수개월째 조치가 없자 'hotd0g'라는 iOS 샌드박스 탈출 제로데이의 상세 내용을 공개했다. siriactionsd 백그라운드 서비스와 PhotosFileProvider의 경로 조작 결함을 이용해 다른 앱의 데이터를 읽고 쓸 수 있지만 키체인과 건강 데이터에는 접근하지 못하고, 악성 앱이 이미 기기에 설치돼 있어야 한다. 실제 공격 사례는 아직 알려지지 않았으며 일부 사용자는 iOS 27.4 베타 1에서도 같은 문제가 남아 있다고 전했다.",
+              "published": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "MacRumors",
+                  "url": "https://www.macrumors.com/2026/12/15/ios-zero-day-exploit-shared/",
+                  "title": "Frustrated Researcher Shares iOS Exploit Apple Hasn't Fixed"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

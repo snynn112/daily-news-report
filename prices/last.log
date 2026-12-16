@@ -1,30 +1,22 @@
-2026-12-17T03:10:37+09:00 evening
+2026-12-17T06:14:31+09:00 morning
 FAIL spym yahoo:SPYM HTTPError: HTTP Error 429: Too Many Requests
-FAIL spym nasdaq-info:SPYM ValueError: 종가 표시 없음(장중이거나 형식 변경)
-OK   spym  nasdaq:SPYM $80.75 2026-12-15 종가
+OK   spym  nasdaq-info:SPYM $81.62 2026-12-16 종가
 OK   jp_h  yahoojp:2563.T 364.1엔 2026-12-16 종가
 OK   sppe  boerse-frankfurt 16.67유로 2026-12-16 종가
 FAIL qqqm yahoo:QQQM HTTPError: HTTP Error 429: Too Many Requests
-FAIL qqqm nasdaq-info:QQQM ValueError: 종가 표시 없음(장중이거나 형식 변경)
-OK   qqqm  nasdaq:QQQM $257.95 2026-12-15 종가
+OK   qqqm  nasdaq-info:QQQM $263.11 2026-12-16 종가
 FAIL spmo yahoo:SPMO HTTPError: HTTP Error 429: Too Many Requests
-FAIL spmo nasdaq-info:SPMO ValueError: 종가 표시 없음(장중이거나 형식 변경)
-OK   spmo  nasdaq:SPMO $120.39 2026-12-15 종가
+OK   spmo  nasdaq-info:SPMO $123.77 2026-12-16 종가
 FAIL schd yahoo:SCHD HTTPError: HTTP Error 429: Too Many Requests
-FAIL schd nasdaq-info:SCHD ValueError: 종가 표시 없음(장중이거나 형식 변경)
-OK   schd  nasdaq:SCHD $33.04 2026-12-15 종가
+OK   schd  nasdaq-info:SCHD $33.18 2026-12-16 종가
 FAIL idev yahoo:IDEV HTTPError: HTTP Error 429: Too Many Requests
-FAIL idev nasdaq-info:IDEV ValueError: 종가 표시 없음(장중이거나 형식 변경)
-OK   idev  nasdaq:IDEV $82.62 2026-12-15 종가
+OK   idev  nasdaq-info:IDEV $82.47 2026-12-16 종가
 FAIL iemg yahoo:IEMG HTTPError: HTTP Error 429: Too Many Requests
-FAIL iemg nasdaq-info:IEMG ValueError: 종가 표시 없음(장중이거나 형식 변경)
-OK   iemg  nasdaq:IEMG $66.86 2026-12-15 종가
+OK   iemg  nasdaq-info:IEMG $68.10 2026-12-16 종가
 FAIL sgov yahoo:SGOV HTTPError: HTTP Error 429: Too Many Requests
-FAIL sgov nasdaq-info:SGOV ValueError: 종가 표시 없음(장중이거나 형식 변경)
-OK   sgov  nasdaq:SGOV $100.57 2026-12-15 종가
+OK   sgov  nasdaq-info:SGOV $100.58 2026-12-16 종가
 FAIL vglt yahoo:VGLT HTTPError: HTTP Error 429: Too Many Requests
-FAIL vglt nasdaq-info:VGLT ValueError: 종가 표시 없음(장중이거나 형식 변경)
-OK   vglt  nasdaq:VGLT $52.82 2026-12-15 종가
+OK   vglt  nasdaq-info:VGLT $52.40 2026-12-16 종가
 OK   gold  naver:M04020000 160,300원/g 2026-12-16 종가
 FAIL t500 yahoo:360750.KS HTTPError: HTTP Error 429: Too Many Requests
 OK   t500  naver:360750 23,220원 2026-12-16 종가
@@ -40,29 +32,21 @@ OK   kmom  naver:0137V0 9,175원 2026-12-16 종가
 FAIL ace yahoo:438100.KS HTTPError: HTTP Error 429: Too Many Requests
 OK   ace   naver:438100 14,035원 2026-12-16 종가
 FAIL dtcr yahoo:DTCR HTTPError: HTTP Error 429: Too Many Requests
-FAIL dtcr nasdaq-info:DTCR ValueError: 종가 표시 없음(장중이거나 형식 변경)
-OK   dtcr  nasdaq:DTCR $23.45 2026-12-15 종가
+OK   dtcr  nasdaq-info:DTCR $24.03 2026-12-16 종가
 FAIL grid yahoo:GRID HTTPError: HTTP Error 429: Too Many Requests
-FAIL grid nasdaq-info:GRID ValueError: 종가 표시 없음(장중이거나 형식 변경)
-OK   grid  nasdaq:GRID $149.76 2026-12-15 종가
+OK   grid  nasdaq-info:GRID $152.38 2026-12-16 종가
 FAIL ura yahoo:URA HTTPError: HTTP Error 429: Too Many Requests
-FAIL ura nasdaq-info:URA ValueError: 종가 표시 없음(장중이거나 형식 변경)
-OK   ura   nasdaq:URA $28.61 2026-12-15 종가
+OK   ura   nasdaq-info:URA $28.63 2026-12-16 종가
 FAIL fiw yahoo:FIW HTTPError: HTTP Error 429: Too Many Requests
-FAIL fiw nasdaq-info:FIW ValueError: 종가 표시 없음(장중이거나 형식 변경)
-OK   fiw   nasdaq:FIW $112.26 2026-12-15 종가
+OK   fiw   nasdaq-info:FIW $112.75 2026-12-16 종가
 FAIL botz yahoo:BOTZ HTTPError: HTTP Error 429: Too Many Requests
-FAIL botz nasdaq-info:BOTZ ValueError: 종가 표시 없음(장중이거나 형식 변경)
-OK   botz  nasdaq:BOTZ $29.34 2026-12-15 종가
+OK   botz  nasdaq-info:BOTZ $29.78 2026-12-16 종가
 FAIL ufo yahoo:UFO HTTPError: HTTP Error 429: Too Many Requests
-FAIL ufo nasdaq-info:UFO ValueError: 종가 표시 없음(장중이거나 형식 변경)
-OK   ufo   nasdaq:UFO $39.13 2026-12-15 종가
+OK   ufo   nasdaq-info:UFO $38.77 2026-12-16 종가
 FAIL cibr yahoo:CIBR HTTPError: HTTP Error 429: Too Many Requests
-FAIL cibr nasdaq-info:CIBR ValueError: 종가 표시 없음(장중이거나 형식 변경)
-OK   cibr  nasdaq:CIBR $106.77 2026-12-15 종가
+OK   cibr  nasdaq-info:CIBR $108.47 2026-12-16 종가
 FAIL qtum yahoo:QTUM HTTPError: HTTP Error 429: Too Many Requests
-FAIL qtum nasdaq-info:QTUM ValueError: 종가 표시 없음(장중이거나 형식 변경)
-OK   qtum  nasdaq:QTUM $121.40 2026-12-15 종가
-OK   btc   coinbase-24h $42,633.53 2026-12-17 03:10 KST 기준 (24시간 변동)
-OK   eth   coinbase-24h $1,316.10 2026-12-17 03:10 KST 기준 (24시간 변동)
--> prices/2026-12-17-evening.json ok=28/28
+OK   qtum  nasdaq-info:QTUM $124.70 2026-12-16 종가
+OK   btc   coinbase-24h $43,829.41 2026-12-17 06:14 KST 기준 (24시간 변동)
+OK   eth   coinbase-24h $1,350.17 2026-12-17 06:14 KST 기준 (24시간 변동)
+-> prices/2026-12-17.json ok=28/28

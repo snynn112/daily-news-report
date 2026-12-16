@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-16",
+  "edition": "evening",
+  "part": 1,
+  "generatedAt": "2026-12-16T14:33:43+09:00",
+  "sections": [
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "시진핑·트럼프 마이애미 만찬 2시간 반…중국 측 \"칩 협력 합의\", 대만 정책 불변 확인",
+              "title_orig": "Xi-Trump private dinner lasts 2½ hours; US, China agree on chip cooperation",
+              "update": true,
+              "summary": "아침 리포트 이후 15일 밤(현지) 도랄 만찬이 끝났고, 신화통신 발표에 따르면 두 정상은 '건설적 전략적 안정' 관계를 유지하기로 했으며 트럼프 대통령은 미국이 중국에 칩을 더 수출할 용의가 있고 양측이 칩 분야에서 협력하기로 했다고 밝혔다. 중국 측 발표는 트럼프가 대만 정책은 변함없고 대만 지도자의 구상과 행동을 지지하지 않는다고 말했다고 전했으며, 일본과 한반도 문제도 의견을 나눴다고 했다. 1월 10일 만료되는 무역휴전 연장 여부는 발표에 언급이 없었고 외교부는 회담 정보를 추후 공개하겠다고 밝혔다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-15",
+              "source": "신화통신(중국 측 발표)",
+              "links": [
+                {
+                  "outlet": "WION",
+                  "url": "https://www.wionews.com/world/xi-trump-private-dinner-lasts-2-hours-us-china-agree-on-chip-cooperation-1797397747710",
+                  "title": "Xi-Trump private dinner lasts 2½ hours; US, China agree on chip cooperation"
+                },
+                {
+                  "outlet": "JKN(재경일보)",
+                  "url": "https://news.jkn.co.kr/editions/english/post/1170133",
+                  "title": "Trump and Xi conclude dinner summit in Miami"
+                },
+                {
+                  "outlet": "신화망",
+                  "url": "https://www.news.cn/politics/leaders/20261216/b51109534d244e708bb92932a5710b8e/c.html",
+                  "title": "习近平出席美国总统特朗普举行的晚宴"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

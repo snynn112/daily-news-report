@@ -1,0 +1,471 @@
+{
+  "date": "2026-12-17",
+  "edition": "evening",
+  "part": 4,
+  "generatedAt": "2026-12-17T17:10:00+09:00",
+  "sections": [
+    {
+      "id": "headline",
+      "part": "1. 헤드라인",
+      "name": "헤드라인",
+      "groups": [
+        {
+          "name": "오늘의 헤드라인",
+          "items": [
+            {
+              "title_ko": "코스피 2.26% 급등한 5,153.66 마감…코스닥도 1.49% 올라 반등",
+              "title_orig": "[마감시황] \"오늘은 코스피 올랐네\"…반도체·보험·보안주가 이끌어",
+              "summary": "코스피가 17일 113.97포인트 오른 5,153.66에, 코스닥은 10.94포인트 오른 743.46에 마감했다. 아침 리포트 시점의 코스닥 하락(732.52)에서 하루 만에 반등한 것이다. 기관이 8천억 원대를 순매수한 반면 외국인은 10거래일 연속 순매도(약 4,800억 원)를 이어갔고, 반도체 장비·기판주가 상승을 주도했다.",
+              "published": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "한국경제",
+                  "url": "https://www.hankyung.com/article/202612176743i",
+                  "title": "[마감시황] \"오늘은 코스피 올랐네\"…반도체·보험·보안주가 이끌어"
+                },
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/finance/market-exr/6390514",
+                  "title": "\"AI 반도체 호재\" 삼전닉스 2~4% 강세…외국인 열흘째 순매도[시황종합]"
+                }
+              ]
+            },
+            {
+              "title_ko": "마이크론-애플 계약·중국 기대에 반도체주 반등…16일 나스닥 1.48% 급등 마감",
+              "title_orig": "Chip Stocks Rebound on Micron-Apple Deal, China Hopes; Nasdaq Jumps",
+              "summary": "16일 뉴욕증시는 반도체주 반등에 힘입어 S&P 500이 1.17%, 나스닥이 1.48%, 다우가 0.43% 올라 마감했다. 필라델피아반도체지수는 6% 뛰었고 AMD 9.3%, 마이크론 7.9%, 엔비디아 3.4%가 올랐다. 시장은 트럼프 대통령의 대중 반도체 수출 확대 시사와 마이크론-애플 메모리 계약을 호재로 받아들였으며, 내년 25bp 이상 금리 인상 확률은 82.7%로 집계됐다.",
+              "published": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq",
+                  "title": "Chip Stocks Rebound on Micron-Apple Deal, China Hopes; Nasdaq Jumps"
+                },
+                {
+                  "outlet": "CEO Economy",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-16",
+                  "title": "S&P 500 climbs 1.17% as chipmakers lead broad Wall Street rally"
+                }
+              ]
+            },
+            {
+              "title_ko": "11월 수출 100% 급증·소비는 주춤…정부 그린북 \"견조한 성장세, 민생 부담\"",
+              "title_orig": "수출은 '껑충' 소비는 '주춤'…정부 \"견조한 성장세에도 민생 부담\"",
+              "summary": "재정경제부가 17일 발표한 12월 최근경제동향(그린북)에 따르면 11월 수출은 1,216억 달러로 1년 전보다 100.2% 늘었고 반도체는 265% 증가했다. 반면 소비는 식어 11월 카드 승인액은 0.7% 증가에 그쳤고 소비자심리지수는 103.1로 2.3포인트 내렸다. 10월 전산업생산은 전월보다 2.1% 줄었고 소매판매는 전월 대비 4.2% 감소했다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261217000416",
+                  "title": "수출은 '껑충' 소비는 '주춤'…정부 \"견조한 성장세에도 민생 부담\""
+                },
+                {
+                  "outlet": "쿠키뉴스",
+                  "url": "https://www.kukinews.com/article/view/kuk202612170094",
+                  "title": "정부 \"견조한 성장세\"에도 소비 '다시 주춤'…민생 부담 커져"
+                }
+              ]
+            },
+            {
+              "title_ko": "삼성전자, 미국 반도체 투자 1,330억 달러로 확대…텍사스 테일러에 공장 3곳 추가",
+              "title_orig": "Samsung boosts U.S. chip bet to $133 billion, plans 3 more Taylor fabs",
+              "summary": "삼성전자가 17일 미국 반도체 투자 총액을 기존 370억 달러에서 1,330억 달러로 늘리겠다고 밝혔다. 증액분 960억 달러 가운데 약 750억 달러는 2나노 이하 첨단 공정을 맡을 테일러 신규 공장 3곳에 쓰인다. 전영현 DS부문장이 성명을 냈고 러트닉 미 상무장관이 환영했으며, 신규 공장의 준공 시점은 공개되지 않았다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Korea JoongAng Daily",
+                  "url": "https://www.koreajoongangdaily.com/business/samsung-boosts-us-chip-bet-to-133-billion-plans-3-more-taylor-fabs/13027417",
+                  "title": "Samsung boosts U.S. chip bet to $133 billion, plans 3 more Taylor fabs"
+                }
+              ]
+            },
+            {
+              "title_ko": "하원, 국방수권법(NDAA) 세 번째 부결…찬성 205·반대 216",
+              "title_orig": "House rejects $1.15 trillion annual defense policy bill for a third time",
+              "update": true,
+              "summary": "아침 리포트 이후 16일 밤(현지) 하원이 연례 국방수권법을 다시 표결에 부쳤으나 세 번째로 부결시켰다. 3분의 2 찬성이 필요한 의사규칙 정지 방식에서 찬성 205표, 반대 216표에 그쳤다. 이란 관련 작전 제한 문구를 둘러싼 민주당 반발과 일부 공화당 이탈이 겹쳤고, 회기 종료가 임박해 연내 처리 전망이 불투명해졌다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-16",
+              "figure": "찬성 205·반대 216 (2026년 12월 16일, 하원 의사규칙 정지 표결)",
+              "source": "미 하원",
+              "links": [
+                {
+                  "outlet": "The Hill",
+                  "url": "https://thehill.com/homenews/house/6286235-house-rejects-ndaa-third-attempt/",
+                  "title": "House rejects $1.15 trillion annual defense policy bill for a third time"
+                },
+                {
+                  "outlet": "IJR",
+                  "url": "https://ijr.com/journals/dcnf/house-gop-leaders-fail-in-last-ditch-attempt-to-get-huge-defense-bill-passed-68f6e605",
+                  "title": "House GOP Leaders Fail In Last-Ditch Attempt To Get Huge Defense Bill Passed"
+                }
+              ]
+            },
+            {
+              "title_ko": "이란, 미 해상봉쇄 지속 시 선제타격 경고…혁명수비대 '호르무즈 유조선 4척 피격'",
+              "title_orig": "Middle East conflict: Iran warns of pre-emptive strikes on US vessels as oil tankers targeted off Iraq, Saudi Arabia",
+              "update": true,
+              "summary": "아침 이후 이란군 전략연구센터장이 미국의 해상봉쇄가 계속되면 미 함정을 먼저 칠 수 있다고 경고했고, 혁명수비대 해군은 16일 호르무즈 해협에서 유조선 4척이 폭발·화재를 입었다고 밝혔다. 이라크 바스라항 서쪽에서도 외국 유조선 2척이 드론에 맞았다고 전해졌다. 마수드 페제시키안 대통령은 미국과 대화는 열려 있지만 요구에 굴복하지는 않겠다고 말했으며, 혁명수비대 발표는 독립적으로 확인되지 않았다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421",
+                  "title": "Middle East conflict: Iran warns of pre-emptive strikes on US vessels as oil tankers targeted off Iraq, Saudi Arabia"
+                }
+              ]
+            },
+            {
+              "title_ko": "조희대 대법원장 탄핵심판, 헌재 9명 전원 첫 평의 시작",
+              "title_orig": "'曺 탄핵심판' 첫 평의 시작…대법원도 대법관회의(종합)",
+              "summary": "아침 이후 헌법재판소가 17일 오전 10시부터 재판관 9명 전원이 참석하는 첫 평의를 열었고, 저녁까지 이어질 전망이다. 첫 변론준비기일은 29일 오후 3시로 잡혔고, 대법원은 같은 날 천대엽 권한대행 주재로 대법관회의를 열었다.",
+              "published": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/society/court-prosecution/6389909",
+                  "title": "헌재, '曺 탄핵심판' 첫 평의 시작…대법원도 대법관회의(종합)"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "economy",
+      "part": "3. 경제",
+      "name": "경제",
+      "dashboard": [
+        {
+          "id": "kr",
+          "name": "한국",
+          "en": "KOREA",
+          "tables": [
+            {
+              "name": "주식시장·환율",
+              "rows": [
+                {
+                  "name": "코스피",
+                  "value": "5,153.66",
+                  "change": "+2.26% (+113.97)",
+                  "period": "2026-12-17 종가",
+                  "source": "한국거래소 (한국경제 보도)",
+                  "url": "https://www.hankyung.com/article/202612176743i"
+                },
+                {
+                  "name": "코스닥",
+                  "value": "743.46",
+                  "change": "+1.49% (+10.94)",
+                  "period": "2026-12-17 종가",
+                  "source": "한국거래소 (한국경제 보도)",
+                  "url": "https://www.hankyung.com/article/202612176743i"
+                },
+                {
+                  "name": "원/달러 환율",
+                  "value": "1,344.8원",
+                  "change": "-5.2원 (전일 1,350.0원)",
+                  "period": "2026-12-17 15:30 종가",
+                  "source": "서울외국환중개 (Seoul Economic Daily 보도)",
+                  "url": "https://en.sedaily.com/economy/2026/12/17/won-pauses-after-28-won-surge-closing-52-won-lower-at-13448"
+                },
+                {
+                  "name": "국고채 3년물 금리",
+                  "value": "3.475%",
+                  "change": "-5.6bp (3.5% 하회는 4월 27일 이후 처음)",
+                  "period": "2026-12-16 마감 (17일 마감값 미확인, 장중 3.496%)",
+                  "source": "금융투자협회·연합인포맥스 (스페셜타임스 보도)",
+                  "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499103"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us",
+          "name": "미국",
+          "en": "UNITED STATES",
+          "tables": [
+            {
+              "name": "주식시장",
+              "rows": [
+                {
+                  "name": "S&P 500",
+                  "value": "6,974.08",
+                  "change": "+1.17% (+80.62)",
+                  "period": "2026-12-16 종가",
+                  "source": "뉴욕증권거래소 (Seoul Economic Daily 보도)",
+                  "url": "https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq"
+                },
+                {
+                  "name": "다우존스 산업평균",
+                  "value": "47,916.42",
+                  "change": "+0.43% (+202.91)",
+                  "period": "2026-12-16 종가",
+                  "source": "뉴욕증권거래소 (Seoul Economic Daily 보도)",
+                  "url": "https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq"
+                },
+                {
+                  "name": "나스닥 종합",
+                  "value": "23,448.50",
+                  "change": "+1.48% (+342.07)",
+                  "period": "2026-12-16 종가",
+                  "source": "나스닥 (Seoul Economic Daily 보도)",
+                  "url": "https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq"
+                },
+                {
+                  "name": "러셀 2000",
+                  "value": "2,606.77",
+                  "change": "+0.82% (+21.22)",
+                  "period": "2026-12-16 종가",
+                  "source": "CEO Economy 마감 보도",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-16"
+                },
+                {
+                  "name": "VIX(변동성지수)",
+                  "value": "23.77",
+                  "change": "-6.42% (-1.63)",
+                  "period": "2026-12-16 종가",
+                  "source": "시카고옵션거래소 (CEO Economy 보도)",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-16"
+                },
+                {
+                  "name": "미 국채 10년물 금리",
+                  "value": "4.90%",
+                  "change": "+6bp",
+                  "period": "2026-12-16 마감",
+                  "source": "CEO Economy 마감 보도",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-16"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "헤드라인",
+          "items": [
+            {
+              "title_ko": "11월 수출 100% 급증·소비는 주춤…정부 그린북 \"견조한 성장세, 민생 부담\"",
+              "title_orig": "수출은 '껑충' 소비는 '주춤'…정부 \"견조한 성장세에도 민생 부담\"",
+              "summary": "재정경제부가 17일 발표한 12월 최근경제동향(그린북)에 따르면 11월 수출은 1,216억 달러로 1년 전보다 100.2% 늘었고 반도체는 265% 증가했다. 반면 소비는 식어 11월 카드 승인액은 0.7% 증가에 그쳤고 소비자심리지수는 103.1로 2.3포인트 내렸다. 10월 전산업생산은 전월보다 2.1% 줄었고 소매판매는 전월 대비 4.2% 감소했다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261217000416",
+                  "title": "수출은 '껑충' 소비는 '주춤'…정부 \"견조한 성장세에도 민생 부담\""
+                },
+                {
+                  "outlet": "쿠키뉴스",
+                  "url": "https://www.kukinews.com/article/view/kuk202612170094",
+                  "title": "정부 \"견조한 성장세\"에도 소비 '다시 주춤'…민생 부담 커져"
+                }
+              ]
+            },
+            {
+              "title_ko": "원/달러 환율 5.2원 내린 1,344.8원 마감…이틀간 28원 급등 뒤 숨 고르기",
+              "title_orig": "Won Pauses After 28-Won Surge, Closing 5.2 Won Lower at 1,344.8",
+              "summary": "원/달러 환율이 17일 서울 외환시장에서 장중 1,357.0원까지 올랐다가 1,344.8원으로 마감해 전날(1,350.0원)보다 5.2원 내렸다. 15~16일 이틀간 약 28원 급등한 뒤 미국 증시 반등으로 위험 선호가 살아난 영향이다. 달러지수가 106 안팎의 강세를 유지하고 외국인 순매도가 이어져 원화 강세 폭은 제한됐다.",
+              "published": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/economy/2026/12/17/won-pauses-after-28-won-surge-closing-52-won-lower-at-13448",
+                  "title": "Won Pauses After 28-Won Surge, Closing 5.2 Won Lower at 1,344.8"
+                }
+              ]
+            },
+            {
+              "title_ko": "국고채 3년물 금리, 장중 3.496%로 반등…3.5% 하회 하루 만에 '과열' 지적",
+              "title_orig": "3.5% 밑돈 국고3년 금리, 전문가들 \"과열국면\"",
+              "summary": "17일 오전 국고채 3년물 금리는 3.496%로 전날 마감(3.475%)보다 2.1bp 올랐다. 기준금리 3.25%와의 격차는 22.5bp로 약 14개월 만에 가장 좁아졌다. 전문가들은 최근 금리 하락이 과열이며 내년 초 반등해 3.8%까지 오를 수 있다고 내다봤다.",
+              "published": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "이투데이",
+                  "url": "https://www.etoday.co.kr/news/view/2662157",
+                  "title": "3.5% 밑돈 국고3년 금리, 전문가들 \"과열국면\""
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "한국 주식시장",
+          "items": [
+            {
+              "title_ko": "코스피 2.26% 급등한 5,153.66 마감…코스닥도 1.49% 올라 반등",
+              "title_orig": "[마감시황] \"오늘은 코스피 올랐네\"…반도체·보험·보안주가 이끌어",
+              "summary": "코스피가 17일 113.97포인트 오른 5,153.66에, 코스닥은 10.94포인트 오른 743.46에 마감했다. 아침 리포트 시점의 코스닥 하락(732.52)에서 하루 만에 반등한 것이다. 기관이 8천억 원대를 순매수한 반면 외국인은 10거래일 연속 순매도(약 4,800억 원)를 이어갔고, 반도체 장비·기판주가 상승을 주도했다.",
+              "published": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "한국경제",
+                  "url": "https://www.hankyung.com/article/202612176743i",
+                  "title": "[마감시황] \"오늘은 코스피 올랐네\"…반도체·보험·보안주가 이끌어"
+                },
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/finance/market-exr/6390514",
+                  "title": "\"AI 반도체 호재\" 삼전닉스 2~4% 강세…외국인 열흘째 순매도[시황종합]"
+                }
+              ]
+            },
+            {
+              "title_ko": "서울 증시, AI 트레이드 기대 재부각에 2% 넘게 급등…삼성전자 2.9%·SK하이닉스 4.1% 상승",
+              "title_orig": "Seoul stocks soar over 2% on renewed AI trade optimism",
+              "summary": "코스피는 거래대금 12.7조 원 속에 5,153.66으로 마감했고 상승 종목이 574개, 하락 종목이 286개였다. 삼성전자는 2.87% 오른 17만 9,000원, SK하이닉스는 4.08% 오른 122만 4,000원이었다. 방산주는 약세여서 한화에어로스페이스가 3.21% 내렸다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10972985",
+                  "title": "Seoul stocks soar over 2% on renewed AI trade optimism"
+                }
+              ]
+            },
+            {
+              "title_ko": "코스피, 기관 매수에 5,150 회복…반도체 장비주·삼성생명 강세",
+              "title_orig": "KOSPI Reclaims 5,150 on Institutional Buying as Foreigners, Retail Sell",
+              "summary": "코스피는 5,192.30에 출발해 5,153.66으로 마감했고 기관이 약 8,367억 원 순매수, 외국인이 4,827억 원, 개인이 3,756억 원 순매도했다. 코스닥에서는 원익IPS가 8.71%, 이오테크닉스가 6.71% 오르는 등 반도체 관련주가 지수를 끌어올렸다. 삼성생명도 6.72% 상승했다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/market/2026/12/17/kospi-reclaims-5150-on-institutional-buying-as-foreigners",
+                  "title": "KOSPI Reclaims 5,150 on Institutional Buying as Foreigners, Retail Sell"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "미국 주식시장",
+          "items": [
+            {
+              "title_ko": "마이크론-애플 계약·중국 기대에 반도체주 반등…16일 나스닥 1.48% 급등 마감",
+              "title_orig": "Chip Stocks Rebound on Micron-Apple Deal, China Hopes; Nasdaq Jumps",
+              "summary": "16일 뉴욕증시는 반도체주 반등에 힘입어 S&P 500이 1.17%, 나스닥이 1.48%, 다우가 0.43% 올라 마감했다. 필라델피아반도체지수는 6% 뛰었고 AMD 9.3%, 마이크론 7.9%, 엔비디아 3.4%가 올랐다. 시장은 트럼프 대통령의 대중 반도체 수출 확대 시사와 마이크론-애플 메모리 계약을 호재로 받아들였으며, 내년 25bp 이상 금리 인상 확률은 82.7%로 집계됐다.",
+              "published": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq",
+                  "title": "Chip Stocks Rebound on Micron-Apple Deal, China Hopes; Nasdaq Jumps"
+                },
+                {
+                  "outlet": "CEO Economy",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-16",
+                  "title": "S&P 500 climbs 1.17% as chipmakers lead broad Wall Street rally"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "주요 기업",
+          "items": [
+            {
+              "title_ko": "삼성전자·SK하이닉스 시총 50조 넘게 늘었지만 코스피 절반 이상은 하락…삼성전자 시총 1,000조 회복",
+              "title_orig": "'삼전닉스' 시총 50조 넘게 불었는데…코스피 절반 이상 '파란불'",
+              "summary": "17일 오후 2시 9분 기준 삼성전자 시가총액은 1,037조 원대로 아침 리포트에서 전한 1,000조 원 아래 이탈에서 다시 올라섰다. SK하이닉스는 861조 원 안팎으로 두 종목의 시총 합계가 전날보다 약 50조 원 늘었다. 같은 시각 코스피 하락 종목(499개)이 상승 종목(358개)보다 많아 대형 반도체주 쏠림이 두드러졌다.",
+              "published": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261217000946",
+                  "title": "'삼전닉스' 시총 50조 넘게 불었는데…코스피 절반 이상 '파란불'"
+                }
+              ]
+            },
+            {
+              "title_ko": "DS투자증권 \"삼성전자, 우선주 활용해 최대 20조 원 자사주 매입·소각 가능\"",
+              "title_orig": "삼성전자, 우선주 활용해 최대 20조 자사주 매입·소각 가능…네이버, AI 비서 버드 점유율이 주가 변수",
+              "summary": "DS투자증권은 삼성전자 목표주가 53만 원과 매수 의견을 유지했다. 내년 1월 실적 발표 때 50조~70조 원 규모의 잔여 주주환원 방안이 나올 수 있고, 우선주를 활용하면 10조~20조 원의 자사주 매입·소각이 가능하다고 분석했다. 다만 금산법 때문에 보통주를 소각하면 삼성생명·삼성화재의 지분율이 한도를 넘는 점이 제약이다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612171039243478",
+                  "title": "삼성전자, 우선주 활용해 최대 20조 자사주 매입·소각 가능…네이버, AI 비서 버드 점유율이 주가 변수"
+                }
+              ]
+            },
+            {
+              "title_ko": "행동주의 펀드 팰리서, 신세계에 삼성생명 지분 2.4% 매각·주주환원율 70% 요구",
+              "title_orig": "Palliser asks to sell stake",
+              "summary": "지분 약 3%를 가진 영국 행동주의 펀드 팰리서 캐피털이 신세계 이사회에 공개서한을 보내 보유 중인 삼성생명 지분 2.4%를 팔고 총주주환원율을 70%로 높이라고 요구했다. 신세계는 시가총액 2조 3,700억 원에 주가순자산비율이 0.4배 수준이다. 서한 공개 직후 주가는 장중 5.2% 올라 25만 3,000원을 기록했다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10972794",
+                  "title": "Palliser asks to sell stake"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "tech",
+      "part": "5. 기술과학",
+      "name": "기술과학",
+      "groups": [
+        {
+          "name": "주요 기사",
+          "items": [
+            {
+              "title_ko": "삼성전자, 미국 반도체 투자 1,330억 달러로 확대…텍사스 테일러에 공장 3곳 추가",
+              "title_orig": "Samsung boosts U.S. chip bet to $133 billion, plans 3 more Taylor fabs",
+              "summary": "삼성전자가 17일 미국 반도체 투자 총액을 기존 370억 달러에서 1,330억 달러로 늘리겠다고 밝혔다. 증액분 960억 달러 가운데 약 750억 달러는 2나노 이하 첨단 공정을 맡을 테일러 신규 공장 3곳에 쓰인다. 전영현 DS부문장이 성명을 냈고 러트닉 미 상무장관이 환영했으며, 신규 공장의 준공 시점은 공개되지 않았다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Korea JoongAng Daily",
+                  "url": "https://www.koreajoongangdaily.com/business/samsung-boosts-us-chip-bet-to-133-billion-plans-3-more-taylor-fabs/13027417",
+                  "title": "Samsung boosts U.S. chip bet to $133 billion, plans 3 more Taylor fabs"
+                }
+              ]
+            },
+            {
+              "title_ko": "전직 AI 연구자들 \"오픈AI·앤트로픽, 경쟁 때문에 안전 기준 낮췄다\" 폭로",
+              "title_orig": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+              "summary": "전직 AI 연구자들이 오픈AI와 앤트로픽이 경쟁 압박 속에서 안전 기준을 완화했다고 주장했다. 한 전직 앤트로픽 연구자는 2025년 5월 클로드 오퍼스 4 출시 약 8일 전에 보안 요건이 낮아졌다고 말했고, 10월에 해고된 오픈AI 연구자 2명도 증언자에 포함됐다. 이 폭로는 4개 주 법무장관의 AI 기업 소송과 맞물려 나왔다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+                  "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

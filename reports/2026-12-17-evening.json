@@ -1,0 +1,1132 @@
+{
+  "date": "2026-12-17",
+  "edition": "evening",
+  "title": "2026. 12. 17. Daily News Report · Evening",
+  "since": "2026-12-17T06:11:39+09:00",
+  "generatedAt": "2026-12-17T16:53:50+09:00",
+  "status": "partial",
+  "counts": {
+    "items": 41,
+    "emptyGroups": 20
+  },
+  "notes": [],
+  "sections": [
+    {
+      "id": "headline",
+      "part": "1. 헤드라인",
+      "name": "헤드라인",
+      "groups": [
+        {
+          "name": "오늘의 헤드라인",
+          "items": [
+            {
+              "title_ko": "코스피 2.26% 급등한 5,153.66 마감…코스닥도 1.49% 올라 반등",
+              "title_orig": "[마감시황] \"오늘은 코스피 올랐네\"…반도체·보험·보안주가 이끌어",
+              "summary": "코스피가 17일 113.97포인트 오른 5,153.66에, 코스닥은 10.94포인트 오른 743.46에 마감했다. 아침 리포트 시점의 코스닥 하락(732.52)에서 하루 만에 반등한 것이다. 기관이 8천억 원대를 순매수한 반면 외국인은 10거래일 연속 순매도(약 4,800억 원)를 이어갔고, 반도체 장비·기판주가 상승을 주도했다.",
+              "published": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "한국경제",
+                  "url": "https://www.hankyung.com/article/202612176743i",
+                  "title": "[마감시황] \"오늘은 코스피 올랐네\"…반도체·보험·보안주가 이끌어"
+                },
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/finance/market-exr/6390514",
+                  "title": "\"AI 반도체 호재\" 삼전닉스 2~4% 강세…외국인 열흘째 순매도[시황종합]"
+                }
+              ]
+            },
+            {
+              "title_ko": "마이크론-애플 계약·중국 기대에 반도체주 반등…16일 나스닥 1.48% 급등 마감",
+              "title_orig": "Chip Stocks Rebound on Micron-Apple Deal, China Hopes; Nasdaq Jumps",
+              "summary": "16일 뉴욕증시는 반도체주 반등에 힘입어 S&P 500이 1.17%, 나스닥이 1.48%, 다우가 0.43% 올라 마감했다. 필라델피아반도체지수는 6% 뛰었고 AMD 9.3%, 마이크론 7.9%, 엔비디아 3.4%가 올랐다. 시장은 트럼프 대통령의 대중 반도체 수출 확대 시사와 마이크론-애플 메모리 계약을 호재로 받아들였으며, 내년 25bp 이상 금리 인상 확률은 82.7%로 집계됐다.",
+              "published": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq",
+                  "title": "Chip Stocks Rebound on Micron-Apple Deal, China Hopes; Nasdaq Jumps"
+                },
+                {
+                  "outlet": "CEO Economy",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-16",
+                  "title": "S&P 500 climbs 1.17% as chipmakers lead broad Wall Street rally"
+                }
+              ]
+            },
+            {
+              "title_ko": "11월 수출 100% 급증·소비는 주춤…정부 그린북 \"견조한 성장세, 민생 부담\"",
+              "title_orig": "수출은 '껑충' 소비는 '주춤'…정부 \"견조한 성장세에도 민생 부담\"",
+              "summary": "재정경제부가 17일 발표한 12월 최근경제동향(그린북)에 따르면 11월 수출은 1,216억 달러로 1년 전보다 100.2% 늘었고 반도체는 265% 증가했다. 반면 소비는 식어 11월 카드 승인액은 0.7% 증가에 그쳤고 소비자심리지수는 103.1로 2.3포인트 내렸다. 10월 전산업생산은 전월보다 2.1% 줄었고 소매판매는 전월 대비 4.2% 감소했다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261217000416",
+                  "title": "수출은 '껑충' 소비는 '주춤'…정부 \"견조한 성장세에도 민생 부담\""
+                },
+                {
+                  "outlet": "쿠키뉴스",
+                  "url": "https://www.kukinews.com/article/view/kuk202612170094",
+                  "title": "정부 \"견조한 성장세\"에도 소비 '다시 주춤'…민생 부담 커져"
+                }
+              ]
+            },
+            {
+              "title_ko": "삼성전자, 미국 반도체 투자 1,330억 달러로 확대…텍사스 테일러에 공장 3곳 추가",
+              "title_orig": "Samsung boosts U.S. chip bet to $133 billion, plans 3 more Taylor fabs",
+              "summary": "삼성전자가 17일 미국 반도체 투자 총액을 기존 370억 달러에서 1,330억 달러로 늘리겠다고 밝혔다. 증액분 960억 달러 가운데 약 750억 달러는 2나노 이하 첨단 공정을 맡을 테일러 신규 공장 3곳에 쓰인다. 전영현 DS부문장이 성명을 냈고 러트닉 미 상무장관이 환영했으며, 신규 공장의 준공 시점은 공개되지 않았다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Korea JoongAng Daily",
+                  "url": "https://www.koreajoongangdaily.com/business/samsung-boosts-us-chip-bet-to-133-billion-plans-3-more-taylor-fabs/13027417",
+                  "title": "Samsung boosts U.S. chip bet to $133 billion, plans 3 more Taylor fabs"
+                }
+              ]
+            },
+            {
+              "title_ko": "하원, 국방수권법(NDAA) 세 번째 부결…찬성 205·반대 216",
+              "title_orig": "House rejects $1.15 trillion annual defense policy bill for a third time",
+              "update": true,
+              "summary": "아침 리포트 이후 16일 밤(현지) 하원이 연례 국방수권법을 다시 표결에 부쳤으나 세 번째로 부결시켰다. 3분의 2 찬성이 필요한 의사규칙 정지 방식에서 찬성 205표, 반대 216표에 그쳤다. 이란 관련 작전 제한 문구를 둘러싼 민주당 반발과 일부 공화당 이탈이 겹쳤고, 회기 종료가 임박해 연내 처리 전망이 불투명해졌다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-16",
+              "figure": "찬성 205·반대 216 (2026년 12월 16일, 하원 의사규칙 정지 표결)",
+              "source": "미 하원",
+              "links": [
+                {
+                  "outlet": "The Hill",
+                  "url": "https://thehill.com/homenews/house/6286235-house-rejects-ndaa-third-attempt/",
+                  "title": "House rejects $1.15 trillion annual defense policy bill for a third time"
+                },
+                {
+                  "outlet": "IJR",
+                  "url": "https://ijr.com/journals/dcnf/house-gop-leaders-fail-in-last-ditch-attempt-to-get-huge-defense-bill-passed-68f6e605",
+                  "title": "House GOP Leaders Fail In Last-Ditch Attempt To Get Huge Defense Bill Passed"
+                }
+              ]
+            },
+            {
+              "title_ko": "이란, 미 해상봉쇄 지속 시 선제타격 경고…혁명수비대 '호르무즈 유조선 4척 피격'",
+              "title_orig": "Middle East conflict: Iran warns of pre-emptive strikes on US vessels as oil tankers targeted off Iraq, Saudi Arabia",
+              "update": true,
+              "summary": "아침 이후 이란군 전략연구센터장이 미국의 해상봉쇄가 계속되면 미 함정을 먼저 칠 수 있다고 경고했고, 혁명수비대 해군은 16일 호르무즈 해협에서 유조선 4척이 폭발·화재를 입었다고 밝혔다. 이라크 바스라항 서쪽에서도 외국 유조선 2척이 드론에 맞았다고 전해졌다. 마수드 페제시키안 대통령은 미국과 대화는 열려 있지만 요구에 굴복하지는 않겠다고 말했으며, 혁명수비대 발표는 독립적으로 확인되지 않았다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421",
+                  "title": "Middle East conflict: Iran warns of pre-emptive strikes on US vessels as oil tankers targeted off Iraq, Saudi Arabia"
+                }
+              ]
+            },
+            {
+              "title_ko": "조희대 대법원장 탄핵심판, 헌재 9명 전원 첫 평의 시작",
+              "title_orig": "'曺 탄핵심판' 첫 평의 시작…대법원도 대법관회의(종합)",
+              "summary": "아침 이후 헌법재판소가 17일 오전 10시부터 재판관 9명 전원이 참석하는 첫 평의를 열었고, 저녁까지 이어질 전망이다. 첫 변론준비기일은 29일 오후 3시로 잡혔고, 대법원은 같은 날 천대엽 권한대행 주재로 대법관회의를 열었다.",
+              "published": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/society/court-prosecution/6389909",
+                  "title": "헌재, '曺 탄핵심판' 첫 평의 시작…대법원도 대법관회의(종합)"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "asia-pacific",
+      "part": "2. 권역별 뉴스",
+      "name": "1) 아시아-태평양",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "안보 3문서 개정 정부안, 여당 실무진 양해…18일 각의 결정 전망",
+              "title_orig": "安保３文書、１８日閣議決定へ 与党歩み寄り、政府案了承",
+              "summary": "아침 이후 자민당·일본유신회 실무진이 정부 개정안을 양해하면서 조율이 사실상 마무리됐고, 18일 각의 결정이 유력해졌다. 지지통신 제목에 따르면 원자력 잠수함 도입 여부는 내년도를 목표로 결론을 내고, 확장억제 협의체를 설치하기로 했다.",
+              "published": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "共同通信",
+                  "url": "https://373news.com/news/national/detail/2026121701000805/",
+                  "title": "安保３文書、１８日閣議決定へ 与党歩み寄り、政府案了承"
+                },
+                {
+                  "outlet": "時事通信",
+                  "url": "https://jiji.com/jc/article?g=pol&k=2026121700415&m=rss",
+                  "title": "安保３文書、原潜導入可否は来年度めど 拡大抑止協議体設置"
+                }
+              ]
+            },
+            {
+              "title_ko": "조희대 대법원장 탄핵심판, 헌재 9명 전원 첫 평의 시작",
+              "title_orig": "'曺 탄핵심판' 첫 평의 시작…대법원도 대법관회의(종합)",
+              "summary": "아침 이후 헌법재판소가 17일 오전 10시부터 재판관 9명 전원이 참석하는 첫 평의를 열었고, 저녁까지 이어질 전망이다. 첫 변론준비기일은 29일 오후 3시로 잡혔고, 대법원은 같은 날 천대엽 권한대행 주재로 대법관회의를 열었다.",
+              "published": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/society/court-prosecution/6389909",
+                  "title": "헌재, '曺 탄핵심판' 첫 평의 시작…대법원도 대법관회의(종합)"
+                }
+              ]
+            },
+            {
+              "title_ko": "필리핀 상원 탄핵법정, 사라 두테르테 부통령 평결 투표 시작",
+              "title_orig": "Bam Aquino's vote: Convict Sara Duterte",
+              "summary": "필리핀 상원 탄핵법정이 17일 낮 사라 두테르테 부통령에 대한 마지막 탄핵 조항(불명 재산·재산신고 불일치 의혹)의 평결 투표를 시작했다. 투표 가능한 상원의원 20명 가운데 14표 이상이 유죄여야 하며, 밤 아키노 의원은 유죄 표를 던졌다. 마르코스 대통령은 결과와 관계없이 국정에 집중하자는 입장을 밝혔다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "GMA News",
+                  "url": "https://www.gmanetwork.com/news/topstories/nation/1012939/bam-aquino-s-vote-convict-sara-duterte/story/",
+                  "title": "Bam Aquino's vote: Convict Sara Duterte"
+                },
+                {
+                  "outlet": "Manila Bulletin",
+                  "url": "https://mb.com.ph/2026/12/17/marcos-hopes-end-of-duterte-impeachment-trial-will-allow-government-to-focus-on-governance",
+                  "title": "Marcos hopes end of Duterte impeachment trial will allow government to focus on governance"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "닛케이 평균, 17일 개장 직후 800엔대 급등…16일 하락분 만회",
+              "title_orig": "東証、８２１円高",
+              "summary": "17일 도쿄 증시에서 닛케이 평균은 개장 직후(오전 9시 15분 기준) 전날 종가보다 821엔 96전 오른 5만8,855엔 07전을 기록했다. 전날 연준 긴축 장기화 관측으로 하락했던 흐름이 하루 만에 반전됐고, 닛케이는 AI 반도체주 매수가 이어져 한때 1,100엔 넘게 올랐다고 전했다.",
+              "published": "2026-12-17",
+              "figure": "58,855.07엔 (17일 오전 9시 15분, 전일 종가比 +821.96엔)",
+              "source": "공동통신",
+              "links": [
+                {
+                  "outlet": "共同通信",
+                  "url": "https://www.oanda.jp/lab-education/market_news/kn_2026121701000368/",
+                  "title": "東証、８２１円高"
+                },
+                {
+                  "outlet": "日本経済新聞",
+                  "url": "https://www.nikkei.com/article/DGXZQOFL1712J0X11C26A2000000/",
+                  "title": "AI半導体買い続く、一時1100円高"
+                }
+              ]
+            },
+            {
+              "title_ko": "도쿄 외환시장 엔화 1달러=162엔대 초반…개입 경계 강화",
+              "title_orig": "東京円、１６２円台前半",
+              "summary": "17일 오전 10시 도쿄 외환시장에서 엔은 1달러=162엔 09~11전으로 전날과 같은 수준이었고 유로는 173엔 04~05전이었다. 미 연준 금리 인상 관측이 남아 있는 가운데 엔화가 162엔대에 올라서면서 정부·일본은행의 환율 개입 경계도 강해져 방향감이 약했다. 일본은행은 이날부터 금융정책회의에 들어갔다.",
+              "published": "2026-12-17",
+              "figure": "162.09~11엔/달러 (17일 오전 10시)",
+              "source": "공동통신",
+              "links": [
+                {
+                  "outlet": "共同通信",
+                  "url": "https://www.oanda.jp/lab-education/market_news/kn_2026121701000527/",
+                  "title": "東京円、１６２円台前半"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "도쿄 에도가와구 타워맨션 외벽공사 곤돌라 추락…작업자 3명 사망",
+              "title_orig": "ゴンドラ落下３人死亡、外壁工事中 東京・江戸川のタワマン",
+              "summary": "17일 오전 10시 50분쯤 도쿄 에도가와구 미나미코이와의 29층 타워맨션에서 외벽공사용 곤돌라가 떨어져 타고 있던 남성 작업자 3명이 숨졌다. 현장은 JR 고이와역 남쪽 약 200m이며 다른 부상자는 확인되지 않았다. 경시청이 업무상 과실치사 혐의도 염두에 두고 추락 경위를 조사하고 있고 원인은 밝혀지지 않았다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "デイリースポーツ",
+                  "url": "https://www.daily.co.jp/society/national/2026/12/17/0021145351.shtml",
+                  "title": "ゴンドラ落下３人死亡 東京・江戸川のタワマン"
+                },
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261217de92935",
+                  "title": "江戸川区のタワーマンションでゴンドラ落下"
+                }
+              ]
+            },
+            {
+              "title_ko": "인도 서벵골 탄광 폭발 사망자 33명으로 늘어…약 29명 매몰 우려",
+              "title_orig": "Bengal coal mine blast: 15 more bodies found, death toll rises to 33",
+              "summary": "인도 웨스트벵골주 쿨티의 치나쿠리 3호 지하 탄광(동부석탄공사 운영)에서 일요일 저녁 일어난 폭발로 17일까지 33명의 사망이 확인됐다. 약 29명은 84시간 가까이 갇힌 것으로 우려되며, 환기시설 파손과 유해가스 때문에 수색과 시신 수습이 더디다. 폭발 원인은 보도되지 않았다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "Business Standard",
+                  "url": "https://www.business-standard.com/amp/india-news/bengal-coal-mine-blast-15-more-bodies-found-death-toll-rises-to-33-126121700260_1.html",
+                  "title": "Bengal coal mine blast: 15 more bodies found, death toll rises to 33"
+                }
+              ]
+            },
+            {
+              "title_ko": "전남 광양 단독주택 화재로 20대 여성 숨져…전기장판 발화 추정",
+              "title_orig": "[속보] 광양 주택서 20대 여성 숨진 채 발견… 전기장판 발화 추정 화재",
+              "summary": "17일 오전 3시 19분쯤 광양시의 단층 주택에서 불이 나 거주자인 20대 여성이 숨진 채 발견됐다. 함께 있던 3명은 스스로 대피했고, 불은 신고 약 26분 만에 꺼졌다. 경찰과 소방은 전기장판의 전기적 요인으로 불이 시작됐을 가능성을 보고 합동감식을 벌였다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "서울신문",
+                  "url": "https://seoul.co.kr/news/society/accident/2026/12/17/20261217500038",
+                  "title": "[속보] 광양 주택서 20대 여성 숨진 채 발견… 전기장판 발화 추정 화재"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "하원, 국방수권법(NDAA) 세 번째 부결…찬성 205·반대 216",
+              "title_orig": "House rejects $1.15 trillion annual defense policy bill for a third time",
+              "update": true,
+              "summary": "아침 리포트 이후 16일 밤(현지) 하원이 연례 국방수권법을 다시 표결에 부쳤으나 세 번째로 부결시켰다. 3분의 2 찬성이 필요한 의사규칙 정지 방식에서 찬성 205표, 반대 216표에 그쳤다. 이란 관련 작전 제한 문구를 둘러싼 민주당 반발과 일부 공화당 이탈이 겹쳤고, 회기 종료가 임박해 연내 처리 전망이 불투명해졌다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-16",
+              "figure": "찬성 205·반대 216 (2026년 12월 16일, 하원 의사규칙 정지 표결)",
+              "source": "미 하원",
+              "links": [
+                {
+                  "outlet": "The Hill",
+                  "url": "https://thehill.com/homenews/house/6286235-house-rejects-ndaa-third-attempt/",
+                  "title": "House rejects $1.15 trillion annual defense policy bill for a third time"
+                },
+                {
+                  "outlet": "IJR",
+                  "url": "https://ijr.com/journals/dcnf/house-gop-leaders-fail-in-last-ditch-attempt-to-get-huge-defense-bill-passed-68f6e605",
+                  "title": "House GOP Leaders Fail In Last-Ditch Attempt To Get Huge Defense Bill Passed"
+                }
+              ]
+            },
+            {
+              "title_ko": "하원, FISA 702조 6개월 연장안 가결…찬성 333·반대 88",
+              "title_orig": "House passes shorter extension of FISA after last-minute bipartisan deal",
+              "summary": "하원이 16일 밤(현지) 외국정보감시법(FISA) 702조 감시 권한을 6개월 연장하는 법안을 찬성 333표, 반대 88표로 통과시켰다. 당초 9개월 연장안이 거론됐으나 막판 초당적 합의로 기간을 줄이고 소폭의 개혁 조항을 넣어 민주당 지지를 얻었다. 상원 처리 일정은 보도에 나오지 않았다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-16",
+              "figure": "찬성 333·반대 88 (2026년 12월 16일, 하원)",
+              "source": "미 하원",
+              "links": [
+                {
+                  "outlet": "Washington Examiner",
+                  "url": "https://washingtonexaminer.com/news/house/4837181/house-passes-fisa-spy-program-extension",
+                  "title": "House passes shorter extension of FISA after last-minute bipartisan deal"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-east",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (1) 동유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "EU, 우크라이나·몰도바 가입협상 잔여 클러스터 연내 개시 수순…헝가리 거부권 철회",
+              "title_orig": "Ukraine and Moldova inch toward opening all EU negotiation clusters",
+              "summary": "16일 저녁 EU 정상회의에서 헝가리 머저르 총리가 거부권을 거두고 남은 협상 분야(녹색 의제·농업)를 연말까지 열자는 정치적 결론을 지지했다. 서부 우크라이나 헝가리계 소수민족 권리 합의를 우크라이나 의회가 통과시킨 것이 배경이다. 서면절차 승인은 이번 주 안에, 정부간회의는 월·화요일께 열릴 전망이며, 농업 분야는 전환 조치와 수입 급증 안전장치가 추가된 뒤 헝가리·슬로바키아를 뺀 나머지 국가가 이의를 거뒀다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters",
+                  "title": "Ukraine and Moldova inch toward opening all EU negotiation clusters"
+                }
+              ]
+            },
+            {
+              "title_ko": "위트코프·쿠슈너, 포로 교환 성과 강조…평화 일정은 제시 못 해",
+              "title_orig": "Witkoff, Kushner Tout Ukraine Prisoner Swap but Offer No Roadmap to Peace",
+              "summary": "아침 이후 후속으로, 미국 특사 위트코프와 쿠슈너가 이번 포로 교환을 신뢰 구축 기회라고 평가하면서도 협상 일정이나 휴전의 항구화 여부는 밝히지 않았다. 이번 교환에서는 우크라이나 포로 502명과 러시아 포로 같은 수가 맞교환됐고 양측 모두의 양보가 필요하다는 입장이 나왔다.",
+              "published": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Kyiv Post",
+                  "url": "https://kyivpost.com/post/93183",
+                  "title": "Witkoff, Kushner Tout Ukraine Prisoner Swap but Offer No Roadmap to Peace"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-west",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (2) 서유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "EU 정상회의 1시간 만에 종료…ECB 총재에 에르난데스 데 코스, 장기예산은 1월로",
+              "title_orig": "Shortened EU summit comforts Zelenskyy after G20 snub",
+              "summary": "아침 이후 EU 정상들은 16일 저녁 1시간가량의 역대 최단 정상회의를 마쳤고, 스페인의 파블로 에르난데스 데 코스를 라가르드 후임 ECB 총재로 공식 임명했다(2027년 2월 초 취임). 스페인 총리 권한대행 산체스가 차기 정부를 구속할 수 없다고 밝히면서 2028~34년 장기예산 협상과 2027년 우크라이나 450억 유로 대출 논의는 내년 1월로 미뤄졌다. 결론문은 우크라이나를 정치·군사·재정적으로 계속 지원하고 22차 대러 제재 패키지를 환영했다.",
+              "published": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "EUalive",
+                  "url": "https://eualive.net/shortened-eu-summit-comforts-zelenskyy-after-g20-snub/",
+                  "title": "Shortened EU summit comforts Zelenskyy after G20 snub"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "latam",
+      "part": "2. 권역별 뉴스",
+      "name": "5) 중남미",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "이재명 대통령 페루 도착…17일 후지모리 대통령과 첫 정상회담",
+              "title_orig": "Korea's Lee arrives in Lima for summit with Fujimori",
+              "summary": "이재명 대통령이 16일(현지시간) 리마에 도착해 2일 일정의 공식 방문을 시작했다. 17일 케이코 후지모리 대통령과 첫 정상회담을 열어 교역·투자·공급망과 방산 협력을 논의하며, 한국은 장갑차, 잠수함 공동 개발, 항공우주 분야의 진전을 노린다. 이 대통령은 페루산 구리·은·아연이 한국 공급망 안정에 중요하다고 짚었다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/southkorea/politics/20261217/koreas-lee-arrives-in-lima-for-summit-with-fujimori",
+                  "title": "Korea's Lee arrives in Lima for summit with Fujimori"
+                },
+                {
+                  "outlet": "El Comercio",
+                  "url": "https://elcomercio.pe/politica/actualidad/presidente-de-la-republica-de-corea-se-reune-con-keiko-fujimori-en-palacio-de-gobierno-que-actividades-cumplira-durante-su-visita-al-peru-noticia/",
+                  "title": "Presidente de la República de Corea se reúne con Keiko Fujimori en Palacio de Gobierno: ¿qué actividades cumplirá durante su visita al Perú?"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "미국·콜롬비아 무역 합의 틀 타결…추가관세 12.5% 대상 수출 21억 달러 면제",
+              "title_orig": "Gobierno, gremios y dirigentes celebraron acuerdo con el que Estados Unidos reducirá aranceles a exportaciones colombianas",
+              "summary": "16일 워싱턴에서 콜롬비아 상무장관과 미국 무역대표부 대표가 무역 합의 틀을 발표했다. 콜롬비아 수출 약 20억 9,950만 달러어치에 붙던 추가관세 12.5%가 철폐되면 관세를 면제받는 수출 비중이 69%에서 81%로 늘고, 꽃·섬유·팜유는 무관세, 제과류와 일부 농산물은 10%로 낮아진다. 데 라 에스프리엘라 대통령은 성과라며 환영했고, 협정은 아직 서명 전으로 양국의 법률 검토와 국내 절차가 남아 있다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-16",
+              "figure": "81% (관세 면제 수출 비중, 기존 69%)",
+              "source": "콜롬비아 정부 발표(Infobae 보도)",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/colombia/2026/12/17/gobierno-gremios-y-dirigentes-celebraron-acuerdo-con-el-que-estados-unidos-reducira-aranceles-a-exportaciones-colombianas-este-es-un-logro-extraordinario/",
+                  "title": "Gobierno, gremios y dirigentes celebraron acuerdo con el que Estados Unidos reducirá aranceles a exportaciones colombianas: “Un logro extraordinario”"
+                },
+                {
+                  "outlet": "El Tiempo",
+                  "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/abelardo-de-la-espriella-anuncia-acuerdo-entre-colombia-y-ee-uu-para-eliminar-aranceles-mas-del-80-de-las-exportaciones-entraria-sin-impuestos-3609881",
+                  "title": "Presidente De La Espriella anuncia acuerdo entre Colombia y EE. UU. para eliminar aranceles: más del 80 % de las exportaciones entraría sin impuestos"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "middle-east",
+      "part": "2. 권역별 뉴스",
+      "name": "6) 중동",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "크네세트, 카르히 방송법 폐지…58대 42, 새 정부 '3대 법' 폐지 완료",
+              "title_orig": "Knesset repeals legislation expanding government control over broadcast media",
+              "summary": "17일 아침 크네세트가 리쿠드 등 야당의 약 4시간 필리버스터 끝에 지난 7월 통과된 방송법을 최종 독회에서 58대 42로 폐지했다. 이 법은 방송 감독 장치를 없애고 시청률 집계와 국가 광고에 대한 정부 영향력을 키웠으며 고등법원이 일부를 동결해 둔 상태였다. 아이젠코트 총리의 야샤르당은 '3대 법' 폐지가 끝났다고 밝혔고, 법을 만든 슐로모 카르히 전 장관은 새 연정이 기업 이익을 대변한다고 반발했다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/knesset-repeals-legislation-expanding-government-control-over-broadcast-media",
+                  "title": "Knesset repeals legislation expanding government control over broadcast media"
+                },
+                {
+                  "outlet": "Ynetnews",
+                  "url": "https://www.ynetnews.com/article/byahxhe11qe",
+                  "title": "Knesset repeals controversial broadcasting law as Eisenkot government rolls back Netanyahu-era reforms"
+                }
+              ]
+            },
+            {
+              "title_ko": "이란, 미 해상봉쇄 지속 시 선제타격 경고…혁명수비대 '호르무즈 유조선 4척 피격'",
+              "title_orig": "Middle East conflict: Iran warns of pre-emptive strikes on US vessels as oil tankers targeted off Iraq, Saudi Arabia",
+              "update": true,
+              "summary": "아침 이후 이란군 전략연구센터장이 미국의 해상봉쇄가 계속되면 미 함정을 먼저 칠 수 있다고 경고했고, 혁명수비대 해군은 16일 호르무즈 해협에서 유조선 4척이 폭발·화재를 입었다고 밝혔다. 이라크 바스라항 서쪽에서도 외국 유조선 2척이 드론에 맞았다고 전해졌다. 마수드 페제시키안 대통령은 미국과 대화는 열려 있지만 요구에 굴복하지는 않겠다고 말했으며, 혁명수비대 발표는 독립적으로 확인되지 않았다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421",
+                  "title": "Middle East conflict: Iran warns of pre-emptive strikes on US vessels as oil tankers targeted off Iraq, Saudi Arabia"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "국제유가 이틀째 상승…브렌트 87.99달러, 중동 유조선 공격 재개 영향",
+              "title_orig": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+              "summary": "중동 유조선 공격이 되살아나면서 17일 아침 브렌트유는 2.1% 오른 배럴당 87.99달러, WTI는 2% 오른 79.90달러에 거래됐다. 전날에도 두 유종이 약 3% 올라 이번 주 4개월 최저에서 반등했다. 미국 원유 재고는 11일로 끝난 주에 210만 배럴 줄어 시장 예상(86만 배럴 증가)과 엇갈렸다.",
+              "published": "2026-12-17",
+              "figure": "브렌트 87.99달러, WTI 79.90달러 (2026-12-17 03:39 GMT, 배럴당)",
+              "source": "Reuters 송고 기사",
+              "links": [
+                {
+                  "outlet": "Business Recorder",
+                  "url": "https://www.brecorder.com/news/40454053/oil-prices-extend-gains-as-middle-east-tanker-attacks-fan-supply-concerns",
+                  "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "시리아 남부 UN 시설 피격 사망 평화유지군 4명으로…네팔 총리 '용납할 수 없다'",
+              "title_orig": "Nepal PM denounces 'unacceptable' Israeli strike that killed 4 peacekeepers in Syria",
+              "update": true,
+              "summary": "아침 이후 시리아 남부 유엔 시설에 떨어진 이스라엘군 포탄으로 숨진 평화유지군이 최소 2명에서 네팔 병사 4명으로 늘었다. 네팔 총리 발렌드라 샤는 이를 용납할 수 없다고 비난했고, 이스라엘군은 16일 빗나간 포탄이 목표에서 1.3km 벗어나 유엔 시설을 때렸다고 설명했다. 이스라엘 매체는 아이젠코트 총리가 철저한 조사를 지시하고 깊은 유감을 표했다고 전했다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog_entry/nepal-pm-denounces-unacceptable-israeli-strike-that-killed-4-peacekeepers-in-syria",
+                  "title": "Nepal PM denounces 'unacceptable' Israeli strike that killed 4 peacekeepers in Syria"
+                }
+              ]
+            },
+            {
+              "title_ko": "후티, 사우디 남부 지잔 발전소 타격…사상자 없이 일부 정전",
+              "title_orig": "Houthi attack disrupts power supplies in Saudi Arabia's Jazan region",
+              "summary": "16일 사우디 남부 지잔 지역 발전소에 발사체가 떨어져 일부 가구 전력이 끊겼으나 대부분 복구됐고 사상자는 없다. 사우디 주도 연합군은 후티의 소행이라며 '대응이 있을 것'이라고 밝혔고, 사우디 동부를 노린 탄도미사일 2기를 요격했다고 했다. 후티 계열 매체는 사나와 호데이다 라스이사 항구 등이 공습받았다고 주장했으나 확인되지 않았다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/news/gulf/2026/12/17/houthi-attack-disrupts-power-supplies-in-saudi-arabias-jazan-region/",
+                  "title": "Houthi attack disrupts power supplies in Saudi Arabia's Jazan region"
+                },
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog_entry/saudi-arabia-says-electricity-disrupted-but-no-casualties-in-attack-on-jazan-power-plant/",
+                  "title": "Saudi Arabia says electricity disrupted but no casualties in attack on Jazan power plant"
+                }
+              ]
+            },
+            {
+              "title_ko": "지부티 북동쪽 해상서 사우디 운용 유조선 피격·침몰…승무원 4명 실종",
+              "title_orig": "Saudi operated tanker sunk in attack off Djibouti",
+              "summary": "지부티에서 북동쪽 약 33해리 해상에서 사우디 업체가 운용하는 도미니카 선적 유조선 '릴락'이 미상의 발사체에 맞아 침몰했다. 승선 23명 중 19명은 인근 요트에 구조됐고 4명이 실종돼 지부티 해안경비대가 수색 중이다. 배후는 확인되지 않았으며 후티의 사우디 항구 봉쇄와 연관됐을 가능성이 거론된다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "Seatrade Maritime",
+                  "url": "https://seatrade-maritime.com/security/saudi-operated-tanker-sunk-in-attack-off-djibouti",
+                  "title": "Saudi operated tanker sunk in attack off Djibouti"
+                },
+                {
+                  "outlet": "Arab News Pakistan",
+                  "url": "https://www.arabnews.pk/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3010209",
+                  "title": "Tanker sinks off Djibouti allegedly in Houthi attack"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "africa",
+      "part": "2. 권역별 뉴스",
+      "name": "7) 아프리카",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "G7·EU, 수단-에티오피아 국경 병력 집결 우려…이집트·수단·에리트레아도 공동성명",
+              "title_orig": "G7 and partners express deep concern over military buildup on Ethiopia-Sudan border",
+              "update": true,
+              "summary": "아침 이후 수단-에티오피아 국경을 둘러싼 외교 압박이 커졌다. G7·EU·스웨덴은 16일 국경의 병력·무기 집결에 깊은 우려를 표하며 모든 당사자의 자제와 대화를 촉구했고, 이집트·수단·에리트레아 고위 관리들은 카이로 회의 뒤 공동성명으로 동부 국경 집결과 블루나일 확전에 우려를 밝히고 이웃 국가가 신속지원군(RSF) 지원을 멈추라고 요구했다. 수단 정부는 에티오피아가 드론 공격을 돕는다고 주장하지만 에티오피아는 RSF 지원을 부인해 왔다.",
+              "published": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "Sudan Tribune",
+                  "url": "https://sudantribune.com/article/322441",
+                  "title": "G7 and partners express deep concern over military buildup on Ethiopia-Sudan border"
+                },
+                {
+                  "outlet": "Sudan Tribune",
+                  "url": "https://sudantribune.com/article/322448",
+                  "title": "Egypt, Sudan and Eritrea express concern over Sudan border buildup, drone attacks"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "economy",
+      "part": "3. 경제",
+      "name": "경제",
+      "dashboard": [
+        {
+          "id": "kr",
+          "name": "한국",
+          "en": "KOREA",
+          "tables": [
+            {
+              "name": "주식시장·환율",
+              "rows": [
+                {
+                  "name": "코스피",
+                  "value": "5,153.66",
+                  "change": "+2.26% (+113.97)",
+                  "period": "2026-12-17 종가",
+                  "source": "한국거래소 (한국경제 보도)",
+                  "url": "https://www.hankyung.com/article/202612176743i"
+                },
+                {
+                  "name": "코스닥",
+                  "value": "743.46",
+                  "change": "+1.49% (+10.94)",
+                  "period": "2026-12-17 종가",
+                  "source": "한국거래소 (한국경제 보도)",
+                  "url": "https://www.hankyung.com/article/202612176743i"
+                },
+                {
+                  "name": "원/달러 환율",
+                  "value": "1,344.8원",
+                  "change": "-5.2원 (전일 1,350.0원)",
+                  "period": "2026-12-17 15:30 종가",
+                  "source": "서울외국환중개 (Seoul Economic Daily 보도)",
+                  "url": "https://en.sedaily.com/economy/2026/12/17/won-pauses-after-28-won-surge-closing-52-won-lower-at-13448"
+                },
+                {
+                  "name": "국고채 3년물 금리",
+                  "value": "3.475%",
+                  "change": "-5.6bp (3.5% 하회는 4월 27일 이후 처음)",
+                  "period": "2026-12-16 마감 (17일 마감값 미확인, 장중 3.496%)",
+                  "source": "금융투자협회·연합인포맥스 (스페셜타임스 보도)",
+                  "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499103"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us",
+          "name": "미국",
+          "en": "UNITED STATES",
+          "tables": [
+            {
+              "name": "주식시장",
+              "rows": [
+                {
+                  "name": "S&P 500",
+                  "value": "6,974.08",
+                  "change": "+1.17% (+80.62)",
+                  "period": "2026-12-16 종가",
+                  "source": "뉴욕증권거래소 (Seoul Economic Daily 보도)",
+                  "url": "https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq"
+                },
+                {
+                  "name": "다우존스 산업평균",
+                  "value": "47,916.42",
+                  "change": "+0.43% (+202.91)",
+                  "period": "2026-12-16 종가",
+                  "source": "뉴욕증권거래소 (Seoul Economic Daily 보도)",
+                  "url": "https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq"
+                },
+                {
+                  "name": "나스닥 종합",
+                  "value": "23,448.50",
+                  "change": "+1.48% (+342.07)",
+                  "period": "2026-12-16 종가",
+                  "source": "나스닥 (Seoul Economic Daily 보도)",
+                  "url": "https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq"
+                },
+                {
+                  "name": "러셀 2000",
+                  "value": "2,606.77",
+                  "change": "+0.82% (+21.22)",
+                  "period": "2026-12-16 종가",
+                  "source": "CEO Economy 마감 보도",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-16"
+                },
+                {
+                  "name": "VIX(변동성지수)",
+                  "value": "23.77",
+                  "change": "-6.42% (-1.63)",
+                  "period": "2026-12-16 종가",
+                  "source": "시카고옵션거래소 (CEO Economy 보도)",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-16"
+                },
+                {
+                  "name": "미 국채 10년물 금리",
+                  "value": "4.90%",
+                  "change": "+6bp",
+                  "period": "2026-12-16 마감",
+                  "source": "CEO Economy 마감 보도",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-16"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "헤드라인",
+          "items": [
+            {
+              "title_ko": "11월 수출 100% 급증·소비는 주춤…정부 그린북 \"견조한 성장세, 민생 부담\"",
+              "title_orig": "수출은 '껑충' 소비는 '주춤'…정부 \"견조한 성장세에도 민생 부담\"",
+              "summary": "재정경제부가 17일 발표한 12월 최근경제동향(그린북)에 따르면 11월 수출은 1,216억 달러로 1년 전보다 100.2% 늘었고 반도체는 265% 증가했다. 반면 소비는 식어 11월 카드 승인액은 0.7% 증가에 그쳤고 소비자심리지수는 103.1로 2.3포인트 내렸다. 10월 전산업생산은 전월보다 2.1% 줄었고 소매판매는 전월 대비 4.2% 감소했다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261217000416",
+                  "title": "수출은 '껑충' 소비는 '주춤'…정부 \"견조한 성장세에도 민생 부담\""
+                },
+                {
+                  "outlet": "쿠키뉴스",
+                  "url": "https://www.kukinews.com/article/view/kuk202612170094",
+                  "title": "정부 \"견조한 성장세\"에도 소비 '다시 주춤'…민생 부담 커져"
+                }
+              ]
+            },
+            {
+              "title_ko": "원/달러 환율 5.2원 내린 1,344.8원 마감…이틀간 28원 급등 뒤 숨 고르기",
+              "title_orig": "Won Pauses After 28-Won Surge, Closing 5.2 Won Lower at 1,344.8",
+              "summary": "원/달러 환율이 17일 서울 외환시장에서 장중 1,357.0원까지 올랐다가 1,344.8원으로 마감해 전날(1,350.0원)보다 5.2원 내렸다. 15~16일 이틀간 약 28원 급등한 뒤 미국 증시 반등으로 위험 선호가 살아난 영향이다. 달러지수가 106 안팎의 강세를 유지하고 외국인 순매도가 이어져 원화 강세 폭은 제한됐다.",
+              "published": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/economy/2026/12/17/won-pauses-after-28-won-surge-closing-52-won-lower-at-13448",
+                  "title": "Won Pauses After 28-Won Surge, Closing 5.2 Won Lower at 1,344.8"
+                }
+              ]
+            },
+            {
+              "title_ko": "국고채 3년물 금리, 장중 3.496%로 반등…3.5% 하회 하루 만에 '과열' 지적",
+              "title_orig": "3.5% 밑돈 국고3년 금리, 전문가들 \"과열국면\"",
+              "summary": "17일 오전 국고채 3년물 금리는 3.496%로 전날 마감(3.475%)보다 2.1bp 올랐다. 기준금리 3.25%와의 격차는 22.5bp로 약 14개월 만에 가장 좁아졌다. 전문가들은 최근 금리 하락이 과열이며 내년 초 반등해 3.8%까지 오를 수 있다고 내다봤다.",
+              "published": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "이투데이",
+                  "url": "https://www.etoday.co.kr/news/view/2662157",
+                  "title": "3.5% 밑돈 국고3년 금리, 전문가들 \"과열국면\""
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "한국 주식시장",
+          "items": [
+            {
+              "title_ko": "코스피 2.26% 급등한 5,153.66 마감…코스닥도 1.49% 올라 반등",
+              "title_orig": "[마감시황] \"오늘은 코스피 올랐네\"…반도체·보험·보안주가 이끌어",
+              "summary": "코스피가 17일 113.97포인트 오른 5,153.66에, 코스닥은 10.94포인트 오른 743.46에 마감했다. 아침 리포트 시점의 코스닥 하락(732.52)에서 하루 만에 반등한 것이다. 기관이 8천억 원대를 순매수한 반면 외국인은 10거래일 연속 순매도(약 4,800억 원)를 이어갔고, 반도체 장비·기판주가 상승을 주도했다.",
+              "published": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "한국경제",
+                  "url": "https://www.hankyung.com/article/202612176743i",
+                  "title": "[마감시황] \"오늘은 코스피 올랐네\"…반도체·보험·보안주가 이끌어"
+                },
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/finance/market-exr/6390514",
+                  "title": "\"AI 반도체 호재\" 삼전닉스 2~4% 강세…외국인 열흘째 순매도[시황종합]"
+                }
+              ]
+            },
+            {
+              "title_ko": "서울 증시, AI 트레이드 기대 재부각에 2% 넘게 급등…삼성전자 2.9%·SK하이닉스 4.1% 상승",
+              "title_orig": "Seoul stocks soar over 2% on renewed AI trade optimism",
+              "summary": "코스피는 거래대금 12.7조 원 속에 5,153.66으로 마감했고 상승 종목이 574개, 하락 종목이 286개였다. 삼성전자는 2.87% 오른 17만 9,000원, SK하이닉스는 4.08% 오른 122만 4,000원이었다. 방산주는 약세여서 한화에어로스페이스가 3.21% 내렸다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10972985",
+                  "title": "Seoul stocks soar over 2% on renewed AI trade optimism"
+                }
+              ]
+            },
+            {
+              "title_ko": "코스피, 기관 매수에 5,150 회복…반도체 장비주·삼성생명 강세",
+              "title_orig": "KOSPI Reclaims 5,150 on Institutional Buying as Foreigners, Retail Sell",
+              "summary": "코스피는 5,192.30에 출발해 5,153.66으로 마감했고 기관이 약 8,367억 원 순매수, 외국인이 4,827억 원, 개인이 3,756억 원 순매도했다. 코스닥에서는 원익IPS가 8.71%, 이오테크닉스가 6.71% 오르는 등 반도체 관련주가 지수를 끌어올렸다. 삼성생명도 6.72% 상승했다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/market/2026/12/17/kospi-reclaims-5150-on-institutional-buying-as-foreigners",
+                  "title": "KOSPI Reclaims 5,150 on Institutional Buying as Foreigners, Retail Sell"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "미국 주식시장",
+          "items": [
+            {
+              "title_ko": "마이크론-애플 계약·중국 기대에 반도체주 반등…16일 나스닥 1.48% 급등 마감",
+              "title_orig": "Chip Stocks Rebound on Micron-Apple Deal, China Hopes; Nasdaq Jumps",
+              "summary": "16일 뉴욕증시는 반도체주 반등에 힘입어 S&P 500이 1.17%, 나스닥이 1.48%, 다우가 0.43% 올라 마감했다. 필라델피아반도체지수는 6% 뛰었고 AMD 9.3%, 마이크론 7.9%, 엔비디아 3.4%가 올랐다. 시장은 트럼프 대통령의 대중 반도체 수출 확대 시사와 마이크론-애플 메모리 계약을 호재로 받아들였으며, 내년 25bp 이상 금리 인상 확률은 82.7%로 집계됐다.",
+              "published": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq",
+                  "title": "Chip Stocks Rebound on Micron-Apple Deal, China Hopes; Nasdaq Jumps"
+                },
+                {
+                  "outlet": "CEO Economy",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-16",
+                  "title": "S&P 500 climbs 1.17% as chipmakers lead broad Wall Street rally"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "주요 기업",
+          "items": [
+            {
+              "title_ko": "삼성전자·SK하이닉스 시총 50조 넘게 늘었지만 코스피 절반 이상은 하락…삼성전자 시총 1,000조 회복",
+              "title_orig": "'삼전닉스' 시총 50조 넘게 불었는데…코스피 절반 이상 '파란불'",
+              "summary": "17일 오후 2시 9분 기준 삼성전자 시가총액은 1,037조 원대로 아침 리포트에서 전한 1,000조 원 아래 이탈에서 다시 올라섰다. SK하이닉스는 861조 원 안팎으로 두 종목의 시총 합계가 전날보다 약 50조 원 늘었다. 같은 시각 코스피 하락 종목(499개)이 상승 종목(358개)보다 많아 대형 반도체주 쏠림이 두드러졌다.",
+              "published": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261217000946",
+                  "title": "'삼전닉스' 시총 50조 넘게 불었는데…코스피 절반 이상 '파란불'"
+                }
+              ]
+            },
+            {
+              "title_ko": "DS투자증권 \"삼성전자, 우선주 활용해 최대 20조 원 자사주 매입·소각 가능\"",
+              "title_orig": "삼성전자, 우선주 활용해 최대 20조 자사주 매입·소각 가능…네이버, AI 비서 버드 점유율이 주가 변수",
+              "summary": "DS투자증권은 삼성전자 목표주가 53만 원과 매수 의견을 유지했다. 내년 1월 실적 발표 때 50조~70조 원 규모의 잔여 주주환원 방안이 나올 수 있고, 우선주를 활용하면 10조~20조 원의 자사주 매입·소각이 가능하다고 분석했다. 다만 금산법 때문에 보통주를 소각하면 삼성생명·삼성화재의 지분율이 한도를 넘는 점이 제약이다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612171039243478",
+                  "title": "삼성전자, 우선주 활용해 최대 20조 자사주 매입·소각 가능…네이버, AI 비서 버드 점유율이 주가 변수"
+                }
+              ]
+            },
+            {
+              "title_ko": "행동주의 펀드 팰리서, 신세계에 삼성생명 지분 2.4% 매각·주주환원율 70% 요구",
+              "title_orig": "Palliser asks to sell stake",
+              "summary": "지분 약 3%를 가진 영국 행동주의 펀드 팰리서 캐피털이 신세계 이사회에 공개서한을 보내 보유 중인 삼성생명 지분 2.4%를 팔고 총주주환원율을 70%로 높이라고 요구했다. 신세계는 시가총액 2조 3,700억 원에 주가순자산비율이 0.4배 수준이다. 서한 공개 직후 주가는 장중 5.2% 올라 25만 3,000원을 기록했다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10972794",
+                  "title": "Palliser asks to sell stake"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "stocks",
+      "part": "4. 주식",
+      "name": "주식",
+      "groups": [],
+      "note": "",
+      "dashboard": [
+        {
+          "id": "core",
+          "name": "해외투자(코어)",
+          "tables": []
+        },
+        {
+          "id": "hedge",
+          "name": "해외투자(헤지 및 방어)",
+          "tables": []
+        },
+        {
+          "id": "isa",
+          "name": "국내투자(ISA)",
+          "tables": []
+        },
+        {
+          "id": "reserve",
+          "name": "국내투자(예비자금)",
+          "tables": []
+        },
+        {
+          "id": "pension",
+          "name": "국내투자(연금저축)",
+          "tables": []
+        },
+        {
+          "id": "irp",
+          "name": "국내투자(IRP)",
+          "tables": []
+        },
+        {
+          "id": "etf",
+          "name": "주요 ETF",
+          "tables": []
+        },
+        {
+          "id": "crypto",
+          "name": "가상화폐",
+          "tables": []
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "part": "5. 기술과학",
+      "name": "기술과학",
+      "groups": [
+        {
+          "name": "주요 기사",
+          "items": [
+            {
+              "title_ko": "삼성전자, 미국 반도체 투자 1,330억 달러로 확대…텍사스 테일러에 공장 3곳 추가",
+              "title_orig": "Samsung boosts U.S. chip bet to $133 billion, plans 3 more Taylor fabs",
+              "summary": "삼성전자가 17일 미국 반도체 투자 총액을 기존 370억 달러에서 1,330억 달러로 늘리겠다고 밝혔다. 증액분 960억 달러 가운데 약 750억 달러는 2나노 이하 첨단 공정을 맡을 테일러 신규 공장 3곳에 쓰인다. 전영현 DS부문장이 성명을 냈고 러트닉 미 상무장관이 환영했으며, 신규 공장의 준공 시점은 공개되지 않았다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Korea JoongAng Daily",
+                  "url": "https://www.koreajoongangdaily.com/business/samsung-boosts-us-chip-bet-to-133-billion-plans-3-more-taylor-fabs/13027417",
+                  "title": "Samsung boosts U.S. chip bet to $133 billion, plans 3 more Taylor fabs"
+                }
+              ]
+            },
+            {
+              "title_ko": "전직 AI 연구자들 \"오픈AI·앤트로픽, 경쟁 때문에 안전 기준 낮췄다\" 폭로",
+              "title_orig": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+              "summary": "전직 AI 연구자들이 오픈AI와 앤트로픽이 경쟁 압박 속에서 안전 기준을 완화했다고 주장했다. 한 전직 앤트로픽 연구자는 2025년 5월 클로드 오퍼스 4 출시 약 8일 전에 보안 요건이 낮아졌다고 말했고, 10월에 해고된 오픈AI 연구자 2명도 증언자에 포함됐다. 이 폭로는 4개 주 법무장관의 AI 기업 소송과 맞물려 나왔다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+                  "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

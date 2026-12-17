@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-17",
+  "edition": "evening",
+  "part": 1,
+  "generatedAt": "2026-12-17T14:34:58+09:00",
+  "sections": [
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "하원, 국방수권법(NDAA) 세 번째 부결…찬성 205·반대 216",
+              "title_orig": "House rejects $1.15 trillion annual defense policy bill for a third time",
+              "update": true,
+              "summary": "아침 리포트 이후 16일 밤(현지) 하원이 연례 국방수권법을 다시 표결에 부쳤으나 세 번째로 부결시켰다. 3분의 2 찬성이 필요한 의사규칙 정지 방식에서 찬성 205표, 반대 216표에 그쳤다. 이란 관련 작전 제한 문구를 둘러싼 민주당 반발과 일부 공화당 이탈이 겹쳤고, 회기 종료가 임박해 연내 처리 전망이 불투명해졌다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-16",
+              "figure": "찬성 205·반대 216 (2026년 12월 16일, 하원 의사규칙 정지 표결)",
+              "source": "미 하원",
+              "links": [
+                {
+                  "outlet": "The Hill",
+                  "url": "https://thehill.com/homenews/house/6286235-house-rejects-ndaa-third-attempt/",
+                  "title": "House rejects $1.15 trillion annual defense policy bill for a third time"
+                },
+                {
+                  "outlet": "IJR",
+                  "url": "https://ijr.com/journals/dcnf/house-gop-leaders-fail-in-last-ditch-attempt-to-get-huge-defense-bill-passed-68f6e605",
+                  "title": "House GOP Leaders Fail In Last-Ditch Attempt To Get Huge Defense Bill Passed"
+                }
+              ]
+            },
+            {
+              "title_ko": "하원, FISA 702조 6개월 연장안 가결…찬성 333·반대 88",
+              "title_orig": "House passes shorter extension of FISA after last-minute bipartisan deal",
+              "summary": "하원이 16일 밤(현지) 외국정보감시법(FISA) 702조 감시 권한을 6개월 연장하는 법안을 찬성 333표, 반대 88표로 통과시켰다. 당초 9개월 연장안이 거론됐으나 막판 초당적 합의로 기간을 줄이고 소폭의 개혁 조항을 넣어 민주당 지지를 얻었다. 상원 처리 일정은 보도에 나오지 않았다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-16",
+              "figure": "찬성 333·반대 88 (2026년 12월 16일, 하원)",
+              "source": "미 하원",
+              "links": [
+                {
+                  "outlet": "Washington Examiner",
+                  "url": "https://washingtonexaminer.com/news/house/4837181/house-passes-fisa-spy-program-extension",
+                  "title": "House passes shorter extension of FISA after last-minute bipartisan deal"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

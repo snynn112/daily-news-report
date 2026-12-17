@@ -1,0 +1,3511 @@
+{
+  "date": "2026-12-18",
+  "title": "2026. 12. 18. Daily News Report",
+  "generatedAt": "2026-12-18T06:10:20+09:00",
+  "status": "complete",
+  "counts": {
+    "items": 155,
+    "emptyGroups": 0
+  },
+  "notes": [],
+  "sections": [
+    {
+      "id": "headline",
+      "part": "1. 헤드라인",
+      "name": "헤드라인",
+      "groups": [
+        {
+          "name": "오늘의 헤드라인",
+          "items": [
+            {
+              "title_ko": "시진핑·트럼프 도랄 만찬…중국 측 '칩 수출 확대 용의·대만 정책 불변' 발표, 백악관은 확인 안 해",
+              "title_orig": "China's Xi Jinping says Trump told him the U.S. could export more computing chips to China",
+              "summary": "시진핑 주석과 트럼프 대통령은 15일 밤 마이애미 도랄 리조트에서 약 2시간 반 동안 만찬을 했다. 중국 측은 트럼프가 중국에 반도체를 더 수출할 용의가 있다고 말했고 대만에 대한 미국 정책도 변함이 없다고 했다고 밝혔으나, 백악관은 칩 발언을 확인하지 않았다. 코리아타임스는 공식 합의는 없었고 만료가 다가오는 관세 휴전 연장 여부만 관심사였다고 전했다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "PBS NewsHour",
+                  "url": "https://www.pbs.org/newshour/world/chinas-xi-jinping-says-trump-told-him-the-u-s-could-export-more-computing-chips-to-china",
+                  "title": "China's Xi Jinping says Trump told him the U.S. could export more computing chips to China"
+                },
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/world/20261216/trump-gives-xi-vip-treatment-at-g20-but-little-substance-followed-meetings",
+                  "title": "Trump gives Xi VIP treatment at G20, but little substance followed meetings"
+                },
+                {
+                  "outlet": "South China Morning Post",
+                  "url": "https://www.scmp.com/news/us/diplomacy/article/3378215/xi-and-trump-take-centre-stage-final-day-g20-miami-summit",
+                  "title": "US 'willing' to export more chips to China, Trump tells Xi after G20"
+                }
+              ]
+            },
+            {
+              "title_ko": "G20 폐막 후 트럼프-젤렌스키 공방…12월 24~26일 러·우크라 휴전 발표",
+              "title_orig": "Zelenskyy says Trump's claim Ukraine doesn't want peace is 'nonsense,' calls for 'fair compromise'",
+              "summary": "트럼프 대통령이 G20 폐막 자리에서 젤렌스키 대통령이 합의를 원하지 않는다고 말하자 젤렌스키는 터무니없다고 반박하며 공정한 타협을 촉구했다. 트럼프는 12월 24~26일 러시아·우크라이나의 완전 휴전을 발표했고 러시아 국방부와 젤렌스키가 이를 확인했다. 평화 협상은 영토 문제로 교착 상태이며 양측은 포로 수백 명을 교환했다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "CBS News",
+                  "url": "https://www.cbsnews.com/news/zelenskyy-trump-russia-ukraine-war-putin-peace/",
+                  "title": "Zelenskyy says Trump's claim Ukraine doesn't want peace is 'nonsense,' calls for 'fair compromise'"
+                },
+                {
+                  "outlet": "ABC News",
+                  "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178",
+                  "title": "Trump hosts global leaders including Xi Jinping at G20"
+                }
+              ]
+            },
+            {
+              "title_ko": "ECB 세 번째 인상·영란은행 5대4 동결…일본은행은 18일 1.5% 인상 유력",
+              "title_orig": "Lagarde defends ECB rate hike but warns of 'cloud of uncertainty'",
+              "summary": "유럽중앙은행은 17일 올해 세 번째로 금리를 0.25%p 올려 예금금리를 2.75%로 높였고, 영란은행은 5대4 표결로 기준금리 4%를 유지했다. 위원 4명은 인상을 주장했으며 성명은 이르면 2월 추가 인상 가능성을 열어 뒀다. 일본은행은 18일 결정에서 정책금리를 1.25%에서 1.5%로 올릴 것이라는 전망이 우세하다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/17/lagarde-defends-ecb-rate-hike-but-warns-of-cloud-of-uncertainty",
+                  "title": "Lagarde defends ECB rate hike but warns of 'cloud of uncertainty'"
+                },
+                {
+                  "outlet": "Newshub",
+                  "url": "https://www.newshub.co.uk/economy/2026/12/17/bank-of-england-holds-rates-at-4-by-a-single-vote/",
+                  "title": "Bank of England holds rates at 4% in split vote"
+                },
+                {
+                  "outlet": "이투데이",
+                  "url": "https://www.etoday.co.kr/news/view/2662132",
+                  "title": "일본은행, 37년 만에 연간 최다 금리 인상 눈앞⋯내년도 긴축 지속 전망"
+                }
+              ]
+            },
+            {
+              "title_ko": "중동 유조선 공격 확대에 국제유가 4% 급등…브렌트 89.66달러",
+              "title_orig": "국제유가 4% 급등…이란, 중동 유조선 공격 확대",
+              "summary": "17일 뉴욕시장에서 WTI 1월물은 배럴당 81.51달러, 브렌트 2월물은 89.66달러로 각각 4% 안팎 올라 마감했다. 영국 해상무역기구(UKMTO)는 24시간 동안 유조선 최소 5척이 공격받았다고 밝혔고, 미국의 해상봉쇄로 수출 수입이 줄어든 이란이 긴장을 더 높일 수 있다는 우려도 반영됐다. 달러 약세 속에 금 선물(2월물)도 2.6% 올라 온스당 3,734.60달러에 마감했다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-17",
+              "figure": "WTI 81.51달러(+4.05%), 브렌트 89.66달러(+4.04%)",
+              "source": "NYMEX·ICE",
+              "links": [
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261218000063",
+                  "title": "[금/유가] 중동 유조선 공격에 유가 4% 급등…달러 약세에 금값 1% 반등"
+                },
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/world/international-economy/6390945",
+                  "title": "국제유가 4% 급등…이란, 중동 유조선 공격 확대"
+                }
+              ]
+            },
+            {
+              "title_ko": "뉴욕증시 장중 급등…엔비디아 11%·AMD 10% 뛰며 나스닥 4% 안팎 상승",
+              "title_orig": "마이크론 실적발표 앞두고…나스닥 4%, 엔비디아 11%·AMD 10% 급등세 [월가 업&다운]",
+              "summary": "17일(현지시간) 뉴욕증시는 반도체와 AI 관련주가 이끄는 급등세를 보였다. 한국경제는 장중 나스닥이 약 4%, S&P 500이 약 3%, 다우가 약 1,000포인트(2.1%) 오르며 S&P 500이 올해 두 번째로 큰 일간 상승률을 향해 가고 있다고 전했다. 엔비디아와 AMD가 각각 11%, 10% 안팎 올랐고, 마이크론은 장 마감 후 실적을 발표할 예정이었다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-17",
+              "figure": "장중 나스닥 약 +4%, S&P 500 약 +3%, 다우 약 +1,000p",
+              "source": "뉴욕증권거래소",
+              "links": [
+                {
+                  "outlet": "한국경제",
+                  "url": "https://www.hankyung.com/article/202612187587i",
+                  "title": "마이크론 실적발표 앞두고…나스닥 4%, 엔비디아 11%·AMD 10% 급등세 [월가 업&다운]"
+                },
+                {
+                  "outlet": "Radio Seoul",
+                  "url": "https://www.radioseoul1650.com/archives/165862",
+                  "title": "기술주 반등 힘입어 뉴욕증시 이틀째 급등… 나스닥 3.6%·S&P 500 2.8% 상승"
+                }
+              ]
+            },
+            {
+              "title_ko": "트럼프, 엡스타인 파일 공개법 거부권…하원 415-5로 재의결",
+              "title_orig": "Live: Trump vows repeated vetoes against Epstein files transparency bills",
+              "summary": "트럼프 대통령이 16일 밤 엡스타인 관련 기록 공개를 압박하는 법안에 거부권을 행사하자 하원이 17일 415-5로 재의결했다. 법안은 피해자·의원·주 법무장관이 법무부를 상대로 소송을 낼 수 있게 하며 원래 하원 419-4, 상원 만장일치로 통과됐다. Axios는 상원 표결이 남아 있다고 전했으나 상원도 98-1로 재의결해 법이 발효됐다는 보도도 나왔고, 트럼프는 같은 법안이 다시 올라오면 또 거부하겠다고 밝혔다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Axios",
+                  "url": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress",
+                  "title": "Trump veto override Epstein House Congress"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills",
+                  "title": "Live: Trump vows repeated vetoes against Epstein files transparency bills"
+                }
+              ]
+            },
+            {
+              "title_ko": "이재명 대통령, 18일 마라라고서 트럼프와 4번째 정상회담",
+              "title_orig": "Lee, Trump to hold fourth summit at Mar-a-Lago on Friday",
+              "summary": "취임 후 네 번째 한미 정상회담이 현지 18일 금요일 플로리다 마라라고에서 열린다. 위성락 안보실장이 마이애미 G20 기간에 발표했으며, 핵추진잠수함·우라늄 농축과 재처리 권한·전작권 전환·대미 투자·알래스카 LNG·조선 협력이 의제로 거론된다. 트럼프가 2기 들어 아시아 정상을 마라라고에 초청하는 것은 처음이라고 보도됐다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10971128",
+                  "title": "Lee, Trump to hold fourth summit at Mar-a-Lago on Friday"
+                },
+                {
+                  "outlet": "bne IntelliNews",
+                  "url": "https://www.intellinews.com/south-koreas-lee-meets-trump-for-fourth-summit-at-mar-a-lago/",
+                  "title": "South Korea's Lee meets Trump for fourth summit at Mar-a-Lago"
+                }
+              ]
+            },
+            {
+              "title_ko": "러트닉 상무장관, 상원 청문회서 엔비디아 칩 중국 유출 의혹 추궁받아",
+              "title_orig": "Live Updates: Commerce Secretary Lutnick testifies in Senate hearing on AI chips and China",
+              "summary": "러트닉 상무장관은 17일 상원 은행위 청문회에서 엔비디아 AI 칩의 중국 유출 의혹으로 추궁받았다. 워런 의원(민주)은 엔비디아 측 변호인이 중국 군 연계 기업에 규칙 초안을 공유한 사실을 선서 아래 확인했다고 주장했고, 케네디 의원(공화)은 수출통제가 타이타닉처럼 새고 있다고 비판했다. 러트닉은 상무부가 모든 것을 통제했다고 답하며 메가스피드 임원 기소가 곧 있을 것이라고 밝혔다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "PBS NewsHour",
+                  "url": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china",
+                  "title": "Live Updates: Commerce Secretary Lutnick testifies in Senate hearing on AI chips and China"
+                },
+                {
+                  "outlet": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+                  "title": "Lutnick testifies on Megaspeed delay as senators ask who knew what and when"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "asia-pacific",
+      "part": "2. 권역별 뉴스",
+      "name": "1) 아시아-태평양",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "기업·단체 헌금 규제 법안 참의원 심의 시작…야당, 장관 정치자금 의혹 추궁",
+              "title_orig": "企業・団体献金の受け皿を制限する法案の審議 始まる",
+              "summary": "공명당과 입헌민주당이 제출한 기업·단체 헌금 규제 강화 법안의 참의원 특별위 심의가 16일 시작됐다. 공명당은 전면 금지 대신 양적 제한과 수령 단체 규제를 내세웠고, 자민당은 정치적 자유를 과도하게 제약할 수 있다며 신중한 입장이다. 입헌민주당은 세키 문부과학상 등의 정치자금 파티 의혹이 풀리지 않는 한 여당의 정수삭감 법안 심의 요구를 받아들이기 어렵다고 주장했다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "KSB 세토나이카이방송",
+                  "url": "https://news.ksb.co.jp/ann/article/17137063",
+                  "title": "企業・団体献金の受け皿を制限する法案の審議 始まる"
+                },
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261216de92315",
+                  "title": "企業・団体献金規制強化法案審議入り 公明・立民が参院に提出"
+                }
+              ]
+            },
+            {
+              "title_ko": "시사통신 조사, 자민당 '셋째 이후 1000만 엔 지급안' 반대 절반…젊은층 찬성 4할",
+              "title_orig": "第３子１０００万円、反対半数＝自民提言、若年層は賛成４割―時事世論調査",
+              "summary": "시사통신이 17일 보도한 여론조사에서 자민당 인구전략본부가 제안한 '셋째 아이 이후 1000만 엔 지급안'에 반대가 절반 정도였고, 젊은 층에서는 찬성이 약 40%였다. 다카이치 총리는 이 제안에 대해 즉각 실현은 어렵다며 재원 논의를 요구하는 등 신중한 입장을 보여 왔다.",
+              "published": "2026-12-17",
+              "figure": "제3자 이후 1000만 엔 지급안: 반대 약 절반, 젊은층 찬성 약 40%",
+              "source": "시사통신 여론조사",
+              "links": [
+                {
+                  "outlet": "시사통신",
+                  "url": "https://www.jiji.com/jc/article?k=2026121700773&g=pol",
+                  "title": "第３子１０００万円、反対半数＝自民提言、若年層は賛成４割―時事世論調査"
+                },
+                {
+                  "outlet": "니혼게이자이신문",
+                  "url": "https://www.nikkei.com/article/DGXZQOUA010M10R01C26A2000000/",
+                  "title": "首相、自民党の「第3子に1000万円」案に慎重 財源確保の議論要請"
+                }
+              ]
+            },
+            {
+              "title_ko": "중의원 정수삭감법안, 21일 참의원 심의 시작 방향…자민 '회기 내 성립' 목표",
+              "title_orig": "定数削減法案、２１日審議入り調整 自民、会期内成立目指す",
+              "summary": "중의원 비례대표 31석을 줄이는 정수삭감 법안을 두고 참의원 정치개혁특별위가 21일 심의에 들어가는 방향으로 일정이 조율되고 있다. 자민당은 국회 회기가 끝나는 23일까지 성립시키는 것을 목표로 한다. 여당과 국민민주당이 함께 낸 법안이어서 표결에 이르면 가결이 유력하다는 보도다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "시사통신",
+                  "url": "https://www.jiji.com/jc/article?k=2026121701103&g=pol&m=rss",
+                  "title": "定数削減法案、２１日審議入り調整 自民、会期内成立目指す"
+                }
+              ]
+            },
+            {
+              "title_ko": "다카이치 총리, G20서 시진핑 주석과 1분 반 서서 대화…중국 지진 지원 타진",
+              "title_orig": "高市首相、習主席と立ち話＝１分半、中国地震で支援打診",
+              "summary": "마이애미 G20 정상회의장에서 다카이치 총리가 시진핑 주석과 통역을 끼고 약 1분 반 동안 서서 대화했다. 총리는 간쑤성 지진에 일본의 지원이 필요한지 물었고, 시 주석은 위로에 감사하며 중국의 재해 대응을 설명했다고 총리가 기자회견에서 밝혔다. 대만 유사시 발언 이후 정식 회담은 열리지 않고 있다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "nippon.com",
+                  "url": "https://www.nippon.com/ja/articles/-/59009",
+                  "title": "高市首相、習主席と立ち話＝１分半、中国地震で支援打診"
+                },
+                {
+                  "outlet": "nippon.com",
+                  "url": "https://www.nippon.com/en/articles/-/59010",
+                  "title": "Japan PM Has Brief Chat with Chinese Leader at G20"
+                }
+              ]
+            },
+            {
+              "title_ko": "이재명 대통령, 18일 마라라고서 트럼프와 4번째 정상회담",
+              "title_orig": "Lee, Trump to hold fourth summit at Mar-a-Lago on Friday",
+              "summary": "취임 후 네 번째 한미 정상회담이 현지 18일 금요일 플로리다 마라라고에서 열린다. 위성락 안보실장이 마이애미 G20 기간에 발표했으며, 핵추진잠수함·우라늄 농축과 재처리 권한·전작권 전환·대미 투자·알래스카 LNG·조선 협력이 의제로 거론된다. 트럼프가 2기 들어 아시아 정상을 마라라고에 초청하는 것은 처음이라고 보도됐다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10971128",
+                  "title": "Lee, Trump to hold fourth summit at Mar-a-Lago on Friday"
+                },
+                {
+                  "outlet": "bne IntelliNews",
+                  "url": "https://www.intellinews.com/south-koreas-lee-meets-trump-for-fourth-summit-at-mar-a-lago/",
+                  "title": "South Korea's Lee meets Trump for fourth summit at Mar-a-Lago"
+                }
+              ]
+            },
+            {
+              "title_ko": "앨버니지 호주 총리 \"힘든 한 해였지만 늦지 않았다\"…반유대주의 왕립위 보고서 18일 공개",
+              "title_orig": "After a bad year, Albanese says it's not too late to win people back",
+              "summary": "앨버니지 총리는 정부를 이끌기 어려운 시기였다고 인정하면서도 차기 총선까지 17~18개월이 남아 있어 지지를 되찾을 수 있다고 말했다. 야당 앵거스 테일러 대표는 총리가 G20에서 의미 있는 성과를 내지 못했다고 비판했다. 반유대주의 왕립위원회 보고서는 18일 아침 공개될 예정이고 다음 주 국가내각이 열린다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2026-12-17/albanese-confident-he-can-win-australian-public-back/107502364",
+                  "title": "After a bad year, Albanese says it's not too late to win people back"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "일본은행, 17~18일 회합서 정책금리 1.5% 인상 논의…우에다 체제 7번째 인상",
+              "title_orig": "日銀、政策金利１・５％へ 物価抑制、３１年ぶり高水準",
+              "summary": "일본은행은 17일 금융정책결정회합을 시작해 18일 정책금리를 약 1.25%에서 약 1.5%로 올리는 방향으로 논의하고 있다. 실현되면 1995년 이후 약 31년 만의 높은 금리이며, 우에다 총재 취임 후 7번째 인상으로 전후 총재 가운데 최다가 된다. 11월 기업물가지수가 전년 동월보다 7.7% 올랐고, 내년에도 인상 기조가 이어질 전망이다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-18",
+              "figure": "정책금리 약 1.25%→약 1.5% 전망 / 11월 기업물가 +7.7%(전년 동월비)",
+              "source": "교도통신",
+              "links": [
+                {
+                  "outlet": "Web東奥(교도통신)",
+                  "url": "https://www.toonippo.co.jp/articles/-/2426570",
+                  "title": "日銀、政策金利１・５％へ 物価抑制、３１年ぶり高水準"
+                },
+                {
+                  "outlet": "nippon.com",
+                  "url": "https://nippon.com/ja/articles/-/59053",
+                  "title": "植田総裁、戦後最多７回目の利上げへ＝１７日から日銀決定会合"
+                }
+              ]
+            },
+            {
+              "title_ko": "엔화 달러당 162엔 아래로…개입 불렀던 저점 근접",
+              "title_orig": "Japan's yen continues slide, nearing low that triggered intervention",
+              "summary": "엔화가 16일 달러당 162엔 밑으로 떨어지며 12월 초부터의 약세가 이어졌다. 7월 163엔 부근에서는 일본과 미국이 공조해 15조 엔 넘게 투입한 바 있고, 가타야마 재무상은 필요하면 단호히 대응하겠다고 했지만 아직 말에 그치고 있다. 한 애널리스트는 당국의 사실상 한계선을 160엔대 중반으로 보며, 시장은 18일 일본은행 총재 기자회견에 주목한다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention",
+                  "title": "Japan's yen continues slide, nearing low that triggered intervention"
+                }
+              ]
+            },
+            {
+              "title_ko": "닛케이평균 1732엔 급반등, 미중 반도체 협력 관측에 AI 관련주 강세",
+              "title_orig": "日経平均は1732円高と大幅反発、米中半導体協力観測でAI関連株が全面高（東京市場クロージング）",
+              "summary": "17일 도쿄증시에서 닛케이평균은 1732.85엔 오른 5만9765.96엔으로 마감해 3거래일 만에 반등했다. 미중 반도체 협력 확대 관측과 전날 미국 증시의 AI 관련주 강세가 배경으로 꼽혔다. 당일 고가로 장을 마쳤고 6만 엔까지는 약 230엔을 남겼다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "figure": "5만9765.96엔(+1732.85엔), 2026-12-17 종가",
+              "source": "QUICK",
+              "links": [
+                {
+                  "outlet": "QUICK Money World",
+                  "url": "https://moneyworld.jp/news/detail?id=225176",
+                  "title": "日経平均は1732円高と大幅反発、米中半導体協力観測でAI関連株が全面高（東京市場クロージング）"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본 가계 금융자산 사상 최대 2522조 엔…주식·투신 급증",
+              "title_orig": "Japan Household Financial Assets Hit Record 2,522 T. Yen",
+              "summary": "일본은행 분기 속보에 따르면 9월 말 가계 금융자산은 1년 전보다 8.8% 늘어 2522조 엔으로 사상 최대를 기록했다. 주식이 37.4% 늘어 493조 엔, 투자신탁이 26.5% 늘어 194조 엔이었고 현금·예금은 소폭 줄어 1122조 엔이었다. 가계 부채도 주택대출 주도로 4.1% 늘어 420조 엔으로 사상 최대다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "figure": "2522조 엔(2026년 9월 말, 전년 동월비 +8.8%)",
+              "source": "일본은행",
+              "links": [
+                {
+                  "outlet": "nippon.com",
+                  "url": "https://www.nippon.com/en/articles/-/59100",
+                  "title": "Japan Household Financial Assets Hit Record 2,522 T. Yen"
+                }
+              ]
+            },
+            {
+              "title_ko": "코스피 2.26% 상승한 5,153.66 마감…외국인은 10거래일 연속 순매도",
+              "title_orig": "[마감시황] 반도체가 되살린 투자심리…코스피 2.26% 상승 마감",
+              "summary": "17일 코스피는 반도체주 강세에 113.97포인트(2.26%) 오른 5,153.66으로 마감했고 코스닥은 1.49% 상승했다. 외국인이 2,805억 원을 순매도해 10거래일 연속 순매도였으며 기관은 9,646억 원을 순매수했다. 마이크론의 애플 대상 메모리 공급 계약 소식에 삼성전자는 2.87%, SK하이닉스는 4.08% 올랐다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "figure": "코스피 5,153.66(+2.26%), 2026-12-17 종가",
+              "source": "한국거래소(아주경제 보도)",
+              "links": [
+                {
+                  "outlet": "아주경제",
+                  "url": "https://www.ajunews.com/view/20261217162852974",
+                  "title": "[마감시황] 반도체가 되살린 투자심리…코스피 2.26% 상승 마감"
+                }
+              ]
+            },
+            {
+              "title_ko": "한은 '지방 이전설'에 노조 반발…파업 추진·소송 불사",
+              "title_orig": "'지방 이전설'에 한은 노조, 파업 카드까지",
+              "summary": "정부가 23일 2차 공공기관 지방 이전 대상을 발표할 예정인 가운데 한국은행이 유력 대상으로 거론되자 노조가 17일 본점 로비에서 집회를 열고 찬반투표를 거쳐 파업을 추진하겠다고 밝혔다. 신현송 총재는 내부망에서 한은이 금융결제망이 있는 경제·금융 중심지에 있어야 한다며 이전을 '심장 분리'에 비유했다. 더불어민주당 정책위의장은 공식 방침도 나오기 전에 소송과 압박에 나선 것은 부적절하다고 비판했다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "헤럴드경제",
+                  "url": "https://biz.heraldcorp.com/article/10972593",
+                  "title": "'지방 이전설'에 한은 노조, 파업 카드까지"
+                }
+              ]
+            },
+            {
+              "title_ko": "호주 11월 실업률 4.8%로 하락…풀타임 일자리는 감소",
+              "title_orig": "Markets bet on rate cut after jobs data — as it happened",
+              "summary": "호주 11월 실업률은 4.8%로 10월 4.9%에서 내렸고, 취업자는 1만7,900명 늘었지만 파트타임이 5만9,700명 늘고 풀타임은 4만1,800명 줄었다. ASX200은 약 0.3% 오른 8,724로 마감했다. 울워스 CEO는 사이버 공격으로부터의 완전 복구에 수개월이 걸리며 온라인 쇼핑은 신년에야 전면 복구된다고 밝혔다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "figure": "실업률 4.8%(2026년 11월), 취업자 +17,900명",
+              "source": "호주통계청(ABC 보도)",
+              "links": [
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2026-12-17/jobs-report-test-asx-woolworths-boss-speaks/107509740",
+                  "title": "Markets bet on rate cut after jobs data — as it happened"
+                }
+              ]
+            },
+            {
+              "title_ko": "백화점 데이비드 존스 관리인, 매장 4곳 추가 폐쇄",
+              "title_orig": "More bad news for retail workers with further David Jones stores to close",
+              "summary": "호주 백화점 데이비드 존스의 관리인이 기존 폐점 계획에 더해 애들레이드 센트럴 플라자 등 4개 매장을 추가로 닫는다고 밝혔다. 기존 38개 가운데 19곳 폐점으로 이미 1,500명 넘는 일자리가 사라질 것으로 보도됐고, 남는 매장은 약 15곳이다. 매각 관리인은 브랜드를 살릴 인수자를 찾고 있다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2026-12-17/david-jones-more-store-closures-receivers/107510922",
+                  "title": "More bad news for retail workers with further David Jones stores to close"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "국교위, AI 시대 '수능이 남긴 과제' 토론회…서·논술형 도입 제안",
+              "title_orig": "AI가 정답 내놓는 시대…'수능이 남긴 과제' 토론회 개최",
+              "summary": "국가교육위원회가 17일 국회도서관에서 'AI 시대 교육·평가의 변화 방향'을 주제로 연속 토론회의 첫 회를 열었다. 오세정 전 서울대 총장은 수능에 서·논술형 도입을, 한 교수는 수능·학생부·면접의 역할 재설계를 제안했고, 정근식 서울시교육감은 보기 중 정답을 고르는 방식이 한계를 드러냈다고 말했다. 국교위는 28일 2028~2037 국가교육발전계획 시안을 공개할 예정이다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "서울신문",
+                  "url": "https://www.seoul.co.kr/news/society/2026/12/17/20261217500314",
+                  "title": "AI가 정답 내놓는 시대…'수능이 남긴 과제' 토론회 개최"
+                }
+              ]
+            },
+            {
+              "title_ko": "문부과학성, 내년도 예산안에 과연비 사상 최대 약 3900억 엔 계상 조율",
+              "title_orig": "文科省 科研費 過去最高の約3900億円計上で調整 来年度予算案",
+              "summary": "문부과학성이 내년도 예산안에 경쟁적 연구자금인 과학연구비보조금(과연비)을 사상 최대인 약 3900억 엔 규모로 반영하는 방향으로 조율하고 있다고 NHK가 16일 보도했다. 다카이치 총리 체제에서 과연비가 주목받아 왔다는 점도 함께 전해졌다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-16",
+              "figure": "약 3900억 엔(과연비, 내년도 예산안 조율안)",
+              "source": "NHK",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261216de92713",
+                  "title": "文科省 科研費 過去最高の約3900億円計上で調整 来年度予算案"
+                }
+              ]
+            },
+            {
+              "title_ko": "홍백가합전 게스트 심사위원 8명 확정…피겨 '리쿠류' 포함",
+              "title_orig": "【発表】紅白歌合戦 ゲスト審査員8人決まる",
+              "summary": "NHK가 12월 31일 방송하는 제77회 홍백가합전의 게스트 심사위원 8명을 16일 발표했다. 올해 문화·스포츠 분야에서 활약한 인물들로, 피겨스케이팅 페어 '리쿠류'의 미우라 리쿠와 기하라 류이치 선수가 포함됐다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261216de92229",
+                  "title": "【発表】紅白歌合戦 ゲスト審査員8人決まる"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "육상자위대 '사적 훈련' 사망 사건, 나가노현경찰 5명 체포",
+              "title_orig": "３尉死亡事件、逮捕は阿部亮容疑者ら５人",
+              "summary": "나가노현경찰은 17일 육상자위대 3등 육위(3위)가 숨진 '사적 훈련' 사건과 관련해 상해 혐의로 5명을 체포했다고 발표했다. 이 가운데 아베 료 용의자(35)는 효고현 아마가사키시의 회사 임원이다. 총리가 엄정 대응을 밝히고 방위상이 문민통제 문제 가능성을 거론한 사안의 수사 진전이다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "교도통신(구마모토일일신문)",
+                  "url": "https://kumanichi.com/articles/2069645",
+                  "title": "３尉死亡事件、逮捕は阿部亮容疑者ら５人"
+                }
+              ]
+            },
+            {
+              "title_ko": "서울 영등포 8중 추돌 버스 기사 \"브레이크 고장\" 주장…블랙박스엔 가속페달",
+              "title_orig": "Bus Driver in 8-Vehicle Crash Says Brakes Failed, but Dashcam Shows Accelerator",
+              "summary": "15일 서울 영등포 청과시장 인근 교차로에서 시내버스가 SUV를 들이받고 계속 진행해 차량 8대와 신호등을 쳐 오토바이 운전자(70대)가 숨지고 2명이 다쳤다. 30대 여성 기사는 브레이크가 제대로 듣지 않았다고 진술했지만 페달 블랙박스 분석에서는 가속페달을 밟은 것으로 나타났다. 경찰은 교특법상 치사상 혐의로 입건해 구속영장 신청 여부를 검토 중이다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/society/2026/12/17/bus-driver-in-8-vehicle-crash-says-brakes-failed-but",
+                  "title": "Bus Driver in 8-Vehicle Crash Says Brakes Failed, but Dashcam Shows Accelerator"
+                }
+              ]
+            },
+            {
+              "title_ko": "약수역 교차로 보행자 2명 사망 사고, 운전자 구속 송치",
+              "title_orig": "Police Refer Driver in Fatal Yaksu Station Crash to Prosecutors",
+              "summary": "서울 중구 약수역 교차로에서 지난 11일 보행자 2명이 숨지고 70대 여성이 다친 사고의 60대 운전자가 17일 구속 상태로 검찰에 넘겨졌다. 운전자는 차가 갑자기 급가속했다고 주장했지만 경찰은 페달 오조작이 원인이라고 결론냈다. 혐의는 교통사고처리특례법상 치사상이다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/society/2026/12/17/police-refer-driver-in-fatal-yaksu-station-crash-to",
+                  "title": "Police Refer Driver in Fatal Yaksu Station Crash to Prosecutors"
+                }
+              ]
+            },
+            {
+              "title_ko": "태즈메이니아 대테러 작전, 17세 소년 폭력적 극단주의 자료 소지 혐의 기소",
+              "title_orig": "Boy, 17, charged after counterterrorism operation in southern Tasmania",
+              "summary": "태즈메이니아 합동대테러팀이 17세 소년을 체포해 폭력적 극단주의 자료를 통신망으로 소지·접근한 혐의로 기소했다. 경찰은 IS 선전물 등 종교적 동기의 자료와 폭력 행위 구상이 담긴 자료를 확인했지만 무기 언급은 없고 공공에 대한 지속적 위협은 없다고 밝혔다. 태즈메이니아에서 합동대테러팀이 제기한 첫 테러 관련 기소로, 연방경찰은 올해 진행 중인 합동 대테러 사건의 40%가 미성년자라고 했다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2026-12-17/17-yo-boy-arrested-counterterrorism-operation-tasmania/107512768",
+                  "title": "Boy, 17, charged after counterterrorism operation in southern Tasmania"
+                }
+              ]
+            },
+            {
+              "title_ko": "나가사키 가와타나정 주택 전소, 잔해서 시신 2구…주민 3명과 연락 두절",
+              "title_orig": "川棚町で住宅全焼 焼け跡から2人の遺体 確認進める",
+              "summary": "나가사키현 가와타나정에서 2층 주택이 전소됐고 잔해에서 시신 2구가 발견됐다. 이 집에 사는 80대와 50대 모자 등 3명과 연락이 닿지 않고 있어 경찰이 신원을 확인하고 있다. 화재는 16일 밤에 발생했다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261217de93236",
+                  "title": "川棚町で住宅全焼 焼け跡から2人の遺体 確認進める"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "시진핑·트럼프 도랄 만찬…중국 측 '칩 수출 확대 용의·대만 정책 불변' 발표, 백악관은 확인 안 해",
+              "title_orig": "China's Xi Jinping says Trump told him the U.S. could export more computing chips to China",
+              "summary": "시진핑 주석과 트럼프 대통령은 15일 밤 마이애미 도랄 리조트에서 약 2시간 반 동안 만찬을 했다. 중국 측은 트럼프가 중국에 반도체를 더 수출할 용의가 있다고 말했고 대만에 대한 미국 정책도 변함이 없다고 했다고 밝혔으나, 백악관은 칩 발언을 확인하지 않았다. 코리아타임스는 공식 합의는 없었고 만료가 다가오는 관세 휴전 연장 여부만 관심사였다고 전했다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "PBS NewsHour",
+                  "url": "https://www.pbs.org/newshour/world/chinas-xi-jinping-says-trump-told-him-the-u-s-could-export-more-computing-chips-to-china",
+                  "title": "China's Xi Jinping says Trump told him the U.S. could export more computing chips to China"
+                },
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/world/20261216/trump-gives-xi-vip-treatment-at-g20-but-little-substance-followed-meetings",
+                  "title": "Trump gives Xi VIP treatment at G20, but little substance followed meetings"
+                },
+                {
+                  "outlet": "South China Morning Post",
+                  "url": "https://www.scmp.com/news/us/diplomacy/article/3378215/xi-and-trump-take-centre-stage-final-day-g20-miami-summit",
+                  "title": "US 'willing' to export more chips to China, Trump tells Xi after G20"
+                }
+              ]
+            },
+            {
+              "title_ko": "중국 상무부 '미국과 무역휴전 연장 위해 협력'…1월 10일 만료 앞두고 첫 공식 확인",
+              "title_orig": "Beijing says it's working on extending trade truce with the US",
+              "summary": "상무부 대변인은 17일 브리핑에서 2025년 쿠알라룸푸르 합의의 공동 조치를 연장하기 위해 경제무역팀이 협력할 것이라고 밝혔다. 트럼프 대통령의 연장 발언 이후 중국이 처음 내놓은 공식 확인이며 휴전은 내년 1월 10일 만료된다. 중국은 미국의 기술 수출 제한 완화를, 미국은 희토류 수출의 정상화를 원하고 있다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "ABC News",
+                  "url": "https://abcnews.com/Business/wireStory/beijing-working-extending-trade-truce-us-138998427",
+                  "title": "Beijing says it's working on extending trade truce with the US"
+                }
+              ]
+            },
+            {
+              "title_ko": "중국 측 만찬 설명 두고 '대만 내 대미 불신 노린 신호' 분석…'지지하지 않는다' 발언 해석 엇갈려",
+              "title_orig": "Beijing sows Taiwan distrust, sends signals with Trump-Xi account: Experts",
+              "summary": "중국 측은 트럼프 대통령이 라이칭더 대만 총통의 생각과 행동을 지지하지 않는다고 말했다고 전했다. 대만 언론은 이를 중국 측의 일방적 설명으로 보며, 포커스 타이완이 인용한 전문가들은 대만 내 미국 불신을 키우려는 의도이고 미국 측 확인이 필요하다고 평가했다. 서울경제신문은 약 140억 달러 규모 대만 무기 패키지가 5월 베이징 정상회담 이후 보류 상태라고 전했다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "Focus Taiwan (CNA)",
+                  "url": "https://focustaiwan.tw/politics/202612170017",
+                  "title": "Beijing sows Taiwan distrust, sends signals with Trump-Xi account: Experts"
+                },
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/world/2026/12/16/trump-says-he-does-not-support-taiwan-leader-chinese-state",
+                  "title": "Trump Says He Does Not Support Taiwan Leader, Chinese State Media Reports"
+                }
+              ]
+            },
+            {
+              "title_ko": "지린성 통전부장 추장 기율 조사…올해 65번째 중앙 관리 간부 낙마",
+              "title_orig": "Jilin United Front Chief Under Disciplinary Probe",
+              "summary": "중앙기율검사위원회·국가감찰위원회는 16일 지린성 당위 상무위원 겸 통일전선공작부장 추장(54)이 중대한 기율·법률 위반 혐의로 조사를 받는다고 발표했다. 차이신은 올해 조사 사실이 공개된 중앙 관리 간부가 이로써 65명이 됐다고 전했다. 12일에는 루샤오칭 전 장시성 부성장도 조사 대상으로 발표됐다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "Caixin Global",
+                  "url": "https://www.caixinglobal.com/2026-12-17/jilin-united-front-chief-under-disciplinary-probe-102516374.html",
+                  "title": "Jilin United Front Chief Under Disciplinary Probe"
+                }
+              ]
+            },
+            {
+              "title_ko": "중국 외교부 '유럽과 협력이 경쟁 압도'…시진핑, G20서 EU 지도부 회동",
+              "title_orig": "China says cooperation with Europe 'outweighs competition' after Xi's G20 talks",
+              "summary": "중국 외교부는 16일 밤 발표문에서 시진핑 주석이 G20에서 코스타 유럽이사회 상임의장, 폰데어라이엔 집행위원장과 만났고 공통 인식이 이견보다 크다고 밝혔다. 시 주석은 일시적 어려움이 중국-EU 관계의 큰 흐름을 막지 못한다고 말했다. EU 지도부는 무역 협의에서 시장 접근, 공정한 경쟁 여건, 안정적 공급망 분야의 결과가 필요하다고 밝혔다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/17/china-says-cooperation-with-europe-outweighs-competition-after-xis-g20-talks",
+                  "title": "China says cooperation with Europe 'outweighs competition' after Xi's G20 talks"
+                }
+              ]
+            },
+            {
+              "title_ko": "미 의회·행정부 중국위원회 보고서 '홍콩 국가안보 통제, 일상 통치 전반으로 확대'",
+              "title_orig": "From bookshelves to ballot boxes, Hong Kong's security controls widen: report",
+              "summary": "미 의회·행정부 중국위원회(CECC) 보고서는 홍콩의 국가안보 체제가 재난 대응, 선거, 서점, 영화 등 일상 통치 전반으로 넓어졌다고 평가했다. 보고서는 2025년 11월 타이포 왕푹코트 화재에 대한 비판과 독립적인 구호 활동까지 안보 위협으로 다뤘다고 지적했다. 홍콩 정부는 보고서 발표 시점까지 공식 반응이 없었고, 지난해 보고서에는 근거 없는 왜곡이라고 반박했다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Radio Free Asia",
+                  "url": "https://www.rfa.org/english/china/2026/12/17/china-us-congressional-report-hong-kong/",
+                  "title": "From bookshelves to ballot boxes, Hong Kong's security controls widen: report"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "시장감독총국, 콰이서우에 4.17억 위안 벌금…'유령 음식점' 3,740곳 자격 확인 소홀",
+              "title_orig": "Kuaishou Fined $63 Million Over Ghost Food Delivery Outlets",
+              "summary": "시장감독총국은 콰이서우가 3,740개 음식 업소의 자격을 제대로 확인하지 않았다며 4.17억 위안(약 6,260만 달러)의 벌금을 부과했고, 법정대표와 식품안전 책임자에게도 합산 327만 위안을 부과했다. 해당 업소는 모두 퇴출됐고 신규 음식배달 업소 등록은 3개월간 정지된다.",
+              "published": "2026-12-17",
+              "figure": "4.17억 위안 (2026-12-17, 시장감독총국 부과)",
+              "source": "시장감독총국",
+              "links": [
+                {
+                  "outlet": "Caixin Global",
+                  "url": "https://www.caixinglobal.com/2026-12-17/kuaishou-fined-63-million-over-ghost-food-delivery-outlets-102516625.html",
+                  "title": "Kuaishou Fined $63 Million Over Ghost Food Delivery Outlets"
+                },
+                {
+                  "outlet": "Bloomberg",
+                  "url": "https://www.bloomberg.com/news/articles/2026-12-17/china-fines-kuaishou-417-million-yuan-for-food-safety-violations",
+                  "title": "China Fines Kuaishou 417 Million Yuan for Food Safety Violations"
+                }
+              ]
+            },
+            {
+              "title_ko": "중국 부처, 내수 확대·고용 안정 배치…11월 소매판매 +0.5%·고정자산투자 -8.9% 부진",
+              "title_orig": "促消费政策向“系统发力”升级 释放内需潜力",
+              "summary": "신화재경 보도에 따르면 국가발전개혁위원회는 고용 안정과 청년·농민공 취업 지원을, 상무부는 소비재 교체 구매 정책 개선과 서비스 소비 확대를, 재정부는 기초연금 인상 등 민생 보장을 내세웠다. 올해 11월 말까지 교체 구매 정책으로 2.2조 위안 넘는 관련 상품 판매가 늘었다. 한편 서울경제신문이 전한 11월 지표는 소매판매 +0.5%, 산업생산 +4.6%, 1~11월 고정자산투자 -8.9%로 내수 부진이 이어졌다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "21经济网",
+                  "url": "https://www.21jingji.com/article/20261217/herald/6103a68c3bdcd419615f679fb15316cd.html",
+                  "title": "促消费政策向“系统发力”升级 释放内需潜力"
+                },
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/world/2026/12/15/chinas-exports-jump-30-percent-but-consumption-stalls",
+                  "title": "China's exports jump 30 percent but consumption stalls"
+                }
+              ]
+            },
+            {
+              "title_ko": "위안화 11거래일 연속 약세…인민은행은 예상보다 강하게 고시",
+              "title_orig": "China's yuan heads for 11th straight day of losses despite PBOC signal",
+              "summary": "인민은행은 17일 달러당 위안 기준환율을 6.7087위안으로 로이터 예상치(6.7241)보다 154핍 강하게 고시했지만, 역내 위안은 11거래일 연속 하락세로 6.7150위안 안팎에서 거래됐다. ANZ는 강한 고시의 배경으로 연준 긴축 기대를 꼽았고 트레이더들은 당국이 위안 강세 추세의 급반전을 막으려는 신호로 봤다. 위안은 올해 4.2% 올랐고 달러는 21개월 고점 부근이다.",
+              "published": "2026-12-17",
+              "figure": "6.7087위안/달러 (2026-12-17, 기준환율)",
+              "source": "중국인민은행",
+              "links": [
+                {
+                  "outlet": "The Standard (Hong Kong)",
+                  "url": "https://www.thestandard.com.hk/finance/article/351643/Chinas-yuan-heads-for-11th-straight-day-of-losses-despite-PBOC-signal",
+                  "title": "China's yuan heads for 11th straight day of losses despite PBOC signal"
+                }
+              ]
+            },
+            {
+              "title_ko": "딥시크, V4.1-Flash 업데이트…엔비디아 GPU와 화웨이 어센드 950DT 병행 학습",
+              "title_orig": "DeepSeek updates V4.1 Flash, trained jointly on Nvidia and Huawei Ascend chips",
+              "summary": "딥시크는 14일 V4.1-Flash-1214 모델로 웹, 앱, API를 전환했고 API 이용 방식과 가격은 그대로라고 테크노드가 전했다. 이 모델은 엔비디아 GPU와 화웨이 어센드 950DT 칩을 함께 사용해 학습했으며 화면을 읽고 일련의 동작을 수행하는 컴퓨터 사용 능력과 병렬 도구 호출을 강화했다. 속도 개선은 회사 측 주장이고 벤치마크나 독립 평가는 제시되지 않았다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "TechNode",
+                  "url": "https://technode.com/2026/12/15/deepseek-updates-v4-1-flash-trained-jointly-on-nvidia-and-huawei-ascend-chips/",
+                  "title": "DeepSeek updates V4.1 Flash, trained jointly on Nvidia and Huawei Ascend chips"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "11월 청년실업률 16.7%, 3개월 연속 하락…BBC 중문 취업난 다큐는 중국 내 차단",
+              "title_orig": "中國青年失業率連3月下降 BBC紀錄片揭求職困境爆紅",
+              "summary": "국가통계국에 따르면 11월 16~24세(재학생 제외) 실업률은 16.7%로 전월보다 0.5%p 낮아 3개월 연속 하락했고, 25~29세는 7.4%로 0.1%p 올랐다. 도시 조사실업률은 5.1%로 같았다. BBC 중문판이 12월 10일 공개한 취업난 다큐 '上岸'은 일주일 만에 470만 회를 넘겼지만 중국 내에서는 차단돼 웨이보·위챗·샤오훙수에서 관련 논의를 찾기 어렵다고 CNA는 전했다.",
+              "published": "2026-12-17",
+              "figure": "16.7% (2026년 11월, 16~24세 재학생 제외)",
+              "source": "국가통계국",
+              "links": [
+                {
+                  "outlet": "Central News Agency (Taiwan)",
+                  "url": "https://www.cna.com.tw/news/acn/202612170363.aspx",
+                  "title": "中國青年失業率連3月下降 BBC紀錄片揭求職困境爆紅"
+                }
+              ]
+            },
+            {
+              "title_ko": "중국 법원, 삼성전자 출신 한국인 CXMT 직원에 간첩죄 징역 8년 선고",
+              "title_orig": "China Jails Korean Engineer for Eight Years in Chip Leak Case",
+              "summary": "안후이성 허페이 중급인민법원이 삼성전자 출신으로 중국 D램 업체 CXMT에서 관리자로 일한 한국인 남모 씨에게 간첩 혐의로 징역 8년과 벌금 10만 위안을 선고했다고 서울경제신문이 로이터 보도를 인용해 전했다. 그는 CXMT 조직도와 일부 직원 명단을 한국 정보기관 관계자에게 건넨 혐의를 받으며, 딸은 그가 핵심 정보에 접근할 수 없었다고 말했다. 재판이 비공개로 열려 세부 내용은 확인되지 않았다.",
+              "published": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/world/2026/12/16/china-jails-korean-engineer-for-eight-years-in-chip-leak",
+                  "title": "China Jails Korean Engineer for Eight Years in Chip Leak Case"
+                }
+              ]
+            },
+            {
+              "title_ko": "앰네스티 '신장서 반인도 범죄 계속'…민족단결진보촉진법 아래 유치원부터 표준중국어 교육",
+              "title_orig": "China: Crimes against humanity continue in Xinjiang as Muslim groups suffer under 'insidious system of control'",
+              "summary": "국제앰네스티는 15일 보고서에서 중국이 신장의 무슬림 집단에 대한 반인도 범죄를 이어가고 있다고 주장했다. 2023~2026년 44명을 인터뷰한 결과 2023년 이후 신규 임의구금 14건을 확인했다고 밝혔고, 2026년 7월 시행된 민족단결진보촉진법으로 유치원부터 표준중국어 교육이 이뤄진다고 지적했다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "Amnesty International",
+                  "url": "https://www.amnesty.org/en/latest/news/2026/12/china-crimes-against-humanity-continue-in-xinjiang-as-muslim-groups-suffer-under-insidious-system-of-control-new-report/",
+                  "title": "China: Crimes against humanity continue in Xinjiang as Muslim groups suffer under 'insidious system of control'"
+                },
+                {
+                  "outlet": "ANI",
+                  "url": "https://www.aninews.in/news/world/europe/amnesty-international-condemns-china8217s-8216system-of-control8217-targeting-uyghur-kazakh-communities-in-xinjiang20261216152443/",
+                  "title": "Amnesty International condemns China's 'system of control' targeting Uyghur, Kazakh communities in Xinjiang"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "간쑤 후이닝현 규모 5.8 지진, 사망 62명으로 집계",
+              "title_orig": "Magnitude-5.8 earthquake kills at least 62 people in north-west China",
+              "summary": "14일 새벽 간쑤성 후이닝현에서 중국 지진센터 기준 규모 5.8(미국지질조사국 5.4)의 지진이 발생해 간쑤 60명, 닝샤 2명 등 최소 62명이 숨지고 120여 명이 다쳤으며 주택 6,300여 채가 파손·붕괴됐다. 영하의 기온과 눈 속에서 구조가 이뤄졌고, G20에 참석 중이던 시진핑 주석은 전력 구조를 지시했다. 파키스탄 매체 Dawn은 사망자를 61명으로 전했다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2026-12-14/earthquake-in-china-kills-more-than-30-people/107497062",
+                  "title": "Magnitude-5.8 earthquake kills at least 62 people in north-west China"
+                },
+                {
+                  "outlet": "Dawn",
+                  "url": "https://www.dawn.com/news/2051146/54-magnitude-earthquake-in-northwestern-china-kills-61-injures-121",
+                  "title": "5.4-magnitude earthquake in northwestern China kills 61, injures 121"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "트럼프, 엡스타인 파일 공개법 거부권…하원 415-5로 재의결",
+              "title_orig": "Live: Trump vows repeated vetoes against Epstein files transparency bills",
+              "summary": "트럼프 대통령이 16일 밤 엡스타인 관련 기록 공개를 압박하는 법안에 거부권을 행사하자 하원이 17일 415-5로 재의결했다. 법안은 피해자·의원·주 법무장관이 법무부를 상대로 소송을 낼 수 있게 하며 원래 하원 419-4, 상원 만장일치로 통과됐다. Axios는 상원 표결이 남아 있다고 전했으나 상원도 98-1로 재의결해 법이 발효됐다는 보도도 나왔고, 트럼프는 같은 법안이 다시 올라오면 또 거부하겠다고 밝혔다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Axios",
+                  "url": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress",
+                  "title": "Trump veto override Epstein House Congress"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills",
+                  "title": "Live: Trump vows repeated vetoes against Epstein files transparency bills"
+                }
+              ]
+            },
+            {
+              "title_ko": "트럼프 지지율 마켓대 조사 32%로 역대 최저…에머슨 35%, 주요 평균 35~38%",
+              "title_orig": "Trump approval rating slides to record low in new poll",
+              "summary": "마켓대 로스쿨 조사(12월 2~9일, 성인 1,006명, 오차 ±3.3%p)에서 트럼프 지지율은 32%, 반대는 68%로 9월보다 지지가 5%p 떨어져 이 조사 기준 최저였다. 에머슨대 조사(6~7일, 유권자 1,000명, ±3.1%p)는 지지 35%·반대 57%였고, 이 조사의 2028 가상 대결은 민주 49%·공화 37%, 국가 방향이 틀렸다는 응답이 62%였다. 16일 기준 평균 지지율은 RCP 37.7%, NYT 35%, 실버불리틴 36.7%였다.",
+              "published": "2026-12-16",
+              "figure": "지지 32%·반대 68% (마켓대 로스쿨, 2026-12-02~09)",
+              "source": "Marquette Law School Poll",
+              "links": [
+                {
+                  "outlet": "The Spokesman-Review",
+                  "url": "https://www.spokesman.com/stories/2026/dec/16/trump-approval-rating-slides-to-record-low-in-new-/",
+                  "title": "Trump approval rating slides to record low in new poll"
+                },
+                {
+                  "outlet": "Emerson College Polling",
+                  "url": "https://emersoncollegepolling.com/december-2026-national-poll/",
+                  "title": "December 2026 National Poll"
+                }
+              ]
+            },
+            {
+              "title_ko": "대배심, 코미 전 FBI 국장 재기소 거부…법무부, 며칠간 법원에 알리지 않아",
+              "title_orig": "Grand jury refused to indict Comey in classified leak case, prosecutor says",
+              "summary": "워싱턴 연방 대배심이 11일 기밀 유출 혐의로 코미 전 FBI 국장을 기소하지 않기로 했지만 법무부는 며칠간 이를 법원에 알리지 않았고, 검사가 15일 법정에서 이를 인정했다. 파루키 치안판사는 이를 문제 삼아 18일 재출석을 명령했다. 앞서 14일에는 다른 판사가 10월 공소장을 공소시효 경과로 기각했으며 법무부는 수사가 계속된다고 밝혔다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "PBS NewsHour",
+                  "url": "https://www.pbs.org/newshour/politics/grand-jury-refused-to-indict-comey-in-classified-leak-case-prosecutor-says",
+                  "title": "Grand jury refused to indict Comey in classified leak case, prosecutor says"
+                },
+                {
+                  "outlet": "CBS News",
+                  "url": "https://www.cbsnews.com/news/grand-jury-rejects-james-comey-indictment/",
+                  "title": "Grand jury rejects latest James Comey indictment seeking to charge him with leaking classified information"
+                }
+              ]
+            },
+            {
+              "title_ko": "하원, 국방수권법 절차 표결 212-216으로 또 부결…이란 제한 조항 놓고 공화 4명 이탈",
+              "title_orig": "House again fails to advance crucial defense spending bill",
+              "summary": "하원은 15일 국방수권법(NDAA) 절차 표결에서 212-216으로 부결돼 10일에 이어 두 번째로 막혔다. 공화당 의원 4명이 민주당 전원과 함께 반대했고 쟁점은 이란 군사작전을 제한하는 조항이며, 트럼프 대통령은 이 조항이 들어가면 거부권을 쓰겠다고 했다. 약 1조 1,500억 달러 규모 법안으로 65년 연속 통과 기록이 깨질 위험이 있고 새 의회는 1월 3일 개원한다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "ABC News",
+                  "url": "https://abcnews.com/Politics/house-fails-advance-crucial-defense-spending-bill/story?id=138957136",
+                  "title": "House again fails to advance crucial defense spending bill"
+                },
+                {
+                  "outlet": "Roll Call",
+                  "url": "https://rollcall.com/2026/12/15/ndaa-stumbles-again-in-house-jeopardizing-65-year-streak",
+                  "title": "NDAA stumbles again in House, jeopardizing 65-year streak"
+                }
+              ]
+            },
+            {
+              "title_ko": "하원, FISA 702조 6개월 연장안 333-88 통과…상원 처리는 불투명",
+              "title_orig": "House renews controversial spy authority for 6 months, sending measure to Senate",
+              "summary": "하원은 16일 해외정보감시법(FISA) 702조를 2027년 6월 17일까지 6개월 연장하는 안을 333-88로 통과시켜 상원으로 넘겼다. 반대표는 민주당 43명, 공화당 45명이었고 지도부는 원래 3년 연장을 원했다. 마이크 리 상원의원은 영장 요건이 없으면 절차적 수단으로 막겠다고 했으며 현행 법원 인증은 2027년 3월 16일까지다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "CBS News",
+                  "url": "https://www.cbsnews.com/news/house-fisa-section-702-reauthorization-vote-surveillance-warrant-senate/",
+                  "title": "House renews controversial spy authority for 6 months, sending measure to Senate"
+                },
+                {
+                  "outlet": "The Record",
+                  "url": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
+                  "title": "House votes to extend powerful surveillance law but faces obstacles in Senate"
+                }
+              ]
+            },
+            {
+              "title_ko": "러트닉 상무장관, 상원 청문회서 엔비디아 칩 중국 유출 의혹 추궁받아",
+              "title_orig": "Live Updates: Commerce Secretary Lutnick testifies in Senate hearing on AI chips and China",
+              "summary": "러트닉 상무장관은 17일 상원 은행위 청문회에서 엔비디아 AI 칩의 중국 유출 의혹으로 추궁받았다. 워런 의원(민주)은 엔비디아 측 변호인이 중국 군 연계 기업에 규칙 초안을 공유한 사실을 선서 아래 확인했다고 주장했고, 케네디 의원(공화)은 수출통제가 타이타닉처럼 새고 있다고 비판했다. 러트닉은 상무부가 모든 것을 통제했다고 답하며 메가스피드 임원 기소가 곧 있을 것이라고 밝혔다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "PBS NewsHour",
+                  "url": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china",
+                  "title": "Live Updates: Commerce Secretary Lutnick testifies in Senate hearing on AI chips and China"
+                },
+                {
+                  "outlet": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+                  "title": "Lutnick testifies on Megaspeed delay as senators ask who knew what and when"
+                }
+              ]
+            },
+            {
+              "title_ko": "G20 폐막 후 트럼프-젤렌스키 공방…12월 24~26일 러·우크라 휴전 발표",
+              "title_orig": "Zelenskyy says Trump's claim Ukraine doesn't want peace is 'nonsense,' calls for 'fair compromise'",
+              "summary": "트럼프 대통령이 G20 폐막 자리에서 젤렌스키 대통령이 합의를 원하지 않는다고 말하자 젤렌스키는 터무니없다고 반박하며 공정한 타협을 촉구했다. 트럼프는 12월 24~26일 러시아·우크라이나의 완전 휴전을 발표했고 러시아 국방부와 젤렌스키가 이를 확인했다. 평화 협상은 영토 문제로 교착 상태이며 양측은 포로 수백 명을 교환했다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "CBS News",
+                  "url": "https://www.cbsnews.com/news/zelenskyy-trump-russia-ukraine-war-putin-peace/",
+                  "title": "Zelenskyy says Trump's claim Ukraine doesn't want peace is 'nonsense,' calls for 'fair compromise'"
+                },
+                {
+                  "outlet": "ABC News",
+                  "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178",
+                  "title": "Trump hosts global leaders including Xi Jinping at G20"
+                }
+              ]
+            },
+            {
+              "title_ko": "[캐나다] 트럼프 1월 1일 자동차 관세 50% 위협…호이크스트라 대사 '협상 진전되면 연기 가능'",
+              "title_orig": "Trump could delay Jan. 1 tariff hike if trade talks progress, Hoekstra says",
+              "summary": "트럼프 대통령은 2027년 1월 1일부터 캐나다산 자동차·트럭·부품 관세를 50%로 올리겠다고 했지만 아직 행정명령에는 서명하지 않았다. 호이크스트라 주캐나다 미국대사는 협상에 진전이 보이면 연기될 수 있다고 말했다. 협상은 8월 결렬됐고 12월 15일 캐나다 협상단이 그리어 무역대표를 만났으며, 카니 총리는 나쁜 합의에는 서명하지 않겠다고 밝혔다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Global News",
+                  "url": "https://globalnews.ca/news/12196470/trump-jan-1-tariff-hike-hoekstra",
+                  "title": "Trump could delay Jan. 1 tariff hike if trade talks progress, Hoekstra says"
+                },
+                {
+                  "outlet": "The Boston Globe",
+                  "url": "https://www.bostonglobe.com/2026/12/15/world/canada-us-trade-trump-carney/",
+                  "title": "Canada-US trade, Trump and Carney"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "미국 증시 이틀 연속 반등…나스닥 1.9%↑, 엔비디아 7%대 급등",
+              "title_orig": "Nasdaq jumps 1.9% for a second day as Nvidia, Tesla lead tech rebound",
+              "summary": "17일 뉴욕증시에서 나스닥은 1.9% 올라 이틀 연속 반등했고 S&P500은 1.4% 상승, 다우는 287포인트 올랐으며 엔비디아가 약 7% 뛰었다. 16일에는 다우가 0.4% 올라 5거래일 연속 하락을 끊었고 S&P500은 1.2%, 나스닥은 1.5% 올랐다. S&P500은 직전 최고 종가보다 약 11% 낮은 수준이며, 이란의 유조선 공격으로 유가가 3% 급등한 점과 금리 인상 우려가 위험 요인으로 거론됐다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Quartz",
+                  "url": "https://qz.com/nasdaq-jumps-second-day-nvidia-tesla-tech-rebound-121726",
+                  "title": "Nasdaq jumps 1.9% for a second day as Nvidia, Tesla lead tech rebound"
+                },
+                {
+                  "outlet": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+                  "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers"
+                }
+              ]
+            },
+            {
+              "title_ko": "미국 주간 신규 실업수당 청구 18.1만 건, 57년 만의 최저…주 실업보험 사이버공격 영향 가능성",
+              "title_orig": "US jobless claims drop to 181,000 amid state cyberattack fallout",
+              "summary": "12월 12일로 끝난 주의 신규 실업수당 청구는 18만 1천 건으로 1만 4천 건 줄어 57년여 만에 가장 낮았다. 최소 17개 주의 실업보험 시스템이 AI 보조로 의심되는 사이버공격을 받아 일부 포털이 닫혔고, 경제학자들은 감소폭이 과장됐을 수 있다고 본다. 노동부 감찰관실이 이 공격을 수사 중이다.",
+              "published": "2026-12-17",
+              "figure": "181,000건 (2026-12-12 주, 신규 청구)",
+              "source": "미국 노동부",
+              "links": [
+                {
+                  "outlet": "Bloomberg",
+                  "url": "https://www.bloomberg.com/news/articles/2026-12-17/us-jobless-claims-drop-to-181-000-amid-state-cyberattack-fallout",
+                  "title": "US Jobless Claims Drop to 181,000 Amid State Cyberattack Fallout"
+                },
+                {
+                  "outlet": "Forbes",
+                  "url": "https://www.forbes.com/sites/siladityaray/2026/12/10/cyberattacks-target-unemployment-systems-in-at-least-17-states-forcing-several-offline/",
+                  "title": "Cyberattacks Target Unemployment Systems In At Least 17 States, Forcing Several Offline"
+                }
+              ]
+            },
+            {
+              "title_ko": "상원 농업법 절차 표결 92-7 통과…2018년 이후 첫 5년 농업법, 최종 표결 앞둬",
+              "title_orig": "Farm bill advances to final Senate vote after 92-7 tally",
+              "summary": "상원은 17일 5년 농업법안의 절차 표결을 92-7로 통과시켰고 최종 표결은 같은 날 오후로 예상됐다. 하원이 11일 376-43으로 처리한 법안을 상원이 수정 없이 통과시키면 대통령에게 넘어간다. 2018년 이후 첫 5년 농업법이며 연중 E15(에탄올 15%) 판매 허용이 포함됐고, 릭 스콧 의원은 SNAP 주 비용 분담 유예 조항에 반대했다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Agri-Pulse",
+                  "url": "https://www.agri-pulse.com/articles/25683-farm-bill-advances-to-final-senate-vote-after-92-7-tally",
+                  "title": "Farm bill advances to final Senate vote after 92-7 tally"
+                },
+                {
+                  "outlet": "Feedstuffs",
+                  "url": "https://www.feedstuffs.com/policy/2026-farm-bill-nears-the-finish-line-after-senate-action",
+                  "title": "2026 farm bill nears the finish line after Senate action"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "연방판사, 트럼프 행정부의 이민항소 개편 규정 시행 하루 전 차단",
+              "title_orig": "Trump DOJ's Overhaul of Immigration Appeals Blocked by Judge",
+              "summary": "워싱턴 DC 연방지법 랜돌프 모스 판사는 16일 밤 이민심사실의 이민항소 개편 최종 규정 대부분의 집행을 소송 진행 중 중단시켰다. 규정은 항소 기한을 30일에서 10일로 줄이고 이민항소위가 사건을 골라 심리하며 나머지는 요약 기각하는 내용으로 17일 시행될 예정이었다. 판사는 심리에서 10일 기한의 근거가 규정에 없다고 지적했고 3월에도 임시 규정을 막은 바 있다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "Bloomberg Law",
+                  "url": "https://news.bloomberglaw.com/daily-labor-report/trump-dojs-overhaul-of-immigration-appeals-blocked-by-judge",
+                  "title": "Trump DOJ's Overhaul of Immigration Appeals Blocked by Judge"
+                },
+                {
+                  "outlet": "The Washington Times",
+                  "url": "https://www.washingtontimes.com/news/2026/dec/17/judge-blocks-trumps-attempt-limit-deportation-appeals/",
+                  "title": "Judge blocks Trump's attempt to limit deportation appeals"
+                }
+              ]
+            },
+            {
+              "title_ko": "대법원, 트럼프의 E. 진 캐럴 8,300만 달러 명예훼손 판결 상고 심리 수락",
+              "title_orig": "Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump",
+              "summary": "연방 대법원은 16일 작가 E. 진 캐럴이 트럼프 대통령을 상대로 승소한 8,300만 달러 명예훼손 배상 판결에 대한 상고를 심리하기로 했다. 법무부는 공무원의 직무 중 발언에 책임을 면제하는 웨스트폴법 적용을 주장하고 있으며, 대법원은 트럼프 개인 변호인 측의 대통령 면책 주장 상고는 받아들이지 않았다. 변론은 몇 달 뒤 열린다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "PBS NewsHour",
+                  "url": "https://www.pbs.org/newshour/politics/supreme-court-will-hear-appeal-of-83-million-verdict-won-by-writer-e-jean-carroll-against-trump",
+                  "title": "Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump"
+                },
+                {
+                  "outlet": "ABC News",
+                  "url": "https://abcnews.com/US/supreme-court-hear-trumps-appeal-83-million-jean/story?id=138974069",
+                  "title": "Supreme Court to hear Trump's appeal of $83 million Jean Carroll verdict"
+                }
+              ]
+            },
+            {
+              "title_ko": "텍사스 ICE 구금시설 단식투쟁 확산…ICE는 부인",
+              "title_orig": "Why detained immigrants in Texas say they're on a hunger strike",
+              "summary": "텍사스 피어살·엘패소·콘로·허턴 등 4곳의 ICE 구금시설에서 단식이 보고됐고, 이민자 단체 Detention Watch Network는 11월 말 이후 전국에서 약 1,000명이 참여한 것으로 추정한다. 구금자들은 의료 부실과 불결한 환경을 이유로 든다. ICE와 시설 운영업체 GEO는 단식이 없다고 부인했고 전국 규모 수치는 확인되지 않았다.",
+              "published": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "The Texas Tribune",
+                  "url": "https://www.texastribune.org/2026/12/15/hunger-strikes-texas-ice-facilities-immigrants-detainee/",
+                  "title": "Why detained immigrants in Texas say they're on a hunger strike"
+                }
+              ]
+            },
+            {
+              "title_ko": "민주당 새 주지사 취임 주들, 워싱턴 DC 주방위군 철수",
+              "title_orig": "How Democratic governors could complicate Trump's DC National Guard deployment",
+              "summary": "알래스카·조지아·아이오와·네바다·오하이오·텍사스 등 6개 주가 새 민주당 주지사를 맞이하면서 워싱턴 DC에 파견했던 주방위군이 줄고 있다. 조지아와 아이오와는 대부분 철수했고, 12월 7일 취임한 알래스카 신임 주지사는 전원 철수를 발표했다. Axios는 이 같은 철수가 트럼프 대통령의 DC 방위군 배치 유지에 부담이 될 수 있다고 전했다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Axios",
+                  "url": "https://axios.com/2026/12/17/trump-national-guard-dc-deployment-democratic-governor",
+                  "title": "How Democratic governors could complicate Trump's DC National Guard deployment"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "NTSB 예비보고서: 플로리다 리어젯 추락 9명 사망, 분당 5만 피트로 급강하",
+              "title_orig": "Learjet that crashed in Florida was in 50,000 feet-per-minute nosedive",
+              "summary": "미 연방교통안전위원회(NTSB)가 16일 공개한 예비 보고서에 따르면 11월 1일 플로리다에서 추락한 리어젯은 분당 약 5만 피트 속도로 급강하해 지면에 충돌했다. 이 사고로 한 가족 4명을 포함해 탑승자 9명이 모두 숨졌다. 최종 원인 조사는 계속된다.",
+              "published": "2026-12-16",
+              "event_date": "2026-11-01",
+              "links": [
+                {
+                  "outlet": "ABC News",
+                  "url": "https://abcnews.com/US/ntsb-details-learjets-deadly-50000-feet-minute-nosedive/story?id=138969764",
+                  "title": "Learjet that crashed in Florida was in 50,000 feet-per-minute nosedive"
+                },
+                {
+                  "outlet": "Quartz",
+                  "url": "https://qz.com/what-the-ntsbs-preliminary-report-says-about-the-florida-learjet-crash",
+                  "title": "The NTSB's preliminary report details the Florida Learjet 60 crash"
+                }
+              ]
+            },
+            {
+              "title_ko": "의회, 항공안전법(ROTOR Act) 처리…레이건 공항 충돌 사고 NTSB 권고 반영",
+              "title_orig": "Congress passes air safety bill",
+              "summary": "하원이 16일 밤 항공안전법(ROTOR Act)을 413-9로 통과시켜 의회 처리를 마쳤고 상원은 앞서 만장일치로 통과시켰다. 군 헬기에 대한 면제를 제한하고 항공기 위치 파악 시스템의 확대 사용을 의무화하며, 67명이 숨진 레이건 공항 인근 충돌 사고에 대한 NTSB 권고를 반영했다. 법안은 대통령 서명을 기다린다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "NPR",
+                  "url": "https://www.npr.org/2026/12/17/nx-s1-6081565/congress-passes-air-safety-bill",
+                  "title": "Congress passes air safety bill"
+                }
+              ]
+            },
+            {
+              "title_ko": "태평양 북서부에 대기천 상륙 예보…18일부터 워싱턴·오리건에 폭우·폭설",
+              "title_orig": "Pacific Northwest atmospheric river brings rounds of rain, snow",
+              "summary": "대기천이 18일(금)부터 월요일까지 워싱턴·오리건에 많은 비와 눈을 뿌릴 전망이다. 시애틀·포틀랜드는 1~3인치(최대 5인치) 비가 예상되고 산불 흔적지의 토석류 위험이 거론된다. 미 기상청 포틀랜드 사무소는 금~월요일을 특히 우려되는 기간으로 꼽았으며 홍수 규모는 아직 불확실하고 피해 보고는 없다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "The Weather Channel",
+                  "url": "https://weather.com/2026/12/16/forecast/regional/video/pacific-northwest-rain-mountain-snow-seattle-portland-atmospheric-river",
+                  "title": "Pacific Northwest atmospheric river brings rounds of rain, snow"
+                },
+                {
+                  "outlet": "Voz",
+                  "url": "https://voz.us/en/society/261217/1001421/snowstorms-in-the-midwest-freezing-temperatures-in-the-south-and-an-atmospheric-river-thre.html",
+                  "title": "Snowstorms in the Midwest, freezing temperatures in the South and an atmospheric river threat"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-east",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (1) 동유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "폴란드 나브로츠키 대통령, 법안 12건 서명…고등교육법·반도체법 등 비판",
+              "title_orig": "Wetomat Nawrockiego zamilkł, 12 ustaw podpisanych. Rząd i tak dostał po głowie",
+              "summary": "나브로츠키 대통령이 16일 고등교육법, 반도체 생산 자금조달법, 2027 예산 부수법 등 법안 12건에 서명했다. 다만 고등교육법은 준비 없이 서둘러 쓴 법이라고 비판했고, 반도체법에 국방부가 계획하지 않은 국방비 15억 즈워티가 들어갔으며 신규 교사 임금 인상 비용이 지자체에 넘어간다고 지적했다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "naTemat.pl",
+                  "url": "https://natemat.pl/679531,wetomat-nawrockiego-zamilkl-12-ustaw-podpisanych-rzad-i-tak-dostal-po-glowie",
+                  "title": "Wetomat Nawrockiego zamilkł, 12 ustaw podpisanych. Rząd i tak dostał po głowie"
+                }
+              ]
+            },
+            {
+              "title_ko": "폴란드 상원, 야당의 미군 기지 건설 재원 수정안 부결",
+              "title_orig": "Koalicja rządowa zagłosowała w Senacie przeciwko środkom na budowę bazy USA w Polsce",
+              "summary": "폴란드 상원은 17일 2027 예산법에서 야당 법과정의당(PiS) 의원이 낸 미군 상주기지 1단계 건설용 1억 즈워티 예비비 수정안을 찬성 29, 반대 62, 기권 3으로 부결했다. 국방차관은 투자 최종 결정이 아직 나지 않았고 몇 년에 걸친 공동 재정이 될 것이라고 설명했다. 이 내용은 보수 성향 주간지 Tygodnik Solidarność가 전한 것이다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Tygodnik Solidarność",
+                  "url": "https://tysol.pl/wiadomosci/koalicja-rzadowa-zaglosowala-w-senacie-przeciwko-srodkom-na-budowe-bazy-usa-w-polsce,232916",
+                  "title": "Koalicja rządowa zagłosowała w Senacie przeciwko środkom na budowę bazy USA w Polsce"
+                }
+              ]
+            },
+            {
+              "title_ko": "헝가리 집권 티서, 국회법 개정안 수정…총리도 주 1회 의사일정 전 발언",
+              "title_orig": "A Tisza-frakció még Magyar Péternek is csak heti egy napirend előtti felszólalást adna",
+              "summary": "헝가리 집권 티서가 국회법·하원 규칙 개정안을 수정해 각 교섭단체와 총리가 주 1회만 의사일정 전 발언을 하도록 했다. 토론 시간 제한은 두지 않고 위원회 대리투표는 없애며 불참 제재는 폐지한다. 입법위원회가 목요일에 수정안을 심의하고 표결은 22일 화요일에 열린다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "10perc.hu",
+                  "url": "https://10perc.hu/hir/belfold/2026/12/17/a-tisza-frakcio-meg-magyar-peternek-is-csak-heti-egy-napirend-elotti-felszolalast-adna",
+                  "title": "A Tisza-frakció még Magyar Péternek is csak heti egy napirend előtti felszólalást adna"
+                }
+              ]
+            },
+            {
+              "title_ko": "트럼프, 튀르키예에 F-35 신속 인도 약속…S-400 처리가 관건",
+              "title_orig": "Trump pledges swift F-35 deliveries to Türkiye",
+              "summary": "트럼프 대통령은 마이애미 G20 계기에 F-35와 F-16이 준비돼 있다고 말했지만 인도 시기는 밝히지 않았고 구매 수량은 협상 중이다. 튀르키예가 S-400을 다른 나라에 팔거나 넘길 것이라고도 했으며, F-35 이전 금지 면제에는 미 의회 인증과 최소 90일 대기가 필요하다. 에르도안은 인도네시아와 S-400 접촉을 인정했으나 인도네시아 국방부는 결정이나 계획이 없다고 밝혔다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "Hürriyet Daily News",
+                  "url": "https://www.hurriyetdailynews.com/trump-pledges-swift-f-35-deliveries-to-turkiye-230607",
+                  "title": "Trump pledges swift F-35 deliveries to Türkiye"
+                }
+              ]
+            },
+            {
+              "title_ko": "EU 정상회의, 우크라이나·몰도바 가입협상 남은 분야 연내 개시 합의",
+              "title_orig": "Ukraine and Moldova inch toward opening all EU negotiation clusters",
+              "summary": "EU 정상회의 결론문은 우크라이나·몰도바 가입협상의 남은 분야를 연말까지 열겠다고 명시했다. 헝가리의 마자르 총리가 거부권을 철회했고, 남은 분야는 녹색 의제와 농업이다. 농업은 폴란드·프랑스·체코 등이 유보했다가 과도기 조치와 수입 급증 안전장치가 추가되자 철회했으며 헝가리·슬로바키아는 유보를 유지했다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters",
+                  "title": "Ukraine and Moldova inch toward opening all EU negotiation clusters"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "마자르 헝가리 총리 \"EU 자금 100억 유로, 23일 입금\"",
+              "title_orig": "Magyar Péter bejelentette: jön a 10 milliárd euró, megvan az időpont",
+              "summary": "마자르 총리가 페이스북에서 EU가 100억 유로를 12월 23일 송금한다고 밝혔다. 정부 측 인사는 크리스마스 전에 자금이 들어온다고 말했다. 이 보도는 자금의 조건이나 세부 내역은 설명하지 않았다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-23",
+              "links": [
+                {
+                  "outlet": "Economx.hu",
+                  "url": "https://www.economx.hu/magyar-gazdasag/2026/12/17/magyar-peter-bejelentes-10-milliard-euro-erkezes/",
+                  "title": "Magyar Péter bejelentette: jön a 10 milliárd euró, megvan az időpont"
+                }
+              ]
+            },
+            {
+              "title_ko": "튀르키예 11월 주택가격 실질 8.1% 하락…명목은 19.5% 상승",
+              "title_orig": "Türkiye's house prices fall 8.1 pct year-on-year in real terms in November",
+              "summary": "튀르키예 중앙은행에 따르면 11월 주택가격지수는 명목으로 전년 대비 19.5%, 전월 대비 1.3% 올랐지만 물가를 감안한 실질로는 8.1% 내렸다. 이스탄불은 24.3%, 앙카라는 19.3%, 이즈미르는 16.4% 올랐다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-16",
+              "figure": "명목 +19.5%, 실질 -8.1%(2026년 11월, 전년 동월비)",
+              "source": "튀르키예 중앙은행",
+              "links": [
+                {
+                  "outlet": "Hürriyet Daily News",
+                  "url": "https://www.hurriyetdailynews.com/turkiyes-house-prices-fall-8-1-pct-year-on-year-in-real-terms-in-november-230623",
+                  "title": "Türkiye's house prices fall 8.1 pct year-on-year in real terms in November"
+                }
+              ]
+            },
+            {
+              "title_ko": "루마니아 내년 최저임금 협상 결렬…11월 물가 6.7%로 EU 최고",
+              "title_orig": "December 17, 2026 UPDATE",
+              "summary": "루마니아의 2027년 1월 1일 최저임금 협상이 합의 없이 끝났다. 니쿨레스쿠 총리는 실질 소득이 줄지 않게 하겠다고 약속했고, 전국노조연합은 EU 집행위원회에 이의를 제기하겠다고 밝혔다. 11월 루마니아 물가상승률은 6.7%로 10월 7.0%보다 낮아졌지만 EU 최고 수준이다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "figure": "소비자물가 +6.7%(2026년 11월)",
+              "source": "Radio Romania International",
+              "links": [
+                {
+                  "outlet": "Radio Romania International",
+                  "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/december-17-2026-update-id1095766.html",
+                  "title": "December 17, 2026 UPDATE"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "폴란드 대법원, 도청 십자가 이전한 류블린 주지사 무죄 확정",
+              "title_orig": "Polish official who removed cross from public hall acquitted of offending religious feelings by Supreme Court",
+              "summary": "폴란드 대법원은 도청 회의실의 십자가를 다른 방으로 옮기도록 지시한 류블린 주지사 코모르스키(시민연합 소속)에 대한 종교 감정 모욕 혐의 상고를 명백히 근거 없다며 기각해 무죄가 확정됐다. 검찰이 기소를 거부하자 야당 법과정의당 소속 지방 정치인 등이 사적 소추를 냈고, 1·2심은 모두 무죄였다. 판결 당일 주지사는 같은 홀에서 성직자들과 성탄 행사를 열었다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Notes from Poland",
+                  "url": "https://notesfrompoland.com/2026/12/17/polish-official-who-removed-cross-from-public-hall-acquitted-of-offending-religious-feelings-by-supreme-court/",
+                  "title": "Polish official who removed cross from public hall acquitted of offending religious feelings by Supreme Court"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스탄불 묘지 구획 요금 최대 67만 리라로 급등 전망",
+              "title_orig": "Istanbul grave plots could soar to 670,000 liras",
+              "summary": "이스탄불시가 가장 비싼 빈 묘지 구획 가격을 33만4,896리라에서 67만 리라로 거의 두 배로 올리는 안을 마련했다. 관 매장비는 2,368리라에서 3,100리라로 오르고 장묘 수수료는 22.55~100% 오르며, 세정·목관·운구는 계속 무료다. 시 의회가 이달 중 심의할 예정이다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Hürriyet Daily News",
+                  "url": "https://www.hurriyetdailynews.com/istanbul-grave-plots-could-soar-to-670-000-liras-230629",
+                  "title": "Istanbul grave plots could soar to 670,000 liras"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "러시아 공격으로 우크라이나 전역 하루 새 12명 사망·73명 부상…에너지 시설 집중 타격",
+              "title_orig": "Russian attacks kill 12, injure 73, across Ukraine over past day, as Moscow continues targeting energy sector",
+              "summary": "지역 당국 집계로 하루 사이 러시아 공격에 12명(어린이 1명 포함)이 숨지고 최소 73명이 다쳤다. 자포리자에서 4명 사망·34명 부상, 하르키우에서 4명 사망·25명 부상이 발생했고 17일 아침 7개 주에서 정전이 이어졌다. 러시아는 드론 152대를 발사했고 우크라이나 방공망이 105대를 격추·무력화했다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/russian-attacks-kill-12-injure-73-across-ukraine-over-past-day-as-moscow-continues-targeting-energy-sector/",
+                  "title": "Russian attacks kill 12, injure 73, across Ukraine over past day, as Moscow continues targeting energy sector"
+                }
+              ]
+            },
+            {
+              "title_ko": "루마니아 국방부 \"군시설·에너지 인프라 겨냥 사보타주 시도 저지\"",
+              "title_orig": "December 17, 2026 UPDATE",
+              "summary": "루마니아 국방부는 군사시설과 에너지 인프라, 민간 기업을 겨냥한 여러 건의 사보타주 시도를 저지했다고 밝혔다. 국방부는 러시아가 조율한 정황이 있다고 했고, 그중 하나는 미하일 코걸니체아누 공군기지를 노린 것이었다. 이는 국방부 발표 내용이다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Radio Romania International",
+                  "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/december-17-2026-update-id1095766.html",
+                  "title": "December 17, 2026 UPDATE"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-west",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (2) 서유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "영국 버넘 총리, 상원 폐지·선출 상원 도입 담은 10개년 계획 발표",
+              "title_orig": "UK's Burnham announces plan to replace House of Lords with elected senate",
+              "summary": "앤디 버넘 영국 총리가 17일 10개년 국가 계획 'Hope for Britain'에서 비선출 상원을 없애고 간접 선출 방식의 'Senate of the Nations and Regions'로 바꾸겠다고 밝혔다. 다음 총선(2029년 이전) 이후 시행이 목표이며 정부는 이번 회기 안에 법안을 낼 방침이다. 버킹엄궁은 이례적으로 입장을 내 상원의 경험과 입법 검토 기능을 어떻게 지킬지 우려를 나타냈고, 버넘 총리는 궁의 의견을 진지하게 받아들이겠다고 했다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate",
+                  "title": "UK's Burnham announces plan to replace House of Lords with elected senate"
+                },
+                {
+                  "outlet": "PBS NewsHour",
+                  "url": "https://www.pbs.org/newshour/world/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords-before-2030",
+                  "title": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030"
+                }
+              ]
+            },
+            {
+              "title_ko": "독일 SPD, 슈베지히·하일 새 공동대표 지명…클링바일은 당대표직 상실",
+              "title_orig": "SPD-Vorsitz: SPD-Spitzenduo vor dem Start - Schwesig isst mit Merz",
+              "summary": "SPD 지도부가 마누엘라 슈베지히 메클렌부르크-포어포메른 주총리와 후베르투스 하일 전 노동장관을 새 공동 대표로 지명했다. 2027년 1월 16~17일 브레멘 당대회에서 선출되며, 라르스 클링바일은 재무장관·부총리직은 유지하지만 당 대표직에서 물러난다. 연금개혁을 둘러싼 연정 갈등 속에서 메르츠 총리는 슈베지히의 작센안할트 AfD 대응을 높이 평가했다고 dpa가 전했다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Tagesspiegel (dpa)",
+                  "url": "https://www.tagesspiegel.de/politik/dpa-spd-vorsitz-spd-spitzenduo-vor-dem-start-schwesig-isst-mit-merz-16419917.html",
+                  "title": "SPD-Vorsitz: SPD-Spitzenduo vor dem Start - Schwesig isst mit Merz"
+                }
+              ]
+            },
+            {
+              "title_ko": "프랑스 르코르뉘 총리, 2027 예산 49조 3항 발동…불신임안 줄줄이 부결",
+              "title_orig": "Sébastien Lecornu active les deux derniers 49.3 pour faire adopter les budgets 2027",
+              "summary": "르코르뉘 총리가 16일 헌법 49조 3항을 발동해 2027년 예산안과 사회보장 예산안을 표결 없이 채택 처리했고, 이에 맞선 불신임안들은 가결선 288표에 크게 못 미쳐 부결됐다. 극우 국민연합(RN)은 불신임에 투표하지 않았다. 최종 채택은 18일로 예상되며 정부가 다시 책임을 걸면 좌파의 새 불신임안이 나올 수 있다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "Ouest-France",
+                  "url": "https://www.ouest-france.fr/elections/presidentielle/direct-sebastien-lecornu-active-les-deux-derniers-49-3-pour-faire-adopter-les-budgets-2027-216683b4-b696-4ce9-a63a-5e3e639aa2a6",
+                  "title": "Sébastien Lecornu active les deux derniers 49.3 pour faire adopter les budgets 2027"
+                },
+                {
+                  "outlet": "Atlasinfo",
+                  "url": "https://atlasinfo.fr/lassemblee-nationale-francaise-adopte-le-budget-2027-sans-vote-par-49-3",
+                  "title": "L'Assemblée nationale française adopte le budget 2027 sans vote, par 49.3"
+                }
+              ]
+            },
+            {
+              "title_ko": "이탈리아 2027 예산안, 하원 21일 신임투표·22일 최종 표결 일정",
+              "title_orig": "Manovra 2027, quando sarà approvata la Legge di Bilancio: calendario e date",
+              "summary": "이탈리아 하원은 2027년 예산안(마노브라)을 20일 일반토론 뒤 21일 신임투표, 22일 최종 표결 순으로 처리한다. 상원 2독회는 27~29일께 수정 없이 통과시키는 것이 목표이며, 12월 31일까지 관보에 오르지 못하면 잠정예산 체제로 넘어간다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-22",
+              "links": [
+                {
+                  "outlet": "Sky TG24",
+                  "url": "https://tg24.sky.it/politica/2026/12/17/manovra-2027-legge-bilancio-calendario",
+                  "title": "Manovra 2027, quando sarà approvata la Legge di Bilancio: calendario e date"
+                }
+              ]
+            },
+            {
+              "title_ko": "네덜란드 정부, 헬데를란트·흐로닝언에 소형 원전 추진",
+              "title_orig": "Dutch gov't planning modern, small-scale nuclear power plants in Gelderland, Groningen",
+              "summary": "네덜란드 정부가 2050년까지 원자력 7GW 확보 목표 아래 헬데를란트와 흐로닝언(에임스하번)에 소형모듈원전(SMR)을 짓는 방안을 추진한다고 RTL 보도를 인용해 전해졌다. 2027년 봄까지 우선 부지 2곳을 정하고 2028년 최종 결정, 2040년 첫 SMR 가동이 목표이며 관련 서한은 18일 각의에서 논의될 예정이다. 보도는 익명 소식통에 기댔다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "NL Times",
+                  "url": "https://nltimes.nl/2026/12/17/dutch-govt-planning-modern-small-scale-nuclear-power-plants-gelderland-groningen",
+                  "title": "Dutch gov't planning modern, small-scale nuclear power plants in Gelderland, Groningen"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "ECB, 올해 세 번째 금리 인상…예금금리 2.75%",
+              "title_orig": "ECB raises interest rates for third time in 2026 as energy shock keeps inflation high",
+              "summary": "유럽중앙은행이 17일 예금금리를 2.50%에서 2.75%로 0.25%포인트 올렸고 23일부터 적용된다. 11월 유로존 인플레이션은 3.7%(10월 4.0%), 에너지는 17.9% 상승이었고 ECB는 2026·2027년 평균 3.1%를 전망했다. 라가르드 총재는 2월 퇴임하며 후임은 에르난데스 데 코스다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "figure": "예금금리 2.75%(+0.25%p) / 유로존 11월 물가 3.7%",
+              "source": "ECB, Eurostat",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high",
+                  "title": "ECB raises interest rates for third time in 2026 as energy shock keeps inflation high"
+                }
+              ]
+            },
+            {
+              "title_ko": "영국 중앙은행, 기준금리 4% 동결…5대 4 표결",
+              "title_orig": "Bank of England holds interest rates at 4% but warns another hike possible",
+              "summary": "영란은행이 17일 기준금리를 4%로 동결했다. 통화정책위원 9명 중 5명이 동결, 4명이 4.25% 인상에 투표한 근소한 결정이었다. 인플레이션 정점 전망은 2027년 중반 약 4%로 지난달 약 5%에서 낮아졌고, 베일리 총재는 2월 인상 가능성을 언급했다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "figure": "기준금리 4%(5대 4 동결)",
+              "source": "영란은행(PA 보도)",
+              "links": [
+                {
+                  "outlet": "LBC",
+                  "url": "https://www.lbc.co.uk/article/9c3d36e3e0b94370b98b1972e8811f0d-5HjdpcF_2/",
+                  "title": "Bank of England holds interest rates at 4% but warns another hike possible"
+                }
+              ]
+            },
+            {
+              "title_ko": "독일 12월 Ifo 기업환경지수 90.7…8개월 연속 상승했지만 회복은 더뎌",
+              "title_orig": "Deutsche Wirtschaft: Ifo-Klima steigt - Der Aufschwung bleibt aber verhalten",
+              "summary": "12월 Ifo 기업환경지수는 90.7로 8개월 연속 올라 2023년 봄 이후 최고 수준이다. 현재 상황 평가는 나아졌지만 기대는 약간 비관으로 돌았고, 서비스업은 개선된 반면 제조·건설·소매는 악화됐다. 클레멘스 푸스트 소장은 연말 독일 경제의 회복이 여전히 제한적이라고 평가했다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "figure": "Ifo 기업환경지수 90.7(2026년 12월)",
+              "source": "Ifo 경제연구소",
+              "links": [
+                {
+                  "outlet": "Handelsblatt",
+                  "url": "https://www.handelsblatt.com/politik/deutschland/deutsche-wirtschaft-ifo-klima-steigt-der-aufschwung-bleibt-aber-verhalten/100278658.html",
+                  "title": "Deutsche Wirtschaft: Ifo-Klima steigt - Der Aufschwung bleibt aber verhalten"
+                }
+              ]
+            },
+            {
+              "title_ko": "네덜란드 주택 소유자, 내년 지방 주거 부담금 평균 5.5% 인상",
+              "title_orig": "Dutch homeowners to face average 5.5% increase in municipal taxes and levies next year",
+              "summary": "주택소유자협회가 113개 지자체를 조사한 결과 다인 가구의 지방 주거 관련 부담금이 내년 평균 약 5.5% 올라 연 평균 약 1,081유로가 된다. 재산세(OZB)는 평균 6.2% 올라 2027년 예상 물가상승률 2.7%를 웃돌며, 일부 지자체는 약 49% 오른다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "figure": "지방 주거 부담금 평균 +5.5%(2027년, 113개 지자체)",
+              "source": "주택소유자협회(VEH)",
+              "links": [
+                {
+                  "outlet": "NL Times",
+                  "url": "https://nltimes.nl/2026/12/17/dutch-homeowners-face-average-55-increase-municipal-taxes-levies-next-year",
+                  "title": "Dutch homeowners to face average 5.5% increase in municipal taxes and levies next year"
+                }
+              ]
+            },
+            {
+              "title_ko": "네덜란드 11월 파산 289건, 전년 대비 6% 감소…요식·숙박업은 급증",
+              "title_orig": "Bankruptcies fall 6% but hospitality sector sees sharp increase",
+              "summary": "네덜란드 통계청(CBS)에 따르면 11월 파산은 289건으로 1년 전보다 6% 줄었다. 사업체 10만 개당 파산율은 7.6으로 전년 8.3보다 낮아졌지만 요식·숙박업은 28 이상으로 전년 약 16에서 크게 올라 가장 높았다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "figure": "파산 289건(2026년 11월, 전년 동월비 -6%)",
+              "source": "네덜란드 통계청(CBS)",
+              "links": [
+                {
+                  "outlet": "NL Times",
+                  "url": "https://nltimes.nl/2026/12/17/bankruptcies-fall-6-hospitality-sector-sees-sharp-increase",
+                  "title": "Bankruptcies fall 6% but hospitality sector sees sharp increase"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "독일 연방의회, 임대차법 개혁 통과…지수연동 임대료·가구 할증 규제",
+              "title_orig": "Bundestag beschließt Mietrechtsreform: Diese neuen Regeln gelten für Vermieter und Mieter",
+              "summary": "독일 연방의회가 연정(CDU/CSU·SPD) 찬성으로 임대차법 개혁 패키지를 통과시켰다. 주택 부족 지역에서 지수연동 임대료는 물가상승률 3%를 넘는 부분의 절반만 반영하고, 가구 비치 주택의 할증은 순임대료의 10%로 제한된다. 좌파당과 녹색당은 가구 할증 등에서 세입자 보호가 후퇴했다고 비판했고, 두 당의 대안 안건은 부결됐다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Tagesspiegel",
+                  "url": "https://www.tagesspiegel.de/politik/bundestag-beschliesst-mietrechtsreform-diese-neuen-regeln-gelten-fur-vermieter-und-mieter-16421893.html",
+                  "title": "Bundestag beschließt Mietrechtsreform: Diese neuen Regeln gelten für Vermieter und Mieter"
+                },
+                {
+                  "outlet": "taz",
+                  "url": "https://taz.de/Ein-ranziges-Sofa-reicht-nicht-aus-Bundestag-stärkt-Mieterrechte/!6239297/",
+                  "title": "Ein ranziges Sofa reicht nicht aus: Bundestag stärkt Mieterrechte"
+                }
+              ]
+            },
+            {
+              "title_ko": "네덜란드 내각, 2029년 사실상 무상 보육 법안 의회 제출",
+              "title_orig": "Cabinet submits bill to parliament for nearly free childcare in 2029",
+              "summary": "네덜란드 내각이 16일 소득과 관계없이 정부가 보육기관 시간당 요금의 최대 95.6%를 직접 보조하는 법안을 의회에 냈다. 기존 보육수당은 폐지되고 연간 추가 재정은 약 39억 유로이며 시행 목표는 2029년이다. 수요가 약 20% 늘 것으로 예상된다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "NL Times",
+                  "url": "https://nltimes.nl/2026/12/16/cabinet-submits-bill-parliament-nearly-free-childcare-2029",
+                  "title": "Cabinet submits bill to parliament for nearly free childcare in 2029"
+                }
+              ]
+            },
+            {
+              "title_ko": "뱅크시, 웨일스 뉴포트 상점 벽화 자신의 작품 확인",
+              "title_orig": "UK: Banksy confirms new mural on the side of a shop in Wales",
+              "summary": "뱅크시가 16일 인스타그램으로 웨일스 뉴포트의 상점 외벽 벽화가 자신의 작품이라고 확인했다. 제목은 'The Office Party'이며 웃는 노란 열기구가 전선 철탑 두 개에 부딪히는 모습을 담았다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/video/2026/12/16/uk-banksy-confirms-new-mural-on-the-side-of-a-shop-in-wales",
+                  "title": "UK: Banksy confirms new mural on the side of a shop in Wales"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "암스테르담서 반성소수자 범죄 가능성 폭행…프랑스 관광객 목뼈 골절",
+              "title_orig": "Possible anti-LGBTQ+ attack leaves French tourist with broken neck in Amsterdam",
+              "summary": "13일 새벽 암스테르담 남부에서 프랑스·미국 출신 퀴어 관광객 약 8명이 폭행당했고 39세 파리 남성이 의식을 잃어 목뼈 골절 수술을 받았다. 일행 측은 용의자가 상대가 트랜스젠더임을 알고 폭력이 시작됐다고 전했고, 경찰은 차별 동기를 확인도 배제도 하지 못했다고 밝혔다. 용의자 2명은 달아나 체포되지 않았다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "NL Times",
+                  "url": "https://nltimes.nl/2026/12/16/possible-anti-lgbtq-attack-leaves-french-tourist-broken-neck-amsterdam",
+                  "title": "Possible anti-LGBTQ+ attack leaves French tourist with broken neck in Amsterdam"
+                }
+              ]
+            },
+            {
+              "title_ko": "암스테르담 음악축제 21세 살해, 항소심서 형량 가중",
+              "title_orig": "Two men get longer sentences for killing 21-year-old at Amsterdam music festival",
+              "summary": "암스테르담 항소법원은 2023년 5월 솔리드 그루브스 축제에서 21세 청년이 숨진 사건의 주범 Derzik H.(23)의 형을 징역 14년에서 16년 9개월로 늘렸다. 공범 Arginio E.는 약 1년 6개월에서 3년으로, Guillermo G.는 6개월에서 12개월(6개월 집행유예)로 늘었다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "NL Times",
+                  "url": "https://nltimes.nl/2026/12/17/two-men-get-longer-sentences-killing-21-year-old-amsterdam-music-festival",
+                  "title": "Two men get longer sentences for killing 21-year-old at Amsterdam music festival"
+                }
+              ]
+            },
+            {
+              "title_ko": "네덜란드 레이우아르던 아파트 화재, 4명 연기 흡입으로 병원 이송",
+              "title_orig": "Four hospitalized after fire in Leeuwarden apartment complex; Building evacuated",
+              "summary": "16일 새벽 레이우아르던의 약 30세대 아파트 단지에서 불이 나 4명이 연기를 마시고 병원으로 옮겨졌고 건물 주민이 대피했다. 고양이 1마리가 숨졌으며 화재 원인은 알려지지 않았다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "NL Times",
+                  "url": "https://nltimes.nl/2026/12/16/four-hospitalized-fire-leeuwarden-apartment-complex-building-evacuated",
+                  "title": "Four hospitalized after fire in Leeuwarden apartment complex; Building evacuated"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "latam",
+      "part": "2. 권역별 뉴스",
+      "name": "5) 중남미",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "칠레 노동장관 사임, 카스트 정부 내각 개편…취임 후 네 번째 인적 변동",
+              "title_orig": "Golpe para José Antonio Kast en Chile: renunció su ministro de Trabajo y apuntó contra el Gobierno",
+              "summary": "토마스 라우 노동장관이 사표를 냈고 카스트 대통령이 17일 이를 수리했다. 라우는 호르헤 키로스 재무장관과 경제·예산 우선순위를 두고 이견이 있었다고 밝혔으며, 새 장관은 18일 오전 발표될 예정이다. 칠레 언론은 하원의원 디에고 샤퍼(RN)와 기예르모 라미레스(UDI 대표)의 입각설을 전했고, MDZ는 Cadem 조사에서 카스트 지지율이 22%라고 보도했다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "MDZ",
+                  "url": "https://www.mdzol.com/mundo/2026/12/17/golpe-para-jose-antonio-kast-en-chile-renuncio-su-ministro-de-trabajo-y-apunto-contra-el-gobierno-2002951.html",
+                  "title": "Golpe para José Antonio Kast en Chile: renunció su ministro de Trabajo y apuntó contra el Gobierno"
+                },
+                {
+                  "outlet": "BioBioChile",
+                  "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/17/cambio-de-gabinete-schalper-y-remirez-llegan-al-gobierno-y-kast-evalua-mover-a-rincon.shtml",
+                  "title": "Cambio de gabinete: Schalper y Ramírez llegan al gobierno y Kast evalúa mover a Rincón"
+                }
+              ]
+            },
+            {
+              "title_ko": "루비오 \"로드리게스 임시대통령이 대통령직 공석을 선언하길 기대\"…베네수엘라 선거 로드맵",
+              "title_orig": "Marco Rubio, sobre las elecciones en Venezuela: \"Nuestra expectativa es que Delcy declare la vacancia de la presidencia\"",
+              "summary": "마르코 루비오 미 국무장관은 16일 마이애미비치 행사에서, 새 대법원과 선거관리위원회가 먼저 구성된 뒤 델시 로드리게스 임시대통령이 공석을 선언하면 6개월 안에 선거를 치르는 것이 미국의 기대라고 말했다. 선거일은 정해지지 않았고, 루비오는 로드리게스의 1천 명 이상 사면을 평화로 가는 단계지만 충분하지 않다고 평가했다. 라 나시온은 헌법 233조가 30일 안의 선거를 요구해 이 일정과 다르다고 전했다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "La Nación",
+                  "url": "https://www.lanacion.com.ar/estados-unidos/washington/marco-rubio-sobre-las-elecciones-en-venezuela-nuestra-expectativa-es-que-delcy-declare-la-vacancia-nid17122026/",
+                  "title": "Marco Rubio, sobre las elecciones en Venezuela: \"Nuestra expectativa es que Delcy declare la vacancia de la presidencia\""
+                }
+              ]
+            },
+            {
+              "title_ko": "멕시코 셰인바움, 신임 대법관들에게 접대비 부활 대신 긴축 촉구",
+              "title_orig": "Sheinbaum pide austeridad a ministros de la SCJN ante intento de recuperar gastos de representación",
+              "summary": "셰인바움 멕시코 대통령은 17일 아침 기자회견에서 신임 대법관들이 접대비 지출을 되살리려는 움직임에 대해 연봉이 매우 좋다며 긴축을 요구했다. 또 고액 연금의 상한을 연방 행정부 급여에 연동하는 방안을 옹호하면서 군은 예외라고 했다. 이전 대법원이 입법 기능을 가로채 AMLO의 CFE 강화 법안을 막았다고도 비판했다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Excélsior",
+                  "url": "https://www.excelsior.com.mx/nacional/sheinbaum-pide-austeridad-ministros-scjn-gastos-representacion-pensiones",
+                  "title": "Sheinbaum pide austeridad a ministros de la SCJN ante intento de recuperar gastos de representación"
+                }
+              ]
+            },
+            {
+              "title_ko": "코스타리카 대통령, 야당 의원에 '마약정부' 의혹 증거 제시 요구",
+              "title_orig": "Laura Fernández acudirá al Congreso para exigir pruebas a diputado que denunció un supuesto \"narcogobierno\" en Costa Rica",
+              "summary": "라우라 페르난데스 대통령은 18일 오전 입법의회에 직접 나가, '마약정부' 의혹을 제기한 PLN 소속 살바도르 파디야 의원에게 증거를 내놓으라고 요구하겠다고 밝혔다. 증거를 받으면 직접 검찰에 넘기겠다며 연루된 장관·기관장을 지목하라고 했고, 의혹이 연막일 수 있다고 주장했다. 대통령궁은 치안 법안 4건에 반대 동의가 130건 넘게 제출됐고 올해 마약 압수량이 전년보다 49% 늘었다고 주장했으며, 이는 정부 측 설명이다.",
+              "published": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/costa-rica/2026/12/16/laura-fernandez-acudira-al-congreso-para-exigir-pruebas-a-diputado-que-denuncio-un-supuesto-narcogobierno-en-costa-rica/",
+                  "title": "Laura Fernández acudirá al Congreso para exigir pruebas a diputado que denunció un supuesto \"narcogobierno\" en Costa Rica"
+                }
+              ]
+            },
+            {
+              "title_ko": "아르헨티나 의회, 2027년 전국 예비경선(PASO) 중단 선거개혁 확정",
+              "title_orig": "Javier Milei y sus medidas, en vivo: los festejos del oficialismo luego de sus victorias legislativas",
+              "summary": "하원이 17일 선거개혁법을 찬성 139, 반대 113으로 처리해 2027년 전국 PASO(예비경선) 중단을 최종 확정했다. 말비나스 주권방어법도 찬성 138, 반대 110으로 하원 반쪽 승인을 받았으며 상원 논의는 내년으로 예상된다. 라 나시온은 같은 날 상원에서 2027 예산 등이 표결에 부쳐졌다고 전했으나 그 결과는 이 보도에 담기지 않았다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "La Nación",
+                  "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-los-festejos-del-oficialismo-luego-de-sus-victorias-legislativas-nid17122026/",
+                  "title": "Javier Milei y sus medidas, en vivo: los festejos del oficialismo luego de sus victorias legislativas"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "멕시코 중앙은행, 기준금리 6.25% 동결…4대 1 표결, 히스 부총재만 인상 주장",
+              "title_orig": "Banxico mantiene su tasa de interés en 6.25% en votación dividida; Heath votó por subirla",
+              "summary": "멕시코 중앙은행은 17일 기준금리를 6.25%로 4대 1 표결로 동결했고, 조나단 히스 부총재만 25bp 인상(6.50%)을 주장했다. 헤드라인 물가가 11월 3.88%로 올라 올해 4분기 물가 전망을 4.0%로 상향했으며, 위험은 상방으로 기울었다고 평가했다. 2027년 말 3% 목표 도달을 예상한다고 밝혔다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "figure": "6.25% (2026-12-17 동결, 4대 1)",
+              "source": "멕시코 중앙은행",
+              "links": [
+                {
+                  "outlet": "Excélsior",
+                  "url": "https://www.excelsior.com.mx/finanzas/banxico-mantiene-tasa-interes-6-25-votacion-dividida-heath-voto-por-subirla",
+                  "title": "Banxico mantiene su tasa de interés en 6.25% en votación dividida; Heath votó por subirla"
+                }
+              ]
+            },
+            {
+              "title_ko": "칠레 중앙은행, 4년 만에 기준금리 인상…4.5%에서 4.75%로",
+              "title_orig": "Por primera vez en cuatro años: Banco Central sube la tasa de interés y la sitúa en 4,75%",
+              "summary": "칠레 중앙은행은 15일 기준금리를 25bp 올린 4.75%로 결정했으며, 인상은 2022년 10월 이후 처음이다. 이사 4명이 25bp 인상에, 부총재는 50bp 인상에 찬성했고 통화정책그룹의 권고는 동결이었다. 올해 물가를 약 5%로 보고 3% 목표 복귀는 2028년으로 미뤘으며 추가 인상 가능성도 배제하지 않았다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "figure": "4.75% (2026-12-15, +25bp)",
+              "source": "칠레 중앙은행",
+              "links": [
+                {
+                  "outlet": "BioBioChile",
+                  "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/15/banco-central-sube-la-tasa-de-interes-en-25-puntos-base-y-llega-a-475.shtml",
+                  "title": "Por primera vez en cuatro años: Banco Central sube la tasa de interés y la sitúa en 4,75%"
+                }
+              ]
+            },
+            {
+              "title_ko": "아르헨티나 3분기 GDP 전분기 대비 1.6% 감소…기술적 경기침체 확인",
+              "title_orig": "El Indec ratificó la recesión técnica: empeoró un dato clave y confirmó que el PBI cayó en el tercer trimestre de 2026",
+              "summary": "아르헨티나 통계청(INDEC)에 따르면 3분기 GDP는 계절조정 기준 전분기보다 1.6% 줄어 2분기 연속 감소했고, 기술적 경기침체가 확인됐다. 2분기 수치는 -0.6%에서 -1.0%로 수정됐으며 전년 동기 대비로는 1.3% 감소했다. 총고정투자는 4.1% 줄어 5분기 연속 하락했고 제조업은 전년보다 3.7% 감소했다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-16",
+              "figure": "-1.6% (2026년 3분기, 계절조정 전분기비)",
+              "source": "INDEC",
+              "links": [
+                {
+                  "outlet": "Diario Río Negro",
+                  "url": "https://www.rionegro.com.ar/economia/el-indec-ratifico-la-recesion-tecnica-empeoro-un-dato-clave-y-confirmo-que-el-pbi-cayo-en-el-tercer-trimestre-de-2026-4839483/",
+                  "title": "El Indec ratificó la recesión técnica: empeoró un dato clave y confirmó que el PBI cayó en el tercer trimestre de 2026"
+                }
+              ]
+            },
+            {
+              "title_ko": "콜롬비아, 미국과 무역협정 협상 타결 발표…꽃·의류 등 관세 면제",
+              "title_orig": "Abelardo de la Espriella anunció un acuerdo comercial con Estados Unidos: flores, artesanías y otros productos no pagarán el arancel que impuso Donald Trump",
+              "summary": "아벨라르도 데 라 에스피넬라 콜롬비아 대통령은 16일 미국과 상호 무역협정 협상이 끝났다고 발표했다. 약 21억 달러 규모 수출이 12.5% 추가 관세에서 벗어나고, 꽃·의류·팜유·에메랄드·공예품은 0%가 적용된다는 것이 콜롬비아 측 설명이다. 발효일과 전체 조건은 공개되지 않았고 미국 정부의 별도 성명은 보도되지 않았다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/colombia/2026/12/16/abelardo-de-la-espriella-anuncio-un-acuerdo-comercial-con-estados-unidos-flores-artesanias-y-otros-productos-no-pagaran-el-arancel-que-impuso-donald-trump/",
+                  "title": "Abelardo de la Espriella anunció un acuerdo comercial con Estados Unidos: flores, artesanías y otros productos no pagarán el arancel que impuso Donald Trump"
+                },
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/colombia/2026/12/17/gobierno-gremios-y-dirigentes-celebraron-acuerdo-con-el-que-estados-unidos-reducira-aranceles-a-exportaciones-colombianas-este-es-un-logro-extraordinario/",
+                  "title": "Gobierno, gremios y dirigentes celebraron acuerdo con el que Estados Unidos reducirá aranceles a exportaciones colombianas"
+                }
+              ]
+            },
+            {
+              "title_ko": "콜롬비아 조세개혁안, 특별회기 막판 처리…대통령 서명 목표 18일",
+              "title_orig": "Reforma tributaria tendría fecha límite para llegar a sanción",
+              "summary": "콜롬비아 하원 의장은 조세개혁(경제구제법)이 이번 주 의회를 마치고 18일까지 대통령 서명에 이를 수 있다고 말했다. 이번 주 본회의는 법안 폐기 보고서를 부결시키고 야당의 토론 연기 동의를 기각했으며, 17~21일 특별회기가 소집돼 있다. 미겔 고메스 재무장관은 세수를 53조 페소로 추산하며 공공부채 안정화에는 부족하다고 밝혔다.",
+              "published": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "El Universal",
+                  "url": "https://www.eluniversal.com.co/colombia/2026/12/16/reforma-tributaria-tendria-fecha-limite-para-llegar-a-sancion/",
+                  "title": "Reforma tributaria tendría fecha límite para llegar a sanción"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "아이티 수도권 폭력에 2주 만에 3만 명 이상 피란…카레푸 작전 사망 297명",
+              "title_orig": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+              "summary": "유엔 뉴스는 11월 30일 이후 포르토프랭스 일대에서 3만 명 넘는 주민이 갱단과 보안군의 폭력을 피해 집을 떠났다고 전했다. 12월 2~10일 아이티 경찰과 엘살바도르 군이 참여한 카레푸 작전에서 유엔 집계로 297명이 숨지고 150명이 다쳤으며, 볼커 튀르크 유엔 인권최고대표는 독립적 조사를 요구했다. 카레푸 지역 학교 약 90%가 문을 닫아 아동 12만 7천 명 이상이 학교에 가지 못한다.",
+              "published": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "UN News",
+                  "url": "https://news.un.org/en/story/2026/12/1169018",
+                  "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital"
+                },
+                {
+                  "outlet": "Jamaica Observer",
+                  "url": "https://www.jamaicaobserver.com/2026/12/15/nearly-300-killed-nine-days-haiti-gangs-crackdown-un/",
+                  "title": "Nearly 300 killed in nine days in Haiti gangs crackdown — UN"
+                }
+              ]
+            },
+            {
+              "title_ko": "쿠바 정치범 1,360명…시위는 줄고 통제는 강화",
+              "title_orig": "Dos caras de la misma isla: 1,360 presos políticos y vigilancia total",
+              "summary": "인권단체 프리즈너스 디펜더스에 따르면 쿠바의 정치범은 11월 말 1,360명으로 수십 년 사이 가장 많다. ACLED는 11월~12월 초 시위가 68% 줄었다고 추정했고, 쿠발렉스는 11월 시위 36건과 탄압 사건 293건을 기록했다. 인권단체들은 시위 감소가 안정이 아니라 경찰 통제와 대규모 투옥의 결과라고 주장하며, 이는 독립적으로 검증되지 않았다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/cuba/2026/12/17/dos-caras-de-la-misma-isla-1360-presos-politicos-y-vigilancia-total/",
+                  "title": "Dos caras de la misma isla: 1,360 presos políticos y vigilancia total"
+                }
+              ]
+            },
+            {
+              "title_ko": "볼리비아 180일 예외상태 종료…파스 대통령 연장 가능성 배제 안 해",
+              "title_orig": "Termina el estado de excepción en Bolivia y Paz no descarta ampliarlo: \"Espero que no sea necesario\"",
+              "summary": "볼리비아의 예외상태가 6월 20일 90일로 선포된 뒤 9월 연장돼 총 180일 만인 17일 종료됐다. 대통령 사퇴를 요구한 농민단체·COB·모랄레스 지지자들의 도로 봉쇄가 계기였다. 파스 대통령은 연장이 필요 없기를 바란다면서도 가능성은 배제하지 않았고, 옴부즈맨은 예외체제가 일상이 돼선 안 된다고 경고했다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/america/america-latina/2026/12/17/termina-el-estado-de-excepcion-en-bolivia-y-paz-no-descarta-ampliarlo-espero-que-no-sea-necesario/",
+                  "title": "Termina el estado de excepción en Bolivia y Paz no descarta ampliarlo: \"Espero que no sea necesario\""
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "멕시코 모렐로스주서 2027년 시장 선거 출마 준비하던 '소모스' 인사 피살",
+              "title_orig": "Oswaldo Castañeda, líder de Somos en Morelos, había recibido amenazas previo a ser asesinado",
+              "summary": "모렐로스주 푸엔테 데 익스틀라에서 2027년 시장 선거 출마를 준비하던 정당 '소모스'의 오스발도 카스타녜다 바레라가 15일 밤 틸사코틀라 체육관 앞에서 오토바이 2인에게 총격을 당해 숨졌다. 소모스 지도부는 그가 선거 참여를 막으려는 위협을 받았다고 밝혔지만 카스타녜다는 공식 고발을 하지 않았다. 검찰은 동기를 확정하지 않았고 체포 보도도 아직 없으며, 주지사는 불처벌을 용납하지 않겠다고 규탄했다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "El Financiero",
+                  "url": "https://elfinanciero.com.mx/estados/2026/12/16/oswaldo-castaneda-lider-de-somos-en-morelos-habia-recibido-amenazas-previo-a-ser-asesinado",
+                  "title": "Oswaldo Castañeda, líder de Somos en Morelos, había recibido amenazas previo a ser asesinado"
+                }
+              ]
+            },
+            {
+              "title_ko": "브라질 미나스제라이스 우기 폭우 사망 7명…90개 시 비상사태",
+              "title_orig": "Chuvas deixam sete mortos em Minas Gerais desde o início do período chuvoso",
+              "summary": "미나스제라이스주에서 10월 우기 시작 이후 폭우로 7명이 숨졌다. 17일 기준 90개 시가 비상사태를 선포했고 153개 시에서 피해가 보고됐으며 3천 명 이상이 대피했다. 가장 최근 사망자는 15일 캄파냐에서 유칼립투스에 깔린 트럭 운전사다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Estado de Minas",
+                  "url": "https://www.em.com.br/gerais/2026/12/7556210-chuvas-deixam-sete-mortos-em-minas-gerais-desde-o-inicio-do-periodo-chuvoso.html",
+                  "title": "Chuvas deixam sete mortos em Minas Gerais desde o início do período chuvoso"
+                }
+              ]
+            },
+            {
+              "title_ko": "에콰도르 엘니뇨 피해 사망 63명…90일 국가비상, 노보아 대통령 우선과제 지정",
+              "title_orig": "Gobierno declara como prioridad nacional la atención de la emergencia por eventos asociados al fenómeno de El Niño",
+              "summary": "에콰도르 위기관리청은 13일 엘니뇨 관련 90일 국가비상을 선포했고, 노보아 대통령은 15일 559호 대통령령으로 대응을 국가 우선과제로 지정했다. 8월 29일부터 12월 15일까지 사망 63명, 부상 82명, 피해자 12만 5천여 명이 집계됐다. 피해는 24개 주 3,118건에 이른다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "El Universo",
+                  "url": "https://www.eluniverso.com/politica/ejecutivo/gobierno-declara-como-prioridad-nacional-la-atencion-de-la-emergencia-por-eventos-asociados-al-fenomeno-de-el-nino-nota/",
+                  "title": "Gobierno declara como prioridad nacional la atención de la emergencia por eventos asociados al fenómeno de El Niño"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "middle-east",
+      "part": "2. 권역별 뉴스",
+      "name": "6) 중동",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "이스라엘 의회, 카르히 방송법 폐지…아이젠코트 정부, 네타냐후 시절 개혁 되돌려",
+              "title_orig": "Knesset repeals controversial broadcasting law as Eisenkot government rolls back Netanyahu-era reforms",
+              "summary": "이스라엘 의회는 17일 새벽 샬롬 카르히 전 통신장관의 방송법을 58대 42로 폐지했다. 이 법은 신규 TV 뉴스채널 규제를 최소화하고 소유주와 뉴스부문의 분리를 없애는 내용이었으며, 이번 표결은 가디 아이젠코트 정부가 네타냐후 시절 법안을 되돌리는 흐름의 일부다. 리쿠드 중심 야당은 수 시간 필리버스터를 벌였고, 카르히는 이번 폐지가 마지막 말은 아니라고 했다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Ynetnews",
+                  "url": "https://www.ynetnews.com/article/byahxhe11qe",
+                  "title": "Knesset repeals controversial broadcasting law as Eisenkot government rolls back Netanyahu-era reforms"
+                },
+                {
+                  "outlet": "Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog-december-17-2026/",
+                  "title": "Liveblog December 17, 2026"
+                }
+              ]
+            },
+            {
+              "title_ko": "마아리브 \"네타냐후, 예산 통과 전 아이젠코트 정부 붕괴 계획\"(익명 소식통)",
+              "title_orig": "פחות משבוע אחרי השבעת הממשלה, נתניהו כבר קיבל החלטה - ויש תאריך",
+              "summary": "이스라엘 일간 마아리브는 익명 소식통을 인용해, 네타냐후 전 총리가 예산 통과 전에 아이젠코트 정부를 무너뜨리는 계획을 세웠다고 보도했다. 연정 파트너 유대토라연합(UTJ)의 이탈 유도, 야샤르 내부 이탈자 포섭, 아랍 정당에 대한 압박이 거론됐으며 확인된 사실이 아닌 익명 주장이다. 정부는 구성 후 145일 안에 예산을 통과시켜야 하며 못 하면 의회가 자동 해산돼 조기선거가 열린다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Maariv",
+                  "url": "https://www.maariv.co.il/news/politics/article-1399493",
+                  "title": "פחות משבוע אחרי השבעת הממשלה, נתניהו כבר קיבל החלטה - ויש תאריך"
+                }
+              ]
+            },
+            {
+              "title_ko": "헤즈볼라, 미국 주도 '레바논 주권 구상' 전면 거부…\"점령군으로 간주\"",
+              "title_orig": "Hezbollah rejects US-led Lebanon initiative, warns it would be considered an occupation",
+              "summary": "헤즈볼라는 16일 성명에서 미국이 주도하는 '레바논 주권 구상'을 전면적으로 거부했다. 결의 1701호 밖에서 파병되는 군대는 점령군으로 간주하겠다며 이 구상이 미국의 후견을 고착시킨다고 비판했다. 구상은 비국가 무장세력의 무장해제와 레바논군 지원·재건을 담았고, 미 행정부가 12일 초안을 돌렸으며 약 2주 안에 서명식이 열릴 것이라는 보도가 있다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "Arab News",
+                  "url": "https://www.arabnews.com/middle-east/hezbollah-rejects-us-led-lebanon-initiative-warns-it-would-be-considered-an-occupation-3016757",
+                  "title": "Hezbollah rejects US-led Lebanon initiative, warns it would be considered an occupation"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "유가 이틀째 상승…중동 유조선 피격에 공급 불안",
+              "title_orig": "Oil prices climb for second day as tanker attacks fuel supply fears",
+              "summary": "17일 이른 시간 브렌트유는 1.9% 올라 배럴당 87.79달러, WTI는 2% 올라 79.86달러를 기록했고 전날에는 3.6% 올랐다. 이라크 바스라 인근과 지부티 앞 아덴만에서 유조선이 피격되는 등 중동 해상 공격이 공급 우려를 키웠다. IEA는 2027년 공급이 수요보다 하루 250만 배럴 많을 것으로 보고, 골드만삭스는 2027년 브렌트 평균 88달러를 기본 시나리오로 제시했다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "figure": "브렌트 87.79달러, WTI 79.86달러 (2026-12-17 이른 시간)",
+              "source": "Euronews 보도",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/17/oil-prices-climb-for-second-day-as-tanker-attacks-fuel-supply-fears",
+                  "title": "Oil prices climb for second day as tanker attacks fuel supply fears"
+                }
+              ]
+            },
+            {
+              "title_ko": "이집트 중앙은행, 올해 마지막 회의서 기준금리 동결",
+              "title_orig": "CBE keeps key interest rates unchanged at final 2026 meeting",
+              "summary": "이집트 중앙은행은 올해 마지막 통화정책회의에서 예금금리 20%, 대출금리 21%, 주요 운영금리 20.5%로 금리를 동결했다. 직전 회의에서 100bp 인상한 뒤 처음 동결이다. 11월 헤드라인·근원 물가상승률은 모두 14.3%로 올랐고, 중앙은행은 지역 긴장과 관리가격 인상의 전이를 상방 위험으로 꼽았다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "figure": "예금금리 20%·대출금리 21% (2026-12-17 동결)",
+              "source": "이집트 중앙은행",
+              "links": [
+                {
+                  "outlet": "Ahram Online",
+                  "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586140",
+                  "title": "CBE keeps key interest rates unchanged at final 2026 meeting"
+                }
+              ]
+            },
+            {
+              "title_ko": "사우디 국부펀드 PIF, 올해 해외투자 490억 달러…87%가 미국",
+              "title_orig": "Saudi PIF invests $49bn abroad in 2026, Al-Rumayyan says",
+              "summary": "사우디 국부펀드 PIF는 올해 해외투자 490억 달러를 집행했고 이 중 87%인 약 420억 달러가 미국 시장이라고 야시르 알루마이얀 총재가 밝혔다. 마이애미 'Headliners' 서밋에서 한 발언으로, 그는 사우디가 AI 데이터센터의 논리적 선택지라고 했다. 2025년 말 PIF의 해외 포트폴리오는 1,768억 달러였다.",
+              "published": "2026-12-17",
+              "figure": "490억 달러 (2026년 해외투자, 미국 비중 87%)",
+              "source": "PIF 총재 발언",
+              "links": [
+                {
+                  "outlet": "Arab News",
+                  "url": "https://www.arabnews.com/business/saudi-pif-invests-49bn-abroad-in-2026-al-rumayyan-says-3016809",
+                  "title": "Saudi PIF invests $49bn abroad in 2026, Al-Rumayyan says"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "이스라엘 우파 반정부 시위 확산…20곳 이상 예정, 경찰 물대포 투입",
+              "title_orig": "Ynet reporter spat at, police deploy water cannons as right-wing protests sweep Israel",
+              "summary": "아랍계 정당의 지지·기권에 기대는 아이젠코트 정부에 반대하는 우파 시위가 이스라엘 전역에서 이어지고 있다. 16일 저녁 키리야트 아타와 나하리야 교차로에서 17명이 체포됐고, 그 전날 밤 예루살렘 진입로에서는 수백 명이 도로를 막고 행인과 버스를 공격했다. 17일 저녁에는 20곳 넘게 시위가 예정돼 경찰이 최고 경계에 들어갔고, 아이젠코트 총리는 예루살렘 사건을 인종차별적이라며 규탄했다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "Ynetnews",
+                  "url": "https://www.ynetnews.com/article/syzkqi11117e",
+                  "title": "Ynet reporter spat at, police deploy water cannons as right-wing protests sweep Israel"
+                },
+                {
+                  "outlet": "JNS",
+                  "url": "https://www.jns.org/news/israel-news/eisenkot-condemns-racist-jerusalem-riot-vows-action-against-perpetrators",
+                  "title": "Eisenkot condemns racist Jerusalem riot, vows action against perpetrators"
+                }
+              ]
+            },
+            {
+              "title_ko": "가자 폭풍으로 최소 18명 사망…이재민 50만 명 이상 피해",
+              "title_orig": "Gaza storms kill at least 18 Palestinians, affect over 500,000 displaced people: Officials",
+              "summary": "가자 정부 언론사무소는 폭풍과 이스라엘 폭격으로 약해진 건물이 무너져 최소 18명이 숨지고 이재민 50만 명 이상이 피해를 입었다고 밝혔다. 16만 개 넘는 천막이 침수·파손되고 4,700개 넘는 건물이 붕괴 위험에 놓였다는 것이 이 기구의 집계이며 독립적으로 검증되지는 않았다. 알자지라는 가족들이 비와 홍수, 피란 생활 속에서 겨울을 나기 힘겨워한다고 전했다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Middle East Monitor",
+                  "url": "https://www.middleeastmonitor.com/20261217-gaza-storms-kill-at-least-18-palestinians-affect-over-500000-displaced-people-officials",
+                  "title": "Gaza storms kill at least 18 Palestinians, affect over 500,000 displaced people: Officials"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents",
+                  "title": "Gaza families struggle to survive winter as rain floods displacement tents"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘 아랍계 의원들, 이중 살인 뒤 공공안전장관에 폭력범죄 대응 촉구",
+              "title_orig": "‘We lose our sons every morning’: Arab MKs calls on Golan to crack down on violence after double murder and ‘racist’ riot",
+              "summary": "이스라엘 북부 카프르 카라에서 남성 2명이 살해된 뒤 아랍계 의원들이 신임 공공안전장관 야이르 골란에게 폭력범죄 대응을 촉구했다. 공동명부는 올해 폭력범죄로 숨진 아랍계 시민이 219명이라고 밝혔다. 골란은 아랍 사회 방치는 끝난다며 범죄조직에 강경 대응을 약속했다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "The Jewish Chronicle",
+                  "url": "https://www.thejc.com/news/israel/arab-mks-golan-violence-double-murder-racist-riot-or7hpsk0",
+                  "title": "‘We lose our sons every morning’: Arab MKs calls on Golan to crack down on violence after double murder and ‘racist’ riot"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "시리아 남부서 이스라엘군 포격에 유엔 평화유지군 4명 사망",
+              "title_orig": "Israel voices regret after forces kill 4 UN peacekeepers in Syria",
+              "summary": "16일 시리아 남부 이스라엘 점령지에서 포탄이 유엔 감시군(UNDOF) 초소에 떨어져 네팔 평화유지군 4명이 숨졌다. 이스라엘군은 포탄이 목표에서 벗어나 의도치 않게 맞았다고 밝혔고, 아이젠코트 총리는 깊은 유감을 표하며 조사를 지시했다. 네팔 총리는 용납할 수 없다고 했고, 시리아 외무장관은 이스라엘군이 구급차를 막았다고 주장했다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/news/mena/2026/12/17/syria-golan-un/",
+                  "title": "Israel voices regret after forces kill 4 UN peacekeepers in Syria"
+                },
+                {
+                  "outlet": "Free Malaysia Today",
+                  "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/israel-voices-regret-after-forces-kill-4-un-peacekeepers-in-syria",
+                  "title": "Israel voices regret after forces kill 4 UN peacekeepers in Syria"
+                }
+              ]
+            },
+            {
+              "title_ko": "후티 투사체, 사우디 남부 자잔 발전소 타격…일부 정전",
+              "title_orig": "Houthi attack disrupts power supplies in Saudi Arabia’s Jazan region",
+              "summary": "사우디 남부 자잔 지역 발전소에 투사체가 떨어져 일부 가입자의 전력이 끊겼으나 대부분 복구됐고 사상자는 없었다. 사우디 당국과 연합군은 후티 소행이라고 밝혔고, 연합군 대변인은 체계적 공격에 대응하겠다고 말했다. 사우디는 동부로 향한 탄도미사일 2기를 요격했다고도 했으며, 후티 측은 사우디 공습으로 어린이 9명을 포함해 15명이 숨졌다고 주장했으며, 이는 AFP가 전한 후티 측 주장이다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/news/gulf/2026/12/17/houthi-attack-disrupts-power-supplies-in-saudi-arabias-jazan-region/",
+                  "title": "Houthi attack disrupts power supplies in Saudi Arabia’s Jazan region"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage",
+                  "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage"
+                }
+              ]
+            },
+            {
+              "title_ko": "호르무즈·바스라·아덴만서 유조선 잇단 피격…이란 \"4척 폭발\" 주장",
+              "title_orig": "Middle East war: Iran moves to challenge US blockade as tankers hit in Hormuz",
+              "summary": "이란 혁명수비대 해군은 호르무즈 해협에서 유조선 4척이 폭발로 불탔다고 주장했으나 로이터는 이를 검증하지 못했다. 이라크 측은 바스라항 서쪽에서 외국 유조선 2척이 드론에 맞았다고 밝혔고 책임 주체는 알려지지 않았다. 지부티 앞 아덴만에서는 사우디 연관 유조선이 피격돼 침몰해 7명이 실종됐다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421",
+                  "title": "Middle East war: Iran moves to challenge US blockade as tankers hit in Hormuz"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "africa",
+      "part": "2. 권역별 뉴스",
+      "name": "7) 아프리카",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "우간다군, 야당 지도자 무가샤 문투 전 육군사령관 체포…군사법정 회부 방침",
+              "title_orig": "Uganda: Gen Mugisha Muntu to Face General Court Martial Following Arrest",
+              "summary": "우간다군은 야당 지도자이자 전 육군사령관인 무가샤 문투 장군을 구금했다고 확인하고 군사법정에 세우겠다고 밝혔다. 군은 '전복 활동 등 국가에 대한 범죄' 혐의를 내세웠지만 구체적 혐의는 공개하지 않았다. 무호지 카이네루가바 국방군 사령관은 앞서 12일부터 체포를 예고하고 13일에는 저항하면 사살하겠다는 취지로 말했다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "allAfrica",
+                  "url": "https://allafrica.com/stories/202612160119.html",
+                  "title": "Uganda: Gen Mugisha Muntu to Face General Court Martial Following Arrest"
+                }
+              ]
+            },
+            {
+              "title_ko": "남아공 외교장관, 마이애미 G20 배제 문제 제기 안 한 케냐·나이지리아에 유감",
+              "title_orig": "Miami G20: Lamola disappointed by Kenya and Nigeria's failure to challenge SA's exclusion",
+              "summary": "남아공의 로널드 라몰라 외교장관은 마이애미 G20 정상회의에서 남아공이 배제된 데 대해 초청국으로 참석한 케냐와 나이지리아가 문제를 제기하지 않은 것을 유감이라고 말했다. 트럼프 미 대통령은 후회하느냐는 질문에 '전혀 아니다'라고 답했고, 룰라 브라질 대통령은 창립국 없이는 균형 잡힌 G20이 어렵다고 했다. 남아공은 배제가 일시적이라고 보며 2027년 영국 의장국을 환영했고, 미국은 2027년 1월 1일부로 남아공을 AGOA에서 제외할 계획이다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "IOL",
+                  "url": "https://iol.co.za/news/politics/2026-12-17-miami-g20-lamola-disappointed-by-kenya-and-nigerias-failure-to-challenge-sas-exclusion",
+                  "title": "Miami G20: Lamola disappointed by Kenya and Nigeria's failure to challenge SA's exclusion"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda",
+                  "title": "G20 Miami summit: Who's attending, who's not and what's on the agenda"
+                }
+              ]
+            },
+            {
+              "title_ko": "수단 민간·정치세력, 키갈리 협의서 \"인도적 휴전이 정치대화의 전제\"",
+              "title_orig": "Sudan: Kigali meeting sets a condition before political talks",
+              "summary": "르완다 키갈리에서 15~16일 수단 민간·정치세력이 이틀간 협의해, 적대행위 중단·민간인 보호·원조 접근을 포함한 인도적 휴전을 정치대화의 전제로 한다는 데 뜻을 모았다. FFC-민주블록, 소무드, 움마당 등이 참여했고 바트당과 야시르 아르만 측은 불참했다. 이들은 올해 6월 아디스아바바 문서를 되살려 40명 이내 준비위원회를 두기로 했으며, 군과 RSF 당사자의 참석은 언급되지 않았다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "AFREEQUE",
+                  "url": "https://afreeque.com/en/news/sudanese-forces-put-humanitarian-truce-ahead-of-dialogue",
+                  "title": "Sudan: Kigali meeting sets a condition before political talks"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "나이지리아 티누부 대통령, 수정 2026 예산 66.45조 나이라 서명",
+              "title_orig": "Tinubu approves N66.45trn spending plan, signs amended 2026 budget",
+              "summary": "볼라 티누부 나이지리아 대통령이 2027년 3월 31일까지 66.45조 나이라를 지출할 수 있는 수정 2026 예산에 서명했다고 16일 알려졌다. 4월 서명된 원안 68.32조 나이라보다 1.87조 적으며, 자본지출 25.4조, 부채상환 20.2조 등으로 구성됐다. 가디언 나이지리아는 11월 연방수입 분배액이 줄었고 유가 하락이 수입을 압박할 수 있다고 전했다.",
+              "published": "2026-12-16",
+              "figure": "66.45조 나이라 (수정 2026 예산, 원안 68.32조)",
+              "source": "나이지리아 대통령실 발표 보도",
+              "links": [
+                {
+                  "outlet": "Vanguard",
+                  "url": "https://www.vanguardngr.com/2026/12/tinubu-approves-n66-45trn-spending-plan-signs-amended-2026-budget/",
+                  "title": "Tinubu approves N66.45trn spending plan, signs amended 2026 budget"
+                },
+                {
+                  "outlet": "The Guardian Nigeria",
+                  "url": "https://guardian.ng/news/tinubu-signs-n66-45-trillion-amended-budget-as-faac-revenue-slips/",
+                  "title": "Tinubu signs N66.45 trillion amended budget as FAAC revenue slips"
+                }
+              ]
+            },
+            {
+              "title_ko": "모잠비크, 미국과 2026~2030 보건지원 협정 약 18억 달러 서명",
+              "title_orig": "Mozambique Joins U.S. Health Funding Program Rejected By South Africa and Ghana",
+              "summary": "모잠비크는 미국과 2026~2030년 보건 지원 협정을 약 18억 달러 규모로 서명했다. 카를라 루베이라 재무장관과 미국 대사대리가 서명했으며, 2030년까지 HIV 감염자 치료율 90%와 모자감염 5%를 목표로 보건서비스를 점진적으로 자국 체계에 통합한다. 미국의 '미국 우선 글로벌 보건 전략'의 일환으로, 보도에 따르면 남아공·가나 등은 병원체 데이터 공유 조건 등을 이유로 이 프로그램을 거부했다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "allAfrica",
+                  "url": "https://allafrica.com/stories/202612170068.html",
+                  "title": "Mozambique Signs $1.8 Billion US Health Assistance Deal"
+                },
+                {
+                  "outlet": "Club of Mozambique",
+                  "url": "https://clubofmozambique.com/news/us-commits-up-to-us1-8-billion-in-new-health-cooperation-mou-with-mozambique-signed-in-washington/",
+                  "title": "US commits up to US$1.8 billion in new health cooperation MoU with Mozambique signed in Washington"
+                }
+              ]
+            },
+            {
+              "title_ko": "세네갈 대통령, 2027 예산 포고령으로 시행…IMF 22억 달러 대출 앞두고",
+              "title_orig": "Senegal president enacts 2027 budget by decree as IMF board expected to consider $2.2bn loan",
+              "summary": "바시루 디오마예 파예 세네갈 대통령은 14일 포고령으로 2027 예산을 시행했다. 국회가 11월 18일 예산안 1부를 부결시킨 뒤이며, 지출은 약 7조 CFA프랑, 적자는 GDP의 4.7%다. IMF와 합의한 22억 달러 규모 36개월 대출의 이사회 검토가 22일께 열릴 수 있다는 로이터 소식통 보도가 있었고, 전직 검사는 포고령이 위헌이라고 주장했다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-14",
+              "figure": "적자 1조 3,500억 CFA프랑 (GDP의 4.7%, 2027 예산)",
+              "source": "IntelliNews 보도",
+              "links": [
+                {
+                  "outlet": "IntelliNews",
+                  "url": "https://www.intellinews.com/senegal-president-enacts-2027-budget-by-decree-as-imf-board-expected-to-consider-2-2bn-loan/",
+                  "title": "Senegal president enacts 2027 budget by decree as IMF board expected to consider $2.2bn loan"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "가나 의회, 반LGBTQ 법안 세 번째 통과…대통령 서명 여부 주목",
+              "title_orig": "Ghana Revives Bill Threatening Prison for LGBTQI+ People and Their Supporters",
+              "summary": "가나 의회가 동성 간 성행위를 최대 3년 징역으로 처벌하는 '인간 성적 권리와 가족 가치 법안'을 세 번째로 통과시켰다. 새로 성소수자임을 밝히는 행위, 관련 활동의 후원·홍보, 금지 행위 미신고도 처벌 대상이며, 변호사·의료인·언론인의 직무 관련 행위는 면책된다. 마하마 대통령은 앞서 서명을 약속했다가 6월 법적 검토를 지시했고 서명 여부는 아직 보도되지 않았으며, 인권단체들은 차별적이라고 비판했다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "allAfrica",
+                  "url": "https://allafrica.com/stories/202612170040.html",
+                  "title": "Ghana Revives Bill Threatening Prison for LGBTQI+ People and Their Supporters"
+                },
+                {
+                  "outlet": "Ghanaian Times",
+                  "url": "https://ghanaiantimes.com.gh/parliament-passes-revised-anti-lgbtq-bill/",
+                  "title": "Parliament passes revised anti-LGBTQ bill"
+                }
+              ]
+            },
+            {
+              "title_ko": "CPJ 연례 집계: 전 세계 수감 언론인 341명, 사하라 이남 45명",
+              "title_orig": "Number of jailed journalists climbs to 341 in 2026, the majority on anti-state charges",
+              "summary": "언론인보호위원회(CPJ)는 12월 1일 기준 전 세계 수감 언론인이 341명으로 6년 연속 300명을 넘었다고 밝혔다. 사하라 이남 13개국에서 45명이 구금됐고 에리트레아 16명, 르완다 6명, 에티오피아 5명, 카메룬 4명 순이다. 에리트레아의 16명은 2001년 9월 이후 재판 없이 25년 넘게 갇혀 있다고 CPJ는 전했다.",
+              "published": "2026-12-16",
+              "figure": "341명 (2026-12-01 기준, 사하라 이남 45명)",
+              "source": "언론인보호위원회(CPJ)",
+              "links": [
+                {
+                  "outlet": "CPJ",
+                  "url": "https://cpj.org/2026/12/number-of-jailed-journalists-climbs-to-341-in-2026-the-majority-on-anti-state-charges/",
+                  "title": "Number of jailed journalists climbs to 341 in 2026, the majority on anti-state charges"
+                },
+                {
+                  "outlet": "Daily Maverick",
+                  "url": "https://www.dailymaverick.co.za/article/2026-12-16-341-journalists-jailed-globally-as-some-pass-quarter-century-in-detention/",
+                  "title": "341 journalists jailed globally as some pass quarter century in detention"
+                }
+              ]
+            },
+            {
+              "title_ko": "니제르, 마하미드 아랍계 추방…나이지리아에 약 1만3천 명 도착",
+              "title_orig": "Niger expels Mahamid Arabs; nearly 13,000 arrive in Nigeria with little more than the clothes on their backs",
+              "summary": "니제르 정부는 소수 아랍계 마하미드 주민이 지하디스트를 지원한다며 연말까지 떠나라고 명령했고, 나이지리아 요베주 정부는 14일 기준 약 1만3천 명이 도착했다고 밝혔다. 요베주 주지사는 무기·마약 밀매와 테러 연계 의혹을 들며 특정 개인을 겨냥한 것이지 아랍계 전체가 아니라고 했다. 반면 도착한 주민들은 가옥이 불타고 신분증을 빼앗겼다고 주장하며, 이 주장은 검증되지 않았다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "Malay Mail",
+                  "url": "https://www.malaymail.com/news/world/2026/12/16/niger-expels-mahamid-arabs-nearly-13000-arrive-in-nigeria-with-little-more-than-the-clothes-on-their-backs/247393",
+                  "title": "Niger expels Mahamid Arabs; nearly 13,000 arrive in Nigeria with little more than the clothes on their backs"
+                },
+                {
+                  "outlet": "Sahara Reporters",
+                  "url": "https://saharareporters.com/2026/12/15/niger-republic-confirms-expelling-arabs-alleged-terrorism-arms-trafficking-nearly-13000",
+                  "title": "Niger Republic confirms expelling Arabs over alleged terrorism, arms trafficking; nearly 13,000"
+                }
+              ]
+            },
+            {
+              "title_ko": "세네갈 대통령, 그랑 요프 건물 붕괴 후 '위험 건물 긴급계획' 전국 시행 지시",
+              "title_orig": "Effondrements d'immeubles : le chef de l'État exige le déploiement du plan d'urgence sur les bâtiments menaçant ruine",
+              "summary": "세네갈 대통령은 16일 각료회의에서 붕괴 위험 건물 긴급계획을 전국에서 즉시 시행하라고 지시했다. 내무·도시부는 지자체, 건축물 총감독, 민방위위원회와 함께 노후건물 국가 대장을 활용하며, 건자재 인증 의무화와 공공건물 정기 점검, 다중이용시설 검사 강화도 지시됐다. 다카르 그랑 요프의 5층 건물 붕괴로 사망자가 나온 데 따른 조치다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "PressAfrik",
+                  "url": "https://www.pressafrik.com/Effondrements-d-immeubles-le-chef-de-l-Etat-exige-le-deploiement-du-plan-d-urgence-sur-les-batiments-menacant-ruine_a316215.html",
+                  "title": "Effondrements d'immeubles : le chef de l'État exige le déploiement du plan d'urgence sur les bâtiments menaçant ruine"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "수단 서코르도판·블루나일서 드론·지뢰로 민간인 최소 33명 사망(현지 단체 주장)",
+              "title_orig": "At least 33 civilians killed in drone attacks and landmine explosions across West Kordofan and Blue Nile",
+              "summary": "수단 서코르도판과 블루나일에서 드론 공격과 지뢰 폭발로 민간인 최소 33명이 숨졌다고 현지 단체들이 밝혔다. 블루나일 게이산에서는 13일 지뢰 폭발로 16명이 숨졌고 대부분 여성이며, 서코르도판 엔누하우드에서는 군 드론 공격으로 8명이 숨졌다고 긴급변호사그룹이 주장했다. 14일 저녁 차량 피격으로 9명이 숨졌다는 코르도판 관측소의 주장까지 모두 현지 단체의 설명이며 군의 입장은 보도되지 않았다.",
+              "published": "2026-12-15",
+              "event_date": "2026-12-14",
+              "links": [
+                {
+                  "outlet": "Radio Dabanga",
+                  "url": "https://www.dabangasudan.org/en/all-news/article/at-least-33-civilians-killed-in-drone-attacks-and-landmine-explosions-across-west-kordofan-and-blue-nile",
+                  "title": "At least 33 civilians killed in drone attacks and landmine explosions across West Kordofan and Blue Nile"
+                }
+              ]
+            },
+            {
+              "title_ko": "수단 게다레프 군 본부에 드론 공격…주민 \"장교 사망\" vs 주지사 \"피해 없음\"",
+              "title_orig": "Drone attacks on El Gedaref target SAF HQ and kills intelligence officer",
+              "summary": "수단 동부 게다레프에서 16일 정오께 군 본부를 노린 드론 공격이 벌어졌다. 주민들은 드론이 10대 넘게 공격해 군 정보장교 1명이 파편에 숨졌다고 전했지만, 주지사는 방공망이 격퇴해 인명·물적 피해가 없었다고 주장했다. 게다레프 저항위원회는 신속지원군(RSF)을 지목했고 에티오피아는 RSF 동원 의혹을 부인하는 것으로 전해졌으나, 공격 주체를 확인한 보도는 없다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "Radio Dabanga",
+                  "url": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-on-el-gedaref-target-saf-hq-and-kills-intelligence-officer",
+                  "title": "Drone attacks on El Gedaref target SAF HQ and kills intelligence officer"
+                }
+              ]
+            },
+            {
+              "title_ko": "케냐 킬리피서 탄저 의심 하마 고기 먹은 주민 5명 사망",
+              "title_orig": "Five dead after consuming hippo meat in Kilifi",
+              "summary": "케냐 킬리피 카운티에서 탄저균에 감염된 것으로 의심되는 하마 고기를 먹은 주민 5명이 숨졌다. 주민들이 12월 1일 하마를 잡아 고기를 나눠 약 200명이 먹은 것으로 알려졌고, 입원 환자는 13일 기준 26명으로 늘었다. 농축산부는 노출 인원이 1,190명이라고 밝혔고, 검체 7건 중 5건에서 탄저균이 양성이었으나 사람과 동물 모두 아직 실험실 확진은 아니라고 했다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "The Standard",
+                  "url": "https://www.standardmedia.co.ke/health/health-science/article/2001564374/five-dead-after-consuming-hippo-meat-in-kilifi",
+                  "title": "Five dead after consuming hippo meat in Kilifi"
+                }
+              ]
+            },
+            {
+              "title_ko": "나이지리아군, 잠파라주에서 납치 피해자 18명 구출 발표",
+              "title_orig": "Nigeria: One Killed As Troops Rescue 18 Kidnap Victims in Zamfara",
+              "summary": "나이지리아군 서북 합동기동대는 북서부 잠파라주에서 납치 피해자 18명을 구출했다고 밝혔다. 15일 세이보레 마을 6명과 16일 새벽 키야와 구역 12명이 포함되며 여성과 아이도 있다. 군은 주민 1명이 '테러리스트'에게 숨졌다고 했는데, 모두 군 발표에 의존한 보도로 독립적 확인은 없다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "allAfrica",
+                  "url": "https://allafrica.com/stories/202612170053.html",
+                  "title": "Nigeria: One Killed As Troops Rescue 18 Kidnap Victims in Zamfara"
+                }
+              ]
+            },
+            {
+              "title_ko": "나이지리아 전국 전력망 붕괴…전국 정전",
+              "title_orig": "National grid collapses as power generation drops to zero",
+              "summary": "나이지리아 전국 전력망이 16일 오후 붕괴해 전국적으로 정전이 발생했다. 가디언 나이지리아는 NISO 수치로 발전량이 오후 1시 2,403MW에서 2시 0으로 떨어졌고 21개 발전소가 모두 멈췄다고 전했다. 프리미엄 타임스는 오후 1시 5분께 교란으로 837.9MW가 빠지고 330kV 송전선 4개가 트립됐다고 보도했으며, 원인은 조사 중이다.",
+              "published": "2026-12-16",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "The Guardian Nigeria",
+                  "url": "https://guardian.ng/energy/national-grid-collapses-as-power-generation-drops-to-zero/",
+                  "title": "National grid collapses as power generation drops to zero"
+                },
+                {
+                  "outlet": "allAfrica",
+                  "url": "https://allafrica.com/stories/202612170119.html",
+                  "title": "Nigeria's National Grid Collapses Again, Triggering Nationwide Blackout"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "economy",
+      "part": "3. 경제",
+      "name": "경제",
+      "dashboard": [
+        {
+          "id": "kr",
+          "name": "한국",
+          "en": "KOREA",
+          "tables": [
+            {
+              "name": "주요 거시경제 지표",
+              "rows": [
+                {
+                  "name": "기준금리",
+                  "value": "3.25%",
+                  "change": "전회 3.00% (0.25%p 인상, 올해 세 번째 인상)",
+                  "period": "2026-11-26 금통위",
+                  "source": "한국은행 금융통화위원회 (서울신문 보도)",
+                  "url": "https://www.seoul.co.kr/news/economy/finance/2026/11/26/20261126500036"
+                },
+                {
+                  "name": "소비자물가 상승률(전년동월비)",
+                  "value": "2.7%",
+                  "change": "전월 2.8%",
+                  "period": "2026년 11월 (12/2 발표)",
+                  "source": "국가데이터처 (헤럴드경제 보도)",
+                  "url": "https://biz.heraldcorp.com/article/10956571"
+                },
+                {
+                  "name": "근원물가 상승률(식료품·에너지 제외, 전년동월비)",
+                  "value": "2.9%",
+                  "change": "전월 2.8%",
+                  "period": "2026년 11월 (12/2 발표)",
+                  "source": "국가데이터처 (쿠키뉴스 보도)",
+                  "url": "https://www.kukinews.com/article/view/kuk202612020087"
+                },
+                {
+                  "name": "실질GDP 성장률(전기비)",
+                  "value": "+1.1%",
+                  "change": "전기(2분기) +0.6%, 속보치 +1.0%",
+                  "period": "2026년 3분기 잠정 (12/9 발표)",
+                  "source": "한국은행 (파이낸셜뉴스 보도)",
+                  "url": "https://www.fnnews.com/news/202612090754597253"
+                },
+                {
+                  "name": "실업률(원계수)",
+                  "value": "2.0%",
+                  "change": "전년 동월 대비 -0.2%p (실업자 60.7만 명)",
+                  "period": "2026년 11월 (12/16 발표)",
+                  "source": "국가데이터처 (헤럴드경제 보도)",
+                  "url": "https://biz.heraldcorp.com/article/10970677"
+                },
+                {
+                  "name": "취업자 수(전년동월 대비 증감)",
+                  "value": "+9.4만 명",
+                  "change": "총 2,913.9만 명; 전월(10월) +13.9만 명, 5개월 만에 10만 명 밑",
+                  "period": "2026년 11월 (12/16 발표)",
+                  "source": "국가데이터처 (헤럴드경제 보도)",
+                  "url": "https://biz.heraldcorp.com/article/10970677"
+                },
+                {
+                  "name": "고용률(15세 이상)",
+                  "value": "63.2%",
+                  "change": "전년 동월 대비 -0.2%p (15~64세 70.5%)",
+                  "period": "2026년 11월 (12/16 발표)",
+                  "source": "국가데이터처 (헤럴드경제·뉴스1 보도)",
+                  "url": "https://biz.heraldcorp.com/article/10970677"
+                },
+                {
+                  "name": "청년층(15~29세) 고용률",
+                  "value": "43.2%",
+                  "change": "전년 동월 대비 -1.1%p (11월 기준 6년 만의 최저)",
+                  "period": "2026년 11월 (12/16 발표)",
+                  "source": "국가데이터처 (뉴스1 보도)",
+                  "url": "https://www.news1.kr/economy/trend/6388507"
+                },
+                {
+                  "name": "수출액",
+                  "value": "1,216.4억$",
+                  "change": "전년 동월 대비 +100.2% (월간 사상 최대)",
+                  "period": "2026년 11월 (12/1 발표)",
+                  "source": "산업통상부 (서울경제 보도)",
+                  "url": "https://m.sedaily.com/article/20120995"
+                },
+                {
+                  "name": "무역수지",
+                  "value": "+486.1억$",
+                  "change": "수입 730.3억$",
+                  "period": "2026년 11월 (12/1 발표)",
+                  "source": "산업통상부 (뉴에라코리아 보도)",
+                  "url": "https://newerakorea.com/news/2026/12/motir-c31880d5bb9882a3"
+                },
+                {
+                  "name": "반도체 수출액",
+                  "value": "629.8억$",
+                  "change": "전년 동월 대비 +264.9% (단월 최고)",
+                  "period": "2026년 11월 (12/1 발표)",
+                  "source": "산업통상부 (뉴에라코리아 보도)",
+                  "url": "https://newerakorea.com/news/2026/12/motir-c31880d5bb9882a3"
+                },
+                {
+                  "name": "경상수지",
+                  "value": "+503.6억$",
+                  "change": "전월 +614.6억$",
+                  "period": "2026년 10월 (12/8 발표)",
+                  "source": "한국은행 (헤럴드경제 보도)",
+                  "url": "https://biz.heraldcorp.com/article/10961926"
+                },
+                {
+                  "name": "전산업생산(전월비)",
+                  "value": "-2.1%",
+                  "change": "소매판매·설비투자와 동반 감소",
+                  "period": "2026년 10월 (11/30 발표)",
+                  "source": "국가데이터처 (세계일보 보도)",
+                  "url": "https://www.segye.com/newsView/20261130516253"
+                },
+                {
+                  "name": "소매판매(전월비)",
+                  "value": "-4.2%",
+                  "change": "전월비 기준 (2020년 7월 -4.6% 이후 최대 감소)",
+                  "period": "2026년 10월 (11/30 발표)",
+                  "source": "국가데이터처 (세계일보·Korea Herald 보도)",
+                  "url": "https://www.segye.com/newsView/20261130516253"
+                },
+                {
+                  "name": "설비투자(전월비)",
+                  "value": "-0.9%",
+                  "change": "전월비 기준",
+                  "period": "2026년 10월 (11/30 발표)",
+                  "source": "국가데이터처 (세계일보 보도)",
+                  "url": "https://www.segye.com/newsView/20261130516253"
+                },
+                {
+                  "name": "12월 1~10일 수출액",
+                  "value": "376.7억$",
+                  "change": "전년 동기 대비 +83.4% (반도체 181.2억$, +243.8%)",
+                  "period": "2026-12-01~10 (12/11 발표, 조업일수 8.5일; 12/18 06시 현재 후속 집계 미확인)",
+                  "source": "관세청 (이투데이 보도)",
+                  "url": "https://www.etoday.co.kr/news/view/2659765"
+                }
+              ]
+            },
+            {
+              "name": "주식시장·환율",
+              "rows": [
+                {
+                  "name": "코스피",
+                  "value": "5,153.66",
+                  "change": "+2.26% (+113.97)",
+                  "period": "2026-12-17 종가",
+                  "source": "한국거래소 (파이낸셜뉴스 보도)",
+                  "url": "https://www.fnnews.com/news/202612171556334713"
+                },
+                {
+                  "name": "코스닥",
+                  "value": "743.46",
+                  "change": "+1.49% (+10.94)",
+                  "period": "2026-12-17 종가",
+                  "source": "한국거래소 (파이낸셜뉴스 보도)",
+                  "url": "https://www.fnnews.com/news/202612171556334713"
+                },
+                {
+                  "name": "원/달러 환율",
+                  "value": "1,344.8원",
+                  "change": "-5.2원 (전일 1,350.0원)",
+                  "period": "2026-12-17 15:30 종가",
+                  "source": "서울외환시장 (마켓타임스 보도)",
+                  "url": "https://markettimes.co.kr/2026/12/17/krx-%EB%A7%88%EA%B0%90-12%EC%9B%94-17%EC%9D%BC-%EB%B0%98%EB%8F%84%EC%B2%B4-%ED%9B%88%ED%92%8D%EC%97%90-%EC%BD%94%EC%8A%A4%ED%94%BC-226-%EC%83%81%EC%8A%B9%EC%BD%94%EC%8A%A4%EB%8B%A5-149/"
+                },
+                {
+                  "name": "국고채 3년물 금리",
+                  "value": "3.510%",
+                  "change": "+3.5bp (전일 3.475%)",
+                  "period": "2026-12-17 마감",
+                  "source": "금융투자협회 (이투데이 보도)",
+                  "url": "https://www.etoday.co.kr/news/view/2662383"
+                },
+                {
+                  "name": "국고채 10년물 금리",
+                  "value": "3.645%",
+                  "change": "+7.2bp (전일 3.573%; 2주 만의 상승)",
+                  "period": "2026-12-17 마감",
+                  "source": "금융투자협회 (이투데이 보도)",
+                  "url": "https://www.etoday.co.kr/news/view/2662383"
+                }
+              ]
+            },
+            {
+              "name": "국내 유가",
+              "rows": [
+                {
+                  "name": "전국 평균 휘발유 판매가격",
+                  "value": "1,822.78원/L",
+                  "change": "-3.70원 (전일 대비)",
+                  "period": "2026-12-17 오후 1시 기준",
+                  "source": "한국석유공사 오피넷 (글로벌경제신문 보도)",
+                  "url": "https://www.getnews.co.kr/news/articleView.html?idxno=891079"
+                },
+                {
+                  "name": "전국 평균 경유 판매가격",
+                  "value": "1,814.48원/L",
+                  "change": "-3.52원 (전일 대비)",
+                  "period": "2026-12-17 오후 1시 기준",
+                  "source": "한국석유공사 오피넷 (글로벌경제신문 보도)",
+                  "url": "https://www.getnews.co.kr/news/articleView.html?idxno=891079"
+                },
+                {
+                  "name": "석유 최고가격(13차) 휘발유 상한",
+                  "value": "1,724원/L",
+                  "change": "-60원 (12차 대비)",
+                  "period": "2026-12-12 0시부터 2주간(12/25까지) 적용",
+                  "source": "산업통상부 (강원도민일보 보도)",
+                  "url": "https://www.kado.net/news/articleView.html?idxno=2090854"
+                },
+                {
+                  "name": "석유 최고가격(13차) 경유 상한",
+                  "value": "1,713원/L",
+                  "change": "-60원 (12차 대비)",
+                  "period": "2026-12-12 0시부터 2주간(12/25까지) 적용",
+                  "source": "산업통상부 (강원도민일보 보도)",
+                  "url": "https://www.kado.net/news/articleView.html?idxno=2090854"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us",
+          "name": "미국",
+          "en": "UNITED STATES",
+          "tables": [
+            {
+              "name": "주요 거시경제 지표",
+              "rows": [
+                {
+                  "name": "연방기금금리 목표 범위",
+                  "value": "4.00~4.25%",
+                  "change": "0.25%p 인상 (만장일치, 내년 2회 추가 인상 시사)",
+                  "period": "2026-12-09 FOMC",
+                  "source": "연방준비제도 (헤럴드경제 보도)",
+                  "url": "https://biz.heraldcorp.com/article/10967115"
+                },
+                {
+                  "name": "소비자물가지수(CPI, 전년동월비)",
+                  "value": "3.7%",
+                  "change": "전월비 -0.1% (10월 전월비 +0.4%)",
+                  "period": "2026년 11월 (12/10 발표)",
+                  "source": "미 노동통계국(BLS)",
+                  "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+                },
+                {
+                  "name": "근원 CPI(식품·에너지 제외, 전년동월비)",
+                  "value": "2.9%",
+                  "change": "전월비 +0.2% (10월 전월비 +0.3%)",
+                  "period": "2026년 11월 (12/10 발표)",
+                  "source": "미 노동통계국(BLS)",
+                  "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+                },
+                {
+                  "name": "생산자물가지수(PPI) 최종수요(전월비)",
+                  "value": "-0.1%",
+                  "change": "전년동월비 +5.7% (휘발유 -15.6%)",
+                  "period": "2026년 11월 (12/15 발표)",
+                  "source": "미 노동통계국(BLS)",
+                  "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+                },
+                {
+                  "name": "근원 PPI(식품·에너지·무역서비스 제외, 전월비)",
+                  "value": "+0.4%",
+                  "change": "전년동월비 +4.9%; 식품·에너지 제외 근원도 전월비 +0.4% (시장 예상 +0.2%)",
+                  "period": "2026년 11월 (12/15 발표)",
+                  "source": "미 노동통계국(BLS) (Briefs 보도)",
+                  "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+                },
+                {
+                  "name": "근원 PCE 물가(전년동월비)",
+                  "value": "3.3%",
+                  "change": "전월비 +0.3% (9월 전월비 +0.3%)",
+                  "period": "2026년 10월 (11/25 발표; 11월분은 12/23 예정)",
+                  "source": "미 상무부 경제분석국(BEA)",
+                  "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026"
+                },
+                {
+                  "name": "실질 GDP 성장률(전기비 연율)",
+                  "value": "+4.3%",
+                  "change": "직전 발표(속보) +3.4%",
+                  "period": "2026년 3분기 (잠정, 11/25 발표)",
+                  "source": "미 경제분석국(BEA) (CME Group 보도)",
+                  "url": "https://www.cmegroup.com/videos/2026/11/25/core-pce-heats-up-as-q3-gdp-climbs-to-4-3-11-25-26.html"
+                },
+                {
+                  "name": "실업률",
+                  "value": "4.0%",
+                  "change": "BLS 표현: 전월 대비 변화 미미",
+                  "period": "2026년 11월 (12/4 발표)",
+                  "source": "미 노동통계국(BLS)",
+                  "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+                },
+                {
+                  "name": "비농업 고용 증감",
+                  "value": "-0.6만 명",
+                  "change": "10월 +14.4만 명 (하향 수정, 기존 +16.5만)",
+                  "period": "2026년 11월 (12/4 발표)",
+                  "source": "미 노동통계국(BLS)",
+                  "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+                },
+                {
+                  "name": "시간당 평균임금",
+                  "value": "$38.10",
+                  "change": "전월비 +0.2% (+8센트), 전년동월비 +3.0%",
+                  "period": "2026년 11월 (12/4 발표)",
+                  "source": "미 노동통계국(BLS)",
+                  "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+                },
+                {
+                  "name": "소매판매(전월비)",
+                  "value": "0.0% (보합)",
+                  "change": "10월 +0.3% (+0.2%에서 상향 수정); 총액 7,487억$, 휘발유 제외 +0.5%, 주유소 매출 -5.3%",
+                  "period": "2026년 11월 (12/16 발표)",
+                  "source": "미 상무부 (뉴스핌·Quartz 보도)",
+                  "url": "https://newspim.com/news/view/20261216001235"
+                },
+                {
+                  "name": "근원 소매판매(자동차·휘발유·건축자재·외식 제외, 전월비)",
+                  "value": "+0.7%",
+                  "change": "시장 예상 +0.4%; 10월 +0.4% (기존 +0.6%에서 하향)",
+                  "period": "2026년 11월 (12/16 발표)",
+                  "source": "미 상무부 (뉴스핌 보도)",
+                  "url": "https://newspim.com/news/view/20261216001235"
+                },
+                {
+                  "name": "산업생산(전월비)",
+                  "value": "-0.1%",
+                  "change": "제조업 -0.2%",
+                  "period": "2026년 11월 (12/16 발표)",
+                  "source": "미 연방준비제도 (SBS Biz 보도)",
+                  "url": "https://biz.sbs.co.kr/article/20000353301"
+                },
+                {
+                  "name": "ISM 제조업 PMI",
+                  "value": "55.4",
+                  "change": "전월 55.5",
+                  "period": "2026년 11월 (12/1 발표)",
+                  "source": "ISM",
+                  "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/"
+                },
+                {
+                  "name": "미시간대 소비자심리지수",
+                  "value": "55.7",
+                  "change": "전월(11월) 51.5",
+                  "period": "2026년 12월 예비치 (12/4 발표; 확정치는 12/18 예정으로 12/18 06시 현재 미발표)",
+                  "source": "미시간대 (Advisor Perspectives 보도)",
+                  "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/04/consumer-sentiment-university-michigan-december-2026-preliminary-report"
+                }
+              ]
+            },
+            {
+              "name": "주식시장",
+              "rows": [
+                {
+                  "name": "S&P 500",
+                  "value": "6,974.08",
+                  "change": "+1.17% (+80.62)",
+                  "period": "2026-12-16 종가 (12-17 정규장 종가는 12/18 06시 현재 미확인; 12-17 장중 약 +3% 상승)",
+                  "source": "뉴욕증권거래소 (서울신문 보도)",
+                  "url": "https://seoul.co.kr/news/economy/2026/12/17/20261217500004"
+                },
+                {
+                  "name": "다우존스 산업평균",
+                  "value": "47,916.42",
+                  "change": "+0.43% (+202.91)",
+                  "period": "2026-12-16 종가 (12-17 정규장 종가는 12/18 06시 현재 미확인; 12-17 장중 약 +1,000포인트 상승)",
+                  "source": "뉴욕증권거래소 (서울신문 보도)",
+                  "url": "https://seoul.co.kr/news/economy/2026/12/17/20261217500004"
+                },
+                {
+                  "name": "나스닥 종합",
+                  "value": "23,448.50",
+                  "change": "+1.48% (+342.07)",
+                  "period": "2026-12-16 종가 (12-17 정규장 종가는 12/18 06시 현재 미확인; 12-17 장중 약 +4% 상승)",
+                  "source": "나스닥 (서울신문 보도)",
+                  "url": "https://seoul.co.kr/news/economy/2026/12/17/20261217500004"
+                },
+                {
+                  "name": "미 국채 10년물 금리",
+                  "value": "4.891%",
+                  "change": "+5.2bp (2년물 4.711%, +1.96bp)",
+                  "period": "2026-12-16 마감 (12-17 마감치 미확인)",
+                  "source": "뉴스핌 보도 (미 국채 시세)",
+                  "url": "https://newspim.com/news/view/20261217000261"
+                },
+                {
+                  "name": "VIX(변동성지수)",
+                  "value": "23.56",
+                  "change": "-7.24% (-1.84)",
+                  "period": "2026-12-16 종가 (12-17 종가 미확인)",
+                  "source": "시카고옵션거래소 (서울신문 보도)",
+                  "url": "https://seoul.co.kr/news/economy/2026/12/17/20261217500004"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "name": "세계",
+          "en": "WORLD",
+          "tables": [
+            {
+              "name": "주요 거시경제 지표",
+              "rows": [
+                {
+                  "name": "유로존 소비자물가(HICP, 전년동월비)",
+                  "value": "3.7%",
+                  "change": "전월 4.0% (에너지 +17.9%)",
+                  "period": "2026년 11월 (12/1 속보; 12/17 최종치 발표 헤드라인도 3.7%)",
+                  "source": "유로스타트 (Euronews 보도)",
+                  "url": "https://www.euronews.com/2026/12/17/lagarde-defends-ecb-rate-hike-but-warns-of-cloud-of-uncertainty"
+                },
+                {
+                  "name": "ECB 예금금리",
+                  "value": "2.75%",
+                  "change": "+0.25%p 인상 (전 2.50%; 올해 6월·9월에 이어 세 번째, 주요 재융자금리 2.90%)",
+                  "period": "2026-12-17 통화정책회의",
+                  "source": "유럽중앙은행 (쿠키뉴스 보도)",
+                  "url": "https://www.kukinews.com/article/view/kuk202612180006"
+                },
+                {
+                  "name": "영란은행 기준금리(Bank Rate)",
+                  "value": "4.00%",
+                  "change": "동결 (표결 5대4, 4명은 인상 주장; 성명은 이르면 2월 추가 인상 가능성 언급)",
+                  "period": "2026-12-17 통화정책위원회(MPC)",
+                  "source": "영란은행 (이데일리 보도)",
+                  "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04916726645679504"
+                },
+                {
+                  "name": "영국 소비자물가(CPI, 전년동월비)",
+                  "value": "3.6%",
+                  "change": "전월 3.6%, 근원 2.8%, 서비스 3.7%",
+                  "period": "2026년 11월 (12/16 발표)",
+                  "source": "영국 통계청(ONS) (The Company Chronicle 보도)",
+                  "url": "https://thecompanychronicle.com/story/uk-inflation-3-6-percent-november-2026-bank-of-england"
+                },
+                {
+                  "name": "중국 산업생산(전년동월비)",
+                  "value": "+4.6%",
+                  "change": "블룸버그 예상 +5%",
+                  "period": "2026년 11월 (12/15 발표)",
+                  "source": "중국 국가통계국 (AFP 보도, Free Malaysia Today 게재)",
+                  "url": "https://www.freemalaysiatoday.com/category/business/2026/12/15/china-retail-industrial-figures-miss-forecasts-in-november"
+                },
+                {
+                  "name": "중국 소매판매(전년동월비)",
+                  "value": "+0.5%",
+                  "change": "예상 +0.8%",
+                  "period": "2026년 11월 (12/15 발표)",
+                  "source": "중국 국가통계국 (21세기경제보도)",
+                  "url": "https://m.21jingji.com/article/20261215/herald/21dab6615602398722e7fae27bfc186c.html"
+                },
+                {
+                  "name": "중국 고정자산투자(연초 누계, 전년동기비)",
+                  "value": "-8.9%",
+                  "change": "1~10월 누계 -8.1%",
+                  "period": "2026년 1~11월 (12/15 발표)",
+                  "source": "중국 국가통계국 (AFP 보도, Free Malaysia Today 게재)",
+                  "url": "https://www.freemalaysiatoday.com/category/business/2026/12/15/china-retail-industrial-figures-miss-forecasts-in-november"
+                },
+                {
+                  "name": "중국 소비자물가(CPI, 전년동월비)",
+                  "value": "0.6%",
+                  "change": "근원 CPI 0.8% (전월과 동일)",
+                  "period": "2026년 11월 (12/9 발표)",
+                  "source": "중국 국가통계국 (신화통신 보도)",
+                  "url": "https://english.news.cn/20261209/8589264aebf84200af837b5d8dd1fc4f/c.html"
+                },
+                {
+                  "name": "중국 생산자물가(PPI, 전년동월비)",
+                  "value": "5.3%",
+                  "change": "전월 약 5.7%",
+                  "period": "2026년 11월 (12/9 발표)",
+                  "source": "중국 국가통계국 (신화통신 보도)",
+                  "url": "https://english.news.cn/20261209/8589264aebf84200af837b5d8dd1fc4f/c.html"
+                },
+                {
+                  "name": "중국 11월 수출(전년동월비)",
+                  "value": "+30.2%",
+                  "change": "수입 +41.8%, 1~11월 무역흑자 1.16조 달러(사상 최대)",
+                  "period": "2026년 11월 (중국 해관, 12/8 발표)",
+                  "source": "중국 해관총서 (Reuters 보도, Money.it 게재)",
+                  "url": "https://en.money.it/china-november-imports-exports-trade-surplus-record"
+                },
+                {
+                  "name": "일본은행 정책금리",
+                  "value": "1.25%",
+                  "change": "12/17~18 회의 중, 18일 결정 발표 예정; 0.25%p 인상(1.50%)이 거의 확실시(스와프 시장·블룸버그 설문)",
+                  "period": "2026-12-18 06시 현재 (회의 결정 전)",
+                  "source": "일본은행 (이투데이 보도)",
+                  "url": "https://www.etoday.co.kr/news/view/2662132"
+                },
+                {
+                  "name": "일본 근원 CPI(신선식품 제외, 전년동월비)",
+                  "value": "2.2%",
+                  "change": "전월 2.1%, 전체 CPI 2.3%, 근원-근원 2.2% (예상 2.3%)",
+                  "period": "2026년 10월 (11/20 발표; 11월분 미발표)",
+                  "source": "일본 총무성 (Briefs 보도)",
+                  "url": "https://www.briefs.co/news/japan-core-inflation-ticks-up-to-2-2-in-october-turning-up-t/"
+                }
+              ]
+            },
+            {
+              "name": "국제 유가·원자재",
+              "rows": [
+                {
+                  "name": "브렌트유(ICE 근월물)",
+                  "value": "89.66$/배럴",
+                  "change": "+3.48$ (+4.04%)",
+                  "period": "2026-12-17 정산가 (2월물)",
+                  "source": "ICE (뉴스핌 보도)",
+                  "url": "https://www.newspim.com/news/view/20261218000063"
+                },
+                {
+                  "name": "WTI(NYMEX 근월물)",
+                  "value": "81.51$/배럴",
+                  "change": "+3.17$ (+4.05%)",
+                  "period": "2026-12-17 정산가 (1월물)",
+                  "source": "NYMEX (뉴스핌 보도)",
+                  "url": "https://www.newspim.com/news/view/20261218000063"
+                },
+                {
+                  "name": "두바이유(현물)",
+                  "value": "78.99$/배럴",
+                  "change": "-0.10$",
+                  "period": "2026-12-16 (한국석유공사 집계; 12-17분은 18일 공개 예상)",
+                  "source": "한국석유공사 (에너지신문 보도)",
+                  "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230703"
+                },
+                {
+                  "name": "금(COMEX 2월물 선물)",
+                  "value": "3,734.60달러/온스",
+                  "change": "+2.6%",
+                  "period": "2026-12-17 정산가 (현물 3,706.70달러, 12-18 04:02 KST 시세, 공식 종가 아님)",
+                  "source": "COMEX (뉴스핌 보도)",
+                  "url": "https://www.newspim.com/news/view/20261218000063"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "헤드라인",
+          "note": "",
+          "items": [
+            {
+              "title_ko": "ECB, 올해 세 번째 금리 인상…예금금리 2.75%",
+              "title_orig": "Lagarde defends ECB rate hike but warns of 'cloud of uncertainty'",
+              "summary": "유럽중앙은행이 17일 통화정책회의에서 3대 정책금리를 각각 0.25%p 올려 예금금리를 2.75%, 주요 재융자금리를 2.90%로 조정했다. 6월과 9월에 이은 올해 세 번째 인상으로, 3월에 시작된 에너지 충격이 예상보다 오래가고 2차 효과도 나타난다는 판단이 배경이다. 스태프 전망에서 2026·2027년 물가 상승률은 3.1%로 제시됐고, 라가르드 총재는 정책 환경이 '불확실성의 구름' 아래 있다고 말했다. 이데일리는 그의 퇴임이 내년 2월이어서 이번 인상이 마지막일 가능성이 크다고 전했다.",
+              "published": "2026-12-17",
+              "figure": "예금금리 2.75% (+0.25%p)",
+              "source": "유럽중앙은행",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/17/lagarde-defends-ecb-rate-hike-but-warns-of-cloud-of-uncertainty",
+                  "title": "Lagarde defends ECB rate hike but warns of 'cloud of uncertainty'"
+                },
+                {
+                  "outlet": "쿠키뉴스",
+                  "url": "https://www.kukinews.com/article/view/kuk202612180006",
+                  "title": "ECB 올해 세 번째 금리 인상…예금금리 연 2.75%"
+                },
+                {
+                  "outlet": "이데일리",
+                  "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04916726645679504",
+                  "title": "영란은행 깜짝 동결·ECB 세번째 인상…끝 보이는 유럽 긴축"
+                }
+              ]
+            },
+            {
+              "title_ko": "영란은행, 5대4 표결로 기준금리 4% 동결…시장 예상 깨",
+              "title_orig": "Bank of England holds rates at 4% in split vote",
+              "summary": "영란은행 통화정책위원회는 17일 기준금리를 연 4%로 동결했고, 표결은 5대4였다. 위원 4명은 인상을 주장했으며 베일리 총재는 다수 쪽이었다. 에너지 가격 하락으로 내년 물가 정점 전망이 약 5%에서 4%로 낮아졌지만, 성명은 이르면 2월 추가 인상이 가능하다고 밝혔다. 결정 전 시장은 인상을 우세하게 점치고 있었다.",
+              "published": "2026-12-17",
+              "figure": "기준금리 4.00% 동결 (5대4)",
+              "source": "영란은행",
+              "links": [
+                {
+                  "outlet": "Newshub",
+                  "url": "https://www.newshub.co.uk/economy/2026/12/17/bank-of-england-holds-rates-at-4-by-a-single-vote/",
+                  "title": "Bank of England holds rates at 4% in split vote"
+                },
+                {
+                  "outlet": "이데일리",
+                  "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04916726645679504",
+                  "title": "영란은행 깜짝 동결·ECB 세번째 인상…끝 보이는 유럽 긴축"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본은행, 18일 금리 1.5% 인상 유력…연간 최다 인상 눈앞",
+              "title_orig": "일본은행, 37년 만에 연간 최다 금리 인상 눈앞⋯내년도 긴축 지속 전망",
+              "summary": "일본은행은 17~18일 금융정책결정회의를 열고 18일 결과를 발표하며, 우에다 총재가 같은 날 기자회견을 한다. 교도통신은 일본은행이 정부에 정책금리를 1.25%에서 1.5%로 0.25%p 올릴 방침을 전달했다고 보도했고, 스와프 시장과 블룸버그 설문 모두 인상을 거의 확실시한다. 올해 세 번째 인상으로 연간 횟수로는 1989년 이후 가장 많으며, 일부 정책위원이 반대표를 던질지가 엔화 흐름의 변수로 꼽힌다.",
+              "published": "2026-12-17",
+              "figure": "정책금리 1.25% → 1.50% 전망(결정 전)",
+              "source": "일본은행",
+              "links": [
+                {
+                  "outlet": "이투데이",
+                  "url": "https://www.etoday.co.kr/news/view/2662132",
+                  "title": "일본은행, 37년 만에 연간 최다 금리 인상 눈앞⋯내년도 긴축 지속 전망"
+                },
+                {
+                  "outlet": "서울경제",
+                  "url": "https://en.sedaily.com/world/2026/12/07/kyodo-boj-tells-government-it-plans-rate-hike-to-15-percent",
+                  "title": "Kyodo: BOJ Tells Government It Plans Rate Hike to 1.5%"
+                }
+              ]
+            },
+            {
+              "title_ko": "중동 유조선 공격 확대에 국제유가 4% 급등…브렌트 89.66달러",
+              "title_orig": "국제유가 4% 급등…이란, 중동 유조선 공격 확대",
+              "summary": "17일 뉴욕시장에서 WTI 1월물은 배럴당 81.51달러, 브렌트 2월물은 89.66달러로 각각 4% 안팎 올라 마감했다. 영국 해상무역기구(UKMTO)는 24시간 동안 유조선 최소 5척이 공격받았다고 밝혔고, 미국의 해상봉쇄로 수출 수입이 줄어든 이란이 긴장을 더 높일 수 있다는 우려도 반영됐다. 달러 약세 속에 금 선물(2월물)도 2.6% 올라 온스당 3,734.60달러에 마감했다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-17",
+              "figure": "WTI 81.51달러(+4.05%), 브렌트 89.66달러(+4.04%)",
+              "source": "NYMEX·ICE",
+              "links": [
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261218000063",
+                  "title": "[금/유가] 중동 유조선 공격에 유가 4% 급등…달러 약세에 금값 1% 반등"
+                },
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/world/international-economy/6390945",
+                  "title": "국제유가 4% 급등…이란, 중동 유조선 공격 확대"
+                }
+              ]
+            },
+            {
+              "title_ko": "재정경제부 12월 그린북 '완만한 성장'…소비는 둔화",
+              "title_orig": "S. Korean economy growing at solid pace, while consumption slows: finance ministry",
+              "summary": "재정경제부는 17일 12월 경제동향(그린북)에서 수출과 투자 호조로 경제가 견조한 성장세를 보이지만 소비는 다소 둔화하는 모습이라고 진단했다. 10월 소매판매는 전월비 4.2% 줄어 2020년 7월 이후 가장 큰 폭으로 감소했고, 12월 1~10일 수출은 83.4%, 반도체는 243.8% 늘었다. 정부는 중동 전쟁과 고유가, 금리 상승, 취약계층 고용 부진을 위험 요인으로 꼽았다.",
+              "published": "2026-12-17",
+              "figure": "11월 CPI 2.7%, 취업자 +9.4만 명",
+              "source": "재정경제부",
+              "links": [
+                {
+                  "outlet": "Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10972318",
+                  "title": "S. Korean economy growing at solid pace, while consumption slows: finance ministry"
+                },
+                {
+                  "outlet": "Korea Times",
+                  "url": "https://www.koreatimes.co.kr/economy/20261217/korean-economy-growing-at-solid-pace-while-consumption-slows-finance-ministry",
+                  "title": "Korean economy growing at solid pace, while consumption slows: finance ministry"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "한국 주식시장",
+          "note": "",
+          "items": [
+            {
+              "title_ko": "코스피 2.26% 상승해 5,150선 회복…미 반도체 반등에 삼성전자·SK하이닉스 강세",
+              "title_orig": "외국인 10거래일째 '팔자'에도 코스피 5150선 회복…반도체주 강세 [fn마감시황]",
+              "summary": "17일 코스피는 113.97포인트(2.26%) 오른 5,153.66, 코스닥은 10.94포인트(1.49%) 오른 743.46에 마감했다. 필라델피아반도체지수가 6% 가까이 급등한 데다 애플의 마이크론 메모리 계약, 미국의 대중 반도체 수출 규제 완화 기대가 겹쳐 삼성전자는 2.87% 오른 17만9천 원, SK하이닉스는 4.08% 오른 122만4천 원에 마감했다. 기관이 코스피에서 8,370억 원 안팎을 순매수해 지수를 떠받쳤다.",
+              "published": "2026-12-17",
+              "figure": "코스피 5,153.66 (+2.26%), 코스닥 743.46 (+1.49%)",
+              "source": "한국거래소",
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612171556334713",
+                  "title": "외국인 10거래일째 '팔자'에도 코스피 5150선 회복…반도체주 강세 [fn마감시황]"
+                },
+                {
+                  "outlet": "스페셜타임스",
+                  "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499556",
+                  "title": "삼성전자·SK하이닉스 2~4%대 급등 마감…美 반도체 강세에 기관 매수세 유입"
+                },
+                {
+                  "outlet": "마켓타임스",
+                  "url": "https://markettimes.co.kr/2026/12/17/krx-%EB%A7%88%EA%B0%90-12%EC%9B%94-17%EC%9D%BC-%EB%B0%98%EB%8F%84%EC%B2%B4-%ED%9B%88%ED%92%8D%EC%97%90-%EC%BD%94%EC%8A%A4%ED%94%BC-226-%EC%83%81%EC%8A%B9%EC%BD%94%EC%8A%A4%EB%8B%A5-149/",
+                  "title": "[KRX 마감] 12월 17일 반도체 훈풍에 코스피 2.26% 상승"
+                }
+              ]
+            },
+            {
+              "title_ko": "외국인 코스피 10거래일 연속 순매도…누적 약 11.9조 원, 삼성전자·SK하이닉스가 73%",
+              "title_orig": "코스피 12조 던진 외국인, 삼성화재는 9일 내리 담았다…삼전ㆍSK하닉은 8.7조 ‘팔자’",
+              "summary": "외국인은 12월 4일부터 17일까지 10거래일 연속 코스피에서 순매도해 누적 규모가 약 11조 9,283억 원에 달했다. 이 중 SK하이닉스 4조 7,514억 원, 삼성전자 3조 9,475억 원 등 두 종목이 약 8조 7천억 원으로 전체 순매도의 72.9%를 차지했다. 17일에는 외국인이 삼성전자를 약 4,235억 원 팔고 SK하이닉스는 465억 원 순매수했다.",
+              "published": "2026-12-17",
+              "figure": "외국인 누적 순매도 약 11.93조 원 (12/4~12/17)",
+              "source": "한국거래소",
+              "links": [
+                {
+                  "outlet": "이투데이",
+                  "url": "https://www.etoday.co.kr/news/view/2662349",
+                  "title": "코스피 12조 던진 외국인, 삼성화재는 9일 내리 담았다…삼전ㆍSK하닉은 8.7조 ‘팔자’"
+                },
+                {
+                  "outlet": "스페셜타임스",
+                  "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499556",
+                  "title": "삼성전자·SK하이닉스 2~4%대 급등 마감…美 반도체 강세에 기관 매수세 유입"
+                }
+              ]
+            },
+            {
+              "title_ko": "원/달러 환율 1,344.8원으로 하락, 국고채 금리는 상승 전환",
+              "title_orig": "[채권마감] 10년금리 2주만 상승, 위험 선호+외인 선물 5일만 매도",
+              "summary": "17일 원/달러 환율은 서울외환시장 마감 기준 1,344.8원으로 전날보다 5.2원 내렸다. 같은 날 국고채 3년물 금리는 3.5bp 오른 3.510%, 10년물은 7.2bp 오른 3.645%로 마감했고, 10년물 금리는 2주 만에 처음 상승했다. 전날 3.5%를 밑돌았던 3년물이 다시 3.5%대로 올라선 것이다.",
+              "published": "2026-12-17",
+              "figure": "환율 1,344.8원, 국고채 3년 3.510%·10년 3.645%",
+              "source": "서울외환시장, 금융투자협회",
+              "links": [
+                {
+                  "outlet": "마켓타임스",
+                  "url": "https://markettimes.co.kr/2026/12/17/krx-%EB%A7%88%EA%B0%90-12%EC%9B%94-17%EC%9D%BC-%EB%B0%98%EB%8F%84%EC%B2%B4-%ED%9B%88%ED%92%8D%EC%97%90-%EC%BD%94%EC%8A%A4%ED%94%BC-226-%EC%83%81%EC%8A%B9%EC%BD%94%EC%8A%A4%EB%8B%A5-149/",
+                  "title": "[KRX 마감] 12월 17일 반도체 훈풍에 코스피 2.26% 상승"
+                },
+                {
+                  "outlet": "이투데이",
+                  "url": "https://www.etoday.co.kr/news/view/2662383",
+                  "title": "[채권마감] 10년금리 2주만 상승, 위험 선호+외인 선물 5일만 매도"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "미국 주식시장",
+          "note": "",
+          "items": [
+            {
+              "title_ko": "뉴욕증시 장중 급등…엔비디아 11%·AMD 10% 뛰며 나스닥 4% 안팎 상승",
+              "title_orig": "마이크론 실적발표 앞두고…나스닥 4%, 엔비디아 11%·AMD 10% 급등세 [월가 업&다운]",
+              "summary": "17일(현지시간) 뉴욕증시는 반도체와 AI 관련주가 이끄는 급등세를 보였다. 한국경제는 장중 나스닥이 약 4%, S&P 500이 약 3%, 다우가 약 1,000포인트(2.1%) 오르며 S&P 500이 올해 두 번째로 큰 일간 상승률을 향해 가고 있다고 전했다. 엔비디아와 AMD가 각각 11%, 10% 안팎 올랐고, 마이크론은 장 마감 후 실적을 발표할 예정이었다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-17",
+              "figure": "장중 나스닥 약 +4%, S&P 500 약 +3%, 다우 약 +1,000p",
+              "source": "뉴욕증권거래소",
+              "links": [
+                {
+                  "outlet": "한국경제",
+                  "url": "https://www.hankyung.com/article/202612187587i",
+                  "title": "마이크론 실적발표 앞두고…나스닥 4%, 엔비디아 11%·AMD 10% 급등세 [월가 업&다운]"
+                },
+                {
+                  "outlet": "Radio Seoul",
+                  "url": "https://www.radioseoul1650.com/archives/165862",
+                  "title": "기술주 반등 힘입어 뉴욕증시 이틀째 급등… 나스닥 3.6%·S&P 500 2.8% 상승"
+                }
+              ]
+            },
+            {
+              "title_ko": "12월 16일 뉴욕증시 반도체 급반등…필라델피아반도체지수 6% 급등",
+              "title_orig": "[서울데이터랩] 미국 증시, 기술주·반도체 강세에 일제히 상승 마감",
+              "summary": "16일 뉴욕증시는 S&P 500이 1.17% 오른 6,974.08, 나스닥이 1.48% 오른 23,448.50, 다우가 0.43% 오른 47,916.42로 마감했다. 필라델피아반도체지수가 5.99% 급등했고 AMD(+9.3%)·마이크론(+7.9%)·SK하이닉스 ADR(+9.3%)이 크게 올랐다. 애플이 마이크론과 85억 달러 규모의 미국 내 메모리 반도체 생산 계약을 맺었다고 밝히고 트럼프 대통령이 대중국 반도체 수출 확대 의향을 언급한 것이 반도체주를 끌어올렸다.",
+              "published": "2026-12-17",
+              "figure": "S&P 500 6,974.08 (+1.17%), 필라델피아반도체 +5.99%",
+              "source": "뉴욕증권거래소",
+              "links": [
+                {
+                  "outlet": "서울신문",
+                  "url": "https://seoul.co.kr/news/economy/2026/12/17/20261217500004",
+                  "title": "[서울데이터랩] 미국 증시, 기술주·반도체 강세에 일제히 상승 마감"
+                },
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612170620252693",
+                  "title": "애플·트럼프發 훈풍에 반도체주 급등…나스닥 1.44%↑"
+                }
+              ]
+            },
+            {
+              "title_ko": "미 주간 실업수당 청구 18.1만 건, 1969년 이후 최저",
+              "title_orig": "美 신규 실업수당 청구 18만1000건…57년 만에 최저 수준",
+              "summary": "미 노동부가 17일 발표한 12월 12일로 끝난 주의 신규 실업수당 청구는 18만 1천 건으로 전주보다 1만 4천 건 줄었다. 로이터 집계 시장 예상치 19만 5천 건을 밑돌았고 1969년 이후 가장 낮다. 4주 이동평균은 18만 7천 건, 계속 청구는 168만 3천 건(12월 5일 주)으로 3만 건 늘었다.",
+              "published": "2026-12-17",
+              "figure": "신규 청구 18.1만 건 (예상 19.5만 건)",
+              "source": "미 노동부",
+              "links": [
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261217001392",
+                  "title": "美 신규 실업수당 청구 18만1000건…57년 만에 최저 수준"
+                },
+                {
+                  "outlet": "서울경제",
+                  "url": "https://www.sedaily.com/article/20128221",
+                  "title": "美 신규 실업수당 청구 18만 1000건…1969년 이후 최저치"
+                },
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/world/usa-canada/6390904",
+                  "title": "美 주간 신규 실업수당 청구 18.1만건…57년 만에 최저"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "주요 기업",
+          "note": "",
+          "items": [
+            {
+              "title_ko": "엔비디아 11% 급등…앤트로픽 170억 달러 칩 구매 자금조달 추진 보도·러트닉 청문회",
+              "title_orig": "앤트로픽, 엔비디아 칩 구매 자금조달 추진",
+              "summary": "17일 엔비디아는 장중 11%대 올라 137달러 안팎을 기록했다. 로이터 보도를 인용한 한국경제에 따르면 앤트로픽이 엔비디아 칩 구매용으로 170억 달러 조달을 추진 중이며, 골드만삭스·아폴로·블랙스톤이 대출을 논의하고 엔비디아가 대출금의 최대 25%를 상환 보증하는 구조다(확정 발표는 아님). 같은 날 상원 은행위원회에 나온 러트닉 상무장관은 젠슨 황 CEO가 중국 우회 반출 의혹을 알았을 가능성이 낮고 형사 기소돼서는 안 된다는 취지로 말했다고 미디어펜이 전했다.",
+              "published": "2026-12-17",
+              "figure": "엔비디아 장중 +11.5% (137.45달러), 앤트로픽 조달 규모 170억 달러(추진)",
+              "source": "한국경제·미디어펜 보도",
+              "links": [
+                {
+                  "outlet": "한국경제",
+                  "url": "https://www.hankyung.com/article/2026121771541",
+                  "title": "앤트로픽, 엔비디아 칩 구매 자금조달 추진"
+                },
+                {
+                  "outlet": "미디어펜",
+                  "url": "https://www.mediapen.com/news/view/1145613",
+                  "title": "[美증시 특징주] 엔비디아 돌연 11% 폭등…앤트로픽 170억달러 칩 구매 추진"
+                }
+              ]
+            },
+            {
+              "title_ko": "삼성전자·SK하이닉스 동반 상승…SK하이닉스 20조 원 자사주 매입 종료",
+              "title_orig": "삼성전자·SK하이닉스 2~4%대 급등 마감…美 반도체 강세에 기관 매수세 유입",
+              "summary": "17일 삼성전자는 2.87% 오른 17만9천 원, SK하이닉스는 4.08% 오른 122만4천 원에 마감했고 SK하이닉스는 장중 124만4천 원까지 올랐다. 기관은 연기금 956억 원을 포함해 코스피에서 8,375억 원을 순매수했고, 외국인은 삼성전자를 4,235억 원 순매도한 반면 SK하이닉스는 465억 원 순매수했다. SK하이닉스의 20조 원 규모 자사주 매입이 전날 끝나면서 기타법인 수급은 순매도로 돌아섰다.",
+              "published": "2026-12-17",
+              "figure": "삼성전자 179,000원 (+2.87%), SK하이닉스 1,224,000원 (+4.08%)",
+              "source": "한국거래소",
+              "links": [
+                {
+                  "outlet": "스페셜타임스",
+                  "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499556",
+                  "title": "삼성전자·SK하이닉스 2~4%대 급등 마감…美 반도체 강세에 기관 매수세 유입"
+                }
+              ]
+            },
+            {
+              "title_ko": "마이크론, 17일 장 마감 후 실적 발표…애플과 85억 달러 메모리 계약",
+              "title_orig": "[미국 특징주] 마이크론 실적 앞두고 엇갈린 시선...\"AI 줄다리기서 약세론 우세\"",
+              "summary": "마이크론은 17일(현지시간) 정규장 마감 후 2027 회계연도 1분기 실적을 발표할 예정이었다. 옵션시장은 실적 후 주가 변동폭을 6.9%로 반영했고 과거 평균 변동폭은 6.4%였으며, 향후 12개월 예상 이익 기준 주가수익비율은 4배를 조금 넘는 수준이다. 전날에는 애플이 미국 내 메모리 반도체 생산 확대를 위해 마이크론과 85억 달러 규모 계약을 맺었다고 발표해 마이크론 주가가 7% 넘게 올랐다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-17",
+              "figure": "애플-마이크론 계약 85억 달러, 옵션 내재 변동폭 6.9%",
+              "source": "마이크론, 애플",
+              "links": [
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261218000021",
+                  "title": "[미국 특징주] 마이크론 실적 앞두고 엇갈린 시선...\"AI 줄다리기서 약세론 우세\""
+                },
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612170620252693",
+                  "title": "애플·트럼프發 훈풍에 반도체주 급등…나스닥 1.44%↑"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "stocks",
+      "part": "4. 주식",
+      "name": "주식",
+      "groups": [],
+      "note": "",
+      "dashboard": [
+        {
+          "id": "core",
+          "name": "해외투자(코어)",
+          "tables": []
+        },
+        {
+          "id": "hedge",
+          "name": "해외투자(헤지 및 방어)",
+          "tables": []
+        },
+        {
+          "id": "isa",
+          "name": "국내투자(ISA)",
+          "tables": []
+        },
+        {
+          "id": "reserve",
+          "name": "국내투자(예비자금)",
+          "tables": []
+        },
+        {
+          "id": "pension",
+          "name": "국내투자(연금저축)",
+          "tables": []
+        },
+        {
+          "id": "irp",
+          "name": "국내투자(IRP)",
+          "tables": []
+        },
+        {
+          "id": "etf",
+          "name": "주요 ETF",
+          "tables": []
+        },
+        {
+          "id": "crypto",
+          "name": "가상화폐",
+          "tables": []
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "part": "5. 기술과학",
+      "name": "기술과학",
+      "groups": [
+        {
+          "name": "주요 기사",
+          "items": [
+            {
+              "title_ko": "미 법무부 위기 소통 시스템, AI 동원 해킹 물결 속에 뚫려",
+              "title_orig": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+              "summary": "포브스 보도를 시작으로 미 법무부의 비상 연락용 시스템이 윈도 IIS 서버의 원격 코드 실행 취약점 'NemesIIS'를 통해 침해된 것으로 알려졌다. 이스라엘 보안업체 감빗(Gambit Security)은 공격자가 AWS 기반 시스템에서 데이터베이스 8개의 백업을 빼냈고, 법무부 엔드포인트 3,200여 곳을 훑으며 AI로 다음 표적을 골랐다고 주장했다. 법무부는 폐기 중이던 구형 시스템이 영향을 받아 오프라인으로 전환했다고 밝혔지만 침투 경로와 자료 유출 여부는 확인하지 않았고 조사를 이어가고 있다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "SecurityWeek",
+                  "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+                  "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability"
+                }
+              ]
+            },
+            {
+              "title_ko": "마이크로소프트, IIS 'IIS2Bleed' 취약점 실제 악용 확인",
+              "title_orig": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+              "summary": "윈도 HTTP.sys의 범위 요청 처리 오류(CVE-2026-145705, CVSS 7.5)로, 인증 없는 원격 공격자가 서버 힙 메모리를 읽어 machineKey 등을 빼낼 수 있다. 연구진은 유출된 키로 ViewState를 조작하면 원격 코드 실행으로 이어질 수 있다고 설명했다. 마이크로소프트는 12월 정기 패치로 수정했고 16일 권고문에서 악용 증거를 확인했다고 밝혔으며, 미 CISA는 이를 악용 취약점 목록에 올리고 연방기관 패치 시한을 19일로 정했다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "SecurityWeek",
+                  "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+                  "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability"
+                }
+              ]
+            },
+            {
+              "title_ko": "미 상원 은행위, 엔비디아 이사회에 중국행 AI칩 밀수 관련 공개 증언 요구",
+              "title_orig": "Nvidia's board told to testify publicly about chip smuggling next year",
+              "summary": "상원 은행위원장 팀 스콧 의원과 간사 엘리자베스 워런 의원이 엔비디아 변호인에게 서한을 보내, 하비 존스 의장 등 이사 4명이 내년 1월 공개 청문회에서 증언하고 나머지 이사 6명은 녹취 면담에 응하라고 요구했다. 팀 테터 법률고문과 제프리 케슬러 상무부 차관도 증인으로 불렀으며, 응하지 않으면 소환장을 쓰겠다고 밝혔다. 회신 시한은 12월 31일이며, 칩 전용 의혹이 불거진 중국 업체 메가스피드와 젠슨 황 CEO의 관계가 배경에 있다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+                  "title": "Nvidia's board told to testify publicly about chip smuggling next year"
+                },
+                {
+                  "outlet": "Quartz",
+                  "url": "https://qz.com/senate-banking-nvidia-board-subpoena-chip-smuggling-121726",
+                  "title": "Senate Banking Committee threatens subpoenas for Nvidia's board"
+                }
+              ]
+            },
+            {
+              "title_ko": "TSMC, 텍사스에 226억 달러 2나노 팹 발표... 삼성도 텍사스 투자 최대 1,330억 달러로 확대",
+              "title_orig": "TSMC announces a $22.6 billion 2nm-capable fab in Texas — third TSMC US facility is around 30 miles from Elon Musk's Terafab",
+              "summary": "TSMC는 텍사스 브라조스 카운티에 약 226억 달러를 들여 2나노급 신규 팹을 짓겠다고 밝혔다. 미국 내 세 번째 생산 거점으로 약 2,000명을 고용할 계획이지만 착공·양산 시점과 생산량은 공개하지 않았다. 같은 날 삼성전자는 테일러 공장 3곳을 추가해 텍사스 투자를 최대 1,330억 달러로 늘리겠다고 밝혔고, 첫 테일러 팹은 2027년 양산을 목표로 한다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Tom's Hardware",
+                  "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab",
+                  "title": "TSMC announces a $22.6 billion 2nm-capable fab in Texas — third TSMC US facility is around 30 miles from Elon Musk's Terafab"
+                },
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10972847",
+                  "title": "Samsung triples Texas chip investment to $133b in 2nm race with TSMC"
+                }
+              ]
+            },
+            {
+              "title_ko": "란타넘·스칸듐·수소 화합물, 영하 3도 안팎에서 초전도... 3개 연구팀 《네이처》 보고",
+              "title_orig": "A new superconductor works near zero degrees Celsius",
+              "summary": "지린대와 독일 막스플랑크 연구소 연구팀 등 3곳이 란타넘-스칸듐-수소 화합물이 약 270K(영하 3도 안팎)에서 초전도 특성을 보인다고 12월 16일 《네이처》에 각각 보고했다. 일부 시료에서는 약 287K까지 나타났다는 결과도 있어 기존 기록(약 250K)을 넘어섰다. 다만 다이아몬드 앤빌로 극고압을 가해야 해 실용과는 거리가 멀고, 마이스너 효과 직접 확인이 어렵고 팀별 결과가 엇갈려 재현성 검증이 남아 있다.",
+              "published": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "Science News",
+                  "url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius",
+                  "title": "A new superconductor works near zero degrees Celsius"
+                },
+                {
+                  "outlet": "Nature",
+                  "url": "https://www.nature.com/articles/d41586-026-04102-y",
+                  "title": "Superconductors achieve temperature milestone after decades"
+                }
+              ]
+            },
+            {
+              "title_ko": "미 최대 전력망 운영사 PJM, 내년 여름 데이터센터 전력 차단 가능성 경고",
+              "title_orig": "America's largest power grid operator may cut electricity to data centers to prevent rolling blackouts",
+              "summary": "미국 13개 주와 워싱턴DC에 전력을 공급하는 PJM이 내년 여름 가장 더운 날 워싱턴 일대의 순환 정전을 막기 위해 데이터센터 전력을 끊어야 할 수 있다고 밝혔다. 비상 전력 구매, 역외 판매 중단, 대형 수요자의 자발적 감축을 먼저 시도하겠다는 입장이며, 에너지부는 일부 발전소의 폐쇄 연기와 비상시 데이터센터 차단 권한을 임시 승인한 상태다. 소비자 단체들은 이번 용량 경매로 데이터센터 수요를 맞추는 비용이 요금에 50억~100억 달러 얹힐 수 있다고 추산했다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "TechSpot",
+                  "url": "https://techspot.com/news/115009-america-largest-power-grid-operator-may-cut-electricity.html",
+                  "title": "America's largest power grid operator may cut electricity to data centers to prevent rolling blackouts"
+                },
+                {
+                  "outlet": "NBC10 Philadelphia",
+                  "url": "https://www.nbcphiladelphia.com/news/national-international/cutting-power-data-centers-prevent-rolling-outages-grid-agency/4514008/",
+                  "title": "Cutting power to data centers may be only way to prevent rolling outages in summer, grid agency says"
+                }
+              ]
+            },
+            {
+              "title_ko": "MIT 테크놀로지 리뷰가 꼽은 2026년 AI 흐름 차트 10선",
+              "title_orig": "These 10 charts show what changed in AI in 2026",
+              "summary": "MIT 테크놀로지 리뷰는 올해 AI 지형을 10개 차트로 정리했다. 학습 데이터 부족과 칩 비용으로 규모 확대 일변도가 압박받고, 중국 오픈웨이트 모델이 미국 선두 모델을 3~6개월 차로 추격했다고 보도했다. 앤스로픽이 자사 코드의 80% 이상을 클로드가 썼다고 밝힌 점, 데이터센터 규제 움직임 확산, 퓨 조사에서 미국인 72%가 AI 발전 속도가 너무 빠르다고 답한 점도 담겼다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "MIT Technology Review",
+                  "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+                  "title": "These 10 charts show what changed in AI in 2026"
+                }
+              ]
+            },
+            {
+              "title_ko": "중국, 국가 우주물체감시센터·우주안보 비상대응센터 개설",
+              "title_orig": "China opens national centres for space surveillance and security incidents",
+              "summary": "중국 관영 신화통신은 17일 궤도상 물체를 추적하는 국가 우주물체감시센터와 우주 안보 사고에 대응하는 비상대응·관제센터를 개설했다고 전했다. 중국은 두 기관이 국제 협력과 궤도 위기관리를 개선하기 위한 것이라는 입장이다. 보도 매체는 로이터가 10월 말 중국의 우주무기 의심 시험을 보도했고 미 국방부 관계자가 이를 인지하고 있다고 밝혔다고 전하며, 미중 우주 경쟁 맥락에서 해석했다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "The Next Web",
+                  "url": "https://thenextweb.com/news/china-national-space-surveillance-security-centres",
+                  "title": "China opens national centres for space surveillance and security incidents"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

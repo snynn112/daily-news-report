@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-17",
+  "edition": "evening",
+  "part": 2,
+  "generatedAt": "2026-12-17T15:20:00+09:00",
+  "sections": [
+    {
+      "id": "asia-pacific",
+      "part": "2. 권역별 뉴스",
+      "name": "1) 아시아-태평양",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "안보 3문서 개정 정부안, 여당 실무진 양해…18일 각의 결정 전망",
+              "title_orig": "安保３文書、１８日閣議決定へ 与党歩み寄り、政府案了承",
+              "summary": "아침 이후 자민당·일본유신회 실무진이 정부 개정안을 양해하면서 조율이 사실상 마무리됐고, 18일 각의 결정이 유력해졌다. 지지통신 제목에 따르면 원자력 잠수함 도입 여부는 내년도를 목표로 결론을 내고, 확장억제 협의체를 설치하기로 했다.",
+              "published": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "共同通信",
+                  "url": "https://373news.com/news/national/detail/2026121701000805/",
+                  "title": "安保３文書、１８日閣議決定へ 与党歩み寄り、政府案了承"
+                },
+                {
+                  "outlet": "時事通信",
+                  "url": "https://jiji.com/jc/article?g=pol&k=2026121700415&m=rss",
+                  "title": "安保３文書、原潜導入可否は来年度めど 拡大抑止協議体設置"
+                }
+              ]
+            },
+            {
+              "title_ko": "조희대 대법원장 탄핵심판, 헌재 9명 전원 첫 평의 시작",
+              "title_orig": "'曺 탄핵심판' 첫 평의 시작…대법원도 대법관회의(종합)",
+              "summary": "아침 이후 헌법재판소가 17일 오전 10시부터 재판관 9명 전원이 참석하는 첫 평의를 열었고, 저녁까지 이어질 전망이다. 첫 변론준비기일은 29일 오후 3시로 잡혔고, 대법원은 같은 날 천대엽 권한대행 주재로 대법관회의를 열었다.",
+              "published": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/society/court-prosecution/6389909",
+                  "title": "헌재, '曺 탄핵심판' 첫 평의 시작…대법원도 대법관회의(종합)"
+                }
+              ]
+            },
+            {
+              "title_ko": "필리핀 상원 탄핵법정, 사라 두테르테 부통령 평결 투표 시작",
+              "title_orig": "Bam Aquino's vote: Convict Sara Duterte",
+              "summary": "필리핀 상원 탄핵법정이 17일 낮 사라 두테르테 부통령에 대한 마지막 탄핵 조항(불명 재산·재산신고 불일치 의혹)의 평결 투표를 시작했다. 투표 가능한 상원의원 20명 가운데 14표 이상이 유죄여야 하며, 밤 아키노 의원은 유죄 표를 던졌다. 마르코스 대통령은 결과와 관계없이 국정에 집중하자는 입장을 밝혔다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "GMA News",
+                  "url": "https://www.gmanetwork.com/news/topstories/nation/1012939/bam-aquino-s-vote-convict-sara-duterte/story/",
+                  "title": "Bam Aquino's vote: Convict Sara Duterte"
+                },
+                {
+                  "outlet": "Manila Bulletin",
+                  "url": "https://mb.com.ph/2026/12/17/marcos-hopes-end-of-duterte-impeachment-trial-will-allow-government-to-focus-on-governance",
+                  "title": "Marcos hopes end of Duterte impeachment trial will allow government to focus on governance"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "닛케이 평균, 17일 개장 직후 800엔대 급등…16일 하락분 만회",
+              "title_orig": "東証、８２１円高",
+              "summary": "17일 도쿄 증시에서 닛케이 평균은 개장 직후(오전 9시 15분 기준) 전날 종가보다 821엔 96전 오른 5만8,855엔 07전을 기록했다. 전날 연준 긴축 장기화 관측으로 하락했던 흐름이 하루 만에 반전됐고, 닛케이는 AI 반도체주 매수가 이어져 한때 1,100엔 넘게 올랐다고 전했다.",
+              "published": "2026-12-17",
+              "figure": "58,855.07엔 (17일 오전 9시 15분, 전일 종가比 +821.96엔)",
+              "source": "공동통신",
+              "links": [
+                {
+                  "outlet": "共同通信",
+                  "url": "https://www.oanda.jp/lab-education/market_news/kn_2026121701000368/",
+                  "title": "東証、８２１円高"
+                },
+                {
+                  "outlet": "日本経済新聞",
+                  "url": "https://www.nikkei.com/article/DGXZQOFL1712J0X11C26A2000000/",
+                  "title": "AI半導体買い続く、一時1100円高"
+                }
+              ]
+            },
+            {
+              "title_ko": "도쿄 외환시장 엔화 1달러=162엔대 초반…개입 경계 강화",
+              "title_orig": "東京円、１６２円台前半",
+              "summary": "17일 오전 10시 도쿄 외환시장에서 엔은 1달러=162엔 09~11전으로 전날과 같은 수준이었고 유로는 173엔 04~05전이었다. 미 연준 금리 인상 관측이 남아 있는 가운데 엔화가 162엔대에 올라서면서 정부·일본은행의 환율 개입 경계도 강해져 방향감이 약했다. 일본은행은 이날부터 금융정책회의에 들어갔다.",
+              "published": "2026-12-17",
+              "figure": "162.09~11엔/달러 (17일 오전 10시)",
+              "source": "공동통신",
+              "links": [
+                {
+                  "outlet": "共同通信",
+                  "url": "https://www.oanda.jp/lab-education/market_news/kn_2026121701000527/",
+                  "title": "東京円、１６２円台前半"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "도쿄 에도가와구 타워맨션 외벽공사 곤돌라 추락…작업자 3명 사망",
+              "title_orig": "ゴンドラ落下３人死亡、外壁工事中 東京・江戸川のタワマン",
+              "summary": "17일 오전 10시 50분쯤 도쿄 에도가와구 미나미코이와의 29층 타워맨션에서 외벽공사용 곤돌라가 떨어져 타고 있던 남성 작업자 3명이 숨졌다. 현장은 JR 고이와역 남쪽 약 200m이며 다른 부상자는 확인되지 않았다. 경시청이 업무상 과실치사 혐의도 염두에 두고 추락 경위를 조사하고 있고 원인은 밝혀지지 않았다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "デイリースポーツ",
+                  "url": "https://www.daily.co.jp/society/national/2026/12/17/0021145351.shtml",
+                  "title": "ゴンドラ落下３人死亡 東京・江戸川のタワマン"
+                },
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261217de92935",
+                  "title": "江戸川区のタワーマンションでゴンドラ落下"
+                }
+              ]
+            },
+            {
+              "title_ko": "인도 서벵골 탄광 폭발 사망자 33명으로 늘어…약 29명 매몰 우려",
+              "title_orig": "Bengal coal mine blast: 15 more bodies found, death toll rises to 33",
+              "summary": "인도 웨스트벵골주 쿨티의 치나쿠리 3호 지하 탄광(동부석탄공사 운영)에서 일요일 저녁 일어난 폭발로 17일까지 33명의 사망이 확인됐다. 약 29명은 84시간 가까이 갇힌 것으로 우려되며, 환기시설 파손과 유해가스 때문에 수색과 시신 수습이 더디다. 폭발 원인은 보도되지 않았다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-13",
+              "links": [
+                {
+                  "outlet": "Business Standard",
+                  "url": "https://www.business-standard.com/amp/india-news/bengal-coal-mine-blast-15-more-bodies-found-death-toll-rises-to-33-126121700260_1.html",
+                  "title": "Bengal coal mine blast: 15 more bodies found, death toll rises to 33"
+                }
+              ]
+            },
+            {
+              "title_ko": "전남 광양 단독주택 화재로 20대 여성 숨져…전기장판 발화 추정",
+              "title_orig": "[속보] 광양 주택서 20대 여성 숨진 채 발견… 전기장판 발화 추정 화재",
+              "summary": "17일 오전 3시 19분쯤 광양시의 단층 주택에서 불이 나 거주자인 20대 여성이 숨진 채 발견됐다. 함께 있던 3명은 스스로 대피했고, 불은 신고 약 26분 만에 꺼졌다. 경찰과 소방은 전기장판의 전기적 요인으로 불이 시작됐을 가능성을 보고 합동감식을 벌였다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "서울신문",
+                  "url": "https://seoul.co.kr/news/society/accident/2026/12/17/20261217500038",
+                  "title": "[속보] 광양 주택서 20대 여성 숨진 채 발견… 전기장판 발화 추정 화재"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-east",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (1) 동유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "EU, 우크라이나·몰도바 가입협상 잔여 클러스터 연내 개시 수순…헝가리 거부권 철회",
+              "title_orig": "Ukraine and Moldova inch toward opening all EU negotiation clusters",
+              "summary": "16일 저녁 EU 정상회의에서 헝가리 머저르 총리가 거부권을 거두고 남은 협상 분야(녹색 의제·농업)를 연말까지 열자는 정치적 결론을 지지했다. 서부 우크라이나 헝가리계 소수민족 권리 합의를 우크라이나 의회가 통과시킨 것이 배경이다. 서면절차 승인은 이번 주 안에, 정부간회의는 월·화요일께 열릴 전망이며, 농업 분야는 전환 조치와 수입 급증 안전장치가 추가된 뒤 헝가리·슬로바키아를 뺀 나머지 국가가 이의를 거뒀다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters",
+                  "title": "Ukraine and Moldova inch toward opening all EU negotiation clusters"
+                }
+              ]
+            },
+            {
+              "title_ko": "위트코프·쿠슈너, 포로 교환 성과 강조…평화 일정은 제시 못 해",
+              "title_orig": "Witkoff, Kushner Tout Ukraine Prisoner Swap but Offer No Roadmap to Peace",
+              "summary": "아침 이후 후속으로, 미국 특사 위트코프와 쿠슈너가 이번 포로 교환을 신뢰 구축 기회라고 평가하면서도 협상 일정이나 휴전의 항구화 여부는 밝히지 않았다. 이번 교환에서는 우크라이나 포로 502명과 러시아 포로 같은 수가 맞교환됐고 양측 모두의 양보가 필요하다는 입장이 나왔다.",
+              "published": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Kyiv Post",
+                  "url": "https://kyivpost.com/post/93183",
+                  "title": "Witkoff, Kushner Tout Ukraine Prisoner Swap but Offer No Roadmap to Peace"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-west",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (2) 서유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "EU 정상회의 1시간 만에 종료…ECB 총재에 에르난데스 데 코스, 장기예산은 1월로",
+              "title_orig": "Shortened EU summit comforts Zelenskyy after G20 snub",
+              "summary": "아침 이후 EU 정상들은 16일 저녁 1시간가량의 역대 최단 정상회의를 마쳤고, 스페인의 파블로 에르난데스 데 코스를 라가르드 후임 ECB 총재로 공식 임명했다(2027년 2월 초 취임). 스페인 총리 권한대행 산체스가 차기 정부를 구속할 수 없다고 밝히면서 2028~34년 장기예산 협상과 2027년 우크라이나 450억 유로 대출 논의는 내년 1월로 미뤄졌다. 결론문은 우크라이나를 정치·군사·재정적으로 계속 지원하고 22차 대러 제재 패키지를 환영했다.",
+              "published": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "EUalive",
+                  "url": "https://eualive.net/shortened-eu-summit-comforts-zelenskyy-after-g20-snub/",
+                  "title": "Shortened EU summit comforts Zelenskyy after G20 snub"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

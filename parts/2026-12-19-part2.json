@@ -1,0 +1,809 @@
+{
+  "date": "2026-12-19",
+  "part": 2,
+  "generatedAt": "2026-12-19T05:02:45+09:00",
+  "sections": [
+    {
+      "id": "asia-pacific",
+      "part": "2. 권역별 뉴스",
+      "name": "1) 아시아-태평양",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "중의원 정수삭감법안, 참의원 야당 6당 '21일 심의 입구 불응'…임시국회 회기 말 23일",
+              "title_orig": "定数削減、２１日審議入り見送り 会期末迫り緊迫",
+              "summary": "참의원 야당 6당은 12월 18일 국회대책위원장 회담에서, 자민당이 다카이치 총리가 출석하는 예산위원회 개최를 확약하지 않는다는 이유로 21일 정수삭감법안 심의 입구에 응하지 않겠다고 밝혔다. 자민당은 참의원 특별위원회에서 심의를 시작하자고 제안했고 입헌민주당은 집중심의 개최를 요구했다. 임시국회 회기 말이 23일이라 법안 처리 일정이 빠듯하다.",
+              "published": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261218de93986",
+                  "title": "参院自民\"定数削減法案審議入りを\"立民\"集中審議開催を\""
+                },
+                {
+                  "outlet": "시사통신",
+                  "url": "https://www.jiji.com/jc/article?k=2026121801126&g=pol",
+                  "title": "定数削減、２１日審議入り見送り 会期末迫り緊迫"
+                }
+              ]
+            },
+            {
+              "title_ko": "자민·유신 여당, 2027년도 세제개편대강 결정…가사지원 세제 신설·법인사업세 국세화 비율 인상",
+              "title_orig": "【速報】与党、税制改正大綱を決定",
+              "summary": "자민당과 일본유신회 등 여당은 12월 18일 2027년도 세제개편대강을 결정했다. 가사지원·베이비시터 이용 관련 세제를 새로 만들고 신축 맨션의 초단기 매매 양도익 세율을 높이며, 지역 편차가 큰 법인사업세의 국세화 비율을 올리는 내용이 담겼다. 중량·환경성능을 기준으로 한 새 자동차세 제도는 2028년 10월 도입한다.",
+              "published": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "시사통신",
+                  "url": "https://www.jiji.com/jc/article?k=2026121800779&g=eco",
+                  "title": "【速報】与党、税制改正大綱を決定"
+                },
+                {
+                  "outlet": "자민당",
+                  "url": "https://www.jimin.jp/news/policy/214884.html",
+                  "title": "令和9年度税制改正大綱"
+                }
+              ]
+            },
+            {
+              "title_ko": "이 대통령 갤럽 지지율 31%, 취임 후 최저…부정 평가 처음 60% 넘어",
+              "title_orig": "이 대통령 지지율 31%, 취임 후 최저…총선 당선 기대 여당 31%·야당 54%[한국갤럽]",
+              "summary": "한국갤럽이 12월 15~17일 전국 성인 1,004명을 전화면접 조사한 결과 이재명 대통령의 직무 긍정 평가는 31%로 전주보다 4%p 내렸고 부정 평가는 61%로 7%p 올랐다. 부정 이유는 인사(25%), 대법원장 탄핵·사법부 압박(13%), 경제·민생(11%) 순이었으며 정당 지지도는 국민의힘 33%, 더불어민주당 32%로 처음 역전됐다. 표본오차는 95% 신뢰수준에서 ±3.1%p, 응답률은 12.0%다.",
+              "published": "2026-12-18",
+              "figure": "긍정 31% / 부정 61% (한국갤럽, 2026년 12월 15~17일 조사)",
+              "source": "한국갤럽",
+              "links": [
+                {
+                  "outlet": "경향신문",
+                  "url": "https://www.khan.co.kr/article/202612181032001/",
+                  "title": "이 대통령 지지율 31%, 취임 후 최저…총선 당선 기대 여당 31%·야당 54%[한국갤럽]"
+                }
+              ]
+            },
+            {
+              "title_ko": "조희대 대법원장 탄핵 파장…전국 법원 판사회의 유감 표명 잇따라, 고려대 학생 총회도 규탄 결의",
+              "title_orig": "Korea University students adopt resolution condemning chief justice's impeachment",
+              "summary": "조희대 대법원장 탄핵소추안이 12월 10일 국회에서 찬성 169표로 가결된 뒤 전국 법원에서 판사회의가 이어지고 있다. 대구지법은 14일 참석 판사 62명 중 56명이 찬성해 깊은 유감을 표명했고 춘천·인천·제주·의정부 등 10여 곳이 우려를 밝혔으며, 수원고법과 울산지법은 21·22일 회의를 연다. 17일 밤에는 고려대 학생 총회가 탄핵 추진 규탄 결의를 채택했고, 한국갤럽 조사에서 탄핵소추안에 대한 찬성은 32%, 반대는 54%였다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-10",
+              "links": [
+                {
+                  "outlet": "경향신문",
+                  "url": "https://khan.co.kr/article/202612181226001",
+                  "title": "조희대 대법원장 탄핵 관련 전국 판사회의 유감 표명 확산"
+                },
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10973777",
+                  "title": "Korea University students adopt resolution condemning chief justice's impeachment"
+                },
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/society/2026/12/18/korea-university-students-condemn-chief-justice-impeachment",
+                  "title": "Korea University Students Condemn Chief Justice Impeachment"
+                }
+              ]
+            },
+            {
+              "title_ko": "이 대통령, 19일 새벽 마러라고서 트럼프와 회담…핵잠·전작권 의제, 삼성전자 미국 반도체 투자 1,330억 달러로 확대",
+              "title_orig": "Samsung's $133 Billion Pledge Lifts Korea-U.S. Talks on Nuclear Submarine, Wartime Command",
+              "summary": "이재명 대통령은 한국시간 19일 오전 6시 플로리다 마러라고에서 트럼프 대통령과 정상회담을 갖는다. 핵추진잠수함·우라늄 농축·재처리 후속 협의와 전시작전통제권 전환이 의제로 거론되며, 삼성전자는 회담 이틀 전 미국 반도체 투자 규모를 최대 1,330억 달러로 늘렸다. 이 대통령은 이번 회담을 동맹 '황금기'로 가는 전환점이라고 말했다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-19",
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/politics/2026/12/18/samsungs-133-billion-pledge-lifts-korea-us-talks-on-nuclear",
+                  "title": "Samsung's $133 Billion Pledge Lifts Korea-U.S. Talks on Nuclear Submarine, Wartime Command"
+                },
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/politics/2026/12/18/lee-calls-trump-summit-a-turning-point-toward-golden-age-of",
+                  "title": "Lee Calls Trump Summit a Turning Point Toward 'Golden Age' of Alliance"
+                }
+              ]
+            },
+            {
+              "title_ko": "호주 반유대주의 왕립위 최종보고서 공개…권고 74건, 앨버니지 '원칙적 수용'",
+              "title_orig": "Royal Commission on Antisemitism and Social Cohesion delivers final report — as it happened",
+              "summary": "호주 반유대주의·사회통합 왕립위원회는 12월 18일 최종보고서를 내고 74개 권고를 제시했다. 유대 기관 보호를 위한 연방 재정 지원, 경찰의 시위 제한 권한 확대, 총기 면허 제한 등이 담겼고, 본다이 총격 자체에 대한 판단은 형사재판 때문에 공개되지 않았다. 앨버니지 총리는 모든 권고를 원칙적으로 지지하고 연방 소관 사항은 즉시 이행하겠다고 밝혔으며, 야당 대표는 깊이 우려한다고 말했다.",
+              "published": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "ABC News (호주)",
+                  "url": "https://www.abc.net.au/news/2026-12-18/royal-commission-report-released-live/107514996",
+                  "title": "Royal Commission on Antisemitism and Social Cohesion delivers final report — as it happened"
+                },
+                {
+                  "outlet": "JTA",
+                  "url": "https://www.jta.org/2026/12/18/global/royal-commission-finds-australian-jews-remain-under-threat-a-year-after-bondi",
+                  "title": "Royal commission finds Australian Jews remain under threat a year after Bondi"
+                }
+              ]
+            },
+            {
+              "title_ko": "대만 입법원 여야, 전 국민 1만 대만달러 현금 지급안 신속 표결 합의",
+              "title_orig": "Caucuses agree to fast-track NT$10,000 handout vote",
+              "summary": "대만 여야 원내 정당은 12월 18일 한궈위 입법원장 주재 협상에서 국민당이 제안한 1인당 1만 대만달러 현금 지급안을 당일 의사일정에 올려 표결하기로 합의했다. 지급 재원은 내년도 총예산에 포함되며, 총통부는 1월 5일까지 3독회를 마쳐 2월 설 연휴 전에 지급하길 바란다. 줘룽타이 행정원장은 신속 처리에 감사하며 총예산도 제때 통과시켜 달라고 촉구했다.",
+              "published": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "Taipei Times",
+                  "url": "https://taipeitimes.com/News/taiwan/archives/2026/12/18/2003869704",
+                  "title": "Caucuses agree to fast-track NT$10,000 handout vote"
+                }
+              ]
+            },
+            {
+              "title_ko": "인도 정부, 겨울 국회에 6개 법안 상정 예고…공공은행 FDI 상한 확대에 국민회의 반발",
+              "title_orig": "Centre lists six Bills for Winter Session; Congress opposes banking reforms",
+              "summary": "인도 정부는 21일 시작해 12월 30일까지 이어지는 의회 겨울 회기에 은행 지배구조 개혁법, 회사법 개정, GST 관련 2건, 반도핑법 개정, 델리 특별규정 연장 등 6개 법안을 올리기로 했다. 공공은행의 외국인 직접투자 상한을 20%에서 49%로 높이는 방안이 포함돼, 인도국민회의의 자이람 라메시는 '공공은행 민영화의 전주곡'이라며 전력으로 반대하겠다고 밝혔다.",
+              "published": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "Business Standard",
+                  "url": "https://www.business-standard.com/politics/centre-lists-six-bills-for-winter-session-including-banking-law-reforms-126121800782_1.html",
+                  "title": "Centre lists six Bills for Winter Session; Congress opposes banking reforms"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "일본은행, 정책금리 1.25%→1.5% 인상…연 3회 인상은 37년 만",
+              "title_orig": "BOJ Live News: Japan Raises Rates, Most Hikes Since 1989",
+              "summary": "일본은행은 12월 18일 금융정책결정회합에서 정책금리를 1.25%에서 1.5% 정도로 올리기로 결정했다. 한 해 세 차례 인상은 버블기였던 1989년 이후 37년 만이며, 정책위원 2명이 현 수준 유지를 주장하며 반대한 것으로 전해졌다. 이번 인상은 시장 예상대로였다.",
+              "published": "2026-12-18",
+              "figure": "1.5% 정도 (2026년 12월 18일 결정, 기존 1.25%)",
+              "source": "일본은행",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261218de93848",
+                  "title": "日銀 政策金利1.5％程度に引き上げ決定"
+                },
+                {
+                  "outlet": "시사통신",
+                  "url": "https://jen.jiji.com/business/economy/2026121800671/",
+                  "title": "(Update) BOJ Decides to Hike Policy Rate to 1.5 Pct"
+                },
+                {
+                  "outlet": "Bloomberg",
+                  "url": "https://www.bloomberg.com/news/live-blog/2026-12-18/bank-of-japan-monetary-policy-decision",
+                  "title": "BOJ Live News: Japan Raises Rates, Most Hikes Since 1989"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본 11월 근원 소비자물가 2.6% 상승…10월 2.2%에서 확대",
+              "title_orig": "全国消費者物価(11月)、生鮮除く総合が前年比2.6%上昇",
+              "summary": "총무성이 12월 18일 발표한 11월 전국 소비자물가는 신선식품을 제외한 종합지수가 103.7(2025년=100)로 전년 같은 달보다 2.6% 올라 10월(2.2%)보다 상승폭이 커졌다. 일본은행의 물가 목표 2%를 3개월 연속 웃돌았고, 신선식품을 제외한 식료품은 2.1% 올랐다.",
+              "published": "2026-12-18",
+              "figure": "2.6% (2026년 11월, 신선식품 제외, 전년동월비)",
+              "source": "총무성",
+              "links": [
+                {
+                  "outlet": "데일리스포츠",
+                  "url": "https://www.daily.co.jp/society/economics/2026/12/18/0021148229.shtml",
+                  "title": "全国消費者物価、生鮮除く総合2.6%上昇"
+                },
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261218de93417",
+                  "title": "全国消費者物価指数 11月 生鮮食品除く総合 2.6％上昇"
+                }
+              ]
+            },
+            {
+              "title_ko": "서울 아파트값 -0.10%, 3년 8개월 만에 최대 낙폭…전셋값은 97주 연속 상승",
+              "title_orig": "서울 아파트값 -0.10%…3년 8개월 만에 최대 낙폭",
+              "summary": "한국부동산원의 12월 둘째 주(14일 기준) 조사에서 서울 아파트 매매가격은 0.10% 내려 3주 연속 하락했고, 2023년 4월 둘째 주 이후 가장 큰 낙폭을 기록했다. 송파(-0.76%)·강남(-0.45%)·서초(-0.27%)의 하락이 컸고 서울 전셋값은 0.06% 올라 97주 연속 상승했다.",
+              "published": "2026-12-17",
+              "figure": "-0.10% (2026년 12월 둘째 주, 전주 대비 서울 매매가격)",
+              "source": "한국부동산원",
+              "links": [
+                {
+                  "outlet": "서울신문",
+                  "url": "https://www.seoul.co.kr/news/economy/estate/2026/12/17/20261217500280",
+                  "title": "서울 아파트값 -0.10%…3년 8개월 만에 최대 낙폭"
+                },
+                {
+                  "outlet": "시사저널e",
+                  "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425858",
+                  "title": "서울 아파트값 3주 연속 하락…전셋값 97주 연속 상승"
+                }
+              ]
+            },
+            {
+              "title_ko": "코스피 5,150.48 마감…전날보다 3.18포인트 하락",
+              "title_orig": "코스피 5,150.48 마감",
+              "summary": "코스피는 12월 18일 전 거래일보다 3.18포인트(0.06%) 내린 5,150.48에 거래를 마쳤다. 전날 종가는 5,153.66이었다.",
+              "published": "2026-12-18",
+              "figure": "5,150.48 (2026년 12월 18일 종가, -0.06%)",
+              "source": "한국거래소",
+              "links": [
+                {
+                  "outlet": "아시아경제",
+                  "url": "https://view.asiae.co.kr/article/2026121815371904146",
+                  "title": "코스피 5,150.48 마감"
+                }
+              ]
+            },
+            {
+              "title_ko": "호주 울워스, 사이버 공격 여파로 온라인 쇼핑 2027년 재개…연말 앞두고 매장 공급 차질",
+              "title_orig": "Woolworths delays online shopping restart until 2027 after cyber attacks",
+              "summary": "울워스는 12월 4일과 8일 두 차례 사이버 공격을 받아 온라인 쇼핑 재개를 2027년으로 미뤘다. 첫 공격으로 리워드 프로그램 고객 데이터가 유출돼 다크웹에 광고됐으며 신용카드 정보는 접근되지 않았다고 한다. 매장은 모두 열려 있지만 애들레이드·퀸즐랜드 남동부·멜버른·시드니 등에서 공급 공백이 커, 경쟁사 콜스는 18일 소비자에게 필요한 만큼만 일찍 장을 보라고 당부했다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-04",
+              "links": [
+                {
+                  "outlet": "ABC News (호주)",
+                  "url": "https://www.abc.net.au/news/2026-12-16/woolworths-delays-online-shopping-restart-until-2027/107501788",
+                  "title": "Woolworths delays online shopping restart until 2027 after cyber attacks"
+                },
+                {
+                  "outlet": "ABC News (호주)",
+                  "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924",
+                  "title": "ASX markets business news live updates"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "20~21일 간토 대설 우려…도쿄 23구도 적설 가능성",
+              "title_orig": "関東で20～21日に大雪の恐れ(東京23区も積雪か)",
+              "summary": "일본기상협회 예보사는 남쪽 해상의 저기압과 북쪽에서 내려오는 한기의 영향으로 20일 아침 비가 오다 저녁부터 평지에서도 눈으로 바뀌어 21일 아침까지 이어질 것으로 내다봤다. 20일 18시부터 24시간 예상 적설량은 간토 북부 산지 30cm, 간토 남부 평지 5cm, 도쿄 23구 3cm 안팎이며 경보급 대설 가능성도 있다. 21일 월요일 출근길 열차·버스 지연과 착설에 따른 정전에 주의가 필요하다.",
+              "published": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "tenki.jp",
+                  "url": "https://tenki.jp/forecaster/t_yoshida/2026/12/18/41689.html",
+                  "title": "関東で20～21日に大雪の恐れ(東京23区も積雪か)"
+                },
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261218de93947",
+                  "title": "20日夜から雪 都心の平地でも積雪のおそれ"
+                }
+              ]
+            },
+            {
+              "title_ko": "연세대·이화여대 외국인 유학생 '우리는 ATM 아니다'…등록금 인상 항의",
+              "title_orig": "'We are not ATMs': Foreign students protest steeper tuition fee hikes in Korea",
+              "summary": "연세대 신촌캠퍼스에서 16일 학생·졸업생 십여 명이, 이화여대에서는 10일 유학생 약 60명이 외국인 학생 등록금 인상에 항의했다. 이화여대 외국인 등록금은 3년간 23.6% 올라 내국인(약 6%)을 크게 웃돌았고, 연세대 사회학 전공 외국인은 학기당 456만 원으로 내국인보다 약 20% 많다. 고등교육법의 인상률 상한이 정원 외 입학 유학생에는 적용되지 않아 대학이 더 가파르게 올릴 수 있는 구조다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10971556",
+                  "title": "'We are not ATMs': Foreign students protest steeper tuition fee hikes in Korea"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "홋카이도 동쪽 해역 M7.2 지진, 베쓰카이초 진도 5강…'홋카이도·산리쿠 후발지진 주의정보' 발표",
+              "title_orig": "北海道東方沖を震源とする地震",
+              "summary": "12월 18일 밤 9시 54분쯤 홋카이도 동쪽 해역에서 규모 7.2(기상청 속보치), 깊이 약 40km의 지진이 발생해 베쓰카이초에서 진도 5강이 관측됐다. 기상청은 쓰나미 피해 우려는 없다고 밝혔고, 19일 0시 15분 홋카이도부터 지바현까지 7개 도현을 대상으로 후발지진 주의정보를 내 일주일 정도 최대 진도 5강 안팎의 지진에 유의하라고 당부했다. 나카시베쓰초에서는 청사 천장 일부가 떨어졌으나 부상자는 없는 것으로 전해졌다.",
+              "published": "2026-12-19",
+              "event_date": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "일본 기상청",
+                  "url": "https://www.jma.go.jp/jma/press/2612/19a/202612190000.html",
+                  "title": "北海道東方沖を震源とする地震"
+                },
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261219de94118",
+                  "title": "後発地震注意情報 北海道・三陸沖"
+                },
+                {
+                  "outlet": "데일리스포츠",
+                  "url": "https://www.daily.co.jp/society/main/2026/12/19/0021150742.shtml",
+                  "title": "北海道東方沖で地震 後発地震注意情報"
+                }
+              ]
+            },
+            {
+              "title_ko": "평택 위험물 보관창고서 철제 선반 붕괴…작업자 2명 숨져",
+              "title_orig": "평택 위험물 창고 선반 붕괴, 작업자 2명 사망",
+              "summary": "경기 평택시 청북읍 위험물 보관창고에서 대형 철제 선반이 무너져 작업자 2명이 갇혔다가 모두 숨진 채 발견됐다. 경기남부경찰청은 사고 경위와 안전관리 의무 위반 여부를 수사하고 있으며, 소방은 대응 1단계를 해제하고 긴급구조통제단은 유지하고 있다.",
+              "published": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/local/gyeonggi/6391518",
+                  "title": "평택 위험물 창고 선반 붕괴…작업자 2명 사망"
+                }
+              ]
+            },
+            {
+              "title_ko": "육상자위대 사적 훈련 사망 사건, 체포된 일부 '폭행 인식 없이 훈련으로 생각' 진술",
+              "title_orig": "陸自隊員死亡事件、容疑者側「暴行の認識なく訓練のつもり」",
+              "summary": "사망한 25세 육상자위대원 사건에서 상해 혐의로 체포된 5명 가운데 일부가 수사에서 '폭행이라는 인식이 없었고 훈련이라고 생각했다'는 취지로 진술한 것으로 NHK가 12월 18일 보도했다. 나가노현경찰이 사건 경위를 계속 조사하고 있다.",
+              "published": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261218de93435",
+                  "title": "陸自隊員死亡事件、容疑者側「暴行の認識なく訓練のつもり」"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-east",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (1) 동유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "젤렌스키 '연휴 휴전 1월 8일 이후로 연장 제안'…'평화협상 4월로 미루지 말라'",
+              "title_orig": "Ukraine proposes extending holiday ceasefires with Russia to prevent war from resuming, Zelensky says",
+              "summary": "젤렌스키 대통령은 우크라이나가 러시아와 합의한 연휴 휴전을 1월 8일 이후까지 늘리자고 제안했으며 지난 11일 트럼프 대통령과의 통화에서도 이를 거론했다고 밝혔다. 러시아가 이를 받아들일지는 불분명하다. 17일에는 러시아가 이번 겨울 우크라이나를 무너뜨리려 한다며 협상을 4월로 미루지 말라고 했고, 트럼프 대통령은 젤렌스키가 평화를 원하지 않는다고 비난했다.",
+              "published": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/",
+                  "title": "Ukraine proposes extending holiday ceasefires with Russia to prevent war from resuming, Zelensky says"
+                },
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/russia-wants-to-keep-the-war-going-peace-talks-should-not-be-put-off-until-april-zelensky-says/",
+                  "title": "Russia wants to keep the war going, peace talks should not be put off until April, Zelensky says"
+                }
+              ]
+            },
+            {
+              "title_ko": "튀르키예 대법원 수석검사실, 이마모을루 징역·공직금지형 유지 의견",
+              "title_orig": "Top Turkish prosecutor seeks to uphold jail sentence, ban on holding office for İmamoğlu: report",
+              "summary": "튀르키예 대법원 수석검사실이 이스탄불 시장 에크렘 이마모을루의 '최고선거위원회 위원 모욕' 사건에서 징역형과 공직 금지형을 유지하고 상고를 기각하라는 의견을 냈다고 터키시 미닛이 12월 18일 보도했다. 이 사건은 2019년 이스탄불 시장 선거 무효화 관련 발언에서 비롯돼 2022년 12월 징역 2년 이상이 선고됐고 2025년 9월 항소법원이 유죄를 유지했다. 검사 의견은 구속력이 없고 대법원 형사부가 결정하며, 유죄가 확정되면 시장직 박탈과 공직 금지로 이어질 수 있다.",
+              "published": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "Turkish Minute",
+                  "url": "https://www.turkishminute.com/2026/12/18/top-turkish-prosecutor-seeks-to-uphold-jail-sentence-ban-on-holding-office-for-imamoglu-report/",
+                  "title": "Top Turkish prosecutor seeks to uphold jail sentence, ban on holding office for İmamoğlu: report"
+                }
+              ]
+            },
+            {
+              "title_ko": "튀르키예 외무장관 피단, 18일 베를린서 미국·이란 대화 재개 촉구",
+              "title_orig": "Fidan to press for US-Iran dialogue at Berlin talks",
+              "summary": "하칸 피단 튀르키예 외무장관은 12월 18일 베를린에서 이집트·파키스탄·사우디아라비아 외무장관과 독일·영국·프랑스·이탈리아 외무장관을 차례로 만난다. 튀르키예 소식통에 따르면 피단은 미국과 이란 사이의 신뢰 회복과 협상 지속을 촉구하고, 가자지구 구호의 중단 없는 지속과 흑해·중동의 항행 자유도 의제로 올릴 예정이다.",
+              "published": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "Hürriyet Daily News",
+                  "url": "https://www.hurriyetdailynews.com/fidan-to-press-for-us-iran-dialogue-at-berlin-talks-230701",
+                  "title": "Fidan to press for US-Iran dialogue at Berlin talks"
+                }
+              ]
+            },
+            {
+              "title_ko": "헝가리 피데스 지지, 세 조사기관서 하락…Závecz '29년 만에 가장 약해'",
+              "title_orig": "Magyar was monitored by intelligence services, Orbán's Fidesz support falls to a 30-year low (Day 220 of the Tisza government)",
+              "summary": "유로옵저버는 티서 정부 출범 220일째인 12월 18일, 조사기관 세 곳에서 피데스 지지가 크게 떨어졌고 그중 Závecz Research 자료에서는 29년 만에 가장 약한 수준이라고 전했다. 마자르 총리는 13일 병원을 점검한 뒤 병원 인프라 보고서를 48시간 안에 내라고 지시했다. 헝가리에서는 140만 명이 정기 주치의가 없고 인력 부족으로 병상의 40%가 가동되지 못한다고 한다.",
+              "published": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "EUobserver",
+                  "url": "https://euobserver.com/260484/magyar-was-monitored-by-intelligence-services-orbans-fidesz-support-falls-to-a-30-year-low-day-220-of-the-tisza-government/",
+                  "title": "Magyar was monitored by intelligence services, Orbán's Fidesz support falls to a 30-year low (Day 220 of the Tisza government)"
+                }
+              ]
+            },
+            {
+              "title_ko": "폴란드 나브로츠키 대통령, '제복 가족 카드' 법 서명…대상 약 220만 명, 새희망당은 위헌 주장",
+              "title_orig": "Poland introduces special benefits for families of uniformed personnel",
+              "summary": "카롤 나브로츠키 대통령은 12월 16일 군인·참전용사·경찰·소방관·국경수비대 등과 가족에게 의료기관 우선 진료, 철도 요금 37~49% 할인, 여권 수수료 50~75% 감면 등을 주는 '제복 가족 카드'법에 서명했다. 대상은 약 220만 명이고 첫해 비용은 약 5,000만 즈워티로 추산되며, 의회는 11월 찬성 431표·반대 9표로 법안을 통과시켰다. 슬라보미르 멘첸이 이끄는 새희망당은 폴란드인을 갈라놓는 위헌 법이라고 비판했다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "Notes from Poland",
+                  "url": "https://notesfrompoland.com/2026/12/17/poland-introduces-special-benefits-for-families-of-uniformed-personnel/",
+                  "title": "Poland introduces special benefits for families of uniformed personnel"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "폴란드 11월 조화물가 3.7%로 전월과 같아…유로존은 3.7%로 둔화",
+              "title_orig": "Polish inflation holds at 3.7% as EU inflation slows",
+              "summary": "유로스타트 집계에서 폴란드의 11월 조화소비자물가 상승률은 3.7%로 10월과 같았고, EU 평균(3.7%, 10월 4.0%)과 같은 수준이었다. 폴란드 통계청(GUS)의 국내 기준 소비자물가는 3.1%였으며 서비스가 5.3%, 상품이 2.3% 올랐다.",
+              "published": "2026-12-17",
+              "figure": "3.7% (2026년 11월, 조화소비자물가 전년동월비)",
+              "source": "유로스타트",
+              "links": [
+                {
+                  "outlet": "CEO Magazine Poland",
+                  "url": "https://ceo.com.pl/en/poland-eu-inflation-november-2026/",
+                  "title": "Polish inflation holds at 3.7% as EU inflation slows"
+                }
+              ]
+            },
+            {
+              "title_ko": "폴란드 국영 오를렌·타우론 사이버 공격…주유소 결제 마비, 정부 '러시아 가능성'",
+              "title_orig": "Polish state energy firms Orlen and Tauron hit by cyberattacks",
+              "summary": "오를렌은 12월 17일 오후 심각한 사이버 공격을 받아 폴란드·리투아니아·체코 주유소의 주유기와 결제 시스템이 멈췄다가 밤 9시 37분쯤 복구에 들어갔다고 밝혔다. 전력회사 타우론은 고객 개인정보를 포함한 데이터에 무단 접근이 있었을 가능성을 확인했다. 가브코프스키 디지털장관은 오를렌 공격이 랜섬웨어였고 러시아 개입은 아직 확정되지 않았지만 폴란드가 러시아와 '디지털 전쟁' 중이라고 말했다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Notes from Poland",
+                  "url": "https://notesfrompoland.com/2026/12/18/polish-state-energy-firms-orlen-and-tauron-hit-by-cyberattacks/",
+                  "title": "Polish state energy firms Orlen and Tauron hit by cyberattacks"
+                }
+              ]
+            },
+            {
+              "title_ko": "무디스 '루마니아 재정적자 2024년 GDP 9.2%→2025년 7.8%→올해 6% 추정'…재정건전화 위험 지적",
+              "title_orig": "December 18, 2026 - Radio Romania International",
+              "summary": "무디스는 루마니아의 재정적자가 2024년 GDP의 9.2%에서 2025년 7.8%로 줄었고 올해는 6%로 추정된다고 밝히면서, 다년간의 재정건전화 계획에 위험 요인이 있다고 지적했다. 루마니아 재무부는 이것이 공식 등급 조치가 아니라고 설명했고, 국가신용등급은 Baa3(부정적 전망)로 유지된다.",
+              "published": "2026-12-18",
+              "figure": "6% (2026년 추정, GDP 대비 재정적자)",
+              "source": "무디스",
+              "links": [
+                {
+                  "outlet": "Radio Romania International",
+                  "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/december-18-2026-id1095966.html",
+                  "title": "December 18, 2026 - Radio Romania International"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "에르도안, 루미 서거 753주기 행사에 '형제애 분위기 강화' 메시지",
+              "title_orig": "Erdoğan vows to strengthen 'climate of brotherhood'",
+              "summary": "에르도안 대통령은 12월 17일 코니아 메블라나 문화센터에서 열린 루미(메블라나) 서거 753주기 행사에 보낸 메시지에서 튀르키예와 그 너머에서 '형제애의 분위기'를 키우겠다고 다짐했다. 그는 루미의 가르침이 보편적 지혜이며 사회적 관계와 인류에 대한 책임의 길잡이가 돼야 한다고 말했다. 행사는 루미의 '결혼의 밤'(셰비 아루스) 의식으로 치러졌다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Hürriyet Daily News",
+                  "url": "https://www.hurriyetdailynews.com/erdogan-vows-to-strengthen-climate-of-brotherhood-230725",
+                  "title": "Erdoğan vows to strengthen 'climate of brotherhood'"
+                }
+              ]
+            },
+            {
+              "title_ko": "폴란드 중부 동굴서 40만~50만 년 전 초기 인류 흔적 발견",
+              "title_orig": "Archaeologists uncover 400,000-year-old traces of early humans in Poland",
+              "summary": "브로츠와프대 고고학연구소의 안제이 비시니에프스키 팀이 폴란드 중부 드라비 마을 인근 동굴에서 석기와 다량의 동물 유골을 찾아냈다. 석기는 약 13만~18만 년 전 빙하 퇴적층 아래에 있었고 그 아래층 동물 유골을 근거로 약 40만~50만 년 전으로 추정되며, 대학은 중부 유럽에서 가장 오래된 인류 흔적 중 하나라고 밝혔다. 전(前) 네안데르탈 계열 인류가 살았을 가능성이 있다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Notes from Poland",
+                  "url": "https://notesfrompoland.com/2026/12/17/archaeologists-uncover-400000-year-old-traces-of-early-humans-in-poland/",
+                  "title": "Archaeologists uncover 400,000-year-old traces of early humans in Poland"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "러시아, 우크라이나에 드론 192기 야간 공습…방공망 153기 격추·무력화",
+              "title_orig": "Ukraine's air defences destroy 153 out of 192 Russian drones in overnight attack",
+              "summary": "우크라이나 공군은 12월 18일 밤사이 러시아가 공격용 드론과 유인용 드론 192기를 발사했고 이 가운데 153기를 격추하거나 무력화했다고 밝혔다. 피해는 19곳에서 확인됐다.",
+              "published": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "Ukrainska Pravda",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/12/18/8068300/",
+                  "title": "Ukraine's air defences destroy 153 out of 192 Russian drones in overnight attack"
+                },
+                {
+                  "outlet": "LB.ua",
+                  "url": "https://en.lb.ua/news/2026/12/18/55112_ukraines_air_defences_neutralise.html",
+                  "title": "Ukraine's Air Defences Neutralise 153 of 192 Russian Drones Overnight"
+                }
+              ]
+            },
+            {
+              "title_ko": "크라쿠프 총격 생존 영국인, 응급처치해 준 폴란드 시민 수소문",
+              "title_orig": "British survivor of Kraków terror shooting seeks heroic Polish man who saved his life",
+              "summary": "11월 7일 크라쿠프 중앙시장광장에서 24세 남성이 차를 몰며 총기를 난사해 6명이 숨지고 15명이 다쳤다. 총상을 입은 영국인 관광객 해리 마천트(20)는 응급처치를 하고 구급차에 함께 탄 폴란드 시민을 찾고 있다. 당국은 이를 테러로 수사 중이며, 법무장관은 용의자의 온라인 활동에 극우 극단주의의 강한 흔적이 있다고 밝혔으나 동기는 확정되지 않았다.",
+              "published": "2026-12-17",
+              "event_date": "2026-11-07",
+              "links": [
+                {
+                  "outlet": "Notes from Poland",
+                  "url": "https://notesfrompoland.com/2026/12/17/british-survivor-of-krakow-terror-shooting-seeks-heroic-polish-man-who-saved-his-life/",
+                  "title": "British survivor of Kraków terror shooting seeks heroic Polish man who saved his life"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-west",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (2) 서유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "프랑스 의회, 마지막 불신임안 부결…2027 사회보장예산 최종 확정",
+              "title_orig": "Le budget de la Sécurité sociale définitivement adopté après le rejet d'ultimes motions de censure à l'Assemblée",
+              "summary": "프랑스 국민의회는 12월 18일 좌파 정당들이 낸 마지막 불신임안을 부결시켜 2027년 사회보장예산을 최종 확정했다. 불신임안은 각각 119표와 149표를 얻는 데 그쳤고 국민연합(RN)은 어떤 불신임안도 지지하지 않겠다고 밝혔다. 르코르뉘 총리는 2027년 재정적자 목표를 GDP의 5%, 총 절감 규모를 580억 유로로 제시했으며, 좌파는 병원·가족수당 등 약 120억 유로 삭감이라고 비판했다.",
+              "published": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "LCP",
+                  "url": "https://lcp.fr/actualites/le-budget-de-la-securite-sociale-definitivement-adopte-apres-le-rejet-d-ultimes-motions",
+                  "title": "Le budget de la Sécurité sociale définitivement adopté après le rejet d'ultimes motions de censure à l'Assemblée"
+                },
+                {
+                  "outlet": "ici (France Télévisions)",
+                  "url": "https://www.ici.fr/infos/politique/le-budget-de-la-securite-sociale-pour-2027-definitivement-adopte-apres-le-rejet-des-motions-de-censure-par-les-deputes-9675460?at_locale=17",
+                  "title": "Le budget de la Sécurité sociale pour 2027 définitivement adopté après le rejet des motions de censure par les députés"
+                }
+              ]
+            },
+            {
+              "title_ko": "독일 연방상원, AfD 금지 요건 검토할 작업반 설치 의결…16개 주 중 12개 주 찬성",
+              "title_orig": "AfD-Verbot: Bundesrat beschließt Arbeitsgruppe für Prüfverfahren",
+              "summary": "독일 연방상원은 12월 18일 결과를 열어 둔 채 AfD 금지 가능성을 검토할 연방·주 공동 작업반을 두기로 의결했고 16개 주 가운데 12개 주가 찬성했다. 유로뉴스 독일어판에 따르면 이 작업반은 금지 절차 자체가 아니라 AfD가 금지 요건을 충족하는지와 정당 재정 지원에서 배제할 수 있는지를 따지며, 결과는 2027년 11월 1일까지 내놓는다.",
+              "published": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "ZDFheute",
+                  "url": "https://www.zdfheute.de/politik/deutschland/bundesrat-afd-verbot-pruefverfahren-beschluss-100.html",
+                  "title": "AfD-Verbot: Bundesrat beschließt Arbeitsgruppe für Prüfverfahren"
+                },
+                {
+                  "outlet": "Euronews",
+                  "url": "https://de.euronews.com/2026/12/18/bundesrat-arbeitsgruppe-soll-uber-afd-verbot-entscheiden",
+                  "title": "Bundesrat: Arbeitsgruppe soll über AfD-Verbot entscheiden"
+                }
+              ]
+            },
+            {
+              "title_ko": "독일 연방의회, IP 주소 3개월 저장 의무화 '축소판 데이터 보존법' 통과",
+              "title_orig": "Bundestag beschließt „abgespeckte Vorratsdatenspeicherung“",
+              "summary": "독일 연방의회는 12월 18일 통신·인터넷 사업자가 구체적 혐의 없이도 부여한 IP 주소를 3개월간 저장하도록 하는 법을 기민·기사련과 사민당 연정의 찬성으로 통과시켰다. 수사기관은 특정 범죄의 초동 혐의가 있을 때만 열람할 수 있고 의사·변호사·기자 등 증언거부권자의 정보는 원칙적으로 열람이 막힌다. 후비히 법무장관은 IP 주소가 온라인 범죄자가 남기는 유일한 흔적인 경우가 많다고 말했고, 녹색당·좌파당·AfD는 반대했다.",
+              "published": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "LTO",
+                  "url": "https://www.lto.de/recht/nachrichten/n/bundestag-beschluss-anlasslose-speicherung-ip-adressen-straftaten?r=rss",
+                  "title": "Bundestag beschließt „abgespeckte Vorratsdatenspeicherung“"
+                }
+              ]
+            },
+            {
+              "title_ko": "스페인 새 의회 12월 23일 개원…하원의장 선출이 페이호 총리 인준 전 첫 관문",
+              "title_orig": "El Congreso pone fecha y hora a la primera gran batalla política antes de la investidura de Feijóo",
+              "summary": "스페인 하원은 11월 29일 총선 이후 12월 23일 오전 10시 제16대 의회를 열고 350명이 비밀투표로 새 하원의장을 뽑는다. 1차 투표에서 과반인 176표를 얻지 못하면 상위 2명이 결선을 치른다. 페이호 인준 표결 날짜는 아직 정해지지 않았고 산체스 총리는 직무대행 상태다.",
+              "published": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "ESdiario",
+                  "url": "https://www.esdiario.com/nacional/261218/206010/congreso-pone-fecha-hora-primera-gran-batalla-politica-investidura-feijoo.html",
+                  "title": "El Congreso pone fecha y hora a la primera gran batalla política antes de la investidura de Feijóo"
+                }
+              ]
+            },
+            {
+              "title_ko": "이탈리아 2027 예산안, 청년 채용 감세 등 조항 추가…야당 '의회 경시'",
+              "title_orig": "Manovra 2027, arrivano altre novità al testo. Opposizioni attaccano: 'Parlamento svilito'",
+              "summary": "스카이 TG24에 따르면 이탈리아 2027 예산안 본문에 30세 미만 첫 정규직 채용에 대한 30% 세금 감면, 출국세 변경, '안전한 거리' 병력 1만 명 배치 등이 추가됐다. 하원은 21일 오후 7시 신임투표와 22일 최종 표결을 거치고 상원은 27~29일 수정 없이 통과시킬 예정이며 시한은 31일이다. 민주당과 오성운동은 의회 심의 시간을 압축한다고 비판했다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Sky TG24",
+                  "url": "https://tg24.sky.it/politica/2026/12/17/manovra-2027-legge-bilancio-calendario",
+                  "title": "Manovra 2027, arrivano altre novità al testo. Opposizioni attaccano: 'Parlamento svilito'"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "유로존 11월 물가 3.7%로 둔화…근원물가 2.4%",
+              "title_orig": "Annual inflation down to 3.7% in the euro area",
+              "summary": "유로스타트는 12월 17일 유로존 11월 연간 물가상승률이 3.7%로 10월(4.0%)보다 낮아졌다고 발표했다. 에너지·식품 등을 뺀 근원물가는 2.6%에서 2.4%로 내렸으나 에너지 가격은 여전히 전년보다 17.9% 높다.",
+              "published": "2026-12-17",
+              "figure": "3.7% (2026년 11월, 유로존 전년동월비)",
+              "source": "유로스타트",
+              "links": [
+                {
+                  "outlet": "Eurostat",
+                  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap",
+                  "title": "Annual inflation down to 3.7% in the euro area - Euro indicators"
+                }
+              ]
+            },
+            {
+              "title_ko": "영국 공무원노조 10만 명 이상 하루 파업…임금 10% 인상·일자리 보장 요구",
+              "title_orig": "Civil servants across Scotland walk out in major pre-Christmas strike over pay and jobs",
+              "summary": "영국 공공상업서비스노조(PCS) 조합원 10만 명 이상이 12월 17일 임금과 일자리 문제로 하루 파업에 들어갔다. 노조는 10% 임금 인상, 시급 18파운드 하한, 강제 해고 금지, 정부 부처의 AI 도입 관련 보장을 요구하며, 전국 투표에서 파업 찬성은 74%였다. 정부는 2027-28 공공부문 임금 상한을 약 2.4%로 제안한 상태다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Scottish News",
+                  "url": "https://www.scottishnews.com/articles/civil-servants-across-scotland-walk-out-in-major-pre-christmas-strike-over-pay-and-jobs",
+                  "title": "Civil servants across Scotland walk out in major pre-Christmas strike over pay and jobs"
+                },
+                {
+                  "outlet": "UK Pulse",
+                  "url": "https://ukpulse.co.uk/news/chancellor-proposes-24-public-sector-pay-cap-for-2027-28",
+                  "title": "Chancellor proposes 2.4% public sector pay cap for 2027-28"
+                }
+              ]
+            },
+            {
+              "title_ko": "네덜란드 정부, 드론 제어 소프트웨어 기업 인텔릭에 '황금주' 확보",
+              "title_orig": "Dutch government takes veto stake in drone software firm Intelic",
+              "summary": "네덜란드 국방부는 암스테르담의 드론 제어 소프트웨어 기업 인텔릭의 우선주(황금주)를 확보해 본사 이전·공장 이전·대규모 투자 등 전략적 결정에 거부권을 갖게 됐다. 정부는 7월 3,000만 유로 규모 방위 계약을 발표하면서 이 권리를 확보했고, 인텔릭이 본사를 해외로 옮기거나 해외 지사를 열려면 국방장관의 승인이 필요하다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "NL Times",
+                  "url": "https://nltimes.nl/2026/12/17/dutch-government-takes-veto-stake-drone-software-firm-intelic",
+                  "title": "Dutch government takes veto stake in drone software firm Intelic"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "네덜란드인 절반 '이미 비재래식 전쟁 중'…전쟁 대비 충분하다는 응답 9%",
+              "title_orig": "Half of Dutch experience hybrid warfare, but are only \"moderately\" concerned about it",
+              "summary": "헤이그전략연구센터(HCSS)와 키스콤파스의 조사에서 네덜란드인 거의 절반이 이미 재래식 무기 없는 전쟁 상태에 있다고 봤고, 3분의 1가량은 5년 안에 재래식 분쟁에 휘말릴 것으로 예상했다. 전쟁에 대한 두려움은 10점 만점에 평균 5.5점이며 사보타주에 잘 대비돼 있다는 응답은 9%에 그쳤다. 가장 큰 적으로는 절반 넘게 러시아를 꼽았다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "NL Times",
+                  "url": "https://nltimes.nl/2026/12/17/half-dutch-experience-hybrid-warfare-moderately-concerned",
+                  "title": "Half of Dutch experience hybrid warfare, but are only \"moderately\" concerned about it"
+                }
+              ]
+            },
+            {
+              "title_ko": "네덜란드 2025년 공연 관람 2,417만 건…코미디 15% 증가, 팝 콘서트는 첫 감소",
+              "title_orig": "Comedy booms in the Netherlands, pop concert attendance falls for first time in years",
+              "summary": "네덜란드 통계청(CBS)의 잠정 집계로 2025년 공연예술 관람은 2,417만 건으로 전년보다 2% 늘었다. 코미디·카바레는 15% 늘어난 약 325만 건이었고, 팝 음악은 1,154만 건으로 2% 줄어 코로나 이후 증가세가 처음 꺾였다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "NL Times",
+                  "url": "https://nltimes.nl/2026/12/17/comedy-booms-netherlands-pop-concert-attendance-falls-first-time-years",
+                  "title": "Comedy booms in the Netherlands, pop concert attendance falls for first time in years"
+                }
+              ]
+            },
+            {
+              "title_ko": "크리스마스이브 슈퍼문…1900년 이후 처음, 다음은 2061년",
+              "title_orig": "First Christmas supermoon in over a century set to rise",
+              "summary": "12월 24일 보름달은 올해 가장 큰 슈퍼문으로, 지구와의 거리는 약 35만 6,738km다. 암스테르담 아르티스 천문관은 크리스마스 시기에 슈퍼문이 뜨는 것은 1900년 이후 처음이며 다음은 2061년이라고 설명했다. 평균 보름달보다 약 7% 크고 14% 밝지만 맨눈으로 구분하기는 어렵고, 달이 뜨는 일몰 직후가 관측하기 좋다.",
+              "published": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "DutchNews.nl",
+                  "url": "https://www.dutchnews.nl/2026/12/first-christmas-supermoon-in-over-a-century-set-to-rise/",
+                  "title": "First Christmas supermoon in over a century set to rise"
+                }
+              ]
+            },
+            {
+              "title_ko": "아일랜드 하원, 크리스마스 휴회…가을 회기는 보건서비스청 위기가 좌우",
+              "title_orig": "Scrooge accusations and book recommendations as Dáil breaks for Christmas",
+              "summary": "아일랜드 하원은 12월 17일 크리스마스 휴회에 들어갔다. 아이리시타임스는 이번 가을 회기가 보건서비스청(HSE) 위기와 HSE 최고경영자 해임, 보건장관 불신임 논쟁에 3주 동안 휘둘렸다고 전했다. 군 파병에 유엔 승인 요건을 없애는 법안은 18일 상원에서 논의되며, 수정되면 1월 하원으로 돌아온다.",
+              "published": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "The Irish Times",
+                  "url": "https://www.irishtimes.com/politics/oireachtas/2026/12/17/scrooge-accusations-and-book-recommendations-as-dail-breaks-for-christmas/",
+                  "title": "Scrooge accusations and book recommendations as Dáil breaks for Christmas"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "이탈리아 엠폴리 초등학교 복도 천장 패널 붕락…교사 2명·아동 1명 경상",
+              "title_orig": "Crollo alla scuola elementare di Empoli, feriti lievi due insegnanti e un bambino",
+              "summary": "12월 18일 수업 중 이탈리아 엠폴리의 한 초등학교 체육관 인근 복도에서 천장 패널이 무너져 교사 2명과 아동 1명이 가벼운 부상을 입은 것으로 보도됐다. 학교는 임시 폐쇄돼 소방과 과학수사대가 점검 중이다. 학교 다른 구역에서 천장·설비 교체 공사가 진행 중이지만 붕락 구역은 공사장이 아니었고 원인은 확정되지 않았다.",
+              "published": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "Quotidiano Nazionale",
+                  "url": "https://www.quotidiano.net/cronaca/crollo-scuola-elementare-j317klxd?_fcb=1797610275",
+                  "title": "Crollo alla scuola elementare di Empoli, feriti lievi due insegnanti e un bambino"
+                }
+              ]
+            },
+            {
+              "title_ko": "위트레흐트 중앙역 인근서 흉기 피습…피해자 역 안에서 구조 요청",
+              "title_orig": "One hurt in stabbing near Utrecht Central Station; Victim sought help in station",
+              "summary": "12월 16일(수) 저녁 8시 10분쯤 위트레흐트 중앙역 밖에서 한 사람이 흉기에 찔렸고, 피해자는 역 안으로 들어가 구조를 요청했다. 경찰은 생명에는 지장이 없다고 밝혔으며 정확한 경위를 조사 중이나 체포된 사람은 아직 없다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "NL Times",
+                  "url": "https://nltimes.nl/2026/12/17/one-hurt-stabbing-near-utrecht-central-station-victim-sought-help-station",
+                  "title": "One hurt in stabbing near Utrecht Central Station; Victim sought help in station"
+                }
+              ]
+            },
+            {
+              "title_ko": "이탈리아 아다멜로서 고립 등산객 구조…구조대원 9명 폭풍 속 19시간 작전",
+              "title_orig": "Prima salvano l'escursionista, poi restano intrappolati nella bufera: 19 ore di intervento sull'Adamello",
+              "summary": "26세 등산객이 해발 약 2,700m의 코르노 디 그레보에서 고립되자 폭풍으로 헬기가 뜨지 못해 알파인 구조대 6명과 재무경찰 3명이 걸어서 접근했다. 눈사태 위험 때문에 하산 경로를 바꿔야 했고, 약 19시간 만에 날씨가 잠시 풀리자 민간 헬기로 모두 수습됐다.",
+              "published": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "ILT Quotidiano",
+                  "url": "https://www.iltquotidiano.it/articoli/prima-salvano-lescursionista-poi-restano-intrappolati-nella-bufera-19-ore-di-intervento-sulladamello/",
+                  "title": "Prima salvano l'escursionista, poi restano intrappolati nella bufera: 19 ore di intervento sull'Adamello"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

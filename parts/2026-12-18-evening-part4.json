@@ -1,0 +1,574 @@
+{
+  "date": "2026-12-18",
+  "edition": "evening",
+  "part": 4,
+  "generatedAt": "2026-12-18T17:05:00+09:00",
+  "sections": [
+    {
+      "id": "headline",
+      "part": "1. 헤드라인",
+      "name": "헤드라인",
+      "groups": [
+        {
+          "name": "오늘의 헤드라인",
+          "items": [
+            {
+              "title_ko": "일본은행, 31년 만의 최고 금리 1.5%로 인상…우에다 총재 '환율, 물가에 중요한 요인'",
+              "title_orig": "Bank of Japan raises rates to 31-year high, signals more hikes",
+              "summary": "아침까지 유력 전망이던 일본은행의 금리 인상이 18일 실제로 결정됐다. 정책금리를 0.25%p 올린 1.5%는 1995년 이후 최고이고, 표결은 7대 2(아사다·사토 위원 반대)였다. 우에다 총재는 환율 움직임이 경제·물가·통화정책에 영향을 주는 중요한 요인이라고 밝혔고, 엔화는 4개월 만의 최저에서 반등해 달러당 161.15엔 안팎에서 거래됐다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-18",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/world/20261218/bank-of-japan-raises-rates-to-31-year-high-signals-more-hikes",
+                  "title": "Bank of Japan raises rates to 31-year high, signals more hikes"
+                }
+              ]
+            },
+            {
+              "title_ko": "뉴욕증시 17일 마감: 다우 1,000포인트대 급등·나스닥 4%↑, 엔비디아 12% 안팎 상승",
+              "title_orig": "Nvidia supercharges Wall Street surge (Trading Day)",
+              "summary": "아침 리포트의 장중 수치에서 확정됐다. 17일 뉴욕증시는 S&P 500이 3.2%, 나스닥이 4.1%, 다우가 2.2% 오른 채 마감했고 엔비디아는 약 12% 급등해 다우 구성종목 중 상승폭이 가장 컸다. 러트닉 상무장관이 상원 청문회에서 엔비디아 대응을 옹호하고 새로 불거진 악재가 없자 안도 매수가 붙었다. 유가가 크게 오르면서 채권 금리도 함께 올랐다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "figure": "S&P 500 +3.2%, 나스닥 +4.1%, 다우 +2.2% (2026-12-17 종가, 전일비)",
+              "source": "Reuters 마감 기사",
+              "links": [
+                {
+                  "outlet": "서울신문",
+                  "url": "https://www.seoul.co.kr/news/economy/2026/12/18/20261218500007",
+                  "title": "[서울데이터랩]미 뉴욕증시 급반등 마감…나스닥 4%대·반도체지수 8%대 강세"
+                },
+                {
+                  "outlet": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+                  "title": "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound"
+                }
+              ],
+              "update": true
+            },
+            {
+              "title_ko": "이란, 하루 최소 8척 유조선 공격…걸프 전쟁 개시 후 최다, 지부티 앞 유조선은 침몰 아닌 표류",
+              "title_orig": "Iran hits at least eight oil tankers in a day",
+              "summary": "아침 이후 로이터는 해사 보안 소식통을 인용해 이란이 하루에 최소 8척의 유조선을 공격했으며 2월 전쟁 시작 후 일일 최다라고 전했다. 이란 혁명수비대는 호르무즈에서 유조선 4척이 허가받지 않은 항로를 지나다 기뢰에 걸려 폭발했다고 주장했고, 이 주장은 독립적으로 확인되지 않았다. 지부티 앞 아덴만에서 피격된 사우디 연계 유조선 릴락은 침몰했다는 초기 보도와 달리 불이 난 채 떠 있다는 정정이 나왔으며, 승선 23명 중 19명이 구조됐고 실종자는 4명(UKMTO)~7명(지부티 당국)으로 보도가 엇갈린다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Business Recorder (Reuters)",
+                  "url": "https://www.brecorder.com/news/40454175/iran-hits-at-least-eight-oil-tankers-in-a-day",
+                  "title": "Iran hits at least eight oil tankers in a day"
+                },
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071",
+                  "title": "US-Iran war: Strait of Hormuz tensions rise as tanker attacks fuel regional concerns"
+                },
+                {
+                  "outlet": "Seatrade Maritime",
+                  "url": "https://www.seatrade-maritime.com/security/saudi-operated-tanker-sunk-in-attack-off-djibouti",
+                  "title": "Saudi operated tanker sunk in attack off Djibouti"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘 우파 시위 17일 밤 전국 충돌…의원 병원 이송, 네타냐후도 폭력 규탄",
+              "title_orig": "Anti-government demonstrators block roads, clash with police across Israel",
+              "summary": "아침 이후 17일 밤에도 이스라엘 전역에서 우파 시위대가 도로를 막으며 경찰과 충돌했고, 체포자는 칸 보도로 최소 7명, 예루살렘포스트에 따르면 15~20명 이상이다. 예루살렘 코즈 다리 인근에서 경찰이 물대포와 섬광탄을 쓰는 과정에서 오츠마 예후디트 소속 리모르 손 하르멜레크 의원이 넘어져 병원에 실려 갔다고 당이 밝혔다. 네타냐후는 폭력이 아이젠코트 정부를 무너뜨리려는 정당한 투쟁을 해친다고 규탄했고, 리쿠드는 골란 공공안전장관이 경찰 폭력을 지시했다고 비난한 반면 골란은 네타냐후의 선동을 탓했다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Jewish Telegraphic Agency",
+                  "url": "https://www.jta.org/2026/12/17/israel/anti-government-demonstrators-block-roads-clash-with-police-across-israel",
+                  "title": "Anti-government demonstrators block roads, clash with police across Israel"
+                },
+                {
+                  "outlet": "The Jerusalem Post",
+                  "url": "https://www.jpost.com/israel-news/2026-12-18/live-updates-918623",
+                  "title": "Israel News Live Updates: Politics, Diplomacy, Security, and Breaking News"
+                }
+              ]
+            },
+            {
+              "title_ko": "호주 반유대주의·사회통합 왕립위 최종보고서 공개…권고 74건, 정부는 전부 원칙 지지",
+              "title_orig": "Antisemitism, social cohesion royal commission makes more than 70 recommendations",
+              "summary": "아침에 예고된 왕립위 최종보고서가 18일 공개됐다. 보고서는 74건을 권고하며, 전국 경찰의 무장 신속대응 능력 확보, 증오범죄 식별·기록 훈련, 유대인 시설 보안비의 연방 부담, 대학 캠퍼스 농성 천막 금지 등이 담겼고 일부는 비공개다. 앨버니지 총리는 권고를 모두 원칙적으로 지지하고 이행에 착수하겠다고 밝혔으나, 테일러 야당 대표는 이슬람 극단주의를 직접 겨냥한 권고가 없다고 비판했다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-18",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2026-12-18/nsw-antisemitism-social-cohesion-royal-commission-report/107489684",
+                  "title": "Antisemitism, social cohesion royal commission makes more than 70 recommendations"
+                },
+                {
+                  "outlet": "Australian Jewish News",
+                  "url": "https://www.australianjewishnews.com/government-backs-all-royal-commission-recommendations/",
+                  "title": "Government backs all Royal Commission recommendations"
+                }
+              ]
+            },
+            {
+              "title_ko": "외국인 대규모 매도에 코스피 약보합 마감…반도체 쉬고 조선·자동차 강세",
+              "title_orig": "[마감시황] 외인 6000억원 던진 코스피, 약보합 마감…반도체 쉬고 조선·자동차 달렸다",
+              "summary": "코스피는 18일 5,150.48로 0.06% 내려 마감했고 코스닥은 746.92로 0.47% 올랐다. 마이크론 호실적에도 반도체는 숨 고르기에 들어갔고, 조선·자동차·건설 쪽으로 순환매가 나타났다. 현대차는 2.83% 올랐고 삼성전자는 0.50% 내렸으며 SK하이닉스는 0.08% 올랐다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261218000950",
+                  "title": "[마감시황] 외인 6000억원 던진 코스피, 약보합 마감…반도체 쉬고 조선·자동차 달렸다"
+                }
+              ]
+            },
+            {
+              "title_ko": "브라질 의회, 2027년 예산 통과…지출 7.5조 헤알, 의원 수정예산 2014년 이후 최대",
+              "title_orig": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
+              "summary": "브라질 의회는 17일 밤 합동회의에서 2027년 예산을 통과시켰다. 총지출은 7조 5천억 헤알이고 최저임금은 1,743헤알, 재정수지 목표는 GDP의 0.5%인 732억 헤알이며 허용 오차는 ±366억 1천만 헤알이다. 의원 수정예산은 약 574억 헤알이고 행정부가 집행하는 사업에 걸린 113억 헤알을 더하면 687억 헤알로, 오템포는 2014년 이후 최대라고 전했다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "Agência Brasil",
+                  "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes",
+                  "title": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões"
+                },
+                {
+                  "outlet": "O Tempo",
+                  "url": "https://www.otempo.com.br/politica/congresso/2026/12/17/congresso-aprova-orcamento-de-2027-com-r-68-7-bilhoes-em-emendas-maior-valor-desde-2014",
+                  "title": "Congresso aprova Orçamento de 2027 com R$ 68,7 bilhões em emendas, maior valor desde 2014"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "economy",
+      "part": "3. 경제",
+      "name": "경제",
+      "note": "",
+      "dashboard": [
+        {
+          "id": "kr",
+          "name": "한국",
+          "en": "KOREA",
+          "tables": [
+            {
+              "name": "주식시장·환율",
+              "rows": [
+                {
+                  "name": "코스피",
+                  "value": "5,150.48",
+                  "change": "-0.06% (-3.18)",
+                  "period": "2026-12-18 종가",
+                  "source": "한국거래소 (서울신문 보도)",
+                  "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/18/20261218500242"
+                },
+                {
+                  "name": "코스닥",
+                  "value": "746.92",
+                  "change": "+0.47% (+3.46)",
+                  "period": "2026-12-18 종가",
+                  "source": "한국거래소 (서울신문 보도)",
+                  "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/18/20261218500241"
+                },
+                {
+                  "name": "원/달러 환율",
+                  "value": "1,338.1원",
+                  "change": "-6.7원 (전일 1,344.8원)",
+                  "period": "2026-12-18 15:30 종가",
+                  "source": "서울외환시장 (직썰 보도)",
+                  "url": "https://www.ziksir.com/news/articleView.html?idxno=157617"
+                },
+                {
+                  "name": "국고채 3년물 금리",
+                  "value": "3.510%",
+                  "change": "+3.5bp (전일 3.475%)",
+                  "period": "2026-12-17 마감 (12-18 마감치 미확인)",
+                  "source": "금융투자협회 (이투데이 보도)",
+                  "url": "https://www.etoday.co.kr/news/view/2662383"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us",
+          "name": "미국",
+          "en": "UNITED STATES",
+          "tables": [
+            {
+              "name": "주식시장",
+              "rows": [
+                {
+                  "name": "S&P 500",
+                  "value": "7,196.60",
+                  "change": "+3.19% (+222.52)",
+                  "period": "2026-12-17 종가",
+                  "source": "S&P Dow Jones Indices (서울신문 보도)",
+                  "url": "https://www.seoul.co.kr/news/economy/2026/12/18/20261218500007"
+                },
+                {
+                  "name": "다우존스 산업평균",
+                  "value": "48,973.79",
+                  "change": "+2.21% (+1,057.37)",
+                  "period": "2026-12-17 종가",
+                  "source": "뉴욕증권거래소 (서울신문 보도)",
+                  "url": "https://www.seoul.co.kr/news/economy/2026/12/18/20261218500007"
+                },
+                {
+                  "name": "나스닥 종합",
+                  "value": "24,420.18",
+                  "change": "+4.14% (+971.68)",
+                  "period": "2026-12-17 종가",
+                  "source": "나스닥 (서울신문 보도)",
+                  "url": "https://www.seoul.co.kr/news/economy/2026/12/18/20261218500007"
+                },
+                {
+                  "name": "러셀 2000",
+                  "value": "2,667.86",
+                  "change": "+2.34% (+61.09)",
+                  "period": "2026-12-17 종가",
+                  "source": "FTSE Russell (CEO Economy 보도)",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-17"
+                },
+                {
+                  "name": "VIX(변동성지수)",
+                  "value": "20.31",
+                  "change": "-14.56% (-3.46)",
+                  "period": "2026-12-17 종가",
+                  "source": "Cboe (서울신문 보도)",
+                  "url": "https://www.seoul.co.kr/news/economy/2026/12/18/20261218500007"
+                },
+                {
+                  "name": "미 국채 10년물 금리",
+                  "value": "4.99%",
+                  "change": "+9bp (12-16 대비)",
+                  "period": "2026-12-17 마감",
+                  "source": "미 재무부 (CEO Economy 보도)",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-17"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "헤드라인",
+          "items": [
+            {
+              "title_ko": "일본은행, 31년 만의 최고 금리 1.5%로 인상…우에다 총재 '환율, 물가에 중요한 요인'",
+              "title_orig": "Bank of Japan raises rates to 31-year high, signals more hikes",
+              "summary": "아침까지 유력 전망이던 일본은행의 금리 인상이 18일 실제로 결정됐다. 정책금리를 0.25%p 올린 1.5%는 1995년 이후 최고이고, 표결은 7대 2(아사다·사토 위원 반대)였다. 우에다 총재는 환율 움직임이 경제·물가·통화정책에 영향을 주는 중요한 요인이라고 밝혔고, 엔화는 4개월 만의 최저에서 반등해 달러당 161.15엔 안팎에서 거래됐다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-18",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/world/20261218/bank-of-japan-raises-rates-to-31-year-high-signals-more-hikes",
+                  "title": "Bank of Japan raises rates to 31-year high, signals more hikes"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본 금리 31년 만의 최고에도 시장 '담담'…엔화 강세 전환, 닛케이 6만선 탈환",
+              "title_orig": "日금리 31년래 최고에도 시장 '담담'..엔화 오르고 증시 6만선 탈환",
+              "summary": "일본은행 인상 이후 일본 시장은 큰 동요 없이 움직였다. 닛케이225는 716포인트(1.20%) 오른 60,482로 마감해 6만선을 되찾았고, 엔화는 인상 직후 161.40엔까지 약세를 보이다 160.92엔으로 강세 전환했다. 일본 10년물 국채금리는 오후 3시 기준 2.69%(+0.035%p)였다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-18",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612181610567954",
+                  "title": "日금리 31년래 최고에도 시장 '담담'..엔화 오르고 증시 6만선 탈환"
+                }
+              ]
+            },
+            {
+              "title_ko": "국제유가 18일 소폭 내렸지만 주간 5% 상승 눈앞…이란, 하루 유조선 최소 8척 공격",
+              "title_orig": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium",
+              "summary": "17일 급등 마감 이후 18일 아시아장에서 국제유가는 소폭 내렸지만 주간 기준 5% 넘는 상승세를 유지했다. 브렌트유는 89.49달러(-0.19%), WTI는 81.30달러(-0.26%)였다. 이란이 목요일 하루에 유조선 최소 8척을 공격해 2월 전쟁 개시 이후 일일 최다를 기록했으나, 호르무즈 해협 물동량에는 아직 실질 차질이 없다는 분석이다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Star (Reuters)",
+                  "url": "https://www.thestar.com.my/business/business-news/2026/12/18/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium",
+                  "title": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium"
+                }
+              ]
+            },
+            {
+              "title_ko": "정부, 비상경제장관회의 열어 2027 경제정책방향·양극화 완화 과제 논의",
+              "title_orig": "재정경제부, 비상경제장관회의 개최",
+              "summary": "정부가 18일 비상경제장관회의를 열어 2027년 경제정책방향(안)과 양극화 완화 핵심과제(안)를 논의했다. 회의는 이형일 부총리 겸 재정경제부 장관이 주재했고, 정부는 경제정책방향을 조속히 마련해 발표할 계획이다. 양극화 대응 TF의 1차 온라인 정책제안 공모는 12월 18~31일 진행한다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "뉴스서울",
+                  "url": "https://newsseoul.co.kr/news/view/1065591619018727",
+                  "title": "재정경제부, 비상경제장관회의 개최"
+                }
+              ]
+            },
+            {
+              "title_ko": "미·일·유럽 잇단 금리 인상…내년 1~3월 글로벌 증시 시험대",
+              "title_orig": "美·日·유럽 잇단 금리인상…내년 1~3월 글로벌 증시 시험대",
+              "summary": "일본은행이 올해 세 번째 금리 인상에 나서면서 연 3회 인상은 37년 만이라는 점이 부각됐다. 인상 이후 엔화는 달러 대비 0.7% 강세를 보였고, 영란은행이 2월에 인상할 가능성도 거론된다. 노무라증권은 내년 1~3월을 글로벌 긴축의 영향을 가늠할 분수령으로 봤다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/world/international-economy/6391677",
+                  "title": "美·日·유럽 잇단 금리인상…내년 1~3월 글로벌 증시 시험대"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "한국 주식시장",
+          "items": [
+            {
+              "title_ko": "외국인 대규모 매도에 코스피 약보합 마감…반도체 쉬고 조선·자동차 강세",
+              "title_orig": "[마감시황] 외인 6000억원 던진 코스피, 약보합 마감…반도체 쉬고 조선·자동차 달렸다",
+              "summary": "코스피는 18일 5,150.48로 0.06% 내려 마감했고 코스닥은 746.92로 0.47% 올랐다. 마이크론 호실적에도 반도체는 숨 고르기에 들어갔고, 조선·자동차·건설 쪽으로 순환매가 나타났다. 현대차는 2.83% 올랐고 삼성전자는 0.50% 내렸으며 SK하이닉스는 0.08% 올랐다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261218000950",
+                  "title": "[마감시황] 외인 6000억원 던진 코스피, 약보합 마감…반도체 쉬고 조선·자동차 달렸다"
+                }
+              ]
+            },
+            {
+              "title_ko": "코스피, 장 초반 5,200선 회복했다 상승분 반납…운송장비·건설 강세",
+              "title_orig": "코스피, 상승폭 반납하고 약보합 마감…코스닥은↑",
+              "summary": "코스피는 장 초반 5,200선을 넘어 고가 5,236.44까지 올랐다가 하락 전환해 약보합으로 마쳤다. 업종별로는 운송장비·부품이 2.42%, 건설이 2.16%, 기계·장비가 1.12% 올랐고, 전기·가스(-4.18%), 비금속(-2.24%), 제약(-1.25%)은 내렸다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "아시아경제",
+                  "url": "https://view.asiae.co.kr/article/2026121815543639665",
+                  "title": "코스피, 상승폭 반납하고 약보합 마감…코스닥은↑"
+                }
+              ]
+            },
+            {
+              "title_ko": "코스닥 746.92로 상승 마감…외국인·기관 동반 순매수",
+              "title_orig": "[마감시황]코스닥 746.92로 상승 마감…외국인·기관 동반 매수",
+              "summary": "코스닥지수는 18일 746.92로 마감해 이틀 연속 올랐다. 거래대금은 7조 6,865억 원이었고, 외국인이 723억 원, 기관이 1,058억 원어치를 순매수한 반면 개인은 1,478억 원어치를 순매도했다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "서울신문",
+                  "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/18/20261218500241",
+                  "title": "[마감시황]코스닥 746.92로 상승 마감…외국인·기관 동반 매수"
+                }
+              ]
+            },
+            {
+              "title_ko": "마이크론 실적 발표 뒤 삼성전자 0.5%↓·SK하이닉스 강보합…장중 등락 끝에 상승분 반납",
+              "title_orig": "삼성전자 0.5%↓·SK하이닉스 강보합…마이크론 실적에 장중 등락",
+              "summary": "마이크론 실적 발표 직후 열린 18일 국내 증시에서 삼성전자는 0.50% 내린 178,100원, SK하이닉스는 0.08% 오른 1,225,000원에 마감했다. 장 초반에는 삼성전자가 1%대, SK하이닉스가 3%대 올랐으나 오후에 상승분을 반납했다. 외국인은 SK하이닉스를 351억 원 순매수하고 삼성전자를 799억 원 순매도했다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-18",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "스페셜타임스",
+                  "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499968",
+                  "title": "삼성전자 0.5%↓·SK하이닉스 강보합…마이크론 실적에 장중 등락"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "미국 주식시장",
+          "items": [
+            {
+              "title_ko": "뉴욕증시 17일 급반등 마감…나스닥 4.14%·S&P 500 3.19% 상승, 반도체지수 8%대 강세",
+              "title_orig": "[서울데이터랩]미 뉴욕증시 급반등 마감…나스닥 4%대·반도체지수 8%대 강세",
+              "summary": "17일 뉴욕증시가 급반등으로 마감해 아침까지 장중 상승이던 흐름이 종가로 확정됐다. S&P 500은 3.19% 오른 7,196.60, 다우존스는 2.21% 오른 48,973.79, 나스닥 종합은 4.14% 오른 24,420.18로 마쳤다. 반도체주가 장을 이끌어 필라델피아 반도체지수가 8%대 올랐다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "서울신문",
+                  "url": "https://www.seoul.co.kr/news/economy/2026/12/18/20261218500007",
+                  "title": "[서울데이터랩]미 뉴욕증시 급반등 마감…나스닥 4%대·반도체지수 8%대 강세"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "주요 기업",
+          "items": [
+            {
+              "title_ko": "마이크론 사상 최대 분기 매출 636억 달러…HBM 시장 내년 2,000억 달러 전망, 낸드 수요 둔화 경고에 시간외 하락",
+              "title_orig": "Micron Sees HBM Market Nearing $200 Billion Next Year, Triple This Year's",
+              "summary": "17일 장 마감 뒤 마이크론이 사상 최대인 회계 1분기 매출 636억 달러를 발표해, 아침까지 예고 단계였던 실적이 결과로 확인됐다. 산자이 메흐로트라 CEO는 내년 HBM 시장이 올해의 약 3배인 2,000억 달러에 근접하고 2027년 HBM 공급은 전량 계약이 끝났다고 밝혔다. 다만 낸드와 소비 수요 둔화 우려가 겹쳐 주가는 시간외에서 5~6% 내렸고, 18일 한국 장에서도 삼성전자·SK하이닉스가 개장 직후 소폭 약세를 보였다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/business/2026/12/18/micron-sees-hbm-market-nearing-200-billion-next-year-triple",
+                  "title": "Micron Sees HBM Market Nearing $200 Billion Next Year, Triple This Year's"
+                },
+                {
+                  "outlet": "Korea JoongAng Daily",
+                  "url": "https://www.koreajoongangdaily.com/business/samsung-sk-hynix-stocks-dip-as-micron-signals-cracks-in-nand-demand/13029336",
+                  "title": "Samsung, SK hynix stocks dip as Micron signals cracks in NAND demand"
+                }
+              ]
+            },
+            {
+              "title_ko": "엔비디아 17일 11.9% 급등 마감…러트닉, 상원 청문회서 중국 수출통제 집행 옹호",
+              "title_orig": "NVIDIA stock jumps 11.9% as market keeps watch on China export control controversy",
+              "summary": "엔비디아는 17일 137.77달러로 11.9%(14.67달러) 올라 마감해 아침까지 장중 급등이던 흐름이 종가로 굳어졌다. 러트닉 상무장관은 상원 청문회에서 AI 칩의 중국 유출 의혹과 관련해 수출통제 집행을 옹호했다. 앤트로픽이 골드만삭스·아폴로·블랙스톤과 170억 달러 규모 칩 금융을 논의 중이라는 보도도 함께 거론됐다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-17",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "JKN",
+                  "url": "https://news.jkn.co.kr/editions/english/post/1175872",
+                  "title": "NVIDIA stock jumps 11.9% as market keeps watch on China export control controversy"
+                }
+              ]
+            },
+            {
+              "title_ko": "현대모비스, 램프사업 물적분할 예정대로 추진…반대 주주 지분 1.6조원 전량 매입",
+              "title_orig": "현대모비스, 램프사업 물적분할 예정대로 추진…반대 주주 지분 1조6000억원 매입",
+              "summary": "현대모비스가 18일 임시이사회에서 램프사업 물적분할을 철회하지 않고 예정대로 추진하기로 했다. 반대 주주의 주식매수청구분 약 1.6조 원(철회 검토 기준인 2,300억 원의 약 7배, 시가총액의 약 4.5%)을 전량 매입해 대부분 2027년 안에 소각할 계획이고, 대금은 1월 13일 지급한다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "데일리안",
+                  "url": "https://www.dailian.co.kr/news/view/1728979/%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4-%EB%9E%A8%ED%94%84%EC%82%AC%EC%97%85-%EB%AC%BC%EC%A0%81%EB%B6%84%ED%95%A0-%EC%98%88%EC%A0%95%EB%8C%80%EB%A1%9C-2026",
+                  "title": "현대모비스, 램프사업 물적분할 예정대로 추진…반대 주주 지분 1조6000억원 매입"
+                }
+              ]
+            },
+            {
+              "title_ko": "HD현대, 페루 잠수함 사업 협력 연장…내년 현지 건조 착수 전망",
+              "title_orig": "HD현대 페루 잠수함, 내년 본궤도..정기선 \"상선도 협력\"",
+              "summary": "HD현대가 페루와 잠수함 사업 협력을 이어 가기로 합의했다. 1,600t급 잠수함 2척을 현지에서 공동 건조하는 계획으로 건조계약 규모는 약 2조 원으로 추산되며, 건조 착수는 내년 중이다. 이번에 체결한 것은 협력 연장 합의서이고 본계약은 아니며, 상선 분야 협력은 양해각서 단계다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://fnnews.com/news/202612181607438047",
+                  "title": "HD현대 페루 잠수함, 내년 본궤도..정기선 \"상선도 협력\""
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "part": "5. 기술과학",
+      "name": "기술과학",
+      "groups": [
+        {
+          "name": "주요 기사",
+          "items": [
+            {
+              "title_ko": "미라 무라티의 싱킹머신스, 실시간 음성·영상 AI 모델 제한 공개",
+              "title_orig": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+              "summary": "싱킹머신스가 음성·영상·화면 공유를 다루는 실시간 AI 모델을 제한된 형태로 공개했다. 듣고 말하기를 동시에 하며 어려운 작업은 백그라운드 에이전트에 넘기는 방식이고, 회사 자체 벤치마크의 음성 대 음성 지수는 86.9로 구글 모델(86.6)과 비슷했다. 미국 이용자용 무료 웹 데모는 세션 6분·하루 15회로 제한되고 API는 대기자 명단으로 운영하며, 수개월 안에 전면 개방할 계획이다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-17",
+              "links": [
+                {
+                  "outlet": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+                  "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it"
+                }
+              ]
+            },
+            {
+              "title_ko": "테슬라 무인 사이버캡, 오스틴 북쪽서 방호벽 충돌…로봇택시 확장 속 NHTSA 예의주시",
+              "title_orig": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+              "summary": "승객 없이 운행 중이던 테슬라 사이버캡이 12월 15일 오스틴 북쪽 도로에서 방호벽을 들이받았고 부상자는 없었다. 라운드록 경찰은 차량이 충돌 가능 상황을 피하려다 사고가 났다고 설명했으며 교통 위반 딱지는 발부되지 않았다. 미 도로교통안전국(NHTSA)은 사고를 인지하고 테슬라와 접촉 중이지만 정식 조사는 열지 않았고, 테슬라는 논평하지 않았다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-15",
+              "links": [
+                {
+                  "outlet": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+                  "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion"
+                }
+              ]
+            },
+            {
+              "title_ko": "스페이스X, 플로리다 39A 발사대에 첫 스타십 부스터 설치…지상시험 착수",
+              "title_orig": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
+              "summary": "스페이스X가 슈퍼헤비 부스터 24호를 격납고에서 케네디우주센터 LC-39A 발사대로 옮겨 세웠다. 텍사스 밖 발사대에 오른 첫 스타십 부스터로, 라프터 엔진은 달지 않은 채 추진제 주입 시험을 금요일로 잡았다. 이후 엔진을 장착해 정적 점화를 하며 상단은 1월에 도착하고, 플로리다 첫 발사일은 정해지지 않았다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "Spaceflight Now",
+                  "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing",
+                  "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing"
+                }
+              ]
+            },
+            {
+              "title_ko": "[로이터 단독] 화웨이, 2027년 AI칩 200만 개 이상 목표…HBM 부족이 걸림돌",
+              "title_orig": "Exclusive-Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+              "summary": "로이터가 소식통을 인용해 전하기로, 화웨이는 2027년 AI 칩 출하량을 200만 개 이상으로 늘리는 것을 목표로 한다. 그러나 HBM 메모리 부족이 목표 달성을 위협하고 있으며, 일부 고객에게 HBM을 직접 조달하라고 요청한 것으로 알려졌다. 익명 소식통에 의존한 단독 보도로 화웨이의 공식 확인은 없다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "Reuters",
+                  "url": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/",
+                  "title": "Exclusive-Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

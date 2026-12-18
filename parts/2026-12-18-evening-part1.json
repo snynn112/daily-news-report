@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-18",
+  "edition": "evening",
+  "part": 1,
+  "generatedAt": "2026-12-18T14:33:57+09:00",
+  "sections": [
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "뉴욕증시 17일 마감: 다우 1,000포인트대 급등·나스닥 4%↑, 엔비디아 12% 안팎 상승",
+              "title_orig": "Nvidia supercharges Wall Street surge (Trading Day)",
+              "summary": "아침 리포트의 장중 수치에서 확정됐다. 17일 뉴욕증시는 S&P 500이 3.2%, 나스닥이 4.1%, 다우가 2.2% 오른 채 마감했고 엔비디아는 약 12% 급등해 다우 구성종목 중 상승폭이 가장 컸다. 러트닉 상무장관이 상원 청문회에서 엔비디아 대응을 옹호하고 새로 불거진 악재가 없자 안도 매수가 붙었다. 유가가 크게 오르면서 채권 금리도 함께 올랐다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "figure": "S&P 500 +3.2%, 나스닥 +4.1%, 다우 +2.2% (2026-12-17 종가, 전일비)",
+              "source": "Reuters 마감 기사",
+              "links": [
+                {
+                  "outlet": "Yahoo Finance",
+                  "url": "https://finance.yahoo.com/markets/stocks/articles/trading-day-nvidia-supercharges-wall-220137723.html",
+                  "title": "Trading Day: Nvidia supercharges Wall Street surge"
+                },
+                {
+                  "outlet": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+                  "title": "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound"
+                }
+              ],
+              "update": true
+            },
+            {
+              "title_ko": "마이크론, 회계 1분기 매출 636억 달러로 예상 상회…시간외 6~7% 하락",
+              "title_orig": "Micron stock falls despite handily topping estimates amid high expectations",
+              "summary": "마이크론이 17일 장 마감 후 발표한 2027 회계연도 1분기 매출은 636억 1,000만 달러로 전년 동기보다 360% 넘게 늘었고 조정 주당순이익은 39.93달러로 시장 예상(38.44달러)을 웃돌았다. 2분기 매출 가이던스는 665억~695억 달러로 중간값이 컨센서스를 소폭 넘었으며, 이사회는 360억 달러 이상 자사주 매입 확대도 승인했다. 그럼에도 올해 주가가 크게 오른 터라 기대에 못 미쳤다는 평가 속에 시간외에서 6% 안팎 하락했다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-17",
+              "figure": "매출 $63.61B, 조정 EPS $39.93 (2027 회계 1분기)",
+              "source": "마이크론 실적 발표",
+              "links": [
+                {
+                  "outlet": "Yahoo Finance",
+                  "url": "https://uk.finance.yahoo.com/news/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html",
+                  "title": "Micron stock falls despite handily topping estimates amid high expectations"
+                },
+                {
+                  "outlet": "CNBC",
+                  "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+                  "title": "Micron stock falls after hours despite Q1 earnings beat"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": [
+    "기준: Morning generatedAt 2026-12-18T06:10:20+09:00 이후. 보조 에이전트 없음, extended 검색 15회(상한 15회) 사용, 평일.",
+    "중국: 18일 14:31 KST 현재 신뢰 매체에서 Morning 이후 새 사실을 확인하지 못해 4개 그룹 모두 비움. 미중 무역휴전(쿠알라룸푸르 합의) 연장 협의는 Morning 항목과 같은 사건이라 제외(ecns·SCMP·Xinhua·Business Today 재보도 포함). 18일 상하이종합 오전장 +0.28%(Longbridge/월스트리트견문)·FTSE 차이나 A50 편입 변경·13개 부처 핵기술응용 산업 지도의견(17일 공개)·길림대 초전도 논문(Nature)은 신랑재경·포털 요약에서만 확인되거나 Morning 이전(17일) 보도라 제외. 중국 증시 18일 마감은 16시 이후라 part4 몫.",
+    "미국: 동부 새벽이라 새 소식 적음. 새 기사 1건(마이크론 실적), 업데이트 1건(17일 뉴욕증시 마감 확정). 업데이트 근거는 Reuters 마감 기사를 게재한 Yahoo Finance 원문이며 Reuters 원문 주소는 확인하지 못함. CNBC 2건은 열람 실패(client_error), 검색 결과 제목으로만 확인(링크 병기). 엡스타인 거부권 상원 98-1 재의결·러트닉 청문회·Hammack 연준 위원 발언(17일 12:43 UTC, Morning 이전)은 Morning 이전 보도라 제외. 미국 대법원·NDAA·FISA·농업법 18일 새 표결은 검색에서 확인되지 않음(농업법 최종 표결 임박 보도는 지역 방송 계열 재게재라 제외).",
+    "열리지 않은 주소(재시도 안 함): npr.org(robots), local10.com, cnbc.com 2건, nbcnews.com(robots). 후속 권장: 18일 상원 농업법 최종 표결·휴회 전 NDAA/FISA 처리(미 동부 낮), 중국 18일 마감·외교부·상무부 브리핑, 미국 18일 장 마감(part4)."
+  ]
+}

@@ -1,4 +1,4 @@
-2026-12-18T09:34:04+09:00 morning
+2026-12-18T09:45:35+09:00 morning
 FAIL spym yahoo:SPYM HTTPError: HTTP Error 429: Too Many Requests
 FAIL spym nasdaq-info:SPYM TimeoutError: The read operation timed out
 FAIL spym nasdaq:SPYM TimeoutError: The read operation timed out
@@ -33,20 +33,20 @@ FAIL vglt yahoo:VGLT HTTPError: HTTP Error 429: Too Many Requests
 FAIL vglt nasdaq-info:VGLT TimeoutError: The read operation timed out
 FAIL vglt nasdaq:VGLT TimeoutError: The read operation timed out
 FAIL vglt google:VGLT:NASDAQ ValueError: 값 없음(구조 변경 또는 동의 화면)
-OK   gold  naver:M04020000 159,530원/g 2026-12-18 종가
+OK   gold  naver:M04020000 159,630원/g 2026-12-18 종가
 FAIL t500 yahoo:360750.KS HTTPError: HTTP Error 429: Too Many Requests
-OK   t500  naver:360750 23,805원 2026-12-18 종가
+OK   t500  naver:360750 23,825원 2026-12-18 종가
 FAIL t100 yahoo:133690.KS HTTPError: HTTP Error 429: Too Many Requests
-OK   t100  naver:133690 160,900원 2026-12-18 종가
+OK   t100  naver:133690 161,075원 2026-12-18 종가
 FAIL tdiv yahoo:458730.KS HTTPError: HTTP Error 429: Too Many Requests
-OK   tdiv  naver:458730 14,370원 2026-12-18 종가
+OK   tdiv  naver:458730 14,380원 2026-12-18 종가
 FAIL kofr yahoo:423160.KS HTTPError: HTTP Error 429: Too Many Requests
 OK   kofr  naver:423160 110,860원 2026-12-18 종가
 OK   kcd   naver:459580 1,075,130원 2026-12-18 종가
 FAIL kmom yahoo:0137V0.KS HTTPError: HTTP Error 429: Too Many Requests
-OK   kmom  naver:0137V0 9,600원 2026-12-18 종가
+OK   kmom  naver:0137V0 9,592원 2026-12-18 종가
 FAIL ace yahoo:438100.KS HTTPError: HTTP Error 429: Too Many Requests
-OK   ace   naver:438100 14,245원 2026-12-18 종가
+OK   ace   naver:438100 14,265원 2026-12-18 종가
 FAIL dtcr yahoo:DTCR HTTPError: HTTP Error 429: Too Many Requests
 FAIL dtcr nasdaq-info:DTCR TimeoutError: The read operation timed out
 FAIL dtcr nasdaq:DTCR TimeoutError: The read operation timed out
@@ -65,6 +65,6 @@ FAIL botz nasdaq:BOTZ TimeoutError: The read operation timed out
 TIME ufo 시간 초과
 TIME cibr 시간 초과
 TIME qtum 시간 초과
-OK   btc   coinbase-24h $45,329.29 2026-12-18 09:34 KST 기준 (24시간 변동)
-OK   eth   coinbase-24h $1,451.43 2026-12-18 09:34 KST 기준 (24시간 변동)
+OK   btc   coinbase-24h $45,145.43 2026-12-18 09:45 KST 기준 (24시간 변동)
+OK   eth   coinbase-24h $1,447.05 2026-12-18 09:45 KST 기준 (24시간 변동)
 -> prices/2026-12-18.json ok=12/28

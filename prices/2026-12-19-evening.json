@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "edition": "evening",
- "generatedAt": "2026-12-19T00:34:31+09:00",
+ "generatedAt": "2026-12-19T22:31:49+09:00",
  "ok": 12,
  "total": 28,
  "dashboard": [
@@ -32,9 +32,9 @@
        "name": "SPPE (독일 상장·유로)",
        "source": "Deutsche Börse",
        "url": "https://live.deutsche-boerse.com/en/etf/ie00byyw2v44",
-       "value": "17.30유로",
-       "change": "",
-       "period": "2026-12-17 종가"
+       "value": "17.64유로",
+       "change": "+0.00% (+0.00)",
+       "period": "2026-12-18 종가"
       },
       {
        "name": "QQQM · 나스닥100 (미국)",
@@ -347,17 +347,17 @@
      "rows": [
       {
        "name": "BTC · 비트코인 (USD)",
-       "value": "$44,985.06",
-       "change": "-2.09% (-961.62)",
-       "period": "2026-12-19 00:34 KST 기준 (24시간 변동)",
+       "value": "$47,144.87",
+       "change": "+6.49% (+2,873.65)",
+       "period": "2026-12-19 22:31 KST 기준 (24시간 변동)",
        "source": "Coinbase",
        "url": "https://www.coinbase.com/price/btc"
       },
       {
        "name": "ETH · 이더리움 (USD)",
-       "value": "$1,472.37",
-       "change": "-0.39% (-5.77)",
-       "period": "2026-12-19 00:34 KST 기준 (24시간 변동)",
+       "value": "$1,556.28",
+       "change": "+8.83% (+126.22)",
+       "period": "2026-12-19 22:31 KST 기준 (24시간 변동)",
        "source": "Coinbase",
        "url": "https://www.coinbase.com/price/eth"
       }

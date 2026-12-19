@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-19",
+  "edition": "evening",
+  "part": 2,
+  "generatedAt": "2026-12-19T15:12:00+09:00",
+  "sections": [
+    {
+      "id": "asia-pacific",
+      "part": "2. 권역별 뉴스",
+      "name": "1) 아시아-태평양",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "한미 정상회담 종료…트럼프 '무역적자·방위비' 압박에 주한미군 철수 거론, 이 대통령 '스스로 방어'",
+              "title_orig": "Trump floats U.S. troop withdrawal as he presses Lee on defense costs, trade deficit",
+              "summary": "아침 리포트에서 예정으로 전한 이재명 대통령과 트럼프 대통령의 마러라고 정상회담이 끝나 결과가 나왔다. 트럼프 대통령은 무역적자와 방위비 문제가 바로잡히지 않으면 주한미군이 떠날 수 있다고 압박했고, 이 대통령은 스스로 방어하겠다며 국방비를 장기적으로 국내총생산 대비 3.5%까지 늘리는 목표를 밝혔다. 핵추진잠수함 협의 가속 요청에 트럼프 대통령은 적절한 시기에 논의하겠다고 답했고, 청와대는 후속 실무협의를 내년 초 재개하는 방안을 추진하되 연료 공급을 위한 별도 한미 양자협정이 필요하다고 설명했다.",
+              "published": "2026-12-19",
+              "event_date": "2026-12-18",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Korea JoongAng Daily",
+                  "url": "https://www.koreajoongangdaily.com/korea/trump-floats-us-troop-withdrawal-as-he-presses-lee-on-defense-costs-trade-deficit/13031258",
+                  "title": "Trump floats U.S. troop withdrawal as he presses Lee on defense costs, trade deficit"
+                },
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10974699",
+                  "title": "Lee asks Trump to move faster on Seoul's nuclear submarine plans"
+                },
+                {
+                  "outlet": "아주경제",
+                  "url": "https://www.ajunews.com/view/20261219142411320",
+                  "title": "[한미정상회담] 내년 초 핵잠 실무협의 재개 추진…靑 \"양자협정도 필요\""
+                }
+              ]
+            },
+            {
+              "title_ko": "대만 입법원, 1인 1만 대만달러 지급용 2,357억 대만달러 조기 집행 승인",
+              "title_orig": "Legislature authorizes payout funds",
+              "summary": "아침 리포트에서 신속 표결 합의로 전한 전 국민 현금 지급안이 입법원에서 처리돼, 내년 일반예산안 가운데 2,357억 대만달러의 조기 집행이 찬성 45·반대 8·기권 40으로 승인됐다. 1인당 1만 대만달러 지급 재원으로, 라이칭더 총통은 음력 설(2월 6일) 전 지급을 위해 서두르라고 촉구했다. 행정원은 기술산업 성장에 따른 세수 증가로 충당한다고 밝혔고, 민진당은 국민당의 예산 선별 심사에 항의해 기권했다.",
+              "published": "2026-12-19",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Liberty Times",
+                  "url": "https://news.ltn.com.tw/news/focus/breakingnews/5677422",
+                  "title": "Legislature authorizes payout funds"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "지진으로 멈췄던 JR 홋카이도 하나사키선·센모선 운행 재개",
+              "title_orig": "地震の影響で運転見合わせていたJR北海道の花咲線と釧網線 運転再開",
+              "summary": "아침 리포트에서 전한 홋카이도 동쪽 해역 지진의 영향으로 19일 첫차부터 운행을 멈췄던 JR 홋카이도 하나사키선과 센모선(釧網線)이 오후 1시 반을 넘겨 운행을 재개했다. JR 홋카이도는 안전 확인을 위해 두 노선을 멈춘 것으로 NHK는 전했다.",
+              "published": "2026-12-19",
+              "event_date": "2026-12-18",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261219de94259",
+                  "title": "JR釧網線・花咲線 運転再開"
+                }
+              ]
+            },
+            {
+              "title_ko": "에히메 앞바다 추락 소형기, 사고 9일 만에 인양",
+              "title_orig": "愛媛県沖に墜落の小型機の機体 引き揚げられる",
+              "summary": "12월 11일 조종 훈련 중 에히메현 앞바다에 추락한 소형기가 사고 9일째인 19일 인양됐다. 제6관구 해상보안본부 발표로는 민간 인양업체가 오전 10시 20분경 기체를 부선 위로 올렸고 상세 상태는 확인 중이다. 데일리스포츠는 기체가 혼다항공 소속으로 오이타공항을 이륙해 이카타초 앞바다에 추락했으며 3명이 숨졌다고 전했고, 블랙박스 회수 여부는 아직 알려지지 않았다.",
+              "published": "2026-12-19",
+              "event_date": "2026-12-11",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261219de94228",
+                  "title": "愛媛県沖に墜落の小型機の機体 引き揚げられる"
+                },
+                {
+                  "outlet": "Daily Sports",
+                  "url": "https://www.daily.co.jp/society/national/2026/12/19/0021152020.shtml",
+                  "title": "愛媛沖墜落の小型機引き揚げ"
+                }
+              ]
+            },
+            {
+              "title_ko": "서울 서대문 빌라 담뱃불 화재, 심정지 이송됐던 20대 여성 끝내 숨져",
+              "title_orig": "서대문구 빌라 '담뱃불' 화재 피해자 20대 여성 사망",
+              "summary": "16일 새벽 서울 서대문구 남가좌동 빌라 2층에서 난 화재로 심정지 상태로 이송됐던 20대 여성이 병원 치료 중 숨졌다. 이 불로 거주민 7명이 중경상을 입었고, 맥박이 돌아온 다른 20대 여성 1명은 의식이 없는 상태다. 담배를 피우다 불을 냈다고 진술한 거주자에 대해 경찰은 중실화·중과실치상 혐의로 구속영장을 받아 두었으며, 사망에 따라 혐의를 중과실치사상으로 바꿔 검찰에 송치할 계획이다.",
+              "published": "2026-12-19",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "세계일보",
+                  "url": "https://www.segye.com/newsView/20261219503613",
+                  "title": "서대문구 빌라 '담뱃불' 화재 피해자 20대 여성 사망"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-east",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (1) 동유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-west",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (2) 서유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

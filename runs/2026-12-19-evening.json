@@ -36,6 +36,16 @@
     ]
   },
   "part4": {
-    "startedAt": "2026-12-19T16:46:00+09:00"
+    "status": "partial",
+    "startedAt": "2026-12-19T16:46:00+09:00",
+    "finishedAt": "2026-12-19T17:22:00+09:00",
+    "notes": [
+      "기준: Morning generatedAt 2026-12-19T06:05:46+09:00 이후. 토요일(한국 증시 휴장). 기술과학 보조 에이전트 1개(extended 25회) + 본 작업 extended 8회(미국 18일 마감·한국 주간 전망·구글 FTC 합의 교차·기업·Nature·Reuters), 합계 약 33회(상한 45). 새 기사 4건(기술과학), 업데이트 2건(미국 증시 18일 확정 종가, 마이크론·나이키 종가 마감). 헤드라인 8개는 evening part1~3 업데이트·새 기사 6건 + 본 단계 2건. 전체 새 기사 7건·업데이트 10건.",
+      "증시: 한국은 토요일 휴장이라 Morning의 12-18 마감값 유지(국고채 10년물 행은 Evening 범위 밖이라 제외). 미국은 Morning이 12-17 종가(18일 미반영)였으나 18일 확정 종가를 뉴스핌(12-19 06:25 KST)·The Company Chronicle(Yahoo Finance 자료, 12-18 4:50pm ET)에서 교차 확인해 교체. S&P·다우·나스닥은 두 출처 일치. 러셀 2000(2,687.17)·VIX(17.39)·10년물(4.98%)은 Company Chronicle 단독이며 변동폭은 Morning의 12-17 값과의 차이로 계산(러셀 +19.31, VIX -2.92; 뉴스핌 마켓 리포트는 10년물 4.979%로 12-17 기준이라 4.98%와 일치). 주말 시장 조사 생략 지침이나 기사 그룹용 마감 기사와 함께 확인된 값만 사용.",
+      "빈 그룹: 경제 헤드라인(새 소식 없음), 한국 주식시장(토요일 휴장; 이투데이 주간증시전망은 12-19 06:00 KST 게시로 Morning 기준 직전이라 제외). evening part1~3 에서 새 소식이 없던 권역 그룹은 스크립트가 빈 그룹으로 집계(직접 조사 안 함).",
+      "제외: 구글 FTC 10억 달러 합의(12-17 보도, Morning 이전; EFF 기사 요약에 배경 한 줄), Nature 3건(CO2 급증·아라비아 미지의 집단·유럽 연구비; 원문 client_error, 게시 시각 불명), AdvancedMD 오프라인(기준 이전·신뢰 매체 미확인), 스페이스X 스타십 이중 캐치(기준 이전, 20일 이후 발사 예정), Anthropic 주가 +12.8% 보도(swingfolio·techflowpost·블로그만, 확인 불가), 이투데이 12-19 06:00 주간 전망, TechCrunch EFF 기사(열리지 않아 링크 제외).",
+      "열리지 않은 주소(재시도 안 함): ceoeconomy.com(client_error), chron.com(robots), swingfolio.com(client_error), nature.com 3건(client_error), techcrunch AdvancedMD·EFF 기사(PROVENANCE_REQUIRED), space.com·science.org(client_error), bleepingcomputer 1건(SERVER_ERROR). 보조 에이전트 열람이 상한을 1회 초과함.",
+      "후속 권장: 20일 스타십 이중 캐치 재도전 결과, 21일 중국 LPR·콜롬비아 상하원 조정위·한국 12월 1~20일 수출(21일), 23일 미 11월 PCE, 한미 정상회담 후속(삼성 미국 투자 1,330억 달러 확인), 앤트로픽 주가 급등 보도 확인"
+    ]
   }
 }

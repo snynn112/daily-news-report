@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-19",
+  "edition": "evening",
+  "part": 1,
+  "generatedAt": "2026-12-19T14:41:00+09:00",
+  "sections": [
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "트럼프, 마러라고서 '시진핑과 대만 거의 논의 안 해'…중국 발표 논란에 직접 해명",
+              "title_orig": "Trump says Taiwan barely discussed at dinner with Xi, hopes for peace",
+              "summary": "아침 이후 트럼프 대통령이 18일(현지시간) 플로리다 마러라고에서 이재명 한국 대통령과 함께한 자리에서 기자들의 질문에 직접 답하며, 시진핑 주석과의 만찬에서 대만 문제는 \"거의 전혀\" 논의하지 않았다고 말했다. 그는 미국이 대만 지도자의 견해와 행동을 지지하지 않는다고 했다는 중국 외교부 설명이 사실이냐는 질문을 받고, 대만 얘기에는 시간을 거의 쓰지 않았다며 양안이 평화롭기를 바란다고 덧붙였다. 앞서 미 국무부 관리는 중국 측 설명이 부정확하다며 대만관계법 등 기존 정책에 변화가 없다고 밝힌 바 있다.",
+              "published": "2026-12-19",
+              "event_date": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "Focus Taiwan",
+                  "url": "https://focustaiwan.tw/politics/202612190005",
+                  "title": "Trump says Taiwan barely discussed at dinner with Xi, hopes for peace"
+                },
+                {
+                  "outlet": "The Tribune (ANI)",
+                  "url": "https://www.tribuneindia.com/news/usa-news/didnt-really-talk-about-taiwan-trump-downplays-beijings-readout-of-xi-dinner",
+                  "title": "\"Didn't really talk about Taiwan\": Trump downplays Beijing's readout of Xi dinner"
+                }
+              ],
+              "update": true
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": [
+    "기준: Morning generatedAt 2026-12-19T06:05:46+09:00 이후. 보조 에이전트 없음, extended 검색 8회(주말 상한 8회) 사용.",
+    "새 기사 0건, 업데이트 1건(중국 정치 및 외교: 트럼프 18일 마러라고 발언, Focus Taiwan 12-19 12:35 대만시간·Tribune/ANI 12-19 09:07 IST). 빈 그룹 7개."
+  ]
+}

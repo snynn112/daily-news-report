@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-19",
+  "edition": "evening",
+  "part": 3,
+  "generatedAt": "2026-12-19T15:30:07+09:00",
+  "sections": [
+    {
+      "id": "latam",
+      "part": "2. 권역별 뉴스",
+      "name": "5) 중남미",
+      "note": "",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "note": "",
+          "items": [
+            {
+              "title_ko": "콜롬비아 하원, 세제개편·재정구조조정 법안 가결…상·하원 조정위 거쳐 21일 최종 처리 전망",
+              "title_orig": "¡Habemus tributaria! Cámara de Representantes aprobó la iniciativa",
+              "summary": "아침 리포트에서 하원 최종 처리 중이라고 전한 세제개편안(재정구조조정법)이 18일 밤 10시간 넘는 토론 끝에 하원 본회의를 과반 찬성으로 통과했다. 상원과 하원이 통과시킨 문안이 달라 조정위원회를 거쳐야 하며, 임시회기 마지막 날인 21일 월요일 조정이 열릴 것으로 보도됐다. 정부 조정 규모는 10월 발의 때 약 90조 페소에서 토론을 거치며 60조 페소 아래로 줄었고, 야당 역사협약은 절차를 문제 삼아 소송하겠다고 밝혔다.",
+              "published": "2026-12-19",
+              "event_date": "2026-12-18",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "El Colombiano",
+                  "url": "https://www.elcolombiano.com/negocios/camara-representantes-aprobo-reforma-fiscal-DG45074799",
+                  "title": "¡Habemus tributaria! Cámara de Representantes aprobó la iniciativa"
+                },
+                {
+                  "outlet": "Minuto30",
+                  "url": "https://www.minuto30.com/camara-aprobo-reforma-tributaria-conciliacion-21-diciembre/2465229/",
+                  "title": "Cámara aprobó la reforma tributaria y ahora viene la conciliación del lunes 21"
+                }
+              ]
+            },
+            {
+              "title_ko": "미 국방부 고위급, 쿠바 군사작전 계획 점검 회의…트럼프 \"쿠바 국민이 정권 무너뜨릴 수밖에\"",
+              "title_orig": "Pentagon ramps up military planning for potential operation targeting Cuba: US officials",
+              "summary": "쿠바 방어 강화 주장에 이어, 18일 밤 ABC뉴스는 이번 주 국방부 고위 당국자들이 쿠바를 겨냥한 작전 계획을 검토하는 회의를 열었다고 미국 당국자들을 인용해 전했다. 한 당국자는 임박한 행동의 신호는 아니라고 했고, 다른 미국 당국자는 외교적 해법도 가능하며 어느 정도 진전이 있었다고 말했다. 트럼프 대통령은 쿠바 국민이 정권을 무너뜨릴 수밖에 없을 것이라고 했고, 쿠바 외무장관은 미국의 지속적 침략을 비난하면서도 대화할 준비가 돼 있다고 밝혔다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-18",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "ABC News",
+                  "url": "https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930",
+                  "title": "Pentagon ramps up military planning for potential operation targeting Cuba: US officials"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "경제",
+          "note": "",
+          "items": [
+            {
+              "title_ko": "칠레 카스트 대통령, 개각과 함께 고용위기 대책 발표…청년 고용보조금 최대 5억 5천만 달러·아동 특별수당",
+              "title_orig": "Una a una: El detalle de las medidas anunciadas por el Presidente Kast para enfrentar la crisis de empleo",
+              "summary": "네 번째 개각을 전한 아침 리포트 이후, 카스트 대통령이 개각과 함께 고용위기 대응책을 내놨다. 청년층 중심 고용보조금에 최대 5억 5천만 달러를 더 투입하고, 기존 '칠레 데스페하'(Chile Despega) 계획의 13억 달러·보조금 10만 자리에 추가 재원을 얹는다. 사회등록부 하위 80% 가구의 0~13세 아동에게 1인당 5만 페소(부모가 6개월 넘게 실직이면 10만 페소)를 주는 특별수당은 의회 법안이 필요하며, 실업률은 약 10%로 전해졌다.",
+              "published": "2026-12-19",
+              "event_date": "2026-12-18",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "T13",
+                  "url": "https://www.t13.cl/noticia/nacional/detalle-medidas-anunciadas-presidente-kast-enfrentar-crisis-empleo-19-12-2026",
+                  "title": "Una a una: El detalle de las medidas anunciadas por el Presidente Kast para enfrentar la crisis de empleo"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "사회 및 문화",
+          "note": "",
+          "items": []
+        },
+        {
+          "name": "사건사고",
+          "note": "",
+          "items": []
+        }
+      ]
+    },
+    {
+      "id": "middle-east",
+      "part": "2. 권역별 뉴스",
+      "name": "6) 중동",
+      "note": "",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "note": "",
+          "items": [
+            {
+              "title_ko": "이스라엘 아이젠코트 정부, 하마스에 무장해제 시한 4개월 부여 구상…불응 시 가자시티 재점령 포함 대규모 작전",
+              "title_orig": "Eisenkot said planing to give Hamas 4 months to disarm or risk renewed Israeli campaign in Gaza",
+              "summary": "이스라엘 12채널은 아이젠코트 정부가 평화위원회의 무장해제 계획을 하마스가 이행하도록 4개월의 시한을 줄 계획이라고 보도했다. 시한 안에 이행하지 않으면 가자시티 재점령까지 포함할 수 있는 대규모 군사작전에 나서는 방안이며, 리베르만 국방장관이 군에 관련 계획 준비를 지시했지만 계획은 이미 존재했다고 전해졌다. 아이젠코트 총리는 하마스가 자발적으로 무장해제하리라 기대하지 않는다고 했고, 이스라엘은 목요일 서명된 합의로 이집트에서 가자 신규 경찰 훈련을 시작한다.",
+              "published": "2026-12-19",
+              "event_date": "2026-12-19",
+              "links": [
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/eisenkot-said-planing-to-give-hamas-4-months-to-disarm-or-risk-renewed-israeli-campaign-in-gaza",
+                  "title": "Eisenkot said planing to give Hamas 4 months to disarm or risk renewed Israeli campaign in Gaza"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "경제",
+          "note": "",
+          "items": []
+        },
+        {
+          "name": "사회 및 문화",
+          "note": "",
+          "items": []
+        },
+        {
+          "name": "사건사고",
+          "note": "",
+          "items": [
+            {
+              "title_ko": "호르무즈 상선 공격 AFP 집계 최소 200건…혁명수비대 \"목요일 유조선 4척 기뢰로 폭발\" 주장",
+              "title_orig": "US-Iran war: Strait of Hormuz tensions rise as tanker attacks fuel regional concerns",
+              "summary": "아침 리포트가 전한 호르무즈 유조선 피격 이후, 이란 혁명수비대는 목요일 유조선 4척이 기뢰에 부딪혀 폭발했다고 밝혔지만 독립적으로 확인되지는 않았다. AFP 집계로 호르무즈 일대 상선 공격은 전쟁 발발 이후 최소 200건에 이르렀고, 이란은 자국 해군의 기뢰 부설 장면이라는 영상을 공개했다. 미국은 이란 항구 봉쇄를 이어가고 있으며 브렌트유는 금요일 초반 배럴당 약 89.5달러였다.",
+              "published": "2026-12-19",
+              "event_date": "2026-12-18",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071",
+                  "title": "US-Iran war: Strait of Hormuz tensions rise as tanker attacks fuel regional concerns"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "africa",
+      "part": "2. 권역별 뉴스",
+      "name": "7) 아프리카",
+      "note": "",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "note": "",
+          "items": []
+        },
+        {
+          "name": "경제",
+          "note": "",
+          "items": []
+        },
+        {
+          "name": "사회 및 문화",
+          "note": "",
+          "items": []
+        },
+        {
+          "name": "사건사고",
+          "note": "",
+          "items": []
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "기준: Morning generatedAt 2026-12-19T06:05:46+09:00 이후. 보조 에이전트 없음, extended 검색 20회(주말 상한 20회) 사용. 새 기사 1건, 업데이트 4건, 빈 그룹 8개.",
+    "중남미: 정치 및 외교 업데이트 2건(콜롬비아 하원 가결 — El Colombiano 12-18 22:21 COT·Minuto30 12-19 00:40, 표 수는 El Tiempo 라이브(Morning과 같은 주소)에서만 확인돼 요약에 쓰지 않음; 쿠바 국방부 작전 계획 점검 — ABC News 12-18 22:20 ET), 경제 업데이트 1건(칠레 고용대책 — T13 12-19 02:00 CLT, 개각 기사에 이은 후속). 사회 및 문화·사건사고는 Morning 이후 신뢰 매체 새 소식 확인 못 해 비움. 제외: 베네수엘라 선거 시점 관련 검색 결과는 10월·Morning 이전 기사뿐; 멕시코 대통령 연말 아침회견 중단 안내(경미); 브라질 의회 연장 표결(Morning 항목과 같은 사건, 새 사실 없음); 칠레 방화 소방대원 7명 징역 38년(afreeque 집계 한 줄, 원문 미확인).",
+    "중동: 정치 및 외교 새 기사 1건(이스라엘 12채널 보도 — Times of Israel 12-19 01:58 현지), 사건사고 업데이트 1건(호르무즈 — Gulf News 12-19 00:04 UTC 갱신; 이란 측 주장은 미검증 표기). 경제·사회 및 문화 비움. 제외: 리베르만-믈라데노프 회동 결과(결과 보도 확인 못 함), 이집트 가자 경찰 훈련 합의(Breitbart·Liberty One 재게재만 확인, 12-18 현지; 4개월 시한 기사 요약에 한 줄 반영), 하레디 시위 폭동(12-17~18 기사, Morning 항목과 같은 사건), 후티 자잔 발전소 공격(Morning 항목과 같은 사건), 레바논 이스라엘 공습(12-15 기사), UAE 외교장관-이스라엘 외교장관 회담 보도는 UAE Vartha 단독이고 내용이 어긋나(사이드바에 아이젠코트 총리, 기사에 라피드) 제외.",
+    "아프리카: 4개 그룹 모두 Morning 이후 새 소식을 신뢰 매체에서 확인하지 못해 비움. 제외: 수단군 드론 다르푸르 RSF 캠프 160명 사망(AP, 12-17 — Morning 이전), 수단-에티오피아 국경 증강 관련 G7 성명·UN 평화유지 수장 방문(12-17~18, Morning 항목과 같은 사건), 코트디부아르 PDCI 항소(Morning 항목과 같은 사건), 나이지리아 예산 서명(12-16~17), 케냐 법원 미국 보건협정 위헌(12-08), 에티오피아 불참 동아프리카 상비군 정상회의(Addis Standard 열리지 않음, 날짜 미확인).",
+    "열리지 않은 주소(재시도 안 함): addisstandard.com(client_error), straits.live(client_error). 후속 권장: 콜롬비아 12-21 상하원 조정위 최종 처리, 이스라엘 아이젠코트 방미(20일 주간)·리베르만-블레어 회동, 호르무즈 미국 봉쇄 후속, 수단-에티오피아 국경 동향."
+  ]
+}

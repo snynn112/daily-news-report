@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-20",
+  "edition": "evening",
+  "part": 1,
+  "generatedAt": "2026-12-20T14:50:00+09:00",
+  "sections": [
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "상원, 토요일 설리번 판사 인준 51-45…FISA 702 연장안은 60표 벽에 막혀",
+              "title_orig": "Senate Confirms Texas Judge in Saturday Session While FISA Extension Hits 60-Vote Wall",
+              "summary": "아침 이후 보도에 따르면 상원은 토요일(12월 19일) 회기에서 전 텍사스주 대법관 제임스 설리번을 연방 서부텍사스 지방법원 판사로 51대 45로 인준했다. 금요일 밤에는 설리번·노스캐롤라이나 지명자·행정부 지명자 103명 일괄 결의안의 토론종결을 51대 44로 가결했고, 일괄안 토론 시한은 일요일 오전 8시(동부시간)에 끝난다. 하원이 통과시킨 FISA 702 6개월 연장안은 상원에서 60표가 필요한데 툰 원내대표의 토론종결 신청이 대기 순번 열 번째에 있고, 마이크 리 의원은 영장 요건이 없으면 막겠다고 밝혔다.",
+              "published": "2026-12-20",
+              "event_date": "2026-12-19",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Latin Times",
+                  "url": "https://latintimes.com/senate-confirms-texas-judge-saturday-session-while-fisa-extension-hits-60-vote-wall-603137",
+                  "title": "Senate Confirms Texas Judge in Saturday Session While FISA Extension Hits 60-Vote Wall"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

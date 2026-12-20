@@ -1,0 +1,925 @@
+{
+  "date": "2026-12-21",
+  "part": 4,
+  "generatedAt": "2026-12-21T06:06:40+09:00",
+  "sections": [
+    {
+      "id": "headline",
+      "part": "1. 헤드라인",
+      "name": "헤드라인",
+      "groups": [
+        {
+          "name": "오늘의 헤드라인",
+          "items": [
+            {
+              "title_ko": "상원, 올해 회기 마감…국방수권법(NDAA) 진행 동의안 56-42 부결, FISA 702 연장안 73-25 통과",
+              "title_orig": "US Senate blocks defence policy bill, approves FISA renewal",
+              "summary": "상원은 20일 1조 1,500억 달러 규모 NDAA의 심의 진행 동의안을 56-42로 부결시켰다. 필요한 60표에 4표가 모자랐고 연말 전 재표결 여부는 불분명하다. 같은 날 정보당국의 해외 감시 권한을 정한 FISA 702조 재승인안은 73-25로 통과했는데, 하원은 직전 주에 이미 처리했다. 민주당은 이란전의 비용·기간에 반발하고 있으며, 공화당 지도부는 민주당이 다수가 되는 1월 3일 전 처리를 원했다. 대학스포츠 보호법도 이번 회기에 통과해 트럼프에게 넘어갔다고 전해졌다.",
+              "published": "2026-12-20",
+              "event_date": "2026-12-20",
+              "figure": "NDAA 동의안 56-42(60표 필요), FISA 702 73-25",
+              "source": "미 상원 표결",
+              "links": [
+                {
+                  "outlet": "Free Malaysia Today",
+                  "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/us-senate-blocks-defence-policy-bill-approves-fisa-renewal",
+                  "title": "US Senate blocks defence policy bill, approves FISA renewal"
+                },
+                {
+                  "outlet": "NewsNation",
+                  "url": "https://www.newsnationnow.com/politics/senate-passes-bill-and-authorizes-fisa/",
+                  "title": "Protect College Sports Act heads to Trump's desk, Senate passes FISA but fails to pass NDAA"
+                }
+              ]
+            },
+            {
+              "title_ko": "미국, 이란 석유·석유화학 거래에 신규 제재…호르무즈 항행 보장 8개국 외교장관 촉구",
+              "title_orig": "Middle East war: New US sanctions on Iran, Saudi energy attacks and Hormuz security talks",
+              "summary": "미국은 12월 18일 이란의 석유·석유화학 거래를 겨냥한 신규 제재를 발표했다. 같은 날 베를린에서 프랑스·영국·이탈리아·이집트·파키스탄·사우디·튀르키예·독일 외교장관이 호르무즈와 밥엘만데브 해협의 항행 보장을 촉구했으며 2027년 초 이집트에서 다시 만나기로 했다. 후티는 19일 사우디 지잔 지역 발전소 3곳을 타격했다고 주장했고, 연합군은 변전소 한 곳의 피격을 확인했다.",
+              "published": "2026-12-20",
+              "event_date": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300",
+                  "title": "Middle East war: New US sanctions on Iran, Saudi energy attacks and Hormuz security talks"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘, 아이젠코트 정부 출범 후 최대 시위… 네타냐후 \"정부 무너뜨려야\"",
+              "title_orig": "Dozens injured at Israel's biggest protest yet against new government",
+              "summary": "19일 밤 텔아비브에서 AFP 추산 7천~8천 명이 모인 시위가 벌어져 시위대가 고속도로를 막고 경찰이 물대포와 섬광탄을 썼다. 알자지라는 경찰 43명 부상·45명 체포를 전했으나 보도별 집계가 엇갈린다. 야당 대표 네타냐후는 현장 근처에서 정부를 무너뜨려야 한다며 다음 토요일 집회를 촉구했고, 아이젠코트 총리는 폭력에 엄정 대응하겠다고 했다.",
+              "published": "2026-12-20",
+              "event_date": "2026-12-19",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+                  "title": "Dozens injured at Israel's biggest protest yet against new government"
+                },
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2026-12-20/netanyahu-calls-for-toppling-of-israel-eisenkot-government/107521010",
+                  "title": "Netanyahu calls for toppling of Eisenkot government as violent Israeli protests reignite"
+                }
+              ]
+            },
+            {
+              "title_ko": "국회 멈춘 조희대 대법원장 탄핵 정국… 민주당 22·29일 본회의, 국힘 필리버스터 검토",
+              "title_orig": "조희대 탄핵 정국에…필리버스터 예고한 野",
+              "summary": "더불어민주당은 연말에 효력이 끝나는 기업구조조정촉진법(2030년 12월 26일까지 연장 추진)·예금자보호법·청년고용촉진특별법 연장안과 청해·안대부대 파병 연장 동의안을 처리하기 위해 22일과 29일 본회의를 열 계획이다. 국민의힘은 민주당이 단독으로 처리하면 모든 안건에 필리버스터를 거는 방안을 검토하며 21일 의원총회에서 대응을 정한다. 한편 조 대법원장 측은 '탄핵소추권 남용'을 이유로 각하를 요구하는 답변서를 21일 내고, 국회 측은 대리인 9명을 꾸렸으며 헌재의 첫 변론준비기일은 29일이다.",
+              "published": "2026-12-20",
+              "event_date": "2026-12-20",
+              "links": [
+                {
+                  "outlet": "한국경제",
+                  "url": "https://hankyung.com/article/202612201031i",
+                  "title": "조희대 탄핵 정국에…필리버스터 예고한 野"
+                },
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://fnnews.com/news/202612202248433862",
+                  "title": "조희대 측, '탄핵소추권 남용' 담은 답변서 21일 제출…국회도 9명 대리인단 맞불"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본 새 안보3문서에 중국 외교부 \"전수방위 심각 이탈\" 반발",
+              "title_orig": "日本政府通过新版\"安保三文件\"，中国外交部回应",
+              "summary": "일본 정부가 12월 18일 국가안보전략·국가방위전략·방위력정비계획 등 안보 3문서 개정안을 각의에서 결정하자, 중국 외교부는 전수방위에서 심각하게 벗어났고 국제 의무와 전후 국제질서, 지역 평화를 심각하게 해친다고 비판했다. 알자지라에 따르면 일본의 5년 방위 계획은 66조 3천억 엔 규모이고 2031년까지 방위 관련 경비를 GDP의 3%로 높이는 목표가 담겼다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "界面新闻",
+                  "url": "https://www.jiemian.com/article/15465343.html",
+                  "title": "日本政府通过新版\"安保三文件\"，中国外交部回应"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy",
+                  "title": "Drones, arms exports: What's in Japan's new national security strategy?"
+                }
+              ]
+            },
+            {
+              "title_ko": "우크라이나 EU 가입협상 마지막 2개 클러스터 개시… 몰도바와의 연계 방침 포기",
+              "title_orig": "Ukraine U-turn as Europe minister Chentsov embraces decoupling EU membership bid from Moldova",
+              "summary": "우크라이나의 유럽통합 담당 부총리 첸초프는 18일 브뤼셀에서 몰도바와 묶어 가입을 추진하던 방식을 더 고집하지 않겠다고 밝혀 기존 입장에서 선회했다. 같은 날 두 나라의 마지막 2개 협상 클러스터가 개시됐다. 앞서 폴란드 총리 투스크는 정상회의를 앞두고 가입에 반대해 온 헝가리·슬로바키아를 설득하겠다고 했다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "The Kyiv Independent",
+                  "url": "https://kyivindependent.com/ukraine-u-turn-as-europe-minister-chentsov-embraces-decoupling-eu-membership-bid-from-moldova/",
+                  "title": "Ukraine U-turn as Europe minister Chentsov embraces decoupling EU membership bid from Moldova"
+                }
+              ]
+            },
+            {
+              "title_ko": "이란 유조선 공격에도 호르무즈 통과 물량 회복 못 해…유가 시장의 두 차례 오판",
+              "title_orig": "What Oil Markets Got Wrong Twice About Hormuz In 2026",
+              "summary": "브렌트유는 12월 17일 주간 마감 기준 90달러를 웃돌았고, 이란은 하루 동안 최소 8척의 유조선을 공격한 것으로 전해졌다. IEA 집계로 11월 호르무즈 통과 물량은 하루 1,180만 배럴로 개전 전 약 2,000만 배럴에 크게 못 미친다. 아시아 정유사들은 2027년 계약에 공급 차질 시 위약금 없는 취소 조항을 요구하고 있으며, IEA는 내년에도 하루 약 250만 배럴의 공급 과잉을 내다본다(기고자 분석).",
+              "published": "2026-12-20",
+              "figure": "호르무즈 통과 1,180만 배럴/일(11월, IEA)",
+              "source": "IEA",
+              "links": [
+                {
+                  "outlet": "Forbes",
+                  "url": "https://forbes.com/sites/guneyyildiz/2026/12/20/what-oil-markets-got-wrong-twice-about-hormuz-in-2026",
+                  "title": "What Oil Markets Got Wrong Twice About Hormuz In 2026"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "economy",
+      "part": "3. 경제",
+      "name": "경제",
+      "dashboard": [
+        {
+          "id": "kr",
+          "name": "한국",
+          "en": "KOREA",
+          "tables": [
+            {
+              "name": "주요 거시경제 지표",
+              "rows": [
+                {
+                  "name": "기준금리",
+                  "value": "3.25%",
+                  "change": "전회 3.00% (0.25%p 인상)",
+                  "period": "2026-11-26 금통위",
+                  "source": "한국은행 금융통화위원회 (비즈워치 보도)",
+                  "url": "https://news.bizwatch.co.kr/article/finance/2026/11/26/0017"
+                },
+                {
+                  "name": "소비자물가 상승률(전년동월비)",
+                  "value": "2.7%",
+                  "change": "전월 2.8% (전월비 -0.3%)",
+                  "period": "2026년 11월 (12/2 발표)",
+                  "source": "국가데이터처 (헤럴드경제 보도)",
+                  "url": "https://biz.heraldcorp.com/article/10956157"
+                },
+                {
+                  "name": "근원물가 상승률(식료품·에너지 제외, 전년동월비)",
+                  "value": "2.9%",
+                  "change": "전월 2.8%",
+                  "period": "2026년 11월 (12/2 발표)",
+                  "source": "국가데이터처 (헤럴드경제 보도)",
+                  "url": "https://biz.heraldcorp.com/article/10956157"
+                },
+                {
+                  "name": "실질GDP 성장률(전기비)",
+                  "value": "+1.1%",
+                  "change": "전기(2분기) +0.6%, 속보치 +1.0%",
+                  "period": "2026년 3분기 잠정 (12/9 발표)",
+                  "source": "한국은행 (비즈니스포스트 보도)",
+                  "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454035"
+                },
+                {
+                  "name": "실업률(원계수)",
+                  "value": "2.0%",
+                  "change": "전년 동월 대비 -0.2%p (실업자 60.7만 명)",
+                  "period": "2026년 11월 (12/16 발표)",
+                  "source": "국가데이터처 (헤럴드경제 보도)",
+                  "url": "https://biz.heraldcorp.com/article/10970677"
+                },
+                {
+                  "name": "취업자 수(전년동월 대비 증감)",
+                  "value": "+9.4만 명",
+                  "change": "총 2,913.9만 명; 전월(10월) +13.9만 명",
+                  "period": "2026년 11월 (12/16 발표)",
+                  "source": "국가데이터처 (헤럴드경제 보도)",
+                  "url": "https://biz.heraldcorp.com/article/10970677"
+                },
+                {
+                  "name": "고용률(15세 이상)",
+                  "value": "63.2%",
+                  "change": "전년 동월 대비 -0.2%p (15~64세 70.5%)",
+                  "period": "2026년 11월 (12/16 발표)",
+                  "source": "국가데이터처 (헤럴드경제 보도)",
+                  "url": "https://biz.heraldcorp.com/article/10970677"
+                },
+                {
+                  "name": "청년층(15~29세) 고용률",
+                  "value": "43.2%",
+                  "change": "청년 취업자 14.6만 명 감소 (49개월 연속 감소)",
+                  "period": "2026년 11월 (12/16 발표)",
+                  "source": "국가데이터처 (뉴스1 보도)",
+                  "url": "https://www.news1.kr/economy/trend/6388168"
+                },
+                {
+                  "name": "수출액",
+                  "value": "1,216.4억$",
+                  "change": "전년 동월 대비 +100.2% (월간 사상 최대)",
+                  "period": "2026년 11월 (12/1 발표)",
+                  "source": "산업통상부 (서울경제 보도)",
+                  "url": "https://m.sedaily.com/article/20120995"
+                },
+                {
+                  "name": "무역수지",
+                  "value": "+486.1억$",
+                  "change": "수입 730.3억$ (+42.4%)",
+                  "period": "2026년 11월 (12/1 발표)",
+                  "source": "산업통상부 (뉴에라코리아 보도)",
+                  "url": "https://newerakorea.com/news/2026/12/motir-c31880d5bb9882a3"
+                },
+                {
+                  "name": "반도체 수출액",
+                  "value": "629.8억$",
+                  "change": "전년 동월 대비 +264.9% (단월 최고)",
+                  "period": "2026년 11월 (12/1 발표)",
+                  "source": "산업통상부 (뉴에라코리아 보도)",
+                  "url": "https://newerakorea.com/news/2026/12/motir-c31880d5bb9882a3"
+                },
+                {
+                  "name": "경상수지",
+                  "value": "+503.6억$",
+                  "change": "전월 +614.6억$",
+                  "period": "2026년 10월 (12/8 발표)",
+                  "source": "한국은행 (헤럴드경제 보도)",
+                  "url": "https://biz.heraldcorp.com/article/10961926"
+                }
+              ]
+            },
+            {
+              "name": "주식시장·환율",
+              "rows": [
+                {
+                  "name": "코스피",
+                  "value": "5,150.48",
+                  "change": "-0.06% (-3.18)",
+                  "period": "2026-12-18 종가",
+                  "source": "한국거래소 (뉴스1 보도)",
+                  "url": "https://www.news1.kr/finance/market-exr/6391830"
+                },
+                {
+                  "name": "코스닥",
+                  "value": "746.92",
+                  "change": "+0.47% (+3.46)",
+                  "period": "2026-12-18 종가",
+                  "source": "한국거래소 (뉴스1 보도)",
+                  "url": "https://www.news1.kr/finance/market-exr/6391830"
+                },
+                {
+                  "name": "원/달러 환율",
+                  "value": "1,338.1원",
+                  "change": "-6.7원 (전일 1,344.8원)",
+                  "period": "2026-12-18 15:30 종가",
+                  "source": "서울외환시장 (뉴스1 보도)",
+                  "url": "https://www.news1.kr/finance/market-exr/6391832"
+                }
+              ]
+            },
+            {
+              "name": "국내 유가",
+              "rows": [
+                {
+                  "name": "전국 평균 휘발유 판매가격",
+                  "value": "1,833.5원/L",
+                  "change": "전주 대비 -18.7원 (31주 연속 하락)",
+                  "period": "2026년 12월 3주차(12/13~17) 주간 평균",
+                  "source": "한국석유공사 오피넷 (파이낸셜뉴스 보도)",
+                  "url": "https://fnnews.com/news/202612191553298555"
+                },
+                {
+                  "name": "전국 평균 경유 판매가격",
+                  "value": "1,824.2원/L",
+                  "change": "전주 대비 -15.9원",
+                  "period": "2026년 12월 3주차(12/13~17) 주간 평균",
+                  "source": "한국석유공사 오피넷 (파이낸셜뉴스 보도)",
+                  "url": "https://fnnews.com/news/202612191553298555"
+                },
+                {
+                  "name": "석유 최고가격(13차) 휘발유 상한",
+                  "value": "1,724원/L",
+                  "change": "-60원 (12차 대비)",
+                  "period": "2026-12-12 0시부터 2주간 적용",
+                  "source": "산업통상부 (세계일보 보도)",
+                  "url": "https://www.segye.com/newsView/20261219503114"
+                },
+                {
+                  "name": "석유 최고가격(13차) 경유 상한",
+                  "value": "1,713원/L",
+                  "change": "-60원 (12차 대비)",
+                  "period": "2026-12-12 0시부터 2주간 적용",
+                  "source": "산업통상부 (세계일보 보도)",
+                  "url": "https://www.segye.com/newsView/20261219503114"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us",
+          "name": "미국",
+          "en": "UNITED STATES",
+          "tables": [
+            {
+              "name": "주요 거시경제 지표",
+              "rows": [
+                {
+                  "name": "연방기금금리 목표 범위",
+                  "value": "4.00~4.25%",
+                  "change": "0.25%p 인상 (전 3.75~4.00%, 12대0 만장일치)",
+                  "period": "2026-12-09 FOMC",
+                  "source": "연방준비제도 (Business Upturn 보도)",
+                  "url": "https://businessupturn.com/finance/economy/fed-raises-rates-by-25-basis-points-to-4-00-to-4-25-in-unanimous-12-0-vote-saying-inflation-remains-elevated/"
+                },
+                {
+                  "name": "소비자물가지수(CPI, 전년동월비)",
+                  "value": "3.7%",
+                  "change": "전월비 -0.1%",
+                  "period": "2026년 11월 (12/10 발표)",
+                  "source": "미 노동통계국(BLS)",
+                  "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+                },
+                {
+                  "name": "근원 CPI(식품·에너지 제외, 전년동월비)",
+                  "value": "2.9%",
+                  "change": "전월비 +0.2%",
+                  "period": "2026년 11월 (12/10 발표)",
+                  "source": "미 노동통계국(BLS)",
+                  "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+                },
+                {
+                  "name": "근원 PCE 물가(전년동월비)",
+                  "value": "3.3%",
+                  "change": "전월비 +0.3% (헤드라인 PCE 3.8%)",
+                  "period": "2026년 10월 (11/25 발표; 11월분은 12/23 예정)",
+                  "source": "미 상무부 경제분석국(BEA)",
+                  "url": "https://www.bea.gov/sites/default/files/2026-11/pi1026.pdf"
+                },
+                {
+                  "name": "실질 GDP 성장률(전기비 연율)",
+                  "value": "+4.3%",
+                  "change": "속보치 +3.4%에서 상향",
+                  "period": "2026년 3분기 (2차 추정, 11/25 발표; 3차 추정 12/23 예정)",
+                  "source": "미 경제분석국(BEA)",
+                  "url": "https://www.bea.gov/sites/default/files/2026-11/gdp3q26-2nd.pdf"
+                },
+                {
+                  "name": "실업률",
+                  "value": "4.0%",
+                  "change": "BLS 표현: 전월 대비 변화 미미",
+                  "period": "2026년 11월 (12/4 발표)",
+                  "source": "미 노동통계국(BLS)",
+                  "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+                },
+                {
+                  "name": "비농업 고용 증감",
+                  "value": "-0.6만 명",
+                  "change": "10월 +14.4만 명 (기존 +16.5만 명에서 하향 수정)",
+                  "period": "2026년 11월 (12/4 발표)",
+                  "source": "미 노동통계국(BLS)",
+                  "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+                },
+                {
+                  "name": "시간당 평균임금",
+                  "value": "$38.10",
+                  "change": "전월비 +0.2% (+8센트), 전년동월비 +3.0%",
+                  "period": "2026년 11월 (12/4 발표)",
+                  "source": "미 노동통계국(BLS)",
+                  "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+                },
+                {
+                  "name": "미시간대 소비자심리지수",
+                  "value": "56.4",
+                  "change": "예비치 55.7, 11월 51.5 (1년 기대인플레이션 3.5%)",
+                  "period": "2026년 12월 확정치 (12/18 발표)",
+                  "source": "미시간대 (KB Think 보도)",
+                  "url": "https://kbthink.com/news-list/view.html?newsId=20261219001409335"
+                }
+              ]
+            },
+            {
+              "name": "주식시장",
+              "rows": [
+                {
+                  "name": "S&P 500",
+                  "value": "7,301.33",
+                  "change": "+1.46% (+104.73)",
+                  "period": "2026-12-18 종가",
+                  "source": "S&P Dow Jones Indices (뉴스핌 보도)",
+                  "url": "https://www.newspim.com/news/view/20261219000025"
+                },
+                {
+                  "name": "다우존스 산업평균",
+                  "value": "49,574.63",
+                  "change": "+1.23% (+600.84)",
+                  "period": "2026-12-18 종가",
+                  "source": "뉴욕증권거래소 (뉴스핌 보도)",
+                  "url": "https://www.newspim.com/news/view/20261219000025"
+                },
+                {
+                  "name": "나스닥 종합",
+                  "value": "24,888.18",
+                  "change": "+1.92% (+468.00)",
+                  "period": "2026-12-18 종가",
+                  "source": "나스닥 (뉴스핌 보도)",
+                  "url": "https://www.newspim.com/news/view/20261219000025"
+                },
+                {
+                  "name": "러셀 2000",
+                  "value": "2,687.17",
+                  "change": "+0.72% (+19.31)",
+                  "period": "2026-12-18 종가",
+                  "source": "FTSE Russell (CEO Economy 보도)",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
+                },
+                {
+                  "name": "VIX(변동성지수)",
+                  "value": "17.39",
+                  "change": "-14.67% (-2.99)",
+                  "period": "2026-12-18 종가",
+                  "source": "Cboe (CEO Economy 보도)",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
+                },
+                {
+                  "name": "미 국채 10년물 금리",
+                  "value": "4.98%",
+                  "change": "-1bp (12-17 4.99%)",
+                  "period": "2026-12-18 마감",
+                  "source": "미 재무부 (CEO Economy 보도)",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "name": "세계",
+          "en": "WORLD",
+          "tables": [
+            {
+              "name": "주요 거시경제 지표",
+              "rows": [
+                {
+                  "name": "유로존 소비자물가(HICP, 전년동월비)",
+                  "value": "3.7%",
+                  "change": "전월보다 둔화 (유로스타트 발표 제목 기준)",
+                  "period": "2026년 11월 (12/17 최종치 발표)",
+                  "source": "유로스타트",
+                  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap"
+                },
+                {
+                  "name": "ECB 예금금리",
+                  "value": "2.75%",
+                  "change": "+0.25%p 인상 (전 2.50%, 12/23 적용)",
+                  "period": "2026-12-17 통화정책회의",
+                  "source": "유럽중앙은행 (FAM타임스 보도)",
+                  "url": "https://www.famtimes.co.kr/news/articleView.html?idxno=707050"
+                },
+                {
+                  "name": "영란은행 기준금리(Bank Rate)",
+                  "value": "4.00%",
+                  "change": "동결 (5대4, 4명은 0.25%p 인상 주장)",
+                  "period": "2026-12-17 통화정책위원회(MPC)",
+                  "source": "영란은행 (FAM타임스 보도)",
+                  "url": "https://www.famtimes.co.kr/news/articleView.html?idxno=707050"
+                },
+                {
+                  "name": "영국 소비자물가(CPI, 전년동월비)",
+                  "value": "3.6%",
+                  "change": "전월 3.6%, 근원 2.8%",
+                  "period": "2026년 11월 (12/16 발표)",
+                  "source": "영국 통계청(ONS) (MoneyWeek 보도)",
+                  "url": "https://moneyweek.com/economy/news/live/inflation-cpi-november-2026-report"
+                },
+                {
+                  "name": "중국 산업생산(전년동월비)",
+                  "value": "+4.6%",
+                  "change": "10월 +4.8%, 블룸버그 예상 +5%",
+                  "period": "2026년 11월 (12/15 발표)",
+                  "source": "중국 국가통계국 (AFP 보도, Free Malaysia Today 게재)",
+                  "url": "https://www.freemalaysiatoday.com/category/business/2026/12/15/china-retail-industrial-figures-miss-forecasts-in-november"
+                },
+                {
+                  "name": "중국 소매판매(전년동월비)",
+                  "value": "+0.5%",
+                  "change": "블룸버그 예상 +0.8%",
+                  "period": "2026년 11월 (12/15 발표)",
+                  "source": "중국 국가통계국 (AFP 보도, Free Malaysia Today 게재)",
+                  "url": "https://www.freemalaysiatoday.com/category/business/2026/12/15/china-retail-industrial-figures-miss-forecasts-in-november"
+                },
+                {
+                  "name": "중국 고정자산투자(연초 누계, 전년동기비)",
+                  "value": "-8.9%",
+                  "change": "1~10월 누계 -8.1%",
+                  "period": "2026년 1~11월 (12/15 발표)",
+                  "source": "중국 국가통계국 (AFP 보도, Free Malaysia Today 게재)",
+                  "url": "https://www.freemalaysiatoday.com/category/business/2026/12/15/china-retail-industrial-figures-miss-forecasts-in-november"
+                },
+                {
+                  "name": "일본은행 정책금리",
+                  "value": "1.50%",
+                  "change": "+0.25%p 인상 (전 1.25%, 7대2 표결, 2명은 동결 주장)",
+                  "period": "2026-12-18 금융정책결정회의",
+                  "source": "일본은행 (글로벌이코노믹 보도)",
+                  "url": "https://www.g-enews.com/article/Global-Biz/2026/12/202612181455133900c5557f8da8_1"
+                },
+                {
+                  "name": "일본 근원 CPI(신선식품 제외, 전년동월비)",
+                  "value": "2.6%",
+                  "change": "전월 2.2%; 전체 CPI 2.5%(전월 2.3%), 근원-근원 2.2%(전월과 동일)",
+                  "period": "2026년 11월 (12/18 발표)",
+                  "source": "일본 총무성 (글로벌이코노믹 보도)",
+                  "url": "https://www.g-enews.com/article/Global-Biz/2026/12/202612181455133900c5557f8da8_1"
+                },
+                {
+                  "name": "일본 무역수지",
+                  "value": "-1조 2,166억 엔 (7개월 연속 적자)",
+                  "change": "수출 +11.5%, 수입 +27.5% (전년동월비)",
+                  "period": "2026년 11월 (12/16 발표)",
+                  "source": "일본 재무성 (연합인포맥스 보도, KB Think 게재)",
+                  "url": "https://kbthink.com/news-list/view.html?newsId=20261216091006281"
+                }
+              ]
+            },
+            {
+              "name": "국제 유가·원자재",
+              "rows": [
+                {
+                  "name": "브렌트유(ICE 근월물)",
+                  "value": "90.01$/배럴",
+                  "change": "+0.35$ (+0.39%)",
+                  "period": "2026-12-18 ICE 정산가 (2월물)",
+                  "source": "ICE (로이터 재확인, EnergyNow 보도)",
+                  "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+                },
+                {
+                  "name": "WTI(NYMEX 근월물)",
+                  "value": "81.25$/배럴",
+                  "change": "-0.26$ (-0.32%)",
+                  "period": "2026-12-18 NYMEX 정산가 (1월물, 12/21 만기)",
+                  "source": "NYMEX (로이터 재확인, EnergyNow 보도)",
+                  "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+                },
+                {
+                  "name": "두바이유(현물)",
+                  "value": "83.71$/배럴",
+                  "change": "+0.98$",
+                  "period": "2026-12-18 (한국석유공사 집계)",
+                  "source": "한국석유공사 (에너지신문 보도)",
+                  "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230775"
+                },
+                {
+                  "name": "금(현물)",
+                  "value": "3,657.16달러/온스",
+                  "change": "-1.0% (COMEX 2월물 정산가는 3,677.90달러, -1.5%)",
+                  "period": "2026-12-18 뉴욕 마감 무렵 현물 시세 (로이터 인용)",
+                  "source": "로이터 (블록미디어 보도)",
+                  "url": "https://www.blockmedia.co.kr/archives/1181387"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "헤드라인",
+          "items": [
+            {
+              "title_ko": "일본은행 금리 1.5%로 인상 뒤 시장 반응: 엔 161엔대 유지, 닛케이평균 오름세",
+              "title_orig": "Nikkei extends gains, yen remain firmer",
+              "summary": "일본은행이 정책금리를 25bp 올려 31년 만에 가장 높은 1.5%로 정했고, 정책위원 9명 중 아사다·사토 2명이 동결을 주장해 표결은 7대 2였다. 발표 이튿날 아시아 시장에서 달러/엔은 161.05엔 안팎으로 결정 전 수준에서 소폭 엔 강세였고, 닛케이평균은 장중 1.2% 올랐다. 우에다 총재의 기자회견이 이어질 예정이었다.",
+              "published": "2026-12-19",
+              "event_date": "2026-12-19",
+              "figure": "달러/엔 161.05엔, 정책금리 1.5% (2026-12-19)",
+              "source": "일본은행",
+              "links": [
+                {
+                  "outlet": "Business Recorder",
+                  "url": "https://www.brecorder.com/news/40454308/nikkei-extends-gains-yen-remain-firmer",
+                  "title": "Nikkei extends gains, yen remain firmer"
+                }
+              ]
+            },
+            {
+              "title_ko": "21일 LPR 발표 앞두고 동결 전망…로이터 설문 26명 전원 \"19개월째 동결\"",
+              "title_orig": "China Set to Keep Loan Prime Rates Unchanged on Monday",
+              "summary": "로이터 설문에서 응답자 26명 전원이 12월 LPR 1년물 3.00%, 5년물 3.50% 동결을 예상했다. 동결되면 19개월 연속이다. 연준이 이달 금리를 올려 중·미 10년물 금리차가 350bp까지 벌어진 점이 인민은행의 인하 여력을 제약하는 요인으로 꼽힌다.",
+              "published": "2026-12-19",
+              "event_date": "2026-12-21",
+              "figure": "1년물 3.00%·5년물 3.50% 동결 전망(로이터 설문 26명)",
+              "source": "Reuters 설문",
+              "links": [
+                {
+                  "outlet": "Business News Malaysia",
+                  "url": "https://businessnews.com.my/china-loan-prime-rates-unchanged-december-2026/",
+                  "title": "China Set to Keep Loan Prime Rates Unchanged on Monday"
+                }
+              ]
+            },
+            {
+              "title_ko": "미시간대 12월 소비자심리 확정치 56.4…11월보다 상승",
+              "title_orig": "Consumer Sentiment Grows Amid Holiday Discounts—As New Year Economic Concerns Remain",
+              "summary": "미시간대의 12월 소비자심리지수 확정치는 56.4로 11월(51.5)과 잠정치(55.7)보다 높아졌다. 1년 후 기대 인플레이션은 3.5%, 장기 기대 인플레이션은 3.2%였다. 포브스는 연말 할인이 심리를 끌어올렸지만 새해 경제에 대한 우려는 남아 있다고 전했다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-18",
+              "figure": "56.4(2026년 12월 확정치, 11월 51.5)",
+              "source": "미시간대",
+              "links": [
+                {
+                  "outlet": "Forbes",
+                  "url": "https://forbes.com/sites/antoniopequenoiv/2026/12/18/consumer-sentiment-grows-amid-holiday-discounts-as-new-year-economic-concerns-remain",
+                  "title": "Consumer Sentiment Grows Amid Holiday Discounts—As New Year Economic Concerns Remain"
+                }
+              ]
+            },
+            {
+              "title_ko": "[주간환율전망] 수출업체 네고 물량에 눌린 강달러…이번 주 1,320~1,350원 예상",
+              "title_orig": "[주간환율전망] 네고 물량에 눌린 강달러···1330원선 하향 전망",
+              "summary": "서울파이낸스는 이번 주 원/달러 환율이 1,320~1,350원 범위에서 움직일 것으로 내다봤다. 연말 수출업체의 달러 매도와 성탄절 거래 감소가 하방 요인이고, 미국의 추가 긴축 경계와 엔화 약세(달러당 161엔대)가 상방 요인이다. 21일 한국 수출, 22일 11월 PPI, 23일 미 PCE, 24일 12월 소비자심리지수가 주요 일정이다.",
+              "published": "2026-12-20",
+              "figure": "예상 범위 1,320~1,350원",
+              "source": "서울파이낸스",
+              "links": [
+                {
+                  "outlet": "서울파이낸스",
+                  "url": "https://www.seoulfn.com/news/articleView.html?idxno=646286",
+                  "title": "[주간환율전망] 네고 물량에 눌린 강달러···1330원선 하향 전망"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "한국 주식시장",
+          "items": [
+            {
+              "title_ko": "코스피 반등 발목 잡는 추가 긴축 우려…23일 PCE 물가에 촉각",
+              "title_orig": "코스피 반등 발목잡는 추가 긴축 우려…PCE 물가에 촉각",
+              "summary": "이번 주 코스피는 AI 산업 전망과 미국 금리 인상 이후 추가 긴축 강도에 대한 해석에 따라 연말 반등 여부를 가늠할 전망이다. 외국인은 직전 거래일까지 11거래일 연속 순매도 중이며, 23일 발표되는 11월 PCE가 내년 미국 금리 인상 횟수를 가늠할 최대 변수로 꼽힌다.",
+              "published": "2026-12-20",
+              "source": "뉴스1",
+              "links": [
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/finance/market-exr/6392098",
+                  "title": "코스피 반등 발목잡는 추가 긴축 우려…PCE 물가에 촉각"
+                }
+              ]
+            },
+            {
+              "title_ko": "외국인 12조 원 매도, 코스피 산타랠리 분수령…SK하이닉스 20조 자사주 매입 마무리",
+              "title_orig": "외국인 12조원 매도…코스피 산타랠리 분수령",
+              "summary": "외국인은 11거래일 연속 12조 원 넘게 순매도했고 매도액의 72%가 반도체에 몰렸다. 일별 순매도 규모는 15일 2.8조 원에서 18일 2,680억 원으로 줄었으며, 18일 코스피는 5,150.48로 한 주 동안 1.70% 올랐다. SK하이닉스의 20조 원 자사주 매입이 끝나 수급 공백 우려도 나온다.",
+              "published": "2026-12-20",
+              "figure": "외국인 11거래일 순매도 12조 원 이상",
+              "source": "한국거래소",
+              "links": [
+                {
+                  "outlet": "경북매일",
+                  "url": "https://www.kbmaeil.com/article/20261220500005",
+                  "title": "외국인 12조원 매도…코스피 산타랠리 분수령"
+                }
+              ]
+            },
+            {
+              "title_ko": "[증시전망대] '산타랠리' 분수령 맞은 코스피…21일 수출·23일 미 PCE 주목",
+              "title_orig": "[증시전망대] ‘산타랠리’ 분수령 맞은 코스피…23일 美 PCE ‘촉각’",
+              "summary": "디지털타임스는 이번 주 코스피가 21일 관세청 12월 1~20일 수출과 23일 미국 11월 PCE 결과에 따라 연말 산타랠리 진입 여부가 갈릴 것으로 봤다. 시장은 근원 PCE가 전년 동월 대비 3.3%로 나올 것으로 예상하며, 예상을 웃돌면 금리 인상 우려로 반등이 제한될 수 있다고 본다. 25일은 한국·미국·유럽 증시가 모두 휴장한다.",
+              "published": "2026-12-20",
+              "figure": "근원 PCE 예상 +3.3%(전년동월비)",
+              "source": "디지털타임스",
+              "links": [
+                {
+                  "outlet": "디지털타임스",
+                  "url": "https://www.dt.co.kr/article/12101444",
+                  "title": "[증시전망대] ‘산타랠리’ 분수령 맞은 코스피…23일 美 PCE ‘촉각’"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "미국 주식시장",
+          "items": [
+            {
+              "title_ko": "뉴욕증시 전망: 산타랠리 기대 고조…물가·AI 투자심리가 최대 변수",
+              "title_orig": "[뉴욕증시 전망] 산타랠리 기대 고조…물가·AI 투자심리 최대 변수",
+              "summary": "18일 뉴욕증시는 기술주 반등에 3대 지수가 모두 올랐고, 주간 기준 나스닥은 5.51%, S&P 500은 3.33%, 다우는 1.19% 상승했다. 이번 주 최대 변수는 23일 11월 PCE와 3분기 GDP 확정치이며, 로이터 조사에서 근원 PCE는 전년 대비 3.3%로 예상됐다. 24일은 오후 1시에 조기 폐장하고 25일은 휴장한다.",
+              "published": "2026-12-20",
+              "figure": "나스닥 주간 +5.51%, S&P 500 주간 +3.33%",
+              "source": "뉴욕증권거래소·나스닥",
+              "links": [
+                {
+                  "outlet": "더페어",
+                  "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98213",
+                  "title": "[뉴욕증시 전망] 산타랠리 기대 고조…물가·AI 투자심리 최대 변수"
+                }
+              ]
+            },
+            {
+              "title_ko": "산타랠리 기대하는 뉴욕증시…23일 PCE·GDP 확정치 동시 발표",
+              "title_orig": "뉴욕·상하이 증시, 산타랠리 기대하는 뉴욕증시",
+              "summary": "이번 주(21~25일) 뉴욕증시는 미국 물가 지표에 따라 방향이 갈릴 전망이다. 23일 11월 PCE 물가지수와 3분기 GDP 확정치가 함께 나오며, 시장은 근원 PCE 전월비 +0.2%, GDP 연율 +4.3%를 예상한다. 물가가 예상을 웃돌면 연준의 추가 긴축 우려로 투자심리가 위축될 수 있다는 지적이다.",
+              "published": "2026-12-20",
+              "figure": "GDP 연율 +4.3% 예상",
+              "source": "한국경제",
+              "links": [
+                {
+                  "outlet": "한국경제",
+                  "url": "https://www.hankyung.com/article/2026122012131",
+                  "title": "뉴욕·상하이 증시, 산타랠리 기대하는 뉴욕증시"
+                }
+              ]
+            },
+            {
+              "title_ko": "이번 주 일정: 미 3분기 GDP 확정치와 11월 PCE 같은 날 발표, 나스닥100 재편, 성탄절 주간 조기 폐장",
+              "title_orig": "The Week Ahead: Final US Q3 GDP and November PCE Due on Same Day, Nasdaq 100 Index Rebalancing, US Stocks Early Close for Christmas Week",
+              "summary": "23일 오전 8시 30분(미 동부)에 3분기 GDP 확정치와 11월 개인소득·지출이 발표된다. 21일 개장 전 나스닥100에는 앤트로픽·GM·힐튼 등 5곳이 새로 편입되고 코어위브 등 5곳이 빠지며, S&P 500에는 셰니에르 에너지와 로이반트가 들어간다. 22일 컨퍼런스보드 소비자신뢰지수, 24일 오후 1시 조기 폐장, 25일 휴장이 이어진다.",
+              "published": "2026-12-20",
+              "source": "TradingKey",
+              "links": [
+                {
+                  "outlet": "HK MoneyClub",
+                  "url": "https://www.hkmoneyclub.com/en/2026/12/20/the-week-ahead-final-us-q3-gdp-and-november-pce-due-on-same-day-nasdaq-100-index-rebalancing-us-stocks-early-close-for-christmas-week/",
+                  "title": "The Week Ahead: Final US Q3 GDP and November PCE Due on Same Day, Nasdaq 100 Index Rebalancing, US Stocks Early Close for Christmas Week"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "주요 기업",
+          "items": [
+            {
+              "title_ko": "앤트로픽 주가 12% 급등, 시총 첫 2조 달러 돌파…21일 나스닥100 편입",
+              "title_orig": "앤트로픽 주가 12% 급등…시가총액 첫 2조달러 돌파",
+              "summary": "앤트로픽은 18일(현지시간) 주가가 12% 올라 약 155달러로 마감했고 한 주 동안 27% 상승해 시가총액이 처음 2조 달러를 넘었다. 21일 개장과 함께 나스닥100에 편입되며, JP모건은 지수 내 비중을 약 2.4%로 추정했다.",
+              "published": "2026-12-19",
+              "event_date": "2026-12-18",
+              "figure": "시가총액 2조 달러 돌파, 주가 +12%",
+              "source": "나스닥",
+              "links": [
+                {
+                  "outlet": "디지털데일리",
+                  "url": "https://www.ddaily.co.kr/page/view/2026121907065215547",
+                  "title": "앤트로픽 주가 12% 급등…시가총액 첫 2조달러 돌파"
+                }
+              ]
+            },
+            {
+              "title_ko": "'60만전자' 대 '23만전자'…삼성전자·SK하이닉스 목표주가 증권가 전망 극과 극",
+              "title_orig": "\"60만전자\" vs \"23만전자\"…SK하닉도 105만~380만원, 증권가 전망 '극과 극' 왜",
+              "summary": "삼성전자 목표주가는 번스타인 23만 원부터 KB증권 60만 원까지, SK하이닉스는 BNK 105만 원부터 노무라 380만 원까지 벌어졌다. 하나증권은 삼성전자 내년 영업이익을 616조 원, 삼성증권은 530조 원으로 보는 반면 번스타인은 12개월 안에 D램 가격이 정점을 찍을 수 있다고 경계한다. 삼성전자는 16일 종가 17만 4,000원이다.",
+              "published": "2026-12-20",
+              "figure": "삼성전자 목표주가 23만~60만 원",
+              "source": "각 증권사",
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://fnnews.com/news/202612191126207944",
+                  "title": "\"60만전자\" vs \"23만전자\"…SK하닉도 105만~380만원, 증권가 전망 '극과 극' 왜"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "tech",
+      "part": "5. 기술과학",
+      "name": "기술과학",
+      "groups": [
+        {
+          "name": "주요 기사",
+          "items": [
+            {
+              "title_ko": "데이터센터 붐의 메탄 계산: 계통 밖 자체 가스발전이 온실가스 약 70% 더 배출",
+              "title_orig": "The shocking methane math of the data center boom",
+              "summary": "미국에서 전력망에 연결하지 않고 가스로 자체 전력을 쓰려는 데이터센터 계획이 약 100건, 합계 115GW를 넘는다. 이 중 상당수가 왕복엔진 방식인데, 하우스파더 분석에서 메탄 누출률이 약 2.8%로 가스터빈(약 0.02%)보다 훨씬 높아 MWh당 온실가스가 계통 전력보다 약 70% 많다.",
+              "published": "2026-12-18",
+              "figure": "115GW 이상, 약 100건",
+              "links": [
+                {
+                  "outlet": "MIT Technology Review",
+                  "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+                  "title": "The shocking methane math of the data center boom"
+                }
+              ]
+            },
+            {
+              "title_ko": "마이크로소프트, 윈도 IIS 'IIS2Bleed' 결함의 실제 공격 악용 확인…CISA 19일까지 패치 지시",
+              "title_orig": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+              "summary": "HTTP.sys의 CVE-2026-145705(CVSS 7.5)는 인증 없이 원격으로 힙 메모리를 읽을 수 있는 결함으로, 유출된 machineKey를 이용하면 원격 코드 실행으로 이어질 수 있다. 12월 정기 패치로 수정됐으나 11일부터 탐색 공격이 관측됐고, 16일 마이크로소프트가 실제 악용을 확인했다. CISA는 이 결함을 악용 취약점 목록에 올리고 연방기관에 19일까지 패치하라고 지시했다.",
+              "published": "2026-12-17",
+              "event_date": "2026-12-16",
+              "figure": "CVSS 7.5",
+              "links": [
+                {
+                  "outlet": "SecurityWeek",
+                  "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+                  "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability"
+                }
+              ]
+            },
+            {
+              "title_ko": "캘리포니아, 빅테크에 AI 생성물 식별 라벨 의무화…딥페이크 탐지 기술 부상",
+              "title_orig": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+              "summary": "캘리포니아 AI 투명성법에 따라 대형 생성형 AI 업체는 지난 8월부터 AI가 만든 이미지·음성·영상에 기계가 읽을 수 있는 라벨을 달아야 한다. 2027년 1월부터는 대형 플랫폼이 이 라벨을 탐지해 이용자에게 보여줘야 하고, 2028년 1월부터는 카메라·스마트폰 제조사가 워터마크 기능을 제공해야 한다. EU도 올해 비슷한 요건을 도입했다.",
+              "published": "2026-12-19",
+              "links": [
+                {
+                  "outlet": "IEEE Spectrum",
+                  "url": "https://spectrum.ieee.org/california-deepfake-law",
+                  "title": "California Compels Big Tech to Label Media to Reveal Deepfakes"
+                }
+              ]
+            },
+            {
+              "title_ko": "FDA, 노보 노디스크 비만 치료제 '글렘웨이' 승인…68주 임상서 체중 약 23% 감소",
+              "title_orig": "FDA Approves Glemway for Weight Loss",
+              "summary": "FDA는 12월 17일 노보 노디스크의 주 1회 주사 '글렘웨이'(세마글루타이드+카그릴린타이드)를 비만 치료제로 승인했다. 3,417명 대상 68주 임상에서 평균 체중이 약 23% 줄었고 4명 중 1명은 30% 이상 감량했다. 미국 출시는 2027년 1월 초로, 첫 투여 149달러·이후 299달러의 프로모션 가격이 제시됐다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-17",
+              "figure": "평균 체중 감소 약 23% (68주)",
+              "source": "FDA",
+              "links": [
+                {
+                  "outlet": "Pharmaceutical Executive",
+                  "url": "https://pharmexec.com/view/fda-approves-glemway-weight-loss",
+                  "title": "FDA Approves Glemway for Weight Loss"
+                }
+              ]
+            },
+            {
+              "title_ko": "볼보카, 청두·헨트 공장 지리에 넘긴다…약 5억 8천만 달러 규모 구조조정",
+              "title_orig": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
+              "summary": "볼보카는 중국 청두 공장을 2억 1,300만 달러에 지리에 넘기되 계약 생산으로 계속 차를 만들고, 벨기에 헨트 공장은 지리가 과반 지배권을 갖는다. 두 건의 합계 규모는 약 5억 8천만 달러다. 사무엘손 CEO는 판매 부진과 미국 관세, 중국 업체와의 경쟁을 들어 상황이 심각하다고 말했다.",
+              "published": "2026-12-19",
+              "figure": "합계 약 5억 8천만 달러",
+              "links": [
+                {
+                  "outlet": "Electrek",
+                  "url": "https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival/",
+                  "title": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival"
+                }
+              ]
+            },
+            {
+              "title_ko": "구글·오픈AI·메타, 같은 날 새 AI 모델 공개…제미나이 헬륨·GPT-Live-1.2·뮤즈 글리머 1.5",
+              "title_orig": "Foundation Friday: Google, OpenAI and Meta release new AI models",
+              "summary": "구글은 중급 모델 '제미나이 헬륨'을 내놨고 일부 코딩 작업을 이전 중급 모델보다 최대 30% 싸게 처리한다고 밝혔다. 오픈AI는 영상을 보면서 동시에 음성을 만들어 내는 ChatGPT 음성 모드 'GPT-Live-1.2'를, 메타는 소비자용 GPU 한 장으로 돌릴 수 있다는 300억 매개변수 오픈소스 모델 '뮤즈 글리머 1.5'를 공개했다. 성능 수치는 각 회사의 주장이다.",
+              "published": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "SiliconANGLE",
+                  "url": "https://siliconangle.com/2026/12/18/google-openai-and-meta-release-new-ai-models",
+                  "title": "Foundation Friday: Google, OpenAI and Meta release new AI models"
+                }
+              ]
+            },
+            {
+              "title_ko": "뉴욕 주지사 호컬, '감시 가격책정' 금지법 거부 방침…뉴욕시 자체 금지법은 유지될 듯",
+              "title_orig": "Kathy Hochul's veto looks like good news for NYC surveillance pricing ban",
+              "summary": "호컬 주지사는 개인정보로 고객마다 다른 가격을 매기는 관행을 금지한 주 법안에 거부권을 행사하겠다고 밝혔고, 수정안 협상은 이번 주 결렬됐다. 뉴욕시는 12월 12일 자체 금지법을 통과시켜 2027년 12월 시행을 앞두고 있으며, 주법이 무산되면 시 조례가 그대로 적용될 수 있다.",
+              "published": "2026-12-19",
+              "links": [
+                {
+                  "outlet": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+                  "title": "Kathy Hochul's veto looks like good news for NYC surveillance pricing ban"
+                }
+              ]
+            },
+            {
+              "title_ko": "통가, 해저 화산 지열 발전에 베팅…2027년 말 2MW급 설치 계획",
+              "title_orig": "Why Tonga Is Betting on Underwater Volcano Power",
+              "summary": "전력의 최대 80%를 수입 디젤에 의존하는 통가에서 미국 스타트업 엔듀런스 에너지가 해저 우물의 열로 발전하는 설비를 추진한다. 2027년 말 퉁가타푸 앞바다에 2MW급을 설치하고 최대 12MW까지 늘린다는 구상이지만, 9월 오리건 앞바다 100kW 시험은 소프트웨어 버그와 케이블 결함으로 몇 초 만에 멈췄다. 전문가들은 대규모 경제성에 회의적이다.",
+              "published": "2026-12-18",
+              "figure": "2MW(2027년 말 목표)",
+              "links": [
+                {
+                  "outlet": "IEEE Spectrum",
+                  "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+                  "title": "Why Tonga Is Betting on Underwater Volcano Power"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,654 @@
+{
+  "date": "2026-12-21",
+  "part": 3,
+  "generatedAt": "2026-12-21T06:05:00+09:00",
+  "sections": [
+    {
+      "id": "latam",
+      "part": "2. 권역별 뉴스",
+      "name": "5) 중남미",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "콜롬비아 의회, 재정조정법 상·하원 조정 단계 진입… 21일 최종 표결 예정",
+              "title_orig": "Cámara de Representantes aprueba la ley de ajuste fiscal, pero la conciliación de los textos con el Senado definirá qué cambios sobreviven",
+              "summary": "콜롬비아 의회가 이른바 '경제구제법'(재정조정법)의 상·하원 조정 단계에 들어갔다. 하원은 순자산 40억 페소 초과 부유세를 2030년까지 되살리고 건강보험 분담금 면제 기준을 최저임금 4배로 두는 안을 통과시켰는데, 상원안은 3배라 최소 30개 조항에서 차이가 난다. 조정 보고서는 20일 저녁 발표되고 최종 표결은 임시국회 마지막 날인 21일로 잡혀 있으며, 통과되면 대통령 서명으로 넘어간다.",
+              "published": "2026-12-20",
+              "event_date": "2026-12-19",
+              "links": [
+                {
+                  "outlet": "El Tiempo",
+                  "url": "https://www.eltiempo.com/politica/congreso/camara-de-representantes-aprueba-la-ley-de-ajuste-fiscal-pero-la-conciliacion-de-los-textos-con-el-senado-definira-que-cambios-sobreviven-3610546",
+                  "title": "Cámara de Representantes aprueba la ley de ajuste fiscal, pero la conciliación de los textos con el Senado definirá qué cambios sobreviven"
+                },
+                {
+                  "outlet": "Vanguardia",
+                  "url": "https://www.vanguardia.com/economia/2026/12/20/las-claves-de-la-conciliacion-de-la-ley-de-rescate-economico-en-donde-hay-diferencias/",
+                  "title": "Las claves de la conciliación de la ley de rescate económico: en dónde hay diferencias"
+                }
+              ]
+            },
+            {
+              "title_ko": "미 언론 \"미국, 쿠바 대상 군사작전 가능성 검토\"… 트럼프 \"쿠바에 극적 변화 온다\"",
+              "title_orig": "Estados Unidos estudia una posible operación en Cuba, según reportes de medios estadounidenses",
+              "summary": "CNN과 디 애틀랜틱 등 미 언론은 익명의 현직·전직 관리를 인용해 미군이 쿠바를 겨냥한 작전을 높은 수준에서 준비하고 있으며 현재 계획은 특수작전군 중심이라고 보도했다. 트럼프 대통령은 18일 \"2년 안에, 어쩌면 더 일찍 쿠바에서 매우 극적인 일이 일어날 것\"이라고 말하면서도 정권 전복을 말하고 싶지는 않다고 했고, 루비오 국무장관은 변화에 시간이 걸릴 것이라고 밝혔다. 마이크 왈츠 유엔 주재 미국 대사는 CBS에서 군사행동 가능성을 인정했다.",
+              "published": "2026-12-20",
+              "event_date": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "Vanguardia",
+                  "url": "https://vanguardia.com/mundo/2026/12/20/estados-unidos-prepara-posibles-medidas-contra-cuba-mientras-trump-anticipa-un-cambio-en-la-isla",
+                  "title": "Estados Unidos prepara posibles medidas contra Cuba mientras Trump anticipa un cambio en la isla"
+                }
+              ]
+            },
+            {
+              "title_ko": "룰라, 4기 내각 외교장관에 아우두 파레이루 지명",
+              "title_orig": "Quem é Audo Faleiro, escolhido para chefiar o Itamaraty no governo Lula 4",
+              "summary": "룰라 브라질 대통령이 20일 유튜브 생방송에서 2023년부터 외교장관을 맡아 온 마우루 비에이라의 후임으로 외교관 아우두 파레이루(61)를 지명했다고 밝혔다. 파레이루는 현재 대통령 특별보좌관실 부보좌관으로, 파리·카라카스·키토·제네바 근무 경력이 있으나 대사관 수장을 맡은 적은 없다. 2027년 1월 5일 취임할 예정이며 룰라는 나머지 부처 인선을 21일부터 확정하겠다고 했다.",
+              "published": "2026-12-20",
+              "event_date": "2026-12-20",
+              "links": [
+                {
+                  "outlet": "Metrópoles",
+                  "url": "https://www.metropoles.com/brasil/quem-e-audo-faleiro-escolhido-por-lula-para-chefiar-o-itamaraty-em-2027",
+                  "title": "Quem é Audo Faleiro, escolhido para chefiar o Itamaraty no governo Lula 4"
+                }
+              ]
+            },
+            {
+              "title_ko": "칠레 카스트 대통령, 취임 후 네 번째 개각… 노동·에너지·경제장관 교체",
+              "title_orig": "Revisa cómo fue el cuarto cambio de gabinete del Presidente José Antonio Kast",
+              "summary": "호세 안토니오 카스트 칠레 대통령이 18일 취임 후 네 번째 개각을 단행했다. 시메나 린콘이 에너지부에서 경제부로 옮기고, 집권 연합의 디에고 샬페르 하원 원내대표(RN)가 노동장관, 기예르모 라미레스 UDI 대표가 에너지장관을 맡았다. 라 테르세라는 실업률 10% 위기 속 노동장관과 재무장관 사이의 마찰이 인사의 배경이라고 분석했다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "La Tercera",
+                  "url": "https://www.latercera.com/politica/noticia/en-vivo-cuarto-cambio-de-gabinete-presidente-jose-antonio-kast/",
+                  "title": "Revisa cómo fue el cuarto cambio de gabinete del Presidente José Antonio Kast"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "아르헨티나 국가위험도 805bp로 급락… 물가 둔화·미국 지원·IMF 지급이 요인",
+              "title_orig": "Riesgo país en 805 puntos: los cinco factores que explican la fuerte caída de esta semana",
+              "summary": "아르헨티나 국가위험도(JP모건 기준)가 18일로 끝난 주에 805bp로 마감해 한 주 동안 166bp 떨어졌고 12월 누적 하락폭은 180bp에 이른다. 라 나시온은 11월 물가 월 1.5%, 마이애미 G20에서의 미 재무장관·카푸토 경제장관 회담과 200억 달러 통화스왑 갱신, IMF 3차 검토 승인과 9억 달러 지급, 중앙은행의 외환 매입 재개 등을 하락 요인으로 꼽았다.",
+              "published": "2026-12-19",
+              "event_date": "2026-12-18",
+              "figure": "805bp (2026-12-18 주 마감, 주간 -166bp)",
+              "source": "JP모건 국가위험도",
+              "links": [
+                {
+                  "outlet": "La Nación",
+                  "url": "https://www.lanacion.com.ar/economia/riesgo-pais-en-805-puntos-los-cinco-factores-que-explican-la-fuerte-caida-de-esta-semana-nid19122026/",
+                  "title": "Riesgo país en 805 puntos: los cinco factores que explican la fuerte caída de esta semana"
+                }
+              ]
+            },
+            {
+              "title_ko": "칠레 실업률 10%… 정부, 5억 4천만 달러 규모 고용보조금 발표",
+              "title_orig": "La crisis del desempleo que golpeó la línea de flotación del gobierno",
+              "summary": "칠레 실업률이 8~10월 10%(실업자 100만 명 이상)로 올라 연초 1~3월의 8.9%보다 높아졌다. 정부는 약 5억 4천만 달러의 신규 고용보조금을 발표했으며, 이는 기존 '칠레 데스페가' 계획(13억 달러)과 별도다. 라 테르세라는 여당 의원 15명이 위헌 소지에도 실업자 대상 긴급소득지원(IFE)을 승인한 일을 재무장관에 대한 불신 신호로 해석했다.",
+              "published": "2026-12-20",
+              "figure": "10% (2026년 8~10월 실업률)",
+              "links": [
+                {
+                  "outlet": "La Tercera",
+                  "url": "https://www.latercera.com/politica/noticia/la-crisis-del-desempleo-que-golpeo-la-linea-de-flotacion-del-gobierno/",
+                  "title": "La crisis del desempleo que golpeó la línea de flotación del gobierno"
+                }
+              ]
+            },
+            {
+              "title_ko": "브라질 의회, 2027년 예산 확정… 의원 수정예산 687억 헤알로 2014년 이후 최대",
+              "title_orig": "Congresso aprova Orçamento de 2027 com R$ 68,7 bilhões em emendas, maior valor desde 2014",
+              "summary": "브라질 의회가 17일 밤 2027년 예산안을 확정했다. 총지출은 7.5조 헤알(부채 차환 2.2조 포함)이고, 의원 수정예산은 687억 헤알로 2014년 이후 가장 크다. 기초수지 흑자 목표는 1,085억 헤알로 예산지침법 목표(732억)보다 높게 잡혔으며 대통령 재가를 기다린다.",
+              "published": "2026-12-18",
+              "event_date": "2026-12-17",
+              "figure": "의원 수정예산 R$687억 (2027년 예산)",
+              "links": [
+                {
+                  "outlet": "O Tempo",
+                  "url": "https://www.otempo.com.br/politica/congresso/2026/12/17/congresso-aprova-orcamento-de-2027-com-r-68-7-bilhoes-em-emendas-maior-valor-desde-2014",
+                  "title": "Congresso aprova Orçamento de 2027 com R$ 68,7 bilhões em emendas, maior valor desde 2014"
+                },
+                {
+                  "outlet": "Forbes Brasil",
+                  "url": "https://forbes.com.br/forbes-money/2026/12/congresso-aprova-orcamento-2027-emendas-e-cortes/",
+                  "title": "Congresso aprova Orçamento 2027: emendas e cortes"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "아르헨티나 CGT, 21일 4시간 부분 파업… 항공 중단·지하철 노선별 순차 정지",
+              "title_orig": "La CGT para cuatro horas: hay colectivos y trenes, pero el subte cortará por línea y no habrá vuelos",
+              "summary": "아르헨티나 노총 CGT가 21일 오전 10시부터 오후 2시까지 4시간 부분 파업(작업장 집회형)을 벌인다. 항공 노조가 동참해 이 시간 항공 운항이 멈추고 지하철은 노선별로 1시간씩 서지만, 버스와 열차는 정상 운행된다. CGT는 등록 임금노동자 감소와 실업률 상승(5.7%→7.9%)을 들어 임금협상 상한 철폐 등을 요구했으나, 바리오누에보 계열 30여 개 노조는 24시간 총파업을 요구하며 불참한다.",
+              "published": "2026-12-20",
+              "event_date": "2026-12-21",
+              "links": [
+                {
+                  "outlet": "elDiarioAR",
+                  "url": "https://www.eldiarioar.com/sociedad/cgt-cuatro-horas-hay-colectivos-trenes-subte-cortara-linea-no-habra-vuelos_1_13749792.html",
+                  "title": "La CGT para cuatro horas: hay colectivos y trenes, pero el subte cortará por línea y no habrá vuelos"
+                },
+                {
+                  "outlet": "Letra P",
+                  "url": "https://www.letrap.com.ar/politica/la-cgt-estrena-este-lunes-paro-soft-contra-javier-milei-que-servicios-se-frenan-y-que-gremios-no-adhieren-n5429157",
+                  "title": "La CGT estrena este lunes un paro soft contra Javier Milei: qué servicios se frenan y qué gremios no adhieren"
+                }
+              ]
+            },
+            {
+              "title_ko": "브라질 주 5일 근무(5x2) 시행 개시… 룰라 \"일부 업종엔 어려움 있을 것\"",
+              "title_orig": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
+              "summary": "브라질에서 주 6일 근무를 없애는 5x2 근무제가 16일부터 시행되기 시작했다. 주 최대 근로시간이 44시간에서 42시간으로 줄고 임금은 깎이지 않으며, 2027년 12월 16일에는 40시간으로 한 번 더 줄어든다. 룰라 대통령은 20일 유튜브 생방송에서 일부 업종에 문제가 생길 수 있다고 인정하면서, 시행을 늦추려 연방대법원에 소송을 낸 기업 단체들을 비판했다.",
+              "published": "2026-12-20",
+              "event_date": "2026-12-16",
+              "figure": "주 44→42시간 (2027-12-16부터 40시간)",
+              "links": [
+                {
+                  "outlet": "Agência Brasil",
+                  "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais",
+                  "title": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais"
+                }
+              ]
+            },
+            {
+              "title_ko": "아바나 5개 구, 21일 밤 도시가스 공급 7시간 중단",
+              "title_orig": "¿Qué municipios de La Habana estarán afectados por la suspensión del gas manufacturado?",
+              "summary": "쿠바 아바나의 아바나 비에하·센트로 아바나·세로·10 데 옥투브레·플라사 데 라 레볼루시온 구에서 21일 밤 10시부터 22일 오전 5시까지 도시가스(제조가스) 공급이 끊긴다. 쿠바 국영통신 ACN 발표에 따르면 가스 제조 공장 1호의 밸브 교체 등 기술 점검 때문이며, 수천 가구가 영향을 받는다.",
+              "published": "2026-12-20",
+              "event_date": "2026-12-21",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/cuba/2026/12/20/que-municipios-de-la-habana-estaran-afectados-por-la-suspension-del-gas-manufacturado/",
+                  "title": "¿Qué municipios de La Habana estarán afectados por la suspensión del gas manufacturado?"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "콜롬비아 리사랄다주 킨치아 무장 공격으로 8명 사망",
+              "title_orig": "Alarma por masacre en Irra, Risaralda que habría dejado ocho personas asesinadas y varios heridos en la vía Manizales-Medellín",
+              "summary": "콜롬비아 리사랄다주 킨치아 시 이라 농촌 마을에서 20일 무장 공격이 일어나 8명이 숨지고 7명이 다쳤다(인데파스 집계, 일부 매체는 부상 5명). 책임 단체는 공식 확인되지 않았고 시장이 긴급 안보회의를 소집했으며 군 병력이 투입됐다. 인데파스는 올해 122번째 집단학살로 분류했다.",
+              "published": "2026-12-20",
+              "event_date": "2026-12-20",
+              "links": [
+                {
+                  "outlet": "El Tiempo",
+                  "url": "https://www.eltiempo.com/colombia/medellin/alarma-por-masacre-en-irra-risaralda-que-habria-dejado-ocho-personas-asesinadas-y-varios-heridos-en-la-via-manizales-medellin-3610743",
+                  "title": "Alarma por masacre en Irra, Risaralda que habría dejado ocho personas asesinadas y varios heridos en la vía Manizales-Medellín"
+                },
+                {
+                  "outlet": "Blu Radio",
+                  "url": "https://www.bluradio.com/nacion/masacre-en-quinchia-risaralda-alcaldia-convoco-consejo-de-seguridad-tras-ataque-que-dejo-8-muertos-so35",
+                  "title": "Masacre en Quinchía, Risaralda: alcaldía convocó consejo de seguridad tras ataque que dejó 8 muertos"
+                }
+              ]
+            },
+            {
+              "title_ko": "에콰도르 엘니뇨 호우 사망 74명으로 집계… 국제 지원 이어져",
+              "title_orig": "Ecuador gestiona ayuda internacional para hacer frente a los daños de El Niño, que ya dejó 74 muertos y 18 desaparecidos",
+              "summary": "에콰도르 엘니뇨 호우로 사망자가 74명, 실종자가 18명으로 집계됐고(20일 일부 보도는 75명) 약 28만 9천 명이 피해를 입었다. 정부는 90일 국가비상사태를 선포했으며 미국이 900만 달러와 구조정, 유럽연합이 100만 유로를 지원하는 등 국제 지원이 이어지고 있다.",
+              "published": "2026-12-20",
+              "figure": "사망 74명·실종 18명 (2026-12-20)",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/america/america-latina/2026/12/20/ecuador-gestiona-ayuda-internacional-para-hacer-frente-a-los-danos-de-el-nino-que-ya-dejo-74-muertos-y-18-desaparecidos/",
+                  "title": "Ecuador gestiona ayuda internacional para hacer frente a los daños de El Niño, que ya dejó 74 muertos y 18 desaparecidos"
+                }
+              ]
+            },
+            {
+              "title_ko": "멕시코 게레로주 아토야크서 주경찰 지휘관 총격 피살",
+              "title_orig": "Asesinan a comandante de la Policía Estatal en Guerrero; despliegan operativo en Atoyac de Álvarez",
+              "summary": "멕시코 게레로주 아토야크 데 알바레스 도심에서 19일 저녁 순찰 중이던 주경찰 구역 지휘관이 총격을 받아 병원에서 숨졌다. 군과 주경찰이 일대에 작전을 펼쳤으나 체포자는 없고 주 검찰이 수사하고 있다.",
+              "published": "2026-12-20",
+              "event_date": "2026-12-19",
+              "links": [
+                {
+                  "outlet": "Tribuna",
+                  "url": "https://tribuna.com.mx/seguridad/2026/12/20/asesinan-a-comandante-de-la-policia-estatal-en-guerrero-despliegan-operativo-en-atoyac-de-alvarez_738245/",
+                  "title": "Asesinan a comandante de la Policía Estatal en Guerrero; despliegan operativo en Atoyac de Álvarez"
+                },
+                {
+                  "outlet": "N+",
+                  "url": "https://www.nmas.com.mx/guerrero/seguridad/atoyac-de-alvarez-policia-estatal-asesinado-balazos-operativo-patrullaje/",
+                  "title": "Asesinan a Balazos a Comandante de Atoyac de Álvarez, Guerrero"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "middle-east",
+      "part": "2. 권역별 뉴스",
+      "name": "6) 중동",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "헤즈볼라, 베이루트서 무장해제 반대 대규모 집회… 해산 중 총격으로 2명 사망",
+              "title_orig": "Two killed after Hezbollah stages huge Beirut rally over disarmament plans",
+              "summary": "헤즈볼라 지도자 나임 카셈이 이끈 집회가 20일 베이루트 중심가에서 열렸다. 정부의 무장해제 방침이 나온 뒤 처음 열린 대규모 동원으로, 보안 소식통은 약 20만 명이 모였다고 했다. 해산 무렵 인근에서 총격이 나 2명이 숨지고 5명이 다쳤으며 발단은 불분명하다. 카셈은 미국 대사 추방을 요구했고 살람 총리는 결정에서 물러서지 않되 대화에는 열려 있다고 말했다.",
+              "published": "2026-12-20",
+              "event_date": "2026-12-20",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans",
+                  "title": "Two killed after Hezbollah stages huge Beirut rally over disarmament plans"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘, 아이젠코트 정부 출범 후 최대 시위… 네타냐후 \"정부 무너뜨려야\"",
+              "title_orig": "Dozens injured at Israel's biggest protest yet against new government",
+              "summary": "19일 밤 텔아비브에서 AFP 추산 7천~8천 명이 모인 시위가 벌어져 시위대가 고속도로를 막고 경찰이 물대포와 섬광탄을 썼다. 알자지라는 경찰 43명 부상·45명 체포를 전했으나 보도별 집계가 엇갈린다. 야당 대표 네타냐후는 현장 근처에서 정부를 무너뜨려야 한다며 다음 토요일 집회를 촉구했고, 아이젠코트 총리는 폭력에 엄정 대응하겠다고 했다.",
+              "published": "2026-12-20",
+              "event_date": "2026-12-19",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+                  "title": "Dozens injured at Israel's biggest protest yet against new government"
+                },
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2026-12-20/netanyahu-calls-for-toppling-of-israel-eisenkot-government/107521010",
+                  "title": "Netanyahu calls for toppling of Eisenkot government as violent Israeli protests reignite"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘 내각, 초정통파 신학생 병역 문제 틀 만장일치 의결… 베넷 \"썩은 거래\"",
+              "title_orig": "Eisenkot's cabinet approves framework for advancing ultra-Orthodox draft exemptions",
+              "summary": "아이젠코트 내각이 20일 초정통파 예시바 학생의 병역 문제를 다룰 틀을 만장일치로 의결하고 전 공군사령관 슈케디가 이끄는 위원회를 두기로 했다. 징병 기피자 체포 동결 조항은 원안에서 빠졌고, 법무장관 등은 결정 후 21일 안에 집행 기준을 정부에 제출해야 한다. UTJ는 환영했지만 베넷 전 총리는 \"썩은 거래\"라며 저지를 촉구했고, 리베르만 국방장관은 의무복무를 36개월로 늘리는 법안을 추진하겠다고 밝혔다.",
+              "published": "2026-12-20",
+              "event_date": "2026-12-20",
+              "links": [
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/eisenkots-cabinet-approves-framework-for-advancing-ultra-orthodox-draft-exemptions/",
+                  "title": "Eisenkot's cabinet approves framework for advancing ultra-Orthodox draft exemptions"
+                }
+              ]
+            },
+            {
+              "title_ko": "레바논 매체 \"아이젠코트, 헤즈볼라 무장해제 병행 철군 동의\" 보도… 22일 트럼프와 첫 회담",
+              "title_orig": "Gadi Eisenkot backs pullout in return for Hezbollah disarmament, Lebanese paper says",
+              "summary": "레바논 일간지 니다 알와탄이 익명 소식통을 인용해 아이젠코트 총리가 헤즈볼라 무장해제와 병행하는 남레바논 철군에 동의했다고 보도했다. 다른 매체나 이스라엘 측의 확인은 없고, 헤즈볼라는 철군과 무장해제의 연계를 거부해 왔다. 아이젠코트는 22일 트럼프 대통령과 첫 회담을 갖는다.",
+              "published": "2026-12-19",
+              "event_date": "2026-12-19",
+              "links": [
+                {
+                  "outlet": "The Jerusalem Post",
+                  "url": "https://www.jpost.com/israel-news/article-918691",
+                  "title": "Gadi Eisenkot backs pullout in return for Hezbollah disarmament, Lebanese paper says"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "이라크 바스라서 유조선 드론 피격… 원유 펌핑 일시 중단",
+              "title_orig": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz",
+              "summary": "이라크 바스라 항에서 선박 간 이송 구역을 정리·보호하려고 원유 펌핑이 일시 중단됐다. 마셜제도 선적 유조선 SHT2호가 정체불명의 드론에 굴뚝을 맞았으나 선원 부상은 없었고 이라크 정부는 주권 침해로 규정했다. 이란 혁명수비대 해군은 호르무즈 일대 유조선 2척이 기뢰로 폭발했다고 주장했지만, AFP는 약 200건의 선박 공격을 검토해도 기뢰 피격 사례는 찾지 못했다고 전했다.",
+              "published": "2026-12-20",
+              "event_date": "2026-12-20",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
+                  "title": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz"
+                }
+              ]
+            },
+            {
+              "title_ko": "후티, 사우디 발전·전력 시설로 표적 이동… 자잔 3,800MW 발전소는 아람코 정유소 전력원",
+              "title_orig": "Why have the Houthis turned their weapons towards Saudi power plants?",
+              "summary": "사우디 에너지부는 12월 16일 자잔 발전소 피격으로 일부 고객이 단전됐고 18일경 알마다야 배전소 변압기에서 불이 났다고 확인했다. 자잔에는 아람코의 40만 b/d 정유소에 전력을 대는 3,800MW 발전소가 있다. 채텀하우스 분석가는 후티가 경제 목표에서 필수 서비스로 표적을 옮겨 사우디의 국내 정치 비용을 높이려 한다고 풀이했다.",
+              "published": "2026-12-20",
+              "event_date": "2026-12-16",
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/business/energy/2026/12/20/why-have-the-houthis-turned-their-weapons-towards-saudi-power-plants/",
+                  "title": "Why have the Houthis turned their weapons towards Saudi power plants?"
+                }
+              ]
+            },
+            {
+              "title_ko": "로이터 분석: 이란 경제, 물가 91%↑ 속 '포위됐지만 붕괴는 버텨'",
+              "title_orig": "Analysis-Iran's economy is under siege, but resisting collapse",
+              "summary": "로이터 분석에 따르면 이란의 11월 소비자물가는 전년 대비 91%, 식품·음료·담배는 114% 올랐고 월 최저임금은 약 55달러에 그친다. 해상 원유 수출은 9월 둘째 주 무렵 중단된 것으로 에너지 조사업체 Vortexa가 집계했으며, IMF는 이란의 2026년 성장률을 -7.6%로 전망했다.",
+              "published": "2026-12-18",
+              "figure": "소비자물가 +91% (2026년 11월, 전년동월비)",
+              "source": "이란 중앙은행 공식 통계(로이터 인용)",
+              "links": [
+                {
+                  "outlet": "Al-Monitor",
+                  "url": "https://www.al-monitor.com/originals/2026/12/analysis-irans-economy-under-siege-resisting-collapse",
+                  "title": "Analysis-Iran's economy is under siege, but resisting collapse"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "가자서 생후 33일 여아 추위로 사망… 이번 겨울 영아 3명째",
+              "title_orig": "Newborn baby dies from cold in Gaza: health ministry",
+              "summary": "가자 보건부 대변인은 생후 33일 된 여아가 18일 추위로 숨졌다고 AFP에 밝혔다. 11월 이후 추위로 숨진 영아는 3명으로, 가자 주민 210만 명 중 약 140만 명이 천막 등 임시 거처에서 지내고 있다는 유엔 집계가 함께 전해졌다. 지난겨울에는 저체온증으로 숨진 아동이 11명이었다.",
+              "published": "2026-12-19",
+              "event_date": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "The New Arab",
+                  "url": "https://www.newarab.com/news/newborn-baby-dies-cold-gaza-health-ministry",
+                  "title": "Newborn baby dies from cold in Gaza: health ministry"
+                }
+              ]
+            },
+            {
+              "title_ko": "극우 성향 시위대, 라암 대표 만수르 아바스 자택 접근 시도… 아랍계 시민 대상 폭력 우려",
+              "title_orig": "Dec. 19: Right-wing protesters try to reach MK Mansour Abbas's home; locals fight them off",
+              "summary": "19일 극우 성향 시위대가 연정 참여 정당 라암의 만수르 아바스 의원 자택에 접근하려 했고 주민들이 막았다. 채널 12 집계로 최근 일주일 시위 관련 체포는 97명이며, 경찰은 극우 '언덕 청년' 세력의 유입을 우려한다고 한다. 조인트리스트의 자바린 대표는 아랍계 시민을 겨냥한 공격이 늘어난 데 우려를 나타냈다.",
+              "published": "2026-12-19",
+              "event_date": "2026-12-19",
+              "links": [
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog-december-19-2026/",
+                  "title": "Dec. 19: Right-wing protesters try to reach MK Mansour Abbas's home; locals fight them off"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "후티 드론, 사우디 제다 카진가스 겨냥… 후티 \"사나 공습 10명 사망\" 주장",
+              "title_orig": "Houthi drone attack targets gas company in Saudi Arabia's Jeddah, coalition says",
+              "summary": "사우디 주도 연합군 대변인은 20일 후티 드론이 제다의 가스회사를 겨냥했다며 \"단호한 대응\"을 예고했고 피해는 발표되지 않았다. 후티 측은 19일 사우디 공습으로 사나 북쪽 주유소에서 10명이 숨졌다고 주장했으나 연합군은 사나 공습은 없었고 라스이사 항구의 후티 시설과 선박을 공격했다고 맞섰다. 양측 설명이 엇갈리며 사망자 수는 독립적으로 검증되지 않았다.",
+              "published": "2026-12-20",
+              "event_date": "2026-12-20",
+              "links": [
+                {
+                  "outlet": "Al Arabiya English",
+                  "url": "https://english.alarabiya.net/News/middle-east/2026/12/20/houthi-drone-attack-targets-gas-company-in-saudi-arabia-s-jeddah-coalition-says",
+                  "title": "Houthi drone attack targets gas company in Saudi Arabia's Jeddah, coalition says"
+                },
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/20/saudi-strikes-kill-10-in-sanaa-yemens-houthis-say",
+                  "title": "Saudi strikes kill 10 in Sanaa, Yemen's Houthis say"
+                }
+              ]
+            },
+            {
+              "title_ko": "서안 부린 마을 방화 공격… 팔레스타인인 3명 부상",
+              "title_orig": "Three Palestinians wounded in suspected settler arson attack in West Bank",
+              "summary": "20일 이스라엘인 약 40명이 서안 부린 마을에 들어와 주택 여러 채와 차량에 불을 질러 팔레스타인인 3명이 다쳤다고 보도됐다. 군은 조사 중이라고 밝혔다. 팔레스타인 측 집계로는 24시간 동안 정착민 공격이 14건 있었으며, 아이젠코트 총리는 취임 후 극단 정착민 단속을 약속했다.",
+              "published": "2026-12-20",
+              "event_date": "2026-12-20",
+              "links": [
+                {
+                  "outlet": "The Jerusalem Post",
+                  "url": "https://www.jpost.com/israel-news/article-918816",
+                  "title": "Three Palestinians wounded in suspected settler arson attack in West Bank"
+                },
+                {
+                  "outlet": "The New Arab",
+                  "url": "https://www.newarab.com/news/west-bank-settler-attacks-continue-despite-eisenkot-pledge",
+                  "title": "West Bank settler attacks continue despite Eisenkot pledge"
+                }
+              ]
+            },
+            {
+              "title_ko": "가자 이스라엘 공습·포격으로 4명 사망… 알자지라 \"휴전 이후 사망 1,805명\" 집계",
+              "title_orig": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu's policies",
+              "summary": "20일 이스라엘 전차가 가자 데이르알발라 남동부로 진격하는 가운데 팔레스타인인 최소 4명이 숨졌다. 알자지라 기자는 지난 10일간 약 50명이 숨졌다고 전했고, 알자지라는 2025년 10월 휴전 이후 사망자를 1,805명으로 집계했다. 아이젠코트 총리가 하마스에 4개월 안에 무장해제하라는 시한을 줬다는 보도도 함께 나왔다.",
+              "published": "2026-12-20",
+              "event_date": "2026-12-20",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies",
+                  "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu's policies"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "africa",
+      "part": "2. 권역별 뉴스",
+      "name": "7) 아프리카",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "유엔 안보리, 콩고민주공화국 평화유지임무 1년 연장",
+              "title_orig": "UN extends peacekeeping mission in DR Congo for a year",
+              "summary": "유엔 안보리가 18일 프랑스가 초안을 쓴 결의 2845호를 만장일치로 채택해 콩고민주공화국 평화유지임무(MONUSCO) 임기를 2027년 12월 20일까지 늘렸다. 병력 상한은 1만 1,500명이며 남키부에 소규모 작전기지를 두어 무장단체 ADF에 더 유연하게 대응하도록 했다. 결의는 르완다가 지원하는 M23에 공세 중단을, 르완다에 병력 철수를 요구했다.",
+              "published": "2026-12-19",
+              "event_date": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year",
+                  "title": "UN extends peacekeeping mission in DR Congo for a year"
+                },
+                {
+                  "outlet": "UN Press",
+                  "url": "https://press.un.org/en/2026/sc16550.doc.htm",
+                  "title": "Unanimously Adopting Resolution 2845 (2026), Security Council Renews Mandate of Stabilization Mission in Democratic Republic of Congo"
+                }
+              ]
+            },
+            {
+              "title_ko": "루비오 미 국무장관, 영주권 없는 소말리아 난민 추방 길 열어",
+              "title_orig": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+              "summary": "루비오 국무장관이 영주권이 없는 소말리아 난민은 안보 위협 소지가 있어 추방할 수 있다고 판단해, 국토안보부가 추방 절차를 시작할 수 있게 됐다. 백악관은 4,400명 이상이 대상이 될 수 있다고 밝혔으며 국무부 관계자는 소말리아 영토에서 지속적인 테러 위협이 나온다고 주장했다. 미국은 1991년 이후 15만 명이 넘는 소말리아 난민을 받아들였다.",
+              "published": "2026-12-19",
+              "event_date": "2026-12-19",
+              "links": [
+                {
+                  "outlet": "NPR",
+                  "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+                  "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence",
+                  "title": "Rubio clears way to deport Somali refugees without permanent residence"
+                }
+              ]
+            },
+            {
+              "title_ko": "나이지리아 1월 대선 앞두고 승부처 카노주 민심 갈려",
+              "title_orig": "Why Nigeria's battleground state is split ahead of January elections",
+              "summary": "알자지라는 1월 16일로 예정된 나이지리아 대선을 앞두고 인구 약 1,600만 명의 카노주 민심이 갈려 있다고 분석했다. 2023년 카노에서 과반을 얻었던 콴콰소 진영은 압바 유수프 주지사가 여당 APC로 옮기면서 갈라섰고 NDC의 피터 오비를 지지한다. 시민단체 집계로 7~11월 선거 관련 폭력으로 최소 22명이 숨졌다.",
+              "published": "2026-12-19",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections",
+                  "title": "Why Nigeria's battleground state is split ahead of January elections"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "가나 의회, 2027년 세출법안 4,212억 세디 승인",
+              "title_orig": "Ghana Parliament approves over GH¢421b Appropriation Bill for 2027 financial year",
+              "summary": "가나 의회가 18일 2027년 세출법안을 승인했다. 지출 한도는 약 4,212억 세디이며, 재무장관 카시엘 아토 포르슨에 따르면 기초재정흑자는 GDP의 0.5%, 이자 지급은 609억 세디가 포함됐다. 3news 집계로 세디는 올해 달러 대비 12.7% 약세이고 11월 물가는 5.4%, 기준금리는 11%다.",
+              "published": "2026-12-19",
+              "event_date": "2026-12-18",
+              "figure": "GH¢4,212억 (2027년 세출 한도)",
+              "source": "가나 재무부(GNA 인용)",
+              "links": [
+                {
+                  "outlet": "Ghana Business News",
+                  "url": "https://www.ghanabusinessnews.com/2026/12/19/ghana-parliament-approves-over-gh%C2%A2421b-appropriation-bill-for-2027-financial-year/",
+                  "title": "Ghana Parliament approves over GH¢421b Appropriation Bill for 2027 financial year"
+                },
+                {
+                  "outlet": "3news",
+                  "url": "https://3news.com/business/economy/week-in-numbers-19-december-2026",
+                  "title": "Week in numbers: 19 December 2026"
+                }
+              ]
+            },
+            {
+              "title_ko": "IMF, 케냐에 재정건전화 촉구… 2027/28 예산 400억 달러 넘어",
+              "title_orig": "Kenya faces IMF pressure to rein in spending as 2027/28 budget tops $40bn",
+              "summary": "IMF 직원진이 케냐에 크고 신뢰할 만한 재정 건전화를 촉구했다. 2027/28 회계연도 예산이 400억 달러를 넘는 가운데 늘어나는 공공부채와 부채 상환 비용을 억제해야 한다는 것이다. 지속되는 적자가 개발·사회 프로그램에 쓸 재원을 제약한다는 경고도 나왔다.",
+              "published": "2026-12-18",
+              "links": [
+                {
+                  "outlet": "intellinews",
+                  "url": "https://www.intellinews.com/kenya-faces-imf-pressure-to-rein-in-spending-as-2027-28-budget-tops-40bn/",
+                  "title": "Kenya faces IMF pressure to rein in spending as 2027/28 budget tops $40bn"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "니제르가 추방한 마하미드 아랍 유목민 1만 3천 명 이상 나이지리아로 피난",
+              "title_orig": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
+              "summary": "니제르 정부가 12월 말까지 떠나라고 명령한 마하미드 아랍 유목민 1만 3천 명 이상이 나이지리아로 넘어왔다. 니제르 정부는 이 공동체의 범죄 활동을 이유로 들었지만 증거를 공개하지 않았다.",
+              "published": "2026-12-19",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/thousands-of-arab-nomads-expelled-from-niger-seek-refuge-in-nigeria",
+                  "title": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria"
+                }
+              ]
+            },
+            {
+              "title_ko": "수단 피란민 \"아들이 숨쉬기 힘들어해요\"… 의약품 가격 500% 이상 급등",
+              "title_orig": "'My son struggles to breathe': Sudan's displaced face medicine shortages",
+              "summary": "수단 국가의약품공급기금 책임자는 제약공장 폐쇄와 통화 가치 하락 등으로 의약품 가격이 500% 이상 올랐다고 밝혔다. 전쟁으로 의약품 보관 능력의 약 60%가 파괴됐고 현재 공급은 약 70% 회복된 상태다. 하르툼 샴바트 지역 주민들은 천식·당뇨 약값을 감당하지 못해 주민 기부로 운영되는 자선 약국에 의존하고 있다.",
+              "published": "2026-12-19",
+              "figure": "의약품 가격 +500% 이상",
+              "source": "수단 국가의약품공급기금",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages",
+                  "title": "'My son struggles to breathe': Sudan's displaced face medicine shortages"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "수단 나얄라 피란민촌 축구장 드론 공격으로 민간인 13명 사망",
+              "title_orig": "Drone attack in Sudan kills 13 civilians, rights group says",
+              "summary": "수단 남다르푸르주 나얄라의 피란민촌 축구장에 19일 드론이 떨어져 어린이 4명을 포함한 민간인 13명이 숨졌다고 현지 인권단체 '긴급 변호사들'이 밝혔다. 이 단체는 수단군(SAF) 소행이라고 지목했으나 SAF는 논평하지 않았다. 나얄라는 2023년 10월부터 신속지원군(RSF)이 장악한 도시다.",
+              "published": "2026-12-20",
+              "event_date": "2026-12-19",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says",
+                  "title": "Drone attack in Sudan kills 13 civilians, rights group says"
+                }
+              ]
+            },
+            {
+              "title_ko": "콩고 반군 연합 FRN \"남키부 상게 점령\" 주장… 정부군은 부인",
+              "title_orig": "Sud-Kivu : ce que l'on sait de la situation à Sange",
+              "summary": "조제프 카빌라가 10월 결성한 반군 연합 FRN이 20일 남키부 상게(우비라 북쪽)를 점령했다고 주장했으나 정부군 측은 이를 부인했다. 남키부 주 당국 측은 정부군과 현지 민병대가 지역을 통제하고 있다고 반박했고, 사상자 수는 발표되지 않았다.",
+              "published": "2026-12-20",
+              "event_date": "2026-12-20",
+              "links": [
+                {
+                  "outlet": "Actualite.cd",
+                  "url": "https://actualite.cd/2026/12/20/sud-kivu-ce-que-lon-sait-de-la-situation-sange",
+                  "title": "Sud-Kivu : ce que l'on sait de la situation à Sange"
+                }
+              ]
+            },
+            {
+              "title_ko": "라고스 주유소 폭발·화재… 차량 42대 파손, 소방관 3명 부상",
+              "title_orig": "42 Cars, Tanker Damaged In Lagos Gas Station Explosion – LASEMA",
+              "summary": "19일 아침 나이지리아 라고스 아무오도핀 지역의 NIPCO 주유소에서 폭발과 화재가 나 인근 차량 적치장으로 번졌다. 라고스 비상관리청(LASEMA)에 따르면 차량 42대와 세발 오토바이 3대, 가스 유조차 1대가 파손됐고 소방관 3명이 다쳤으나 민간인 사망은 없었다. 원인은 예비 조사 단계다.",
+              "published": "2026-12-19",
+              "event_date": "2026-12-19",
+              "links": [
+                {
+                  "outlet": "Channels TV",
+                  "url": "https://www.channelstv.com/2026/12/19/42-cars-tanker-damagaed-in-gas-station-explosion-lasema/",
+                  "title": "42 Cars, Tanker Damaged In Lagos Gas Station Explosion – LASEMA"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

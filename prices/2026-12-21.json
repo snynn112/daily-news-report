@@ -1,7 +1,7 @@
 {
  "date": "2026-12-21",
  "edition": "morning",
- "generatedAt": "2026-12-21T09:29:20+09:00",
+ "generatedAt": "2026-12-21T09:46:16+09:00",
  "ok": 12,
  "total": 28,
  "dashboard": [
@@ -105,8 +105,8 @@
       },
       {
        "name": "금 99.99_1kg (KRX 금시장·원/g)",
-       "value": "159,630원/g",
-       "change": "+0.23% (+360)",
+       "value": "159,450원/g",
+       "change": "+0.11% (+180)",
        "period": "2026-12-21 종가",
        "source": "네이버 증권(국내 금)",
        "url": "https://m.stock.naver.com/marketindex/metals/M04020000"
@@ -124,24 +124,24 @@
      "rows": [
       {
        "name": "TIGER 미국S&P500 (360750)",
-       "value": "24,365원",
-       "change": "+2.42% (+575)",
+       "value": "24,307원",
+       "change": "+2.17% (+517)",
        "period": "2026-12-21 종가",
        "source": "네이버 증권",
        "url": "https://finance.naver.com/item/main.naver?code=360750"
       },
       {
        "name": "TIGER 미국나스닥100 (133690)",
-       "value": "165,750원",
-       "change": "+3.11% (+5,000)",
+       "value": "165,255원",
+       "change": "+2.80% (+4,505)",
        "period": "2026-12-21 종가",
        "source": "네이버 증권",
        "url": "https://finance.naver.com/item/main.naver?code=133690"
       },
       {
        "name": "TIGER 미국배당다우존스 (458730)",
-       "value": "14,615원",
-       "change": "+1.46% (+210)",
+       "value": "14,620원",
+       "change": "+1.49% (+215)",
        "period": "2026-12-21 종가",
        "source": "네이버 증권",
        "url": "https://finance.naver.com/item/main.naver?code=458730"
@@ -167,8 +167,8 @@
       },
       {
        "name": "KODEX CD금리액티브(합성)",
-       "value": "1,075,240원",
-       "change": "+0.01% (+105)",
+       "value": "1,075,237원",
+       "change": "+0.01% (+102)",
        "period": "2026-12-21 종가",
        "source": "네이버 증권",
        "url": "https://finance.naver.com/item/main.naver?code=459580"
@@ -186,32 +186,32 @@
      "rows": [
       {
        "name": "TIGER 미국배당다우존스 (458730)",
-       "value": "14,615원",
-       "change": "+1.46% (+210)",
+       "value": "14,620원",
+       "change": "+1.49% (+215)",
        "period": "2026-12-21 종가",
        "source": "네이버 증권",
        "url": "https://finance.naver.com/item/main.naver?code=458730"
       },
       {
        "name": "TIGER 미국S&P500 (360750)",
-       "value": "24,365원",
-       "change": "+2.42% (+575)",
+       "value": "24,307원",
+       "change": "+2.17% (+517)",
        "period": "2026-12-21 종가",
        "source": "네이버 증권",
        "url": "https://finance.naver.com/item/main.naver?code=360750"
       },
       {
        "name": "KIWOOM 미국S&P500모멘텀 (0137V0)",
-       "value": "9,740원",
-       "change": "+2.10% (+200)",
+       "value": "9,780원",
+       "change": "+2.52% (+240)",
        "period": "2026-12-21 종가",
        "source": "네이버 증권",
        "url": "https://finance.naver.com/item/main.naver?code=0137V0"
       },
       {
        "name": "TIGER 미국나스닥100 (133690)",
-       "value": "165,750원",
-       "change": "+3.11% (+5,000)",
+       "value": "165,255원",
+       "change": "+2.80% (+4,505)",
        "period": "2026-12-21 종가",
        "source": "네이버 증권",
        "url": "https://finance.naver.com/item/main.naver?code=133690"
@@ -229,32 +229,32 @@
      "rows": [
       {
        "name": "TIGER 미국배당다우존스 (458730)",
-       "value": "14,615원",
-       "change": "+1.46% (+210)",
+       "value": "14,620원",
+       "change": "+1.49% (+215)",
        "period": "2026-12-21 종가",
        "source": "네이버 증권",
        "url": "https://finance.naver.com/item/main.naver?code=458730"
       },
       {
        "name": "TIGER 미국S&P500 (360750)",
-       "value": "24,365원",
-       "change": "+2.42% (+575)",
+       "value": "24,307원",
+       "change": "+2.17% (+517)",
        "period": "2026-12-21 종가",
        "source": "네이버 증권",
        "url": "https://finance.naver.com/item/main.naver?code=360750"
       },
       {
        "name": "KIWOOM 미국S&P500모멘텀 (0137V0)",
-       "value": "9,740원",
-       "change": "+2.10% (+200)",
+       "value": "9,780원",
+       "change": "+2.52% (+240)",
        "period": "2026-12-21 종가",
        "source": "네이버 증권",
        "url": "https://finance.naver.com/item/main.naver?code=0137V0"
       },
       {
        "name": "ACE 미국나스닥100미국채혼합50액티브 (438100)",
-       "value": "14,500원",
-       "change": "+1.79% (+255)",
+       "value": "14,450원",
+       "change": "+1.44% (+205)",
        "period": "2026-12-21 종가",
        "source": "네이버 증권",
        "url": "https://finance.naver.com/item/main.naver?code=438100"
@@ -347,17 +347,17 @@
      "rows": [
       {
        "name": "BTC · 비트코인 (USD)",
-       "value": "$46,263.30",
-       "change": "-1.66% (-781.99)",
-       "period": "2026-12-21 09:29 KST 기준 (24시간 변동)",
+       "value": "$46,098.24",
+       "change": "-2.01% (-947.05)",
+       "period": "2026-12-21 09:46 KST 기준 (24시간 변동)",
        "source": "Coinbase",
        "url": "https://www.coinbase.com/price/btc"
       },
       {
        "name": "ETH · 이더리움 (USD)",
-       "value": "$1,533.36",
-       "change": "-1.90% (-29.63)",
-       "period": "2026-12-21 09:29 KST 기준 (24시간 변동)",
+       "value": "$1,526.15",
+       "change": "-2.36% (-36.84)",
+       "period": "2026-12-21 09:46 KST 기준 (24시간 변동)",
        "source": "Coinbase",
        "url": "https://www.coinbase.com/price/eth"
       }

@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-21",
+  "edition": "evening",
+  "part": 1,
+  "generatedAt": "2026-12-21T14:38:55+09:00",
+  "sections": [
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "존 리, 21일 오후 시진핑 면담…리창·딩쉐샹 배석 전망",
+              "title_orig": "John Lee to brief Xi on HK's first Five-Year Plan during Beijing visit",
+              "summary": "아침까지 상대가 특정되지 않았던 존 리 홍콩 행정장관의 지도부 면담은 21일 오후 시진핑 국가주석과 하는 것으로 전해졌고, 리창 총리와 딩쉐샹 부총리도 참석할 것으로 보인다. 홍콩이 첫 5개년 계획을 내놓은 뒤 처음 하는 술직이어서 계획 이행이 주요 의제로 예상되며, 타이포 왕푹코트 화재 이후의 개혁 상황도 보고할 전망이다.",
+              "published": "2026-12-21",
+              "event_date": "2026-12-21",
+              "links": [
+                {
+                  "outlet": "The Standard",
+                  "url": "https://www.thestandard.com.hk/news/article/351940/John-Lee-to-brief-Xi-on-HKs-first-Five-Year-Plan-during-Beijing-visit",
+                  "title": "John Lee to brief Xi on HK's first Five-Year Plan during Beijing visit"
+                }
+              ],
+              "update": true
+            },
+            {
+              "title_ko": "중국-중앙아시아 외교장관회의, 푸젠 취안저우서 개최",
+              "title_orig": "Central Asia - China foreign ministers gather today",
+              "summary": "제7차 중국-중앙아시아 외교장관회의가 21일 푸젠성 취안저우에서 왕이 외교부장 주재로 열린다. 키르기스스탄 외교부에 따르면 장관들은 제2차 정상회의 합의의 이행과 제3차 정상회의 준비, 지역 현안과 협력 확대 방안을 논의한다.",
+              "published": "2026-12-21",
+              "event_date": "2026-12-21",
+              "links": [
+                {
+                  "outlet": "Kabar",
+                  "url": "https://en.kabar.kg/news/central-asia-china-foreign-ministers-gather-today/",
+                  "title": "Central Asia - China foreign ministers gather today"
+                },
+                {
+                  "outlet": "Jiemian",
+                  "url": "https://www.jiemian.com/article/15458541.html",
+                  "title": "王毅将主持召开中国—中亚外长第七次会晤"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "12월 LPR 1년물 3.00%·5년물 3.50% 동결 확정",
+              "title_orig": "China's loan prime rates remain unchanged",
+              "summary": "아침에는 전망이던 LPR 동결이 21일 오전 발표로 확정돼 1년물은 3.00%, 5년 초과물은 3.50%로 지난달과 같았다. 이로써 19개월 연속 동결이며, 5년 초과물은 많은 은행이 주택담보대출 금리의 기준으로 삼는다.",
+              "published": "2026-12-21",
+              "event_date": "2026-12-21",
+              "figure": "1년물 3.00%, 5년 초과물 3.50% (2026년 12월)",
+              "source": "중국 전국은행간자금조달센터",
+              "links": [
+                {
+                  "outlet": "Xinhua",
+                  "url": "https://english.news.cn/20261221/5bb5af006e0846fd9f9124754b661a94/c.html",
+                  "title": "China's loan prime rates remain unchanged"
+                }
+              ],
+              "update": true
+            },
+            {
+              "title_ko": "세계은행, 올해 중국 성장률 4.5% 전망…2027년 4.3%로 둔화",
+              "title_orig": "Investing in People to Unlock Demand and Opportunity: China Economic Update",
+              "summary": "세계은행은 21일 낸 중국 경제 보고서에서 첨단기술 투자와 수출에 힘입어 올해 성장률이 4.5%를 기록하겠지만 2027년 4.3%, 2028년 4.2%로 낮아질 것으로 내다봤다. 내수가 여전히 약하다며 공공서비스·사회보장 투자 확대와 지방재정 개혁으로 가계소득과 소비를 뒷받침하라고 권고했다.",
+              "published": "2026-12-21",
+              "event_date": "2026-12-21",
+              "links": [
+                {
+                  "outlet": "World Bank",
+                  "url": "https://www.worldbank.org/en/news/press-release/2026/12/21/investing-in-people-to-unlock-demand-and-opportunity-china-economic-update",
+                  "title": "Investing in People to Unlock Demand and Opportunity: China Economic Update"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "상원, AI 칩 수출통제 법안 만장일치 통과…하원으로",
+              "title_orig": "US Senate passes new chip export controls",
+              "summary": "국방수권법안 처리가 막힌 뒤, 그 안에 담겼던 AI 칩 수출통제 조항들을 상원이 별도 법안으로 만장일치 통과시켰다. 최첨단 AI 칩의 중국·이란 등 적대국 수출과 해당국 기업에 대한 반도체 장비 판매를 막고, 기업에 첨단 칩의 위치 추적을 요구하는 내용이다. 법안은 하원으로 넘어갔으며 이르면 현지시간 21일 다뤄질 수 있다.",
+              "published": "2026-12-20",
+              "event_date": "2026-12-20",
+              "links": [
+                {
+                  "outlet": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+                  "title": "US Senate passes new chip export controls"
+                }
+              ],
+              "update": true
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

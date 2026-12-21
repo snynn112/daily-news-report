@@ -1,10 +1,10 @@
-2026-12-21T17:01:25+09:00 evening
+2026-12-22T02:06:01+09:00 evening
 FAIL spym yahoo:SPYM HTTPError: HTTP Error 429: Too Many Requests
 FAIL spym nasdaq-info:SPYM TimeoutError: The read operation timed out
 FAIL spym nasdaq:SPYM TimeoutError: The read operation timed out
 FAIL spym google:SPYM:NYSEARCA ValueError: 값 없음(구조 변경 또는 동의 화면)
-FAIL jp_h yahoojp:2563.T HTTPError: HTTP Error 500: Internal Server Error
-OK   sppe  boerse-frankfurt 17.64유로 2026-12-18 종가
+OK   jp_h  yahoojp:2563.T 384.7엔 2026-12-21 종가
+OK   sppe  boerse-frankfurt 17.73유로 2026-12-21 종가
 FAIL qqqm yahoo:QQQM HTTPError: HTTP Error 429: Too Many Requests
 FAIL qqqm nasdaq-info:QQQM TimeoutError: The read operation timed out
 FAIL qqqm nasdaq:QQQM TimeoutError: The read operation timed out
@@ -65,6 +65,6 @@ FAIL botz nasdaq:BOTZ TimeoutError: The read operation timed out
 TIME ufo 시간 초과
 TIME cibr 시간 초과
 TIME qtum 시간 초과
-OK   btc   coinbase-24h $45,900.10 2026-12-21 17:01 KST 기준 (24시간 변동)
-OK   eth   coinbase-24h $1,520.34 2026-12-21 17:01 KST 기준 (24시간 변동)
--> prices/2026-12-21-evening.json ok=11/28
+OK   btc   coinbase-24h $45,108.70 2026-12-22 02:06 KST 기준 (24시간 변동)
+OK   eth   coinbase-24h $1,482.11 2026-12-22 02:06 KST 기준 (24시간 변동)
+-> prices/2026-12-22-evening.json ok=12/28

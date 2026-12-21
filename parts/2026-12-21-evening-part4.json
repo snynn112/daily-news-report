@@ -1,0 +1,408 @@
+{
+  "date": "2026-12-21",
+  "edition": "evening",
+  "part": 4,
+  "generatedAt": "2026-12-21T16:52:26+09:00",
+  "sections": [
+    {
+      "id": "headline",
+      "part": "1. 헤드라인",
+      "name": "헤드라인",
+      "groups": [
+        {
+          "name": "오늘의 헤드라인",
+          "items": [
+            {
+              "title_ko": "코스피 2.72% 오른 5290.34 마감…현대차 급등",
+              "title_orig": "車가 끌고 반도체가 밀었다…코스피 2.7% 오른 5290[시황종합]",
+              "summary": "코스피가 139.86포인트(2.72%) 오른 5290.34로 마감했다. 현대차가 15% 안팎 급등하고 삼성전자가 4%대 상승했으며, 기관이 약 1조3000억원을 순매수했다.",
+              "published": "2026-12-21",
+              "links": [
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/finance/market-exr/6394035",
+                  "title": "車가 끌고 반도체가 밀었다…코스피 2.7% 오른 5290[시황종합]"
+                }
+              ]
+            },
+            {
+              "title_ko": "상원, AI 칩 수출통제 법안 만장일치 통과…하원으로",
+              "title_orig": "US Senate passes new chip export controls",
+              "summary": "국방수권법안 처리가 막힌 뒤, 그 안에 담겼던 AI 칩 수출통제 조항들을 상원이 별도 법안으로 만장일치 통과시켰다. 최첨단 AI 칩의 중국·이란 등 적대국 수출과 해당국 기업에 대한 반도체 장비 판매를 막고, 기업에 첨단 칩의 위치 추적을 요구하는 내용이다. 법안은 하원으로 넘어갔으며 이르면 현지시간 21일 다뤄질 수 있다.",
+              "published": "2026-12-20",
+              "event_date": "2026-12-20",
+              "links": [
+                {
+                  "outlet": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+                  "title": "US Senate passes new chip export controls"
+                }
+              ],
+              "update": true
+            },
+            {
+              "title_ko": "조희대 대법원장 측, 132쪽 답변서 제출… \"탄핵소추권 남용, 각하해야\"",
+              "title_orig": "조희대 측 \"탄핵소추권 남용... 본안 심리 전 각하돼야\"",
+              "summary": "제출이 예고됐던 조희대 대법원장 측 답변서가 21일 오후 1시쯤 132쪽 분량으로 헌법재판소에 접수됐다. 대리인단은 법원 판결을 겨냥한 소추여서 권력분립과 사법 독립에 어긋나고 위반 사실도 소명되지 않았다며 각하를 요청했고, 최종 결정 전에 직무정지를 풀어 달라고도 했다. 첫 변론준비기일은 29일 오후 3시다.",
+              "published": "2026-12-21",
+              "event_date": "2026-12-21",
+              "links": [
+                {
+                  "outlet": "오마이뉴스",
+                  "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296080",
+                  "title": "조희대 측 \"탄핵소추권 남용... 본안 심리 전 각하돼야\""
+                }
+              ],
+              "update": true
+            },
+            {
+              "title_ko": "말레이시아 국민전선, 안와르 연립정부 지지 철회… 야권은 의회 해산 요구",
+              "title_orig": "BN pulls out of unity govt",
+              "summary": "말레이시아 국민전선(BN)이 21일 안와르 이브라힘 총리에 대한 신임을 거두고 연립정부에서 빠지기로 했으며, 소속 장관·차관도 모두 사퇴하기로 했다. BN 의석 30석이 이탈해도 안와르 총리 측은 126석으로 과반선(110석)을 넘는 것으로 집계됐다. 야당 연합 PN은 의회 해산과 조기 총선을 요구했고, 베르사투는 안와르 총리를 지지할 용의가 있다고 밝혔다.",
+              "published": "2026-12-21",
+              "event_date": "2026-12-21",
+              "links": [
+                {
+                  "outlet": "Free Malaysia Today",
+                  "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/21/bn-pulls-out-of-unity-government",
+                  "title": "BN pulls out of unity govt"
+                },
+                {
+                  "outlet": "Free Malaysia Today",
+                  "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/21/pn-calls-for-dissolution-of-parliament-after-bn-withdraws-from-govt",
+                  "title": "PN calls for dissolution of Parliament after BN withdraws from govt"
+                },
+                {
+                  "outlet": "Free Malaysia Today",
+                  "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/21/bersatu-ready-to-back-anwar-says-muhyiddin",
+                  "title": "Bersatu ready to back Anwar, says Muhyiddin"
+                }
+              ]
+            },
+            {
+              "title_ko": "12월 1~20일 수출 789억 달러로 역대 최대… 반도체가 절반 육박",
+              "title_orig": "[속보] 12월 1~20일 수출 789억 달러 ‘역대 최대’…반도체 비중 49.8%",
+              "summary": "관세청 잠정치에 따르면 12월 1~20일 수출은 788억6천만 달러로 전년 같은 기간보다 83.5% 늘어 같은 기간 기준 최대를 기록했다. 반도체 수출은 392억8천만 달러(+237.3%)로 전체의 49.8%를 차지했고, 무역수지는 287억6천만 달러 흑자였다. 올해 누적 수출은 1조1,307억 달러다.",
+              "published": "2026-12-21",
+              "event_date": "2026-12-21",
+              "links": [
+                {
+                  "outlet": "서울경제",
+                  "url": "https://m.sedaily.com/article/20129055",
+                  "title": "[속보] 12월 1~20일 수출 789억 달러 ‘역대 최대’…반도체 비중 49.8%"
+                }
+              ]
+            },
+            {
+              "title_ko": "필리핀 마르코스 대통령, 새 부통령에 티토 소토 상원의원 지명",
+              "title_orig": "Philippines: Marcos Nominates Tito Sotto as Vice President After Duterte's Removal",
+              "summary": "마르코스 대통령이 21일 탄핵으로 파면된 사라 두테르테의 후임 부통령에 티토 소토(78) 상원의원을 지명했다. 상·하원이 각각 재적 과반으로 인준해야 취임할 수 있으며, 임기는 2028년 6월까지다.",
+              "published": "2026-12-21",
+              "event_date": "2026-12-21",
+              "links": [
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/world/asia/philippines/philippines-marcos-picks-tito-sotto-as-next-vice-president-after-sara-dutertes-ouster-1.500790931",
+                  "title": "Philippines: Marcos Nominates Tito Sotto as Vice President After Duterte's Removal"
+                }
+              ]
+            },
+            {
+              "title_ko": "후티, 사우디 자잔 산업항 부두 공격…호르무즈선 선박 2척 피격",
+              "title_orig": "Middle East Tensions Escalate: Houthis Strike Saudi Port Amid Strait of Hormuz Attacks",
+              "summary": "사우디 주도 연합군은 후티가 자잔 산업항의 부두를 공격했다고 발표했다. 영국 해사기구(UKMTO)는 20일 호르무즈 해협에서 선박 2척이 정체불명의 발사체에 맞아 불이 났다며 주변 선박에 주의를 당부했다.",
+              "published": "2026-12-21",
+              "event_date": "2026-12-20",
+              "links": [
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/uae/middle-east-war-houthis-attack-saudi-port-as-two-ships-hit-in-strait-of-hormuz-1.500790905",
+                  "title": "Middle East Tensions Escalate: Houthis Strike Saudi Port Amid Strait of Hormuz Attacks"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "economy",
+      "part": "3. 경제",
+      "name": "경제",
+      "dashboard": [
+        {
+          "id": "kr",
+          "name": "한국",
+          "en": "KOREA",
+          "tables": [
+            {
+              "name": "주식시장·환율",
+              "rows": [
+                {
+                  "name": "코스피",
+                  "value": "5,290.34",
+                  "change": "+2.72% (+139.86)",
+                  "period": "2026-12-21 종가",
+                  "source": "한국거래소 (뉴스1 보도)",
+                  "url": "https://www.news1.kr/finance/market-exr/6394035"
+                },
+                {
+                  "name": "코스닥",
+                  "value": "759.19",
+                  "change": "+1.64% (+12.27)",
+                  "period": "2026-12-21 종가",
+                  "source": "한국거래소 (서울경제 영문판 보도)",
+                  "url": "https://en.sedaily.com/market/2026/12/21/kosdaq-closes-up-164-percent-at-75919"
+                },
+                {
+                  "name": "원/달러 환율",
+                  "value": "1,332.4원",
+                  "change": "-5.7원 (전일 1,338.1원)",
+                  "period": "2026-12-21 15:30 종가",
+                  "source": "서울 외환시장 (뉴스1 보도)",
+                  "url": "https://www.news1.kr/finance/market-exr/6393955"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us",
+          "name": "미국",
+          "en": "UNITED STATES",
+          "tables": [
+            {
+              "name": "주식시장",
+              "rows": [
+                {
+                  "name": "S&P 500",
+                  "value": "7,301.33",
+                  "change": "+1.46% (+104.73)",
+                  "period": "2026-12-18 종가",
+                  "source": "S&P Dow Jones Indices (뉴스핌 보도)",
+                  "url": "https://www.newspim.com/news/view/20261219000025"
+                },
+                {
+                  "name": "다우존스 산업평균",
+                  "value": "49,574.63",
+                  "change": "+1.23% (+600.84)",
+                  "period": "2026-12-18 종가",
+                  "source": "뉴욕증권거래소 (뉴스핌 보도)",
+                  "url": "https://www.newspim.com/news/view/20261219000025"
+                },
+                {
+                  "name": "나스닥 종합",
+                  "value": "24,888.18",
+                  "change": "+1.92% (+468.00)",
+                  "period": "2026-12-18 종가",
+                  "source": "나스닥 (뉴스핌 보도)",
+                  "url": "https://www.newspim.com/news/view/20261219000025"
+                },
+                {
+                  "name": "러셀 2000",
+                  "value": "2,687.17",
+                  "change": "+0.72% (+19.31)",
+                  "period": "2026-12-18 종가",
+                  "source": "FTSE Russell (CEO Economy 보도)",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
+                },
+                {
+                  "name": "VIX(변동성지수)",
+                  "value": "17.39",
+                  "change": "-14.67% (-2.99)",
+                  "period": "2026-12-18 종가",
+                  "source": "Cboe (CEO Economy 보도)",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
+                },
+                {
+                  "name": "미 국채 10년물 금리",
+                  "value": "4.98%",
+                  "change": "-1bp (12-17 4.99%)",
+                  "period": "2026-12-18 마감",
+                  "source": "미 재무부 (CEO Economy 보도)",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "헤드라인",
+          "items": [
+            {
+              "title_ko": "원/달러 환율 1,332.4원으로 마감…전날보다 5.7원 내려",
+              "title_orig": "[달러·원] 환율 5.7원 내린 1332.4원 (15:30 기준)",
+              "summary": "21일 서울 외환시장에서 원/달러 환율은 15시 30분 기준 1,332.4원으로 직전 거래일보다 5.7원 내렸다. 같은 날 코스피가 2% 넘게 오른 가운데 원화도 강세를 보였다.",
+              "published": "2026-12-21",
+              "links": [
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/finance/market-exr/6393955",
+                  "title": "[달러·원] 환율 5.7원 내린 1332.4원 (15:30 기준)"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "한국 주식시장",
+          "items": [
+            {
+              "title_ko": "코스피 2.72% 오른 5290.34 마감…현대차 급등",
+              "title_orig": "車가 끌고 반도체가 밀었다…코스피 2.7% 오른 5290[시황종합]",
+              "summary": "코스피가 139.86포인트(2.72%) 오른 5290.34로 마감했다. 현대차가 15% 안팎 급등하고 삼성전자가 4%대 상승했으며, 기관이 약 1조3000억원을 순매수했다.",
+              "published": "2026-12-21",
+              "links": [
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/finance/market-exr/6394035",
+                  "title": "車가 끌고 반도체가 밀었다…코스피 2.7% 오른 5290[시황종합]"
+                }
+              ]
+            },
+            {
+              "title_ko": "외국인 12거래일째 순매도…기관이 코스피 끌어올려",
+              "title_orig": "코스피 2.72% 상승…외국인은 12일째 '팔자'",
+              "summary": "아침까지 11거래일이었던 외국인의 코스피 순매도가 21일 12거래일째로 늘었다. 외국인은 4210억원, 개인은 9076억원을 팔았고 기관이 약 1조2962억원을 사들이며 지수를 끌어올렸으며, 코스피는 장중 5305.79까지 올랐다.",
+              "published": "2026-12-21",
+              "links": [
+                {
+                  "outlet": "아시아경제",
+                  "url": "https://view.asiae.co.kr/article/2026122116025795689",
+                  "title": "코스피 2.72% 상승…외국인은 12일째 '팔자'"
+                }
+              ],
+              "update": true
+            },
+            {
+              "title_ko": "코스닥 1.64% 상승한 759.19 마감",
+              "title_orig": "KOSDAQ Closes Up 1.64% at 759.19",
+              "summary": "코스닥지수는 12.27포인트(1.64%) 오른 759.19로 거래를 마쳤다. 코스피와 함께 큰 폭의 상승세를 보였다.",
+              "published": "2026-12-21",
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/market/2026/12/21/kosdaq-closes-up-164-percent-at-75919",
+                  "title": "KOSDAQ Closes Up 1.64% at 759.19"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "미국 주식시장",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "주요 기업",
+          "items": [
+            {
+              "title_ko": "삼성·SK하이닉스, 올해 반도체 투자 60% 늘려 120조원 전망",
+              "title_orig": "Samsung, SK hynix eye 60% jump in chip spending amid memory crunch",
+              "summary": "삼성전자와 SK하이닉스가 AI 반도체 생산능력을 늘리기 위해 올해 반도체 투자를 합산 약 120조원(약 900억달러)으로 60%가량 확대할 계획이다. 삼성전자는 76조8000억원, SK하이닉스는 40조원대 후반으로 예상된다.",
+              "published": "2026-12-21",
+              "links": [
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10976134",
+                  "title": "Samsung, SK hynix eye 60% jump in chip spending amid memory crunch"
+                }
+              ]
+            },
+            {
+              "title_ko": "캐나다 조선사, 구축함 건조에 HD현대중공업 참여시켜",
+              "title_orig": "Canada enlists HD Hyundai to speed up warship construction",
+              "summary": "캐나다 어빙조선이 리버급 구축함 15척 사업의 설계 보완과 납기 단축을 위해 HD현대중공업을 참여시켰다. HD현대의 구체적 역할과 계약 체결 여부는 공개되지 않았다.",
+              "published": "2026-12-21",
+              "links": [
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10976253",
+                  "title": "Canada enlists HD Hyundai to speed up warship construction"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "tech",
+      "part": "5. 기술과학",
+      "name": "기술과학",
+      "groups": [
+        {
+          "name": "주요 기사",
+          "items": [
+            {
+              "title_ko": "스페이스X, 연료 누출로 스타십 16차 비행 중단…21일 재시도",
+              "title_orig": "SpaceX Scrubs Starship Flight 16 Launch After Fuel Leak, Targets Monday Retry",
+              "summary": "스페이스X가 지상 추진제 주입 설비의 누출 때문에 스타십 16차 시험비행을 발사 직전에 중단했다. 머스크는 불확실한 날씨, 비행경로에 가까운 선박, 발사대 결함도 연기 이유로 들었다. 재시도는 현지시간 21일 오후 3시부터 75분간이며, 부스터와 우주선을 모두 발사탑으로 잡아 회수하는 첫 시도가 될 예정이다.",
+              "published": "2026-12-21",
+              "links": [
+                {
+                  "outlet": "Outlook India",
+                  "url": "https://www.outlookindia.com/international/spacex-scrubs-starship-flight-16-launch-after-fuel-leak-targets-monday-retry",
+                  "title": "SpaceX Scrubs Starship Flight 16 Launch After Fuel Leak, Targets Monday Retry"
+                }
+              ],
+              "event_date": "2026-12-20"
+            },
+            {
+              "title_ko": "유로스타 승객 개인정보 유출…협력업체 소프트웨어서 보안 사고",
+              "title_orig": "High-speed rail service Eurostar hacked, exposing passengers' personal information",
+              "summary": "고속철 운영사 유로스타가 협력업체가 운영하는 소프트웨어에서 보안 사고가 발생했다고 밝혔다. 이름, 이메일, 전화번호, 생년월일, 여행 일정과 예약번호 등이 노출됐을 수 있으나 결제·여권·비밀번호 정보는 해당되지 않는다. 피해 규모와 공격 주체는 공개되지 않았고, 회사는 사칭 메일·문자를 주의하라고 당부했다.",
+              "published": "2026-12-21",
+              "links": [
+                {
+                  "outlet": "Neowin",
+                  "url": "https://www.neowin.net/news/high-speed-rail-service-eurostar-hacked-exposing-passengers-personal-information/",
+                  "title": "High-speed rail service Eurostar hacked, exposing passengers' personal information"
+                }
+              ],
+              "event_date": "2026-12-20"
+            },
+            {
+              "title_ko": "ETRI, 400억원대 반도체 검사장비를 컴퓨터로 구현…AI 학습용 결함 영상 생성",
+              "title_orig": "400억 원대 반도체 검사장비 가상 구현…AI 연구 새 길 열어",
+              "summary": "한국전자통신연구원(ETRI)이 극자외선(EUV) 블랭크 마스크의 구조와 검사장비 광학계를 컴퓨터에서 모사하는 결함 시뮬레이터를 개발했다. 실제 장비를 돌리지 않고 희귀 유형을 포함한 21종의 결함 영상을 만들 수 있어 검사 AI의 학습 데이터 확보에 쓸 수 있다.",
+              "published": "2026-12-21",
+              "links": [
+                {
+                  "outlet": "쿠키뉴스",
+                  "url": "https://www.kukinews.com/article/view/kuk202612210076",
+                  "title": "400억 원대 반도체 검사장비 가상 구현…AI 연구 새 길 열어"
+                }
+              ]
+            },
+            {
+              "title_ko": "인도서 점성술 앱 다운로드가 데이팅 앱 추월…AI가 성장 견인",
+              "title_orig": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+              "summary": "센서타워 집계에 따르면 올해 1~11월 인도의 점성술 앱 다운로드는 1억9천만 건을 넘어 1년 전의 두 배 이상이 됐고, 15% 줄어든 데이팅 앱(1억7,100만 건)을 앞질렀다. AI 기반 앱 Astro99와 Reva가 3분기 증가분의 절반 이상을 차지했다. 다만 앱 내 매출은 여전히 데이팅 앱이 훨씬 많다.",
+              "published": "2026-12-21",
+              "links": [
+                {
+                  "outlet": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+                  "title": "In India, astrology apps have overtaken dating apps, with a boost from AI"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,139 @@
+{
+ "date": "2026-12-22",
+ "edition": "evening",
+ "part": 1,
+ "generatedAt": "2026-12-22T14:34:02+09:00",
+ "sections": [
+  {
+   "id": "china",
+   "part": "2. 권역별 뉴스",
+   "name": "2) 중국",
+   "groups": [
+    {
+     "name": "정치 및 외교",
+     "items": [],
+     "note": ""
+    },
+    {
+     "name": "경제",
+     "items": [
+      {
+       "title_ko": "상무부, 미 의회 '수출통제 현대화법' 통과에 \"단호한 반격\" 경고",
+       "title_orig": "商务部新闻发言人就美国会审议通过《2026年出口管制现代化法案》答记者问",
+       "summary": "중국 상무부 대변인은 미 의회가 21일(미 동부시간) 칩 보안법·MATCH법 등을 묶은 수출통제 현대화법을 통과시킨 데 대해 22일 입장을 내놓았다. 일반 상업용 칩과 정상적인 AI 연구까지 '국가안보'로 몰아 다른 나라에 동참을 압박하고 글로벌 공급망을 갈라놓는다고 비판하면서, 미국이 고집하면 주권·안보·발전 이익과 중국 기업의 권익을 지키기 위해 단호한 대응 조치를 취하겠다고 밝혔다. 아침 외교부 브리핑의 반대 입장에 이어 법안 최종 통과 뒤 나온 상무부의 공식 대응이다.",
+       "published": "2026-12-22",
+       "event_date": "2026-12-21",
+       "links": [
+        {
+         "outlet": "China News Service",
+         "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752843.shtml",
+         "title": "商务部新闻发言人就美国会审议通过《2026年出口管制现代化法案》答记者问"
+        }
+       ],
+       "update": true
+      },
+      {
+       "title_ko": "시장감독총국, 국가표준 700건 일괄 발표…반도체·항공·데이터 통신 포함",
+       "title_orig": "一批重要国家标准发布 涉及高新技术、百姓生活等领域",
+       "summary": "국가시장감독관리총국(국가표준화관리위)이 21일 강제 국가표준 21건, 권장 국가표준 614건, 지도성 기술문서 65건 등 총 700건을 승인·발표했다. 첨단기술 분야에서는 항공 20건, 반도체·집적회로 10건, 데이터·통신 33건, 스마트 제조 9건이 포함됐고, 소방·위험화학품·광산 안전 표준과 가정용 청소 로봇·유도가열 조리기 등 생활 가전 표준도 담겼다.",
+       "published": "2026-12-22",
+       "event_date": "2026-12-21",
+       "figure": "700건 (강제 21·권장 614·지도성 문서 65)",
+       "source": "국가시장감독관리총국",
+       "links": [
+        {
+         "outlet": "Sina Finance",
+         "url": "https://finance.sina.com.cn/stock/roll/2026-12-22/doc-inkeyatx7320075.shtml",
+         "title": "一批重要国家标准发布 涉及高新技术、百姓生活等领域"
+        },
+        {
+         "outlet": "People's Daily Online",
+         "url": "http://society.people.com.cn/n1/2026/1222/c1008-40855312.html",
+         "title": "一批重要国家标准发布 涉及高新技术、百姓生活等领域"
+        }
+       ]
+      },
+      {
+       "title_ko": "A주 22일 오전장 3대 지수 동반 하락…창업판 1.88%↓, 4,200여 종목 약세",
+       "title_orig": "A股午评：超4200只个股下跌，三大指数集体收跌",
+       "summary": "22일 오전 A주는 약세로 출발해 한때 반등했지만 다시 밀리며 상하이종합 0.47%, 선전성분 1.20%, 창업판 1.88% 하락 마감했다. 오전 거래대금은 8,741억 위안이었고 통신장비·소프트웨어·반도체·인터넷과 양자암호·사이버보안 관련주가 크게 내린 반면 산업기계·해운·석유가스·은행·백주는 올랐다. 하이난 자유무역항, 조선, 희토류 테마도 강세를 보였다.",
+       "published": "2026-12-22",
+       "event_date": "2026-12-22",
+       "figure": "상하이종합 -0.47%, 선전성분 -1.20%, 창업판 -1.88% (22일 오전장)",
+       "source": "중국신문망",
+       "links": [
+        {
+         "outlet": "China News Service",
+         "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752825.shtml",
+         "title": "A股午评：超4200只个股下跌，三大指数集体收跌"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "사회 및 문화",
+     "items": [],
+     "note": ""
+    },
+    {
+     "name": "사건사고",
+     "items": [],
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "usa",
+   "part": "2. 권역별 뉴스",
+   "name": "3) 미국",
+   "groups": [
+    {
+     "name": "정치 및 외교",
+     "items": [],
+     "note": ""
+    },
+    {
+     "name": "경제",
+     "items": [
+      {
+       "title_ko": "미 의회, 중국 겨냥 AI칩 수출통제 패키지 최종 통과…하원 331대 0, 트럼프 서명만 남아",
+       "title_orig": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+       "summary": "아침까지 표결을 앞두고 있던 칩 수출통제 패키지가 21일 하원에서 331대 0으로 가결돼, 전날 상원을 만장일치로 통과한 데 이어 트럼프 대통령 서명 절차만 남았다. 패키지에는 칩 추적·보고를 의무화하는 칩 보안법, 중국 등 우려국에 첨단 AI칩을 팔 때 면허와 의회 15일 사전 통보를 요구하는 AI 감독법, 반도체 장비 판매·정비를 막고 동맹에도 같은 제한을 요구하는 MATCH법이 담겼다. 백악관은 서명 여부를 아직 밝히지 않았다.",
+       "published": "2026-12-21",
+       "event_date": "2026-12-21",
+       "links": [
+        {
+         "outlet": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal",
+         "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal"
+        },
+        {
+         "outlet": "CP24",
+         "url": "https://www.cp24.com/news/world/2026/12/21/us-senate-house-approve-chips-export-control-legislation-send-bill-to-trump/",
+         "title": "U.S. Senate, House approve chips export-control legislation, send bill to Trump"
+        }
+       ],
+       "update": true
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "사회 및 문화",
+     "items": [],
+     "note": ""
+    },
+    {
+     "name": "사건사고",
+     "items": [],
+     "note": ""
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "notes": []
+}

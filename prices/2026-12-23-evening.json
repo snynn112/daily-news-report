@@ -1,0 +1,369 @@
+{
+ "date": "2026-12-23",
+ "edition": "evening",
+ "generatedAt": "2026-12-23T00:15:04+09:00",
+ "ok": 12,
+ "total": 28,
+ "dashboard": [
+  {
+   "id": "core",
+   "name": "해외투자(코어)",
+   "tables": [
+    {
+     "name": "시세",
+     "rows": [
+      {
+       "name": "SPYM · S&P500 (미국)",
+       "value": "확인 불가",
+       "change": "",
+       "period": "최신값 확인 못함",
+       "source": "",
+       "url": ""
+      },
+      {
+       "name": "iShares S&P500 엔화헤지 (일본 상장·엔)",
+       "value": "384.7엔",
+       "change": "+0.00% (+0.0)",
+       "period": "2026-12-22 종가",
+       "source": "Yahoo!ファイナンス",
+       "url": "https://finance.yahoo.co.jp/quote/2563.T"
+      },
+      {
+       "name": "SPPE (독일 상장·유로)",
+       "source": "Deutsche Börse",
+       "url": "https://live.deutsche-boerse.com/en/etf/ie00byyw2v44",
+       "value": "17.73유로",
+       "change": "",
+       "period": "2026-12-21 종가"
+      },
+      {
+       "name": "QQQM · 나스닥100 (미국)",
+       "value": "확인 불가",
+       "change": "",
+       "period": "최신값 확인 못함",
+       "source": "",
+       "url": ""
+      },
+      {
+       "name": "SPMO · S&P500 모멘텀 (미국)",
+       "value": "확인 불가",
+       "change": "",
+       "period": "최신값 확인 못함",
+       "source": "",
+       "url": ""
+      },
+      {
+       "name": "SCHD · 미국 배당 (미국)",
+       "value": "확인 불가",
+       "change": "",
+       "period": "최신값 확인 못함",
+       "source": "",
+       "url": ""
+      },
+      {
+       "name": "IDEV · 선진국 (미국)",
+       "value": "확인 불가",
+       "change": "",
+       "period": "최신값 확인 못함",
+       "source": "",
+       "url": ""
+      },
+      {
+       "name": "IEMG · 신흥국 (미국)",
+       "value": "확인 불가",
+       "change": "",
+       "period": "최신값 확인 못함",
+       "source": "",
+       "url": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hedge",
+   "name": "해외투자(헤지 및 방어)",
+   "tables": [
+    {
+     "name": "시세",
+     "rows": [
+      {
+       "name": "SGOV · 미국 초단기국채 0-3M (미국)",
+       "value": "확인 불가",
+       "change": "",
+       "period": "최신값 확인 못함",
+       "source": "",
+       "url": ""
+      },
+      {
+       "name": "VGLT · 미국 장기국채 (미국)",
+       "value": "확인 불가",
+       "change": "",
+       "period": "최신값 확인 못함",
+       "source": "",
+       "url": ""
+      },
+      {
+       "name": "금 99.99_1kg (KRX 금시장·원/g)",
+       "value": "155,900원/g",
+       "change": "-1.03% (-1,620)",
+       "period": "2026-12-22 종가",
+       "source": "네이버 증권(국내 금)",
+       "url": "https://m.stock.naver.com/marketindex/metals/M04020000"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "isa",
+   "name": "국내투자(ISA)",
+   "tables": [
+    {
+     "name": "시세",
+     "rows": [
+      {
+       "name": "TIGER 미국S&P500 (360750)",
+       "value": "24,400원",
+       "change": "+0.70% (+170)",
+       "period": "2026-12-22 종가",
+       "source": "네이버 증권",
+       "url": "https://finance.naver.com/item/main.naver?code=360750"
+      },
+      {
+       "name": "TIGER 미국나스닥100 (133690)",
+       "value": "164,390원",
+       "change": "-0.46% (-760)",
+       "period": "2026-12-22 종가",
+       "source": "네이버 증권",
+       "url": "https://finance.naver.com/item/main.naver?code=133690"
+      },
+      {
+       "name": "TIGER 미국배당다우존스 (458730)",
+       "value": "14,625원",
+       "change": "+1.11% (+160)",
+       "period": "2026-12-22 종가",
+       "source": "네이버 증권",
+       "url": "https://finance.naver.com/item/main.naver?code=458730"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reserve",
+   "name": "국내투자(예비자금)",
+   "tables": [
+    {
+     "name": "시세",
+     "rows": [
+      {
+       "name": "KODEX KOFR금리액티브(합성)",
+       "value": "110,875원",
+       "change": "+0.00% (+5)",
+       "period": "2026-12-22 종가",
+       "source": "네이버 증권",
+       "url": "https://finance.naver.com/item/main.naver?code=423160"
+      },
+      {
+       "name": "KODEX CD금리액티브(합성)",
+       "value": "1,075,350원",
+       "change": "+0.01% (+110)",
+       "period": "2026-12-22 종가",
+       "source": "네이버 증권",
+       "url": "https://finance.naver.com/item/main.naver?code=459580"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pension",
+   "name": "국내투자(연금저축)",
+   "tables": [
+    {
+     "name": "시세",
+     "rows": [
+      {
+       "name": "TIGER 미국배당다우존스 (458730)",
+       "value": "14,625원",
+       "change": "+1.11% (+160)",
+       "period": "2026-12-22 종가",
+       "source": "네이버 증권",
+       "url": "https://finance.naver.com/item/main.naver?code=458730"
+      },
+      {
+       "name": "TIGER 미국S&P500 (360750)",
+       "value": "24,400원",
+       "change": "+0.70% (+170)",
+       "period": "2026-12-22 종가",
+       "source": "네이버 증권",
+       "url": "https://finance.naver.com/item/main.naver?code=360750"
+      },
+      {
+       "name": "KIWOOM 미국S&P500모멘텀 (0137V0)",
+       "value": "9,650원",
+       "change": "-0.67% (-65)",
+       "period": "2026-12-22 종가",
+       "source": "네이버 증권",
+       "url": "https://finance.naver.com/item/main.naver?code=0137V0"
+      },
+      {
+       "name": "TIGER 미국나스닥100 (133690)",
+       "value": "164,390원",
+       "change": "-0.46% (-760)",
+       "period": "2026-12-22 종가",
+       "source": "네이버 증권",
+       "url": "https://finance.naver.com/item/main.naver?code=133690"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "irp",
+   "name": "국내투자(IRP)",
+   "tables": [
+    {
+     "name": "시세",
+     "rows": [
+      {
+       "name": "TIGER 미국배당다우존스 (458730)",
+       "value": "14,625원",
+       "change": "+1.11% (+160)",
+       "period": "2026-12-22 종가",
+       "source": "네이버 증권",
+       "url": "https://finance.naver.com/item/main.naver?code=458730"
+      },
+      {
+       "name": "TIGER 미국S&P500 (360750)",
+       "value": "24,400원",
+       "change": "+0.70% (+170)",
+       "period": "2026-12-22 종가",
+       "source": "네이버 증권",
+       "url": "https://finance.naver.com/item/main.naver?code=360750"
+      },
+      {
+       "name": "KIWOOM 미국S&P500모멘텀 (0137V0)",
+       "value": "9,650원",
+       "change": "-0.67% (-65)",
+       "period": "2026-12-22 종가",
+       "source": "네이버 증권",
+       "url": "https://finance.naver.com/item/main.naver?code=0137V0"
+      },
+      {
+       "name": "ACE 미국나스닥100미국채혼합50액티브 (438100)",
+       "value": "14,405원",
+       "change": "+0.07% (+10)",
+       "period": "2026-12-22 종가",
+       "source": "네이버 증권",
+       "url": "https://finance.naver.com/item/main.naver?code=438100"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "etf",
+   "name": "주요 ETF",
+   "tables": [
+    {
+     "name": "시세",
+     "rows": [
+      {
+       "name": "DTCR · 데이터센터·디지털 인프라 (미국)",
+       "value": "확인 불가",
+       "change": "",
+       "period": "최신값 확인 못함",
+       "source": "",
+       "url": ""
+      },
+      {
+       "name": "GRID · 스마트 그리드 (미국)",
+       "value": "확인 불가",
+       "change": "",
+       "period": "최신값 확인 못함",
+       "source": "",
+       "url": ""
+      },
+      {
+       "name": "URA · 우라늄 (미국)",
+       "value": "확인 불가",
+       "change": "",
+       "period": "최신값 확인 못함",
+       "source": "",
+       "url": ""
+      },
+      {
+       "name": "FIW · 수자원 (미국)",
+       "value": "확인 불가",
+       "change": "",
+       "period": "최신값 확인 못함",
+       "source": "",
+       "url": ""
+      },
+      {
+       "name": "BOTZ · 로보틱스·AI (미국)",
+       "value": "확인 불가",
+       "change": "",
+       "period": "최신값 확인 못함",
+       "source": "",
+       "url": ""
+      },
+      {
+       "name": "UFO · 우주 (미국)",
+       "value": "확인 불가",
+       "change": "",
+       "period": "최신값 확인 못함",
+       "source": "",
+       "url": ""
+      },
+      {
+       "name": "CIBR · 사이버보안 (미국)",
+       "value": "확인 불가",
+       "change": "",
+       "period": "최신값 확인 못함",
+       "source": "",
+       "url": ""
+      },
+      {
+       "name": "QTUM · 양자컴퓨팅 (미국)",
+       "value": "확인 불가",
+       "change": "",
+       "period": "최신값 확인 못함",
+       "source": "",
+       "url": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crypto",
+   "name": "가상화폐",
+   "tables": [
+    {
+     "name": "시세",
+     "rows": [
+      {
+       "name": "BTC · 비트코인 (USD)",
+       "value": "$45,437.37",
+       "change": "+0.94% (+424.46)",
+       "period": "2026-12-23 00:15 KST 기준 (24시간 변동)",
+       "source": "Coinbase",
+       "url": "https://www.coinbase.com/price/btc"
+      },
+      {
+       "name": "ETH · 이더리움 (USD)",
+       "value": "$1,469.97",
+       "change": "-0.52% (-7.71)",
+       "period": "2026-12-23 00:15 KST 기준 (24시간 변동)",
+       "source": "Coinbase",
+       "url": "https://www.coinbase.com/price/eth"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

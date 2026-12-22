@@ -36,9 +36,14 @@
   ]
  },
  "part4": {
-  "status": "",
+  "status": "partial",
   "startedAt": "2026-12-22T16:46:00+09:00",
-  "finishedAt": "",
-  "notes": []
+  "finishedAt": "2026-12-22T16:55:35+09:00",
+  "notes": [
+   "기준: Morning generatedAt 2026-12-22T06:10:03+09:00 이후. 보조 에이전트 2개(증시·경제 33회 / 기술과학 26회, 합계 59회, 모두 extended). 헤드라인 8·경제 기사 14·기술과학 7. 전체 새 기사 57건(update 27건), 빈 그룹 18개 → status partial(evening part1~3 의 빈 그룹 포함).",
+   "한계: 국고채 3년물 12-22 종가는 마감 기사가 검색에 안 잡혀 행을 뺌(전일 3.528%). 경제 '미국 주식시장'은 2건, '주요 기업'은 오후 신규 기업 발표를 못 찾아 수출통제 관련 2건만. 기술과학 7건(8건 미달; Nature·MIT TR·Register 등 신규 기사 열람 실패). 미국 지수표 러셀 2000·VIX 는 Yahoo Finance 게재 AP 표·Cboe 시세 기준(Reuters·CNBC 미열람).",
+   "버린 값: 미 10년물 5.02%(Eurasia Business News), 5.013%(ATFX), 5.018%(Babypips) — AP·Yahoo 5.01% 채택. 제외 후보: SCMP 의회 통과 기사(Al Jazeera 와 같은 사건·요약 중복), Euronews 메톱-SGB1(Yahoo 재게재 주소), 인텔 Crescent Island 중국 구매 의향(Reuters 원문 미확인), Keycloak 취약점(BleepingComputer 열람 실패).",
+   "병합 경고: part1 의 http 링크를 https 로, part3 콩고 기사의 '확인하지 못했다'를 '검증하지 못했다'로 정정해 경고 0건. 후속 권장: 트럼프 서명 여부, 12-23 미 핵심 PCE, 스타십 우주선 포획 결과."
+  ]
  }
 }

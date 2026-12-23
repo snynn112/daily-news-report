@@ -37,6 +37,14 @@
     ]
   },
   "part4": {
-    "startedAt": "2026-12-23T16:44:40+09:00"
+    "startedAt": "2026-12-23T16:44:40+09:00",
+    "status": "partial",
+    "finishedAt": "2026-12-23T16:54:32+09:00",
+    "notes": [
+      "기준: Morning generatedAt 2026-12-23T06:07:21+09:00 이후. 보조 에이전트 2개(주식시장·경제 27회 / 기술과학 22회) + 본 작업 직접 검색 8회, 합계 약 57회(extended). 헤드라인 7개, 경제 기사 8개(헤드라인 1·한국 주식 5·미국 주식 1·주요 기업 2), 기술과학 5개. 업데이트: 코스피 마감(3), 뉴욕 22일 마감(1), 헤드라인 재수록 중 지미 라이·트럼프 서명 보류·키이우 공습 등 part1~3 항목. 모든 note 는 빈 문자열. merge 경고 0건, status partial 은 part1~3 빈 그룹 11개 때문.",
+      "제외·미확인: 국고채 3년물 23일 마감값(연합인포맥스·뉴시스 마감 기사가 네이트 robots 차단, 장중 3.483%만 확인)은 행 생략. 미국 러셀 2000·VIX·10년물은 신뢰 출처(Reuters·CNBC 등)를 열지 못해 행 생략(journalarta·ceoeconomy·babypips 값 러셀 2,676.87 -0.70%, VIX 17.35, 10년물 약 5.01~5.02% 은 2-2 기준상 쓰지 않음). 미국 S&P·다우·나스닥은 Reuters 기사의 Free Malaysia Today 게재본(2026-12-22 종가) 값. CNBC·Reuters 원문은 열리지 않음.",
+      "제외: Korea Herald 2027 경제정책방향(12-22 게시, Morning 이전), Invezz 브렌트 기사(투자정보 성격), Japan Times 칩 규제 기사(본문 미확인), 뉴스핌 외국인 순매수 보도(다른 3개 매체와 불일치), CNBC 22일 마감 기사(열람 실패), journalarta·Invezz 시황(2-2), 코스피 기업공시 모음, MIT TR 'AI in science'(12-22), Bloomberg PJM(본문 미열람), Uber·WeRide 런던(본문 미열람), S&P 엔비디아 강등 단독 기사(Morning 수록 사건).",
+      "기술과학: Morning 이후 확인된 기사가 TechCrunch 프렌드·SecurityWeek 트렐릭스 2건뿐이라, 12-22 저녁(KST) 게시로 Morning 에 없던 GPT-6.2 사이버·이반티·일본 데이터센터 규제 3건을 보강. Nature·Science·The Register 12-23자 기사는 검색에서 확인하지 못함. 후속: 트럼프의 칩 수출통제법 서명 여부, 22:30 KST 미 PCE, 코스피·3년물 마감 재확인."
+    ]
   }
 }

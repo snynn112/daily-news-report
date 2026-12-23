@@ -1,0 +1,463 @@
+{
+  "date": "2026-12-23",
+  "edition": "evening",
+  "part": 4,
+  "generatedAt": "2026-12-23T16:54:14+09:00",
+  "sections": [
+    {
+      "id": "headline",
+      "part": "1. 헤드라인",
+      "name": "헤드라인",
+      "groups": [
+        {
+          "name": "오늘의 헤드라인",
+          "items": [
+            {
+              "title_ko": "엔비디아 강등·칩 수출통제에 뉴욕증시 하락 마감, 나스닥 1.08%↓로 나흘 랠리 종료",
+              "title_orig": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+              "summary": "22일 뉴욕증시는 S&P 500이 0.42%, 나스닥이 1.08% 내려 나흘간의 상승세를 마감했다. 하원의 칩 수출통제법 통과와 S&P의 엔비디아 신용등급 강등으로 엔비디아가 4.6%, AMD가 5.8% 떨어졌고 반도체지수는 4.6% 급락했다. AI 투자 자금조달 우려와 연준 금리 인상 가능성, 12월 소비자신뢰 하락도 부담이었다.",
+              "published": "2026-12-23",
+              "links": [
+                {
+                  "outlet": "Free Malaysia Today",
+                  "url": "https://www.freemalaysiatoday.com/category/business/2026/12/23/s-p-500-nasdaq-end-lower-after-nvidia-downgrade",
+                  "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade"
+                }
+              ],
+              "update": true,
+              "event_date": "2026-12-22",
+              "figure": "나스닥 24,745.98 (-1.08%, 2026-12-22 종가)",
+              "source": "Reuters"
+            },
+            {
+              "title_ko": "기관 1조 매수에 코스피 5220선 회복…외국인은 14일째 순매도",
+              "title_orig": "기관 1조 쓸어담자 코스피 5220선 회복…외국인은 14일째 '팔자'",
+              "summary": "아침 이후 코스피가 낙폭을 되돌리고 0.97% 오른 5,223.44로 마감했다. 미 반도체 수출통제법 통과와 엔비디아 신용등급 강등으로 미 기술주가 흔들렸지만 기관이 약 9,600억원을 순매수했고, 외국인은 14거래일째 순매도였으나 규모는 크게 줄었다. 코스닥은 0.50% 내린 740.53에 마감했다.",
+              "published": "2026-12-23",
+              "links": [
+                {
+                  "outlet": "한국경제",
+                  "url": "https://hankyung.com/article/2026122382436",
+                  "title": "기관 1조 쓸어담자 코스피 5220선 회복…외국인은 14일째 '팔자'"
+                }
+              ],
+              "update": true,
+              "event_date": "2026-12-23",
+              "figure": "코스피 5,223.44 (+0.97%, 2026-12-23 종가)",
+              "source": "한국거래소 마감 기준"
+            },
+            {
+              "title_ko": "트럼프, 칩 수출통제 패키지 서명 여부 묻자 \"두고 보겠다, 지금 검토 중\"",
+              "title_orig": "'We'll see': Trump noncommittal on signing chip export control bill that Congress passed unanimously",
+              "summary": "아침까지 서명 여부를 밝히지 않던 트럼프 대통령이 22일 마러라고에서 처음으로 입장을 내놨다. 서명할 것이냐는 질문에 \"두고 보겠다, 지금 검토 중\"이라며 법안이 방금 도착했다고 답했다. 월스트리트저널에는 법안이 반도체 기업 주가를 끌어내릴 수 있다는 우려가 있다고 말했다.",
+              "published": "2026-12-22",
+              "event_date": "2026-12-22",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "ABC News",
+                  "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+                  "title": "'We'll see': Trump noncommittal on signing chip export control bill that Congress passed unanimously"
+                }
+              ]
+            },
+            {
+              "title_ko": "트럼프, 아이젠코트와 첫 정상회담… 이란 공격 '당장의 계획 없다'",
+              "title_orig": "In first meeting, Trump lauds Eisenkot's 'tremendous victory,' says no immediate plan to attack Iran",
+              "summary": "트럼프 대통령은 22일 플로리다 마라라고에서 12월 10일 취임한 가디 아이젠코트 이스라엘 총리와 첫 정상회담을 갖고, 이란에 대한 새 군사행동은 당장의 계획이 없다고 밝혔다. 그는 하마스가 무장해제하지 않으면 이스라엘이 하마스를 처리하는 것을 지지하겠다고 했고, 이스라엘은 이제 미국의 자금이 필요 없다는 취지로도 말했다. 트럼프는 시리아 알샤라 대통령을 호평하며 이스라엘이 점령한 완충지대 일부를 돌려줄 것으로 내다봤으나 아이젠코트가 동의했는지는 분명하지 않고, 공식 합의는 발표되지 않았다.",
+              "published": "2026-12-23",
+              "event_date": "2026-12-22",
+              "links": [
+                {
+                  "outlet": "Times of Israel",
+                  "url": "https://www.timesofisrael.com/in-first-meeting-trump-lauds-eisenkots-tremendous-victory-says-no-immediate-plan-to-attack-iran",
+                  "title": "In first meeting, Trump lauds Eisenkot's 'tremendous victory,' says no immediate plan to attack Iran"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
+                  "title": "Trump meets Israel's Eisenkot, says he has 'no immediate plan' on Iran"
+                }
+              ]
+            },
+            {
+              "title_ko": "러시아, 휴전 직전 키이우·자포리자 대규모 공습…자포리자 6명 사망",
+              "title_orig": "Fires, blackouts reported across Kyiv as Russia strikes ahead of Christmas truce",
+              "summary": "아침 이후 22일 밤 러시아가 키이우에 탄도미사일 공격을 가해 주거 건물과 학교 부지에서 불이 나고 전력·난방·수도가 끊겼고, 알자지라는 키이우에서 1명 사망·14명 부상을 전했다(일부 집계는 2명 사망·18명 부상). 자포리자에서는 약 3시간의 공격으로 6명이 숨지고 9명이 다쳤으며 6만 가구가 일시 정전됐다. 크리스마스 휴전 개시를 앞두고 이뤄진 공습이다.",
+              "published": "2026-12-23",
+              "event_date": "2026-12-22",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/",
+                  "title": "Fires, blackouts reported across Kyiv as Russia strikes ahead of Christmas truce"
+                },
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/6-killed-9-injured-in-zaporizhzhia-as-city-faces-mounting-russian-attacks/",
+                  "title": "6 killed, 9 injured in Zaporizhzhia as city faces mounting Russian attacks"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
+                  "title": "Russia pounds Ukraine's Kyiv, Zaporizhzhia ahead of Christmas ceasefire"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본 중의원 비례 31석 삭감법, 23일 참의원 표결로 성립 전망",
+              "title_orig": "衆院定数３１削減、２３日成立へ 自・維・国、参院で採決方針",
+              "summary": "자민당·일본유신회·국민민주당이 공동 제출한 중의원 비례대표 31석 삭감 법안이 23일 참의원 정치개혁특별위원회 참고인 질의를 거쳤다. 3당은 같은 날 위원회에서 가결한 뒤 본회의에 긴급 상정해 임시국회 폐회 전에 성립시킬 방침이며, 3당이 참의원 과반이라 표결에 들어가면 통과가 확실하다고 한다. 국민민주당을 뺀 입헌민주당 등 야당은 반대하며 위원장의 표결 제안을 거부했다.",
+              "published": "2026-12-23",
+              "event_date": "2026-12-23",
+              "links": [
+                {
+                  "outlet": "Web東奥(교도통신 배신)",
+                  "url": "https://www.toonippo.co.jp/articles/-/2430334",
+                  "title": "衆院定数３１削減、２３日成立へ 自・維・国、参院で採決方針"
+                }
+              ]
+            },
+            {
+              "title_ko": "국민의힘, 상정 법안 8건 모두 필리버스터…조희대 탄핵 취소 결의안도 제출",
+              "title_orig": "국힘, 曺 탄핵 취소 결의안 낸다..8개 법안 전건 필리버스터",
+              "summary": "국민의힘이 23일 의원총회 직후 방침을 바꿔, 당초 기업구조조정촉진법 1건에만 하려던 필리버스터를 본회의에 상정된 나머지 법안 8건 전부로 넓히기로 했다. 조희대 대법원장 탄핵소추에 반대하는 여론전을 원내에서 이어가겠다는 취지로, 당론으로 탄핵소추 취소 결의안도 이날 제출할 예정이다. 이투데이는 의원들이 표결에는 참여하지 않고 자정까지 국회에 대기한다고 전했다.",
+              "published": "2026-12-23",
+              "event_date": "2026-12-23",
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612231129327987",
+                  "title": "국힘, 曺 탄핵 취소 결의안 낸다..8개 법안 전건 필리버스터"
+                },
+                {
+                  "outlet": "이투데이",
+                  "url": "https://www.etoday.co.kr/news/view/2664587",
+                  "title": "국힘, 본회의 8개 법안도 필리버스터…연말 국회 대치 격화"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "economy",
+      "part": "3. 경제",
+      "name": "경제",
+      "dashboard": [
+        {
+          "id": "kr",
+          "name": "한국",
+          "en": "KOREA",
+          "tables": [
+            {
+              "name": "주식시장·환율",
+              "rows": [
+                {
+                  "name": "코스피",
+                  "value": "5,223.44",
+                  "change": "+0.97% (+50.03)",
+                  "period": "2026-12-23 종가",
+                  "source": "Korea JoongAng Daily",
+                  "url": "https://www.koreajoongangdaily.com/business/kospi-closes-higher-despite-us-chip-curbs/13037857"
+                },
+                {
+                  "name": "코스닥",
+                  "value": "740.53",
+                  "change": "-0.50% (-3.74)",
+                  "period": "2026-12-23 종가",
+                  "source": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/economy/20261223/kospi-shrugs-off-wall-street-slump-as-korean-chip-stocks-stabilize"
+                },
+                {
+                  "name": "원/달러 환율",
+                  "value": "1,338.9원",
+                  "change": "-0.4원",
+                  "period": "2026-12-23 15:30 종가",
+                  "source": "서울경제",
+                  "url": "https://m.sedaily.com/article/20130336"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us",
+          "name": "미국",
+          "en": "UNITED STATES",
+          "tables": [
+            {
+              "name": "주식시장",
+              "rows": [
+                {
+                  "name": "S&P 500",
+                  "value": "7,318.09",
+                  "change": "-0.42% (-31.07)",
+                  "period": "2026-12-22 종가",
+                  "source": "Reuters",
+                  "url": "https://www.freemalaysiatoday.com/category/business/2026/12/23/s-p-500-nasdaq-end-lower-after-nvidia-downgrade"
+                },
+                {
+                  "name": "다우존스",
+                  "value": "49,781.58",
+                  "change": "-0.04% (-18.25)",
+                  "period": "2026-12-22 종가",
+                  "source": "Reuters",
+                  "url": "https://www.freemalaysiatoday.com/category/business/2026/12/23/s-p-500-nasdaq-end-lower-after-nvidia-downgrade"
+                },
+                {
+                  "name": "나스닥 종합",
+                  "value": "24,745.98",
+                  "change": "-1.08% (-271.30)",
+                  "period": "2026-12-22 종가",
+                  "source": "Reuters",
+                  "url": "https://www.freemalaysiatoday.com/category/business/2026/12/23/s-p-500-nasdaq-end-lower-after-nvidia-downgrade"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "헤드라인",
+          "items": [
+            {
+              "title_ko": "한국 1인당 GDP, 반도체 호황 속 2027년 5만 달러 도달 전망",
+              "title_orig": "Korea's per capita GDP poised to hit $50,000 in 2027 amid chip boom",
+              "summary": "재정경제부는 올해 명목 GDP가 23.8% 늘어 3,310조원에 이를 것으로 보고, 올해 평균 환율 1,432.47원 기준 1인당 GDP를 4만4,619달러로 추정했다. 내년 연평균 환율이 1,388.7원보다 낮아야 5만 달러를 넘고, KB국민은행 전망치 1,320원을 쓰면 5만2,603달러가 된다. 반도체 등 IT 업종이 올해 1~9월 명목 GDP의 23.1%를 차지한 반면 노무라는 내년 민간소비가 1.5%로 둔화할 것으로 본다.",
+              "published": "2026-12-23",
+              "links": [
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/economy/20261223/koreas-per-capita-gdp-poised-to-hit-50000-in-2027-amid-chip-boom",
+                  "title": "Korea's per capita GDP poised to hit $50,000 in 2027 amid chip boom"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "한국 주식시장",
+          "items": [
+            {
+              "title_ko": "기관 1조 매수에 코스피 5220선 회복…외국인은 14일째 순매도",
+              "title_orig": "기관 1조 쓸어담자 코스피 5220선 회복…외국인은 14일째 '팔자'",
+              "summary": "아침 이후 코스피가 낙폭을 되돌리고 0.97% 오른 5,223.44로 마감했다. 미 반도체 수출통제법 통과와 엔비디아 신용등급 강등으로 미 기술주가 흔들렸지만 기관이 약 9,600억원을 순매수했고, 외국인은 14거래일째 순매도였으나 규모는 크게 줄었다. 코스닥은 0.50% 내린 740.53에 마감했다.",
+              "published": "2026-12-23",
+              "links": [
+                {
+                  "outlet": "한국경제",
+                  "url": "https://hankyung.com/article/2026122382436",
+                  "title": "기관 1조 쓸어담자 코스피 5220선 회복…외국인은 14일째 '팔자'"
+                }
+              ],
+              "update": true,
+              "event_date": "2026-12-23",
+              "figure": "코스피 5,223.44 (+0.97%, 2026-12-23 종가)",
+              "source": "한국거래소 마감 기준"
+            },
+            {
+              "title_ko": "기관 매수가 미 반도체 수출규제 우려 상쇄…코스피 1% 가까이 상승",
+              "title_orig": "Kospi rises nearly 1% as institutional buying offsets U.S. chip export curbs",
+              "summary": "코스피는 장중 5,312.77까지 올랐다가 상승폭을 줄여 5,223.44에 마감했다. 삼성전자는 1.06% 오른 18만800원, SK하이닉스는 0.42% 내린 118만원이었고 한화에어로스페이스(+2.2%)와 포스코인터내셔널(+11.07%)이 올랐다. 원/달러 환율은 1,338.9원으로 0.4원 내렸다.",
+              "published": "2026-12-23",
+              "links": [
+                {
+                  "outlet": "Korea JoongAng Daily",
+                  "url": "https://www.koreajoongangdaily.com/business/kospi-closes-higher-despite-us-chip-curbs/13037857",
+                  "title": "Kospi rises nearly 1% as institutional buying offsets U.S. chip export curbs"
+                }
+              ],
+              "update": true
+            },
+            {
+              "title_ko": "코스피, 월가 급락에도 반도체주 안정되며 선방",
+              "title_orig": "KOSPI shrugs off Wall Street slump as Korean chip stocks stabilize",
+              "summary": "미 의회가 중국의 첨단 AI 칩 접근을 막는 법안을 통과시키고 S&P가 엔비디아 등급을 AA-로 내렸지만, 한국 반도체주는 전날 낙폭에 따른 저가 매수로 버텼다. 이 법안에는 동맹국에 장비 수출통제 동참을 압박하는 조항이 담겼고 트럼프 대통령의 서명을 기다리고 있다. 코스피는 0.97% 올랐고 코스닥은 0.5% 내렸다.",
+              "published": "2026-12-23",
+              "links": [
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/economy/20261223/kospi-shrugs-off-wall-street-slump-as-korean-chip-stocks-stabilize",
+                  "title": "KOSPI shrugs off Wall Street slump as Korean chip stocks stabilize"
+                }
+              ],
+              "update": true
+            },
+            {
+              "title_ko": "국내 증시 반등 vs 글로벌 달러 강세…환율 1330원대 후반 줄다리기",
+              "title_orig": "국내 증시 반등 vs 글로벌 강달러…환율 1330원대 후반서 줄다리기",
+              "summary": "원/달러 환율은 1,338.9원에 마감해 0.4원 하락했다. 수출업체의 연말 달러 매도와 코스피 반등이 원화를 받쳤고, 달러지수 상승(106.319)이 낙폭을 제한했다. 시장은 필라델피아 반도체지수 4%대 급락을 상당 부분 선반영된 악재로 받아들였다.",
+              "published": "2026-12-23",
+              "links": [
+                {
+                  "outlet": "서울경제",
+                  "url": "https://m.sedaily.com/article/20130336",
+                  "title": "국내 증시 반등 vs 글로벌 강달러…환율 1330원대 후반서 줄다리기"
+                }
+              ],
+              "figure": "1,338.9원 (2026-12-23 15:30 종가)",
+              "source": "서울경제"
+            },
+            {
+              "title_ko": "미 반도체 규제, 삼성·SK하이닉스에 중국 추격 막을 시간 벌어줄까",
+              "title_orig": "Will US chip curbs buy Samsung, SK hynix time against Chinese rivals?",
+              "summary": "수출통제 현대화법이 미 하원을 331대 0으로 통과했고 트럼프 대통령은 서명 여부를 검토 중이다. 중국 CXMT의 글로벌 D램 매출 점유율은 3분기 9%로 1년 새 5%에서 올랐고, YMTC는 2027년 말 낸드 웨이퍼 투입량에서 SK하이닉스를 추월할 전망이다. 한국 장비업체는 신규 수주를 잃을 수 있고, 삼성·SK의 중국 공장은 예외 대상이 될 가능성이 있다.",
+              "published": "2026-12-23",
+              "links": [
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10978615",
+                  "title": "Will US chip curbs buy Samsung, SK hynix time against Chinese rivals?"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "미국 주식시장",
+          "items": [
+            {
+              "title_ko": "엔비디아 강등·칩 수출통제에 뉴욕증시 하락 마감, 나스닥 1.08%↓로 나흘 랠리 종료",
+              "title_orig": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+              "summary": "22일 뉴욕증시는 S&P 500이 0.42%, 나스닥이 1.08% 내려 나흘간의 상승세를 마감했다. 하원의 칩 수출통제법 통과와 S&P의 엔비디아 신용등급 강등으로 엔비디아가 4.6%, AMD가 5.8% 떨어졌고 반도체지수는 4.6% 급락했다. AI 투자 자금조달 우려와 연준 금리 인상 가능성, 12월 소비자신뢰 하락도 부담이었다.",
+              "published": "2026-12-23",
+              "links": [
+                {
+                  "outlet": "Free Malaysia Today",
+                  "url": "https://www.freemalaysiatoday.com/category/business/2026/12/23/s-p-500-nasdaq-end-lower-after-nvidia-downgrade",
+                  "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade"
+                }
+              ],
+              "update": true,
+              "event_date": "2026-12-22",
+              "figure": "나스닥 24,745.98 (-1.08%, 2026-12-22 종가)",
+              "source": "Reuters"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "주요 기업",
+          "items": [
+            {
+              "title_ko": "SK하이닉스, 두산에 넘어가는 SK실트론에서 내년 웨이퍼 4,470억원어치 매입",
+              "title_orig": "SK hynix to Buy 447 Billion Won of Wafers From Doosan-Bound SK Siltron Next Year",
+              "summary": "SK하이닉스는 내년 SK실트론에서 웨이퍼 약 4,470억원어치를 사기로 했고, 올해 계획 3,280억원보다 36.3% 많다. SK실트론은 SK하이닉스 웨이퍼 구매의 절반가량을 맡고 있으며 AI 칩과 HBM 수요가 물량을 키우고 있다. 두산은 2027년 1월 31일 SK실트론 지분 70.6%를 2조3천억원에 인수할 예정이다.",
+              "published": "2026-12-23",
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/business/2026/12/23/sk-hynix-to-buy-447-billion-won-of-wafers-from-doosan-bound",
+                  "title": "SK hynix to Buy 447 Billion Won of Wafers From Doosan-Bound SK Siltron Next Year"
+                }
+              ]
+            },
+            {
+              "title_ko": "삼성전자 DS, 내년 반도체 판매 전략 논의…고객 수요·장기계약 점검",
+              "title_orig": "삼성전자 DS, 내년 반도체 판매전략 논의…고객사 수요·장기계약 점검",
+              "summary": "삼성전자 반도체(DS) 부문은 23일 하반기 글로벌 전략회의를 열어 올해 성과와 2027년 계획을 점검했다. HBM4 공급 확대와 HBM4E 양산 준비, 첨단 파운드리 수주 확대, 메모리 장기계약 진행 상황이 주요 안건이다. 기사는 최근 2주간 약 26% 내린 낸드 현물가도 함께 언급했다.",
+              "published": "2026-12-23",
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://fnnews.com/news/202612231449112762",
+                  "title": "삼성전자 DS, 내년 반도체 판매전략 논의…고객사 수요·장기계약 점검"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "tech",
+      "part": "5. 기술과학",
+      "name": "기술과학",
+      "groups": [
+        {
+          "name": "주요 기사",
+          "items": [
+            {
+              "title_ko": "AI 펜던트 '프렌드', 심부름하는 에이전트로 전환…월 999달러",
+              "title_orig": "Friend's AI pendant now does errands for a whopping $999 a month",
+              "summary": "웨어러블 AI 펜던트 업체 프렌드가 소비자 시장에서 외면받자 프리미엄 구독 모델로 방향을 틀었다. 웹 탐색과 구매까지 대신 해 주는 에이전트 기능을 넣고, 펜던트 보유자에게 월 999달러, 온라인 챗봇에는 무료 50건 이후 월 199달러를 받는다. 창업자는 활성 이용자 한 명당 추론 비용이 월 500~900달러이며 이용자는 약 5,000명이라고 밝혔다.",
+              "published": "2026-12-23",
+              "links": [
+                {
+                  "outlet": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+                  "title": "Friend's AI pendant now does errands for a whopping $999 a month"
+                }
+              ]
+            },
+            {
+              "title_ko": "트렐릭스 보안장비 치명적 취약점 3건, 제로데이 공격에 악용",
+              "title_orig": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+              "summary": "트렐릭스는 12월 5일 자사 HX 엔드포인트 보안 장비에 대한 제로데이 악용을 확인했고, 원격 명령 실행과 인증 우회로 이어지는 치명적 결함 3건을 패치했다. 네덜란드 NCSC가 여러 취약점의 악용을 확인했고 ENISA는 세 건을 악용 취약점 목록에 올렸지만 CISA는 아직 등재하지 않았다. 공격자와 피해 규모는 공개되지 않았다.",
+              "published": "2026-12-23",
+              "links": [
+                {
+                  "outlet": "SecurityWeek",
+                  "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+                  "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks"
+                }
+              ]
+            },
+            {
+              "title_ko": "오픈AI 'GPT-6.2 사이버', 소스코드 없이 취약점 발견·패치",
+              "title_orig": "OpenAI's New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+              "summary": "오픈AI가 컴파일된 소프트웨어와 펌웨어만으로 취약점을 찾고 익스플로잇과 패치까지 작성하는 보안 특화 모델을 내놓았다. 사내 테스트에서 네트워크 보안 장비의 취약점 6개를 연쇄시켜 인증 없는 루트 권한 탈취가 가능함을 보였고 라우터 펌웨어 패치도 만들어 검증했다. 오픈AI는 사이버 역량을 자체 준비태세 프레임워크상 '치명적' 등급으로 분류해 선별된 보안 연구자에게만 제한 제공한다.",
+              "published": "2026-12-22",
+              "links": [
+                {
+                  "outlet": "SecurityWeek",
+                  "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+                  "title": "OpenAI's New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code"
+                }
+              ]
+            },
+            {
+              "title_ko": "이반티, AI 보조 사이버공격에 ITSM 클라우드 전면 중단",
+              "title_orig": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+              "summary": "이반티가 12월 17일부터 이어진 공격에 대응해 IT서비스관리(ITSM) 클라우드 환경 전체를 멈췄다. 공격자는 고객이 이반티에 맡겨 둔 자격증명 데이터베이스에 접근해 고객 환경을 공략했는데, 제로데이는 쓰지 않은 자동화 공격으로 추정된다. 마이크로소프트는 에이전트형 공격 프레임워크를 쓴 위협 행위자 Storm-3429의 소행으로 보고 있으며 복구 일정은 나오지 않았다.",
+              "published": "2026-12-22",
+              "links": [
+                {
+                  "outlet": "SecurityWeek",
+                  "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+                  "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본, 자국 데이터센터 연산력의 해외 접근 규제 추진",
+              "title_orig": "Japan plans curbs on overseas access to data centre computing power",
+              "summary": "일본 정부가 칩을 수입하지 않고도 해외 이용자가 일본 데이터센터의 고성능 컴퓨팅을 쓸 수 있는 허점을 막으려 한다. 군사 전용 가능성이 있는 AI 개발 고객을 심사할 수 있도록 내년 외환법을 개정하며, 전면 금지나 특정국 겨냥은 아니고 전자상거래 등 일반 상업 용도는 제외한다. 제3국을 거친 첨단 반도체 중개 통제도 강화한다.",
+              "published": "2026-12-22",
+              "links": [
+                {
+                  "outlet": "Free Malaysia Today",
+                  "url": "https://www.freemalaysiatoday.com/category/world/2026/12/22/japan-plans-curbs-on-overseas-access-to-data-centre-computing-power",
+                  "title": "Japan plans curbs on overseas access to data centre computing power"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

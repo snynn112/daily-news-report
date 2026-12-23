@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-23",
+  "edition": "evening",
+  "part": 1,
+  "generatedAt": "2026-12-23T14:34:19+09:00",
+  "sections": [
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "지미 라이 병원 입원 확인…미 국무부 \"인도적 가석방 허용하라\"",
+              "title_orig": "US calls for humanitarian parole for hospitalised Jimmy Lai",
+              "summary": "아침 보도 이후 AFP가 소식통을 인용해 지미 라이(79)가 홍콩섬 퀸메리병원에 입원했으며 병원 밖에 경찰이 배치됐다고 전했고, 싱타오일보는 '수감자 1명'이 간 염증으로 입원했으나 상태는 안정적이라고 보도했다. 미 국무부 대변인은 23일 홍콩 당국에 인도적 가석방을 허용하라고 촉구했다. 홍콩 교정서는 사생활 보호를 이유로 논평을 거부하며 적절한 진료를 받고 있다는 입장을 유지했고, 국경없는기자회는 그의 건강이 급속히 나빠지고 있다며 우려를 나타냈다.",
+              "published": "2026-12-23",
+              "event_date": "2026-12-22",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Free Malaysia Today",
+                  "url": "https://www.freemalaysiatoday.com/category/world/2026/12/23/us-calls-for-humanitarian-parole-for-hospitalised-jimmy-lai",
+                  "title": "US calls for humanitarian parole for hospitalised Jimmy Lai"
+                },
+                {
+                  "outlet": "Taipei Times",
+                  "url": "https://www.taipeitimes.com/News/world/archives/2026/12/23/2003869964",
+                  "title": "Hong Kong's Jimmy Lai hospitalised"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "A주 23일 오전장 3대 지수 하락…창업판 1.06%↓, 4,500여 종목 약세",
+              "title_orig": "A股午评：超4500只个股飘绿，三大指数集体下跌；通信设备、电器元器件、房地产、半导体、CPO下跌；石油天然气、银行、贵金属上涨",
+              "summary": "23일 오전 A주는 혼조로 출발해 한때 상승 전환했다가 다시 밀리며 상하이종합 0.32%, 선전성분 0.71%, 창업판 1.06% 하락으로 마감했다. 오전 거래대금은 7,428억 위안이었고 통신장비·교육·자동차부품·전자부품·부동산·반도체와 CPO·6G 관련주가 내렸다. 반면 건설기계·석유가스·은행·귀금속·석탄이 올랐고 포토리소그래피와 수산물 테마도 강세였다.",
+              "published": "2026-12-23",
+              "event_date": "2026-12-23",
+              "figure": "상하이종합 -0.32%, 선전성분 -0.71%, 창업판 -1.06% (23일 오전장)",
+              "source": "澎湃新闻",
+              "links": [
+                {
+                  "outlet": "The Paper",
+                  "url": "https://www.thepaper.cn/newsDetail_forward_34768280",
+                  "title": "A股午评：超4500只个股飘绿，三大指数集体下跌；通信设备、电器元器件、房地产、半导体、CPO下跌；石油天然气、银行、贵金属上涨"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "트럼프, 칩 수출통제 패키지 서명 여부 묻자 \"두고 보겠다, 지금 검토 중\"",
+              "title_orig": "'We'll see': Trump noncommittal on signing chip export control bill that Congress passed unanimously",
+              "summary": "아침까지 서명 여부를 밝히지 않던 트럼프 대통령이 22일 마러라고에서 처음으로 입장을 내놨다. 서명할 것이냐는 질문에 \"두고 보겠다, 지금 검토 중\"이라며 법안이 방금 도착했다고 답했다. 월스트리트저널에는 법안이 반도체 기업 주가를 끌어내릴 수 있다는 우려가 있다고 말했다.",
+              "published": "2026-12-22",
+              "event_date": "2026-12-22",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "ABC News",
+                  "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+                  "title": "'We'll see': Trump noncommittal on signing chip export control bill that Congress passed unanimously"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

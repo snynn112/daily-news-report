@@ -1,7 +1,7 @@
 {
  "date": "2026-12-24",
  "edition": "morning",
- "generatedAt": "2026-12-24T10:30:05+09:00",
+ "generatedAt": "2026-12-24T10:50:30+09:00",
  "ok": 12,
  "total": 28,
  "dashboard": [
@@ -105,8 +105,8 @@
       },
       {
        "name": "금 99.99_1kg (KRX 금시장·원/g)",
-       "value": "156,020원/g",
-       "change": "+0.17% (+270)",
+       "value": "156,400원/g",
+       "change": "+0.42% (+650)",
        "period": "2026-12-24 종가",
        "source": "네이버 증권(국내 금)",
        "url": "https://m.stock.naver.com/marketindex/metals/M04020000"
@@ -124,16 +124,16 @@
      "rows": [
       {
        "name": "TIGER 미국S&P500 (360750)",
-       "value": "24,470원",
-       "change": "+0.89% (+215)",
+       "value": "24,490원",
+       "change": "+0.97% (+235)",
        "period": "2026-12-24 종가",
        "source": "네이버 증권",
        "url": "https://finance.naver.com/item/main.naver?code=360750"
       },
       {
        "name": "TIGER 미국나스닥100 (133690)",
-       "value": "164,580원",
-       "change": "+1.43% (+2,320)",
+       "value": "164,835원",
+       "change": "+1.59% (+2,575)",
        "period": "2026-12-24 종가",
        "source": "네이버 증권",
        "url": "https://finance.naver.com/item/main.naver?code=133690"
@@ -159,16 +159,16 @@
      "rows": [
       {
        "name": "KODEX KOFR금리액티브(합성)",
-       "value": "110,930원",
-       "change": "+0.04% (+40)",
+       "value": "110,932원",
+       "change": "+0.04% (+42)",
        "period": "2026-12-24 종가",
        "source": "네이버 증권",
        "url": "https://finance.naver.com/item/main.naver?code=423160"
       },
       {
        "name": "KODEX CD금리액티브(합성)",
-       "value": "1,075,880원",
-       "change": "+0.01% (+110)",
+       "value": "1,075,877원",
+       "change": "+0.01% (+107)",
        "period": "2026-12-24 종가",
        "source": "네이버 증권",
        "url": "https://finance.naver.com/item/main.naver?code=459580"
@@ -194,24 +194,24 @@
       },
       {
        "name": "TIGER 미국S&P500 (360750)",
-       "value": "24,470원",
-       "change": "+0.89% (+215)",
+       "value": "24,490원",
+       "change": "+0.97% (+235)",
        "period": "2026-12-24 종가",
        "source": "네이버 증권",
        "url": "https://finance.naver.com/item/main.naver?code=360750"
       },
       {
        "name": "KIWOOM 미국S&P500모멘텀 (0137V0)",
-       "value": "9,635원",
-       "change": "+1.05% (+100)",
+       "value": "9,680원",
+       "change": "+1.52% (+145)",
        "period": "2026-12-24 종가",
        "source": "네이버 증권",
        "url": "https://finance.naver.com/item/main.naver?code=0137V0"
       },
       {
        "name": "TIGER 미국나스닥100 (133690)",
-       "value": "164,580원",
-       "change": "+1.43% (+2,320)",
+       "value": "164,835원",
+       "change": "+1.59% (+2,575)",
        "period": "2026-12-24 종가",
        "source": "네이버 증권",
        "url": "https://finance.naver.com/item/main.naver?code=133690"
@@ -237,16 +237,16 @@
       },
       {
        "name": "TIGER 미국S&P500 (360750)",
-       "value": "24,470원",
-       "change": "+0.89% (+215)",
+       "value": "24,490원",
+       "change": "+0.97% (+235)",
        "period": "2026-12-24 종가",
        "source": "네이버 증권",
        "url": "https://finance.naver.com/item/main.naver?code=360750"
       },
       {
        "name": "KIWOOM 미국S&P500모멘텀 (0137V0)",
-       "value": "9,635원",
-       "change": "+1.05% (+100)",
+       "value": "9,680원",
+       "change": "+1.52% (+145)",
        "period": "2026-12-24 종가",
        "source": "네이버 증권",
        "url": "https://finance.naver.com/item/main.naver?code=0137V0"
@@ -347,17 +347,17 @@
      "rows": [
       {
        "name": "BTC · 비트코인 (USD)",
-       "value": "$47,000.78",
-       "change": "-0.91% (-429.33)",
-       "period": "2026-12-24 10:30 KST 기준 (24시간 변동)",
+       "value": "$47,064.69",
+       "change": "-0.77% (-365.42)",
+       "period": "2026-12-24 10:50 KST 기준 (24시간 변동)",
        "source": "Coinbase",
        "url": "https://www.coinbase.com/price/btc"
       },
       {
        "name": "ETH · 이더리움 (USD)",
-       "value": "$1,525.20",
-       "change": "-0.10% (-1.51)",
-       "period": "2026-12-24 10:30 KST 기준 (24시간 변동)",
+       "value": "$1,528.22",
+       "change": "+0.10% (+1.51)",
+       "period": "2026-12-24 10:50 KST 기준 (24시간 변동)",
        "source": "Coinbase",
        "url": "https://www.coinbase.com/price/eth"
       }

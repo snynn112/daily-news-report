@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-24",
+  "edition": "evening",
+  "part": 3,
+  "generatedAt": "2026-12-24T15:32:36+09:00",
+  "sections": [
+    {
+      "id": "latam",
+      "part": "2. 권역별 뉴스",
+      "name": "5) 중남미",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "콜롬비아 정부, 홀긴 전 외교장관의 유엔 사무총장 도전 지지 거부",
+              "title_orig": "Gobierno de Abelardo de la Espriella le cerró la puerta a María Ángela Holguín para llegar a la Secretaría General de la ONU",
+              "summary": "콜롬비아 정부가 마리아 앙헬라 홀긴 전 외교장관의 유엔 사무총장 도전을 지지하지 않기로 했다. 가오나 주유엔 대사는 중남미·카리브 후보 세 명이 이미 표를 얻고 있어 네 번째 후보가 나오면 지역 표가 갈린다고 설명했고, 홀긴은 다른 나라가 추천할 수 있다며 아쉬움을 나타냈다. 홀긴은 산토스 정부에서 일했고 델라에스피에야 대통령은 산토스와 정치적 입장이 다르다고 매체는 짚었다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-23",
+              "links": [
+                {
+                  "outlet": "El Heraldo",
+                  "url": "https://www.elheraldo.co/colombia/2026/12/24/gobierno-de-abelardo-de-la-espriella-le-cerro-la-puerta-a-maria-angela-holguin-para-llegar-a-la-secretaria-general-de-la-onu/",
+                  "title": "Gobierno de Abelardo de la Espriella le cerró la puerta a María Ángela Holguín para llegar a la Secretaría General de la ONU"
+                }
+              ]
+            },
+            {
+              "title_ko": "아르헨티나 여론조사, 2027 대선 키시요프 27.1%·밀레이 25.5%로 오차범위 접전",
+              "title_orig": "Kicillof and Milei in statistical tie for 2027 election, Zentrix poll shows",
+              "summary": "Zentrix 컨설팅이 11월 24일~12월 1일 온라인으로 1,544명을 조사한 결과 확고 지지는 키시요프 부에노스아이레스 주지사 27.1%, 밀레이 대통령 25.5%로 오차범위(±2.5%p) 안이었다. 양자 대결은 키시요프 45.9%, 밀레이 38.7%였고 정부 지지율은 36.3%, 반대는 53.2%였다. 조사사는 표본이 비확률 방식이라 지역 단위로 확대 해석하지 말라고 밝혔으며, 이 조사 하나로 판세를 단정하기는 어렵다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-24",
+              "figure": "키시요프 27.1% · 밀레이 25.5% (확고 지지, 2026년 11월 24일~12월 1일 조사, ±2.5%p)",
+              "source": "Zentrix Consultora",
+              "links": [
+                {
+                  "outlet": "MercoPress",
+                  "url": "https://en.mercopress.com/2026/12/24/kicillof-and-milei-in-statistical-tie-for-2027-election-zentrix-poll-shows",
+                  "title": "Kicillof and Milei in statistical tie for 2027 election, Zentrix poll shows"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "칠레 산티아고서 앵글로아메리칸 규탄 시위… 경찰 물대포·최루탄",
+              "title_orig": "Chile: Thousands protest in Santiago against Anglo American over Mapocho river pollution",
+              "summary": "23일 산티아고 라스콘데스의 앵글로아메리칸 사무실 앞에서 로스브론세스 광산발 마포초강 오염에 항의하는 수천 명이 모였다. 경찰이 시작 1시간쯤 뒤 물대포와 최루탄으로 해산했고 일부가 체포됐으며, 이후 무정부주의 단체가 시내 도로에 바리케이드를 치고 시설을 훼손했다. 정부는 광산 가동 중단을 명령하고 회사 임원을 형사고발할 방침이며, 회사는 유출이 다섯 차례라고 밝혔다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-23",
+              "links": [
+                {
+                  "outlet": "MercoPress",
+                  "url": "https://en.mercopress.com/2026/12/24/chile-thousands-protest-in-santiago-against-anglo-american-over-mapocho-river-pollution",
+                  "title": "Chile: Thousands protest in Santiago against Anglo American over Mapocho river pollution"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "볼리비아 소라타 침수 광산서 27명 중 26명 구조, 1명 사망",
+              "title_orig": "Militares y policías rescataron a 26 mineros atrapados en la mina inundada por una riada en Bolivia",
+              "summary": "라파스주 소라타의 산로렌소데루리아카니 광산이 22일 밤 강물 범람으로 잠겨 갇힌 27명 중 26명이 40시간 넘는 구조 끝에 살아 나왔다. 숨진 1명은 탈출하려다 변을 당한 것으로 전해졌고, 유해 수습은 물과 진흙 때문에 어렵다고 국방장관이 밝혔다. 엘니뇨 영향 폭우로 라파스 북부에서는 최소 7명이 숨졌고 69개 지자체가 비상사태를 선포했다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-22",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/america/america-latina/2026/12/24/militares-y-policias-rescataron-a-26-mineros-atrapados-en-la-mina-inundada-por-una-riada-en-bolivia/",
+                  "title": "Militares y policías rescataron a 26 mineros atrapados en la mina inundada por una riada en Bolivia"
+                },
+                {
+                  "outlet": "El Deber",
+                  "url": "https://eldeber.com.bo/pais/rescate-sorata-termina-26-mineros-salvo-trabajador-fallecido_1798073327",
+                  "title": "Rescate en Sorata termina con 26 mineros a salvo y un trabajador fallecido"
+                }
+              ]
+            },
+            {
+              "title_ko": "파라과이, 전국 '기후 재난' 선포… 사망 24명·이재민 20만 명 이상",
+              "title_orig": "Paraguay decretó la “catástrofe climática” por las inundaciones, con un balance de 24 muertos",
+              "summary": "파라과이 정부가 23일 전국에 120일간 '기후 재난'을 선포하고 군을 수색·구조·대피소 운영에 투입할 수 있게 했다. 경찰 집계 사망자는 24명(매체별 25~26명), 피해자는 20만 명이 넘으며 아순시온에서만 약 7만 명이다. 파라과이강 수위가 1983년 기록(9.01m)에 근접한 8.82m이고 26일~1월 5일에는 9.5m까지 오를 것으로 예보됐다. 이번 조치는 예외상태가 아니어서 기본권 제한은 없다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-23",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/america/america-latina/2026/12/24/paraguay-decreto-la-catastrofe-climatica-por-las-inundaciones-con-un-balance-de-24-muertos/",
+                  "title": "Paraguay decretó la “catástrofe climática” por las inundaciones, con un balance de 24 muertos"
+                },
+                {
+                  "outlet": "La Jornada",
+                  "url": "https://www.jornada.com.mx/noticia/2026/12/23/mundo/paraguay-decreta-catastrofe-climatica-por-inundaciones-ligadas-a-el-nino",
+                  "title": "Paraguay decreta \"catástrofe climática\" por inundaciones ligadas a ‘El Niño’"
+                }
+              ]
+            },
+            {
+              "title_ko": "콜롬비아 국유자산공사 사장 경호 차량에 총격… 인명 피해 없어",
+              "title_orig": "De la Espriella tras atentado contra esquema de seguridad de la presidenta de la SAE: “Quien se mete con un funcionario de mi Gobierno se mete conmigo”",
+              "summary": "22일 밤 11시쯤 보고타 로사리오스 지역 순환도로에서 국유자산공사(SAE) 디아나 브라보 사장의 경호 차량이 오토바이를 탄 괴한들에게 세 발을 맞았다. 사장은 타고 있지 않았고 다친 사람은 없다. 델라에스피에야 대통령은 책임자를 찾아내 사법 처리하라고 지시했고, 경찰과 검찰이 수사 중이며 사장은 앞서 경호 오토바이 피격 등 비슷한 일이 있었다고 밝혔다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-22",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/colombia/2026/12/24/de-la-espriella-tras-atentado-contra-esquema-de-seguridad-de-la-presidenta-de-la-sae-quien-se-mete-con-un-funcionario-de-mi-gobierno-se-mete-conmigo/",
+                  "title": "De la Espriella tras atentado contra esquema de seguridad de la presidenta de la SAE"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "middle-east",
+      "part": "2. 권역별 뉴스",
+      "name": "6) 중동",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "걸프 원유 수출은 회복세지만 호르무즈 통과 선박은 전쟁 전보다 약 80% 적어",
+              "title_orig": "Gulf oil exports recover despite tanker attacks — but Hormuz shipping comes at a price",
+              "summary": "12월 7일 주간 중동 원유 수출은 대체 경로를 포함해 하루 2,290만 배럴로 전쟁 전 평균(2,330만 배럴)에 거의 근접했다. 그러나 12월 16일까지 7일간 호르무즈를 통과한 선박은 174척으로 전쟁 전보다 약 80% 적었고, 유조선 용선료는 하루 100만 달러에 가까워졌다. 23일 브렌트유는 1.84% 내린 배럴당 92.06달러에 마감했다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-23",
+              "figure": "중동 원유 수출 하루 2,290만 배럴(12월 7일 주간), 브렌트 92.06달러(12월 23일)",
+              "source": "Bloomberg·UKMTO·FT 인용(Gulf News 보도)",
+              "links": [
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/business/energy/gulf-oil-exports-recover-despite-tanker-attacks-but-hormuz-shipping-comes-at-a-price-1.500793699",
+                  "title": "Gulf oil exports recover despite tanker attacks — but Hormuz shipping comes at a price"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "이란군 \"호르무즈 동쪽서 유조선 4척 추가로 기뢰에 피격\"… 이틀간 11척 주장",
+              "title_orig": "Four more \"violating\" oil tankers hit naval mines east of Strait of Hormuz, total reaches 11 in two days: Iranian Army",
+              "summary": "아침 이후 이란군이 23일 밤부터 24일 새벽 사이 호르무즈 해협 동쪽 제한 구역에서 유조선 4척이 추가로 기뢰에 걸려 불탔다고 밝혀, 이란 측 집계로 이틀간 피격 선박이 11척이 됐다. 이란군은 해당 선박들이 통항 요건을 무시했다며 '이란의 요구가 충족될 때까지' 해협이 위반 선박에 닫혀 있다고 밝혔다. 선박 이름·선적·피해는 공개되지 않았고 독립적으로 확인되지 않았으며, 트럼프 대통령은 해협 원유 흐름이 전쟁 전을 넘었다고 주장하고 있다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-23",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz",
+                  "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz"
+                },
+                {
+                  "outlet": "The Tribune (ANI)",
+                  "url": "https://tribuneindia.com/news/iran-military/four-more-violating-oil-tankers-hit-naval-mines-east-of-strait-of-hormuz-total-reaches-11-in-two-days-iranian-army",
+                  "title": "Four more \"violating\" oil tankers hit naval mines east of Strait of Hormuz, total reaches 11 in two days: Iranian Army"
+                }
+              ]
+            },
+            {
+              "title_ko": "사우디 주도 연합군, 리야드 방향 후티 드론 4기 요격",
+              "title_orig": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+              "summary": "사우디 주도 연합군이 리야드 지역을 겨냥해 발사된 후티 드론 4기를 요격해 파괴했다고 밝혔다. 후티의 사우디 공격은 지난 21일 지잔 항 부두 피격에 이어 계속되고 있다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-24",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz",
+                  "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "africa",
+      "part": "2. 권역별 뉴스",
+      "name": "7) 아프리카",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "나이지리아 항소법원, 마크 체제 ADC 지도부 무효 판결 유지… ADC \"대법원 간다\"",
+              "title_orig": "ADC heads to Supreme Court to challenge nullification of David Mark’s leadership",
+              "summary": "항소법원 3인 재판부가 23일 데이비드 마크·아레게베솔라가 이끄는 ADC 지도부의 선출이 위법이라는 1심 판결을 그대로 유지했다. ADC는 판결이 아티쿠 아부바카르 등 후보 지명까지 무효로 하는 것은 아니라며 대법원에 상고하겠다고 했고, 법원도 아티쿠 지명의 유효성은 이번에 다루지 않았다고 전해졌다. 채널스TV는 아티쿠 후보 지명이 무효가 됐다고 보도하는 등 해석이 엇갈리며, 아티쿠 측은 2대 1로 지명이 유지됐다고 주장한다.",
+              "published": "2026-12-23",
+              "event_date": "2026-12-23",
+              "links": [
+                {
+                  "outlet": "Premium Times",
+                  "url": "https://www.premiumtimesng.com/news/headlines/934464-adc-heads-to-supreme-court-to-challenge-nullification-of-david-marks-leadership.html",
+                  "title": "ADC heads to Supreme Court to challenge nullification of David Mark’s leadership"
+                },
+                {
+                  "outlet": "Channels Television",
+                  "url": "https://www.channelstv.com/2026/12/23/appeal-court-upholds-judgement-sacking-mark-led-adc-exco-voiding-atikus-candidacy/",
+                  "title": "Appeal Court Upholds Judgement Sacking Mark-Led ADC Exco, Voiding Atiku’s Candidacy"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "나이지리아, 성탄절 앞두고 플래토·코기 등에 보안 병력 투입… 미 USCIRF 공격 경고",
+              "title_orig": "Christmas: FG deploys security operatives to Plateau, Kogi, others after U.S. warning",
+              "summary": "미국 국제종교자유위원회(USCIRF)가 12월 16일자 서한에서 성탄절 기간 플래토주 포론·헤이팡과 코기주 카바 일대 기독교 공동체가 풀라니계 무장세력의 공격 대상이 될 수 있다고 경고했다. 연방정부는 안보 책임자들에게 해당 주에 병력을 즉시 배치하라고 지시하고 경계 태세를 알렸다. 플래토 주지사는 성탄 분위기를 깨려는 공격 계획 정보가 있으며 바킨 라디 공격 관련 용의자 7명을 체포했다고 밝혔다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-23",
+              "links": [
+                {
+                  "outlet": "The Guardian Nigeria",
+                  "url": "https://guardian.ng/news/christmas-fg-deploys-security-operatives-to-plateau-kogi-others-after-u-s-warning/",
+                  "title": "Christmas: FG deploys security operatives to Plateau, Kogi, others after U.S. warning"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

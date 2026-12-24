@@ -1,0 +1,598 @@
+{
+  "date": "2026-12-24",
+  "edition": "evening",
+  "part": 4,
+  "generatedAt": "2026-12-24T17:08:00+09:00",
+  "sections": [
+    {
+      "id": "headline",
+      "part": "1. 헤드라인",
+      "name": "헤드라인",
+      "groups": [
+        {
+          "name": "오늘의 헤드라인",
+          "items": [
+            {
+              "title_ko": "미·중, 부산 무역합의 6개월 연장…휴전 시한 2027년 7월 10일로",
+              "title_orig": "US and China agree on 6-month extension of Busan trade pact",
+              "summary": "베선트 미 재무장관과 그리어 USTR이 23일 중국과 부산 무역합의를 6개월 늘리기로 했다고 밝혔고, 중국 상무부도 24일 같은 내용을 확인했다. 양국 경제무역 협의 조치의 시한이 2027년 1월 10일에서 7월 10일로 미뤄진다. 상무부는 양측이 각자 국내 절차에 따라 연장 공고를 낼 것이라고 했으며, 이 소식은 아시아 증시와 미국 반도체주의 반등 재료로 거론됐다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-23",
+              "figure": "시한 2027-01-10 → 2027-07-10 (6개월 연장)",
+              "source": "중국 상무부·베선트 재무장관",
+              "links": [
+                {
+                  "outlet": "The Standard",
+                  "url": "https://www.thestandard.com.hk/world/article/352223/US-and-China-agree-on-6-month-extension-of-Busan-trade-pact",
+                  "title": "US and China agree on 6-month extension of Busan trade pact"
+                },
+                {
+                  "outlet": "香港01",
+                  "url": "https://global.hk01.com/%E5%8D%B3%E6%97%B6%E5%9B%BD%E9%99%85/60425439/%E5%95%86%E5%8A%A1%E9%83%A8-%E4%B8%AD%E7%BE%8E%E7%BB%8F%E8%B4%B8%E7%A3%8B%E5%95%86%E5%AE%89%E6%8E%92%E8%BE%BE%E5%85%B1%E8%AF%86-%E8%B4%B8%E6%98%93%E6%88%98%E4%BC%91%E6%88%98%E5%BB%B6%E8%87%B32027%E5%B9%B47%E6%9C%8810%E6%97%A5",
+                  "title": "商务部：中美经贸磋商安排达共识 贸易战休战延至2027年7月10日"
+                }
+              ],
+              "note": ""
+            },
+            {
+              "title_ko": "뉴욕증시 23일 마감, 다우 5만선 탈환·나스닥 1.14%↑…엔비디아 4%대 급등",
+              "title_orig": "미·중 무역 휴전 연장에 반도체주 반등…나스닥 1.14%↑ [뉴욕증시 브리핑]",
+              "summary": "아침 보도가 22일 하락 마감과 23일 장 초반 흐름까지였다면, 23일 정규장은 세 지수가 모두 오르며 끝났다. 다우는 0.65% 올라 50,106.46으로 5만선을 되찾았고 나스닥은 1.14% 상승했다. 미·중 무역 휴전 연장으로 필라델피아반도체지수가 1.8% 오르고 엔비디아는 4.36% 뛰었다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-23",
+              "update": true,
+              "figure": "나스닥 25,028.96 (+1.14%, 2026-12-23 종가)",
+              "source": "한국경제 뉴욕증시 브리핑",
+              "links": [
+                {
+                  "outlet": "한국경제",
+                  "url": "https://www.hankyung.com/article/2026122494136",
+                  "title": "미·중 무역 휴전 연장에 반도체주 반등…나스닥 1.14%↑ [뉴욕증시 브리핑]"
+                }
+              ],
+              "note": ""
+            },
+            {
+              "title_ko": "코스피 5,246.43 마감, 기관 1.5조 매수에 이틀째 상승…코스닥은 하락",
+              "title_orig": "코스피, 기관 1.5조원 매수에 상승 마감…코스닥은 하락",
+              "summary": "24일 코스피는 장중 1% 넘게 오르며 5,300선을 넘보다가 상승 폭을 줄여 0.44% 오른 5,246.43에 마감했다. 기관이 약 1조5,000억원을 순매수했고 개인과 외국인은 순매도했다. 코스닥은 장중 748.84까지 올랐다가 0.45% 내린 737.23으로 끝났다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-24",
+              "figure": "코스피 5,246.43 (+0.44%, 2026-12-24 종가)",
+              "source": "한국거래소 마감 기준",
+              "links": [
+                {
+                  "outlet": "한국경제",
+                  "url": "https://www.hankyung.com/article/2026122410406",
+                  "title": "코스피, 기관 1.5조원 매수에 상승 마감…코스닥은 하락"
+                },
+                {
+                  "outlet": "이투데이",
+                  "url": "https://www.etoday.co.kr/news/view/2665223",
+                  "title": "코스피, 기관 1.8조 '사자'에 5240선 강보합 마감⋯코스닥은 반락"
+                }
+              ],
+              "note": ""
+            },
+            {
+              "title_ko": "크리스마스 휴전 발효…양측 '준수하되 위반 시 대응', 젤렌스키는 연장 의사",
+              "title_orig": "Ukraine-Russia war latest: Christmas ceasefire begins but both sides warn they would 'respond' to violations",
+              "summary": "아침 이후 미국이 중재한 48시간 크리스마스 휴전이 23일 키이우 시간 밤 11시 1분에 발효됐다. 러시아 국방부는 휴전을 지키되 위반에는 대응하겠다고 했고, 우크라이나 참모본부도 준수를 약속했다. 연말연시 세 차례 휴전 가운데 첫 번째이며, 젤렌스키 대통령은 1월 8일 이후로 늘릴 용의가 있다고 밝혔다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-23",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Kyiv Independent",
+                  "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/",
+                  "title": "Christmas ceasefire to begin at 11:01 p.m. Kyiv time as Russia's mass attack continues"
+                }
+              ],
+              "note": ""
+            },
+            {
+              "title_ko": "이란군 '호르무즈 동쪽서 유조선 4척 추가 피격'…이틀간 11척 주장",
+              "title_orig": "Four more \"violating\" oil tankers hit naval mines east of Strait of Hormuz, total reaches 11 in two days: Iranian Army",
+              "summary": "아침 이후 이란군은 23일 밤부터 24일 새벽 사이 호르무즈 해협 동쪽에서 유조선 4척이 기뢰에 걸려 불탔다고 밝혔고, 자체 집계로는 이틀간 11척이 됐다. 이란군은 통항 요건을 무시한 선박에는 이란의 요구가 충족될 때까지 해협이 닫혀 있다고 했다. 선박 이름과 피해는 공개되지 않았고 독립적으로 확인되지 않았다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-24",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz",
+                  "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz"
+                },
+                {
+                  "outlet": "The Tribune",
+                  "url": "https://tribuneindia.com/news/iran-military/four-more-violating-oil-tankers-hit-naval-mines-east-of-strait-of-hormuz-total-reaches-11-in-two-days-iranian-army",
+                  "title": "Four more \"violating\" oil tankers hit naval mines east of Strait of Hormuz, total reaches 11 in two days: Iranian Army"
+                }
+              ],
+              "note": ""
+            },
+            {
+              "title_ko": "국회 본회의 자동 산회…일몰법안 8건·해외파병 연장안 무산, 민주당 29일 재처리",
+              "title_orig": "與野 극한 대치 본회의 자동 산회…연말 일몰법안 8건 '적신호'",
+              "summary": "23일 본회의는 기업구조조정촉진법만 처리한 채 합의에 실패해 정회됐고, 속개되지 못한 채 24일 0시에 자동 산회했다. 예금자보호법 등 일몰법안 8건과 해외파병 연장 동의안 4건이 처리되지 못했으며, 민주당은 29일 본회의에서 남은 법안을 처리하겠다는 입장이다. 국민의힘은 전 법안 필리버스터를 예고했다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-23",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "헤럴드경제",
+                  "url": "https://biz.heraldcorp.com/article/10979458",
+                  "title": "與野 극한 대치 본회의 자동 산회…연말 일몰법안 8건 '적신호'"
+                }
+              ],
+              "note": ""
+            },
+            {
+              "title_ko": "산시 신장현 화학공장 폭발 후속: 근무자 15명 중 9명 구조·5명 실종",
+              "title_orig": "山西新绛德鑫化工厂爆炸：当班15人已救出9人，5人失联，至少2人死亡",
+              "summary": "신장현 응급관리국의 24일 새벽 통보에 따르면 덕신화공 폭발 당시 근무자 15명 중 9명이 구조되고 5명이 실종됐으며 1명은 경상이다. 신화통신은 사망자를 최소 2명으로 전했고, 산시성과 윈청시 간부가 밤새 현장에 도착해 수색을 이어가고 있다. 폭발 원인은 조사 중이다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-23",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "中华网",
+                  "url": "https://news.china.com/socialgd/10000169/20261224/50079306.html",
+                  "title": "山西省、运城市领导连夜赶赴现场 化工厂爆炸救援进行中"
+                },
+                {
+                  "outlet": "新华网",
+                  "url": "https://www.news.cn/local/20261224/ed641e6a8b5f4c1ca7db92f1ebff46c6/c.html",
+                  "title": "记者直击山西新绛化工厂爆炸现场"
+                }
+              ],
+              "note": ""
+            },
+            {
+              "title_ko": "알트먼, 연방 AI 안전 전담 기구 신설 제안…'최상위 연구소만 규제'",
+              "title_orig": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+              "summary": "오픈AI의 샘 알트먼 CEO가 X에 글을 올려 파국적 피해를 낼 수 있는 최상위 AI 연구소와 시스템만 대상으로 하는 연방 기구를 만들자고 제안했다. 이 기구가 정한 공통 역량 한도를 넘기 전에는 안전성 입증 요건을 충족해야 하며, 알트먼은 장기적으로 기구가 AI 지능의 상한을 둘 수도 있다고 시사했다. 다른 AI 업계 인사들의 반응은 아직 나오지 않았다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-23",
+              "links": [
+                {
+                  "outlet": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+                  "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'"
+                },
+                {
+                  "outlet": "SiliconANGLE",
+                  "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/",
+                  "title": "Sam Altman wants the US government to create a federal agency to regulate AI systems"
+                }
+              ],
+              "note": ""
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "economy",
+      "part": "3. 경제",
+      "name": "경제",
+      "dashboard": [
+        {
+          "id": "kr",
+          "name": "한국",
+          "en": "KOREA",
+          "tables": [
+            {
+              "name": "주식시장·환율",
+              "rows": [
+                {
+                  "name": "코스피",
+                  "value": "5,246.43",
+                  "change": "+0.44% (+22.99)",
+                  "period": "2026-12-24 종가",
+                  "source": "한국경제",
+                  "url": "https://www.hankyung.com/article/2026122410406"
+                },
+                {
+                  "name": "코스닥",
+                  "value": "737.23",
+                  "change": "-0.45% (-3.30)",
+                  "period": "2026-12-24 종가",
+                  "source": "한국경제",
+                  "url": "https://www.hankyung.com/article/2026122410406"
+                },
+                {
+                  "name": "원/달러 환율",
+                  "value": "1,335.4원",
+                  "change": "-3.5원",
+                  "period": "2026-12-24 15:30 종가",
+                  "source": "서울파이낸스",
+                  "url": "https://www.seoulfn.com/news/articleView.html?idxno=646820"
+                },
+                {
+                  "name": "국고채 3년물 금리",
+                  "value": "3.456%",
+                  "change": "-0.7bp (전일 3.463%)",
+                  "period": "2026-12-24 (Korea Herald 마감 보도)",
+                  "source": "Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10979979"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us",
+          "name": "미국",
+          "en": "UNITED STATES",
+          "tables": [
+            {
+              "name": "주식시장",
+              "rows": [
+                {
+                  "name": "S&P 500",
+                  "value": "7,378.44",
+                  "change": "+0.82% (+60.37)",
+                  "period": "2026-12-23 종가",
+                  "source": "한국경제",
+                  "url": "https://www.hankyung.com/article/2026122494136"
+                },
+                {
+                  "name": "다우존스 산업평균",
+                  "value": "50,106.46",
+                  "change": "+0.65% (+325.23)",
+                  "period": "2026-12-23 종가",
+                  "source": "한국경제",
+                  "url": "https://www.hankyung.com/article/2026122494136"
+                },
+                {
+                  "name": "나스닥 종합",
+                  "value": "25,028.96",
+                  "change": "+1.14% (+282.98)",
+                  "period": "2026-12-23 종가",
+                  "source": "한국경제",
+                  "url": "https://www.hankyung.com/article/2026122494136"
+                },
+                {
+                  "name": "러셀 2000",
+                  "value": "2,688.78",
+                  "change": "+0.44% (+11.91)",
+                  "period": "2026-12-23 종가",
+                  "source": "AP 시황(ad-hoc-news 게재)",
+                  "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/russell-2000-closes-0-44-prozent-higher-as-chip-stocks-rebound/70698268"
+                },
+                {
+                  "name": "VIX",
+                  "value": "15.68",
+                  "change": "-9.63% (-1.67)",
+                  "period": "2026-12-23 종가",
+                  "source": "TheStreet",
+                  "url": "https://pro.thestreet.com/stock-market-today/2026-12-23"
+                },
+                {
+                  "name": "미 국채 10년물 금리",
+                  "value": "5.02%",
+                  "change": "보합 (전일 5.02%)",
+                  "period": "2026-12-23 마감",
+                  "source": "TheStreet",
+                  "url": "https://pro.thestreet.com/stock-market-today/2026-12-23"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "헤드라인",
+          "items": [
+            {
+              "title_ko": "미 1월 금리 인상 확률 82.7%…물가 3년 최고에도 다우 5만 탈환, 유가는 3%대 급락",
+              "title_orig": "다우 5만 탈환…물가 3년래 최고에도 엔비디아 4%↑[월스트리트in]",
+              "summary": "아침에는 PCE 수치만 전해졌지만, 23일 마감 뒤 금리선물이 반영한 1월 연준 금리 인상 확률이 82.7%로 집계됐다. 물가 부담에도 증시는 올라 다우가 5만선을 되찾았고, 브렌트유는 3.46% 내린 배럴당 90.65달러, WTI는 3.62% 내린 81.29달러에 마감했다. 24일 미국장은 현지 오후 1시에 조기 폐장하고 25일은 휴장하며 28일 재개된다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-23",
+              "update": true,
+              "figure": "브렌트 90.65달러(-3.46%), WTI 81.29달러(-3.62%) (2026-12-23 종가)",
+              "source": "이데일리",
+              "links": [
+                {
+                  "outlet": "이데일리",
+                  "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02177926645681800",
+                  "title": "다우 5만 탈환…물가 3년래 최고에도 엔비디아 4%↑[월스트리트in]"
+                }
+              ],
+              "note": ""
+            },
+            {
+              "title_ko": "정부, 내년 개인투자용 국채 3조원 안팎 발행…1월 2,800억원",
+              "title_orig": "개인투자용 국채 내년 3조+α 풀린다…1월부터 2800억 발행",
+              "summary": "재정경제부는 24일 2027년 개인투자용 국채를 약 3조원 규모로 발행하고 청약 수요와 시장 상황에 따라 늘릴 수 있다고 발표했다. 1월 발행분은 2,800억원으로 5년물 500억원, 10년물 1,800억원, 20년물 400억원 등으로 나뉘며, 청약은 1월 11~15일에 최소 10만원부터 가능하다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-24",
+              "figure": "2027년 약 3조원, 1월 2,800억원",
+              "source": "재정경제부",
+              "links": [
+                {
+                  "outlet": "헤럴드경제",
+                  "url": "https://biz.heraldcorp.com/article/10979670",
+                  "title": "개인투자용 국채 내년 3조+α 풀린다…1월부터 2800억 발행"
+                }
+              ],
+              "note": ""
+            },
+            {
+              "title_ko": "공정위, 대기업집단 공시 위반 212건 적발…과태료 12억원, 1년 새 2배 가까이",
+              "title_orig": "공정위, 대기업집단 공시 위반 212건 적발...과태료 12억원, 1년 새 두 배 가까이",
+              "summary": "공정거래위원회는 지정집단 102곳 가운데 59곳, 172개 회사에서 공시 위반 212건을 적발해 과태료 약 12억원을 부과했다. 위반 건수는 전년(146건)보다 45.2%, 과태료는 6억6천만원에서 88.1% 늘었다. 태영이 16건, 약 6억2천만원으로 가장 많았다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-24",
+              "figure": "위반 212건, 과태료 약 12.38억원",
+              "source": "공정거래위원회",
+              "links": [
+                {
+                  "outlet": "더빅데이터",
+                  "url": "https://www.thebigdata.co.kr/view.php?ud=202612241019555150d0a8833aad_23",
+                  "title": "공정위, 대기업집단 공시 위반 212건 적발...과태료 12억원, 1년 새 두 배 가까이"
+                }
+              ],
+              "note": ""
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "한국 주식시장",
+          "items": [
+            {
+              "title_ko": "코스피 5,246.43 마감…기관 순매수에 이틀째 상승, IT서비스·통신·증권 강세",
+              "title_orig": "코스피, 기관 1.5조원 매수에 상승 마감…코스닥은 하락",
+              "summary": "코스피는 장중 5,297.60까지 올랐다가 상승 폭을 줄여 0.44% 오른 5,246.43으로 마감했다. 삼성전자는 1.60% 오른 18만3,700원, SK하이닉스는 0.08% 오른 117만8,000원이었고 현대차는 3.16% 올랐지만 LG에너지솔루션은 3.15% 내렸다. 업종별로는 IT서비스(+3.04%)·통신(+1.90%)·증권(+1.69%)이 강했고 금속(-2.92%)이 약했다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-24",
+              "figure": "코스피 5,246.43 (+0.44%, 2026-12-24 종가)",
+              "source": "한국거래소 마감 기준",
+              "links": [
+                {
+                  "outlet": "한국경제",
+                  "url": "https://www.hankyung.com/article/2026122410406",
+                  "title": "코스피, 기관 1.5조원 매수에 상승 마감…코스닥은 하락"
+                },
+                {
+                  "outlet": "이투데이",
+                  "url": "https://www.etoday.co.kr/news/view/2665223",
+                  "title": "코스피, 기관 1.8조 '사자'에 5240선 강보합 마감⋯코스닥은 반락"
+                }
+              ],
+              "note": ""
+            },
+            {
+              "title_ko": "성탄 이브 코스피, 5300선 문턱서 돌아섰다…외국인 다시 순매도",
+              "title_orig": "성탄 이브 코스피, 5300선 문턱서 돌아섰다…5246 마감 [이런국장 저런주식]",
+              "summary": "외국인은 하루 순매수 뒤 다시 순매도로 돌아서 코스피가 5,300선 문턱에서 상승 폭을 반납했다. 현대차가 CES 2027을 앞두고 휴머노이드와 로보택시 영상을 공개하며 LG전자와 함께 로봇·자율주행주에 매수세가 몰렸다. KB증권은 미국·유럽·홍콩이 성탄 휴장이라 산타랠리가 이어질지가 관건이라고 봤다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-24",
+              "links": [
+                {
+                  "outlet": "서울경제",
+                  "url": "https://m.sedaily.com/article/20130827",
+                  "title": "성탄 이브 코스피, 5300선 문턱서 돌아섰다…5246 마감 [이런국장 저런주식]"
+                }
+              ],
+              "note": ""
+            },
+            {
+              "title_ko": "원/달러 환율 1,335.4원 마감…위험 선호 회복에 3.5원 하락",
+              "title_orig": "원·달러 환율, 위험 선호 회복에 1335.4원…3.5원↓",
+              "summary": "24일 원/달러 환율은 전 거래일 주간 종가(1,338.9원)보다 3.5원 내린 1,335.4원에 거래를 마쳤다. 미·중 무역 휴전 연장으로 위험 선호가 살아난 영향이다. 장중 기사에서 전해진 1,334.8원보다는 소폭 높은 확정 종가다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-24",
+              "figure": "1,335.4원 (-3.5원, 2026-12-24 15:30 종가)",
+              "source": "서울파이낸스",
+              "links": [
+                {
+                  "outlet": "서울파이낸스",
+                  "url": "https://www.seoulfn.com/news/articleView.html?idxno=646820",
+                  "title": "원·달러 환율, 위험 선호 회복에 1335.4원…3.5원↓"
+                }
+              ],
+              "note": ""
+            },
+            {
+              "title_ko": "미·중 긴장 완화에 코스피 이틀째 상승…국고채 3년물 3.456%",
+              "title_orig": "Seoul stocks close higher for 2nd day amid eased US-China trade tensions",
+              "summary": "코스피는 미·중 무역 긴장이 누그러진 데 힘입어 이틀 연속 올랐다. 외국인과 개인이 합쳐 약 1조5,900억원을 순매도했지만 기관이 1조5,400억원가량을 순매수해 받쳤다. 국고채 3년물 금리는 전 거래일 3.463%에서 0.7bp 내린 3.456%로 보도됐다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-24",
+              "figure": "국고채 3년물 3.456% (-0.7bp)",
+              "source": "Korea Herald",
+              "links": [
+                {
+                  "outlet": "Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10979979",
+                  "title": "Seoul stocks close higher for 2nd day amid eased US-China trade tensions"
+                }
+              ],
+              "note": ""
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "미국 주식시장",
+          "items": [
+            {
+              "title_ko": "뉴욕증시 23일 마감, 다우 50,106·S&P 7,378·나스닥 25,029…반도체 반등",
+              "title_orig": "미·중 무역 휴전 연장에 반도체주 반등…나스닥 1.14%↑ [뉴욕증시 브리핑]",
+              "summary": "아침 보도가 22일 마감과 23일 장 초반까지였다면, 23일 정규장은 다우 0.65%, S&P 500 0.82%, 나스닥 1.14% 상승으로 끝났다. 미·중 무역 휴전 연장에 힘입어 엔비디아가 4.36%, 브로드컴 2.8%, AMD 2.5%, 인텔 2.0% 올랐고 필라델피아반도체지수는 1.8% 상승했다. 스페이스X는 3.0% 올라 154.9달러로 약 두 달 만의 최고 종가를 기록했다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-23",
+              "update": true,
+              "figure": "S&P 500 7,378.44 (+0.82%, 2026-12-23 종가)",
+              "source": "한국경제 뉴욕증시 브리핑",
+              "links": [
+                {
+                  "outlet": "한국경제",
+                  "url": "https://www.hankyung.com/article/2026122494136",
+                  "title": "미·중 무역 휴전 연장에 반도체주 반등…나스닥 1.14%↑ [뉴욕증시 브리핑]"
+                }
+              ],
+              "note": ""
+            },
+            {
+              "title_ko": "엔비디아 4%↑, 스페이스X가 내년 2,500억달러어치 엔비디아 칩 구매 보도",
+              "title_orig": "다우 5만 탈환…물가 3년래 최고에도 엔비디아 4%↑[월스트리트in]",
+              "summary": "엔비디아 상승 배경으로는 스페이스X가 내년 약 2,500억달러어치 엔비디아 칩을 산다는 뉴욕타임스 보도가 꼽혔다. 필라델피아반도체지수는 전날 4.57% 급락에서 1.75% 상승으로 돌아섰고 앤트로픽은 10.92% 올랐으며 마이크론은 0.37% 내렸다. S&P 500의 11개 업종이 모두 올랐다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-23",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "이데일리",
+                  "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02177926645681800",
+                  "title": "다우 5만 탈환…물가 3년래 최고에도 엔비디아 4%↑[월스트리트in]"
+                }
+              ],
+              "note": ""
+            },
+            {
+              "title_ko": "뉴욕증시 상승 마감에 10년물 5.02%대·달러지수 106.42",
+              "title_orig": "[글로벌 마켓 리포트 12월 24일]",
+              "summary": "23일 뉴욕증시는 다우 325.23포인트, S&P 500 60.37포인트, 나스닥 282.98포인트가 오르며 마감했다. 미 국채 10년물 금리는 오후 거래에서 5.024%(+1.3bp)로 보합권이었고 달러지수는 106.42였다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-23",
+              "figure": "달러지수 106.42, 10년물 5.024%(오후 거래 기준)",
+              "source": "뉴스핌",
+              "links": [
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261224000290",
+                  "title": "[글로벌 마켓 리포트 12월 24일]"
+                }
+              ],
+              "note": ""
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "주요 기업",
+          "items": [
+            {
+              "title_ko": "CES 앞두고 '피지컬 AI'주 강세…현대차 지난주 대비 20%, LG전자 10.7% 상승",
+              "title_orig": "일하는 아틀라스·다리 생긴 클로이드…CES 앞두고 '피지컬 AI'株 강세",
+              "summary": "LG전자는 이족 보행 휴머노이드 '클로이드'를, 현대차는 로봇 '아틀라스'의 물류 활용 전략을 CES 2027 전에 공개할 예정이다. 기대감에 현대차는 지난주 종가 대비 약 20.2%, LG전자는 약 10.7% 올랐다. 24일 오전에는 현대오토에버가 7%대, 현대모비스가 4%대 오르는 등 계열사도 동반 강세였다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-24",
+              "figure": "현대차 지난주 종가 대비 약 +20.2%, LG전자 약 +10.7%",
+              "source": "뉴스1",
+              "links": [
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/finance/market-exr/6398102",
+                  "title": "일하는 아틀라스·다리 생긴 클로이드…CES 앞두고 '피지컬 AI'株 강세"
+                },
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612240930556354",
+                  "title": "로봇·자율주행 기대감에 현대차그룹株 질주…현대오토에버 7%↑ [종목NOW]"
+                }
+              ],
+              "note": ""
+            },
+            {
+              "title_ko": "SK하이닉스, 100억달러 규모 AI·반도체 펀드에 출자…2027년 분기별 납입",
+              "title_orig": "[공시 해설] SK하이닉스, 13조여원 AI·반도체 펀드 출자…'반도체로 벌어 AI에 투자'",
+              "summary": "SK하이닉스는 23일 이사회에서 AI·반도체 펀드에 출자하기로 의결하고 24일 공시했다. 출자금은 100억달러(약 13.4조원)로, 2027년 1~12월 분기별 현금 납입 방식의 간접투자다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-23",
+              "figure": "출자금 100억달러(약 13.4조원)",
+              "source": "SK하이닉스 공시",
+              "links": [
+                {
+                  "outlet": "더빅데이터",
+                  "url": "https://www.thebigdata.co.kr/view.php?ud=202612241017448981d0a8833aad_23",
+                  "title": "[공시 해설] SK하이닉스, 13조여원 AI·반도체 펀드 출자…'반도체로 벌어 AI에 투자'"
+                }
+              ],
+              "note": ""
+            },
+            {
+              "title_ko": "공정위, 넥슨 116억원 과징금 일부 감액…내년 2월 1심 선고",
+              "title_orig": "공정위, 넥슨 116억원 과징금 일부 감액…내년 2월 1심 선고",
+              "summary": "공정거래위원회가 계산 오류를 인정해 2024년 1월 넥슨에 부과한 116억4,200만원 과징금을 일부 감액했다. 서울고법이 23일 변론을 마쳤고 1심 선고는 2027년 2월 17일이다. 기사는 이번 결정이 약 500명이 제기한 메이플스토리 집단소송에도 영향을 줄 수 있다고 전했다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-24",
+              "figure": "과징금 116.42억원 일부 감액(감액 규모 미공개)",
+              "source": "공정거래위원회",
+              "links": [
+                {
+                  "outlet": "아시아경제",
+                  "url": "https://view.asiae.co.kr/article/2026122410262532700",
+                  "title": "공정위, 넥슨 116억원 과징금 일부 감액…내년 2월 1심 선고"
+                }
+              ],
+              "note": ""
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "tech",
+      "part": "5. 기술과학",
+      "name": "기술과학",
+      "groups": [
+        {
+          "name": "주요 기사",
+          "items": [
+            {
+              "title_ko": "알트먼, 연방 AI 안전 전담 기구 신설 제안…'최상위 연구소만 규제'",
+              "title_orig": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+              "summary": "오픈AI의 샘 알트먼 CEO가 X에 글을 올려 파국적 피해를 낼 수 있는 최상위 AI 연구소와 시스템만 대상으로 하는 연방 기구를 만들자고 제안했다. 이 기구가 정한 공통 역량 한도를 넘기 전에는 안전성 입증 요건을 충족해야 하며, 알트먼은 장기적으로 기구가 AI 지능의 상한을 둘 수도 있다고 시사했다. 다른 AI 업계 인사들의 반응은 아직 나오지 않았다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-23",
+              "links": [
+                {
+                  "outlet": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+                  "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'"
+                },
+                {
+                  "outlet": "SiliconANGLE",
+                  "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/",
+                  "title": "Sam Altman wants the US government to create a federal agency to regulate AI systems"
+                }
+              ],
+              "note": ""
+            },
+            {
+              "title_ko": "퀀텀 CatDV 제로데이 2건 실제 공격에 악용…CISA, 무버블타입 결함과 함께 악용 목록에 추가",
+              "title_orig": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+              "summary": "CISA가 23일 퀀텀 CatDV 서버의 결함 2건과 식스 어파트 무버블타입 결함 2건을 알려진 악용 취약점 목록에 올렸다. CatDV 결함은 인증 없이 관리자 계정을 만들 수 있는 CVE-2026-156441(CVSS 9.1)과 SQL 인젝션 CVE-2026-156442(7.7)로, 한 고객 사고에서 함께 악용돼 관리자 권한으로 파일이 기록됐다. 연방기관의 패치 기한은 12월 26일이며 퀀텀은 10.8.1 버전으로 수정했다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-23",
+              "figure": "CVE-2026-156441 CVSS 9.1, CVE-2026-156442 CVSS 7.7",
+              "source": "CISA 악용 취약점 목록",
+              "links": [
+                {
+                  "outlet": "The Hacker News",
+                  "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+                  "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files"
+                }
+              ],
+              "note": ""
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-25",
  "edition": "evening",
- "generatedAt": "2026-12-25T01:06:10+09:00",
+ "generatedAt": "2026-12-26T00:02:27+09:00",
  "ok": 12,
  "total": 28,
  "dashboard": [
@@ -22,9 +22,9 @@
       },
       {
        "name": "iShares S&P500 엔화헤지 (일본 상장·엔)",
-       "value": "387.3엔",
-       "change": "+1.28% (+4.9)",
-       "period": "2026-12-24 종가",
+       "value": "387.6엔",
+       "change": "+0.08% (+0.3)",
+       "period": "2026-12-25 종가",
        "source": "Yahoo!ファイナンス",
        "url": "https://finance.yahoo.co.jp/quote/2563.T"
       },
@@ -347,17 +347,17 @@
      "rows": [
       {
        "name": "BTC · 비트코인 (USD)",
-       "value": "$49,393.81",
-       "change": "+5.96% (+2,777.36)",
-       "period": "2026-12-25 01:06 KST 기준 (24시간 변동)",
+       "value": "$49,363.76",
+       "change": "+0.73% (+355.83)",
+       "period": "2026-12-26 00:02 KST 기준 (24시간 변동)",
        "source": "Coinbase",
        "url": "https://www.coinbase.com/price/btc"
       },
       {
        "name": "ETH · 이더리움 (USD)",
-       "value": "$1,573.47",
-       "change": "+4.96% (+74.35)",
-       "period": "2026-12-25 01:06 KST 기준 (24시간 변동)",
+       "value": "$1,570.63",
+       "change": "-0.18% (-2.78)",
+       "period": "2026-12-26 00:02 KST 기준 (24시간 변동)",
        "source": "Coinbase",
        "url": "https://www.coinbase.com/price/eth"
       }

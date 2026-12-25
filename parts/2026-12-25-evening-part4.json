@@ -1,0 +1,359 @@
+{
+  "date": "2026-12-25",
+  "edition": "evening",
+  "part": 4,
+  "generatedAt": "2026-12-25T16:48:57+09:00",
+  "sections": [
+    {
+      "id": "headline",
+      "part": "1. 헤드라인",
+      "name": "헤드라인",
+      "groups": [
+        {
+          "name": "오늘의 헤드라인",
+          "items": [
+            {
+              "title_ko": "트럼프 \"칩 수출통제법 서명할 것\"…중국 대사관 \"단호한 반격\" 경고",
+              "update": true,
+              "title_orig": "Trump says he'll sign chip export control bill that Congress passed unanimously",
+              "summary": "아침 이후 트럼프 대통령이 12월 24일 마러라고에서 의회가 만장일치로 통과시킨 칩 수출통제법에 서명하겠다고 밝혔다. 22일에는 '살펴보겠다'는 입장이었고, 알자지라에 따르면 NBC에는 거부권을 쓰지 않겠다고 했으며 중국은 자신과 관계가 좋다며 보복 위험을 낮춰 말했다. 중국 대사관은 로이터에 법안 중단을 촉구하며 단호한 대응 조치를 경고했다. 법안은 엔비디아 블랙웰급 칩의 중국 수출 허가를 최소 18개월 막고 수출 칩 위치 추적 장치를 요구하며, H200 등 '대상' 칩 허가에는 의회에 15일 사전 통지를 하도록 한다.",
+              "published": "2026-12-25",
+              "event_date": "2026-12-24",
+              "source": "트럼프 대통령 발언",
+              "links": [
+                {
+                  "outlet": "ABC News",
+                  "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+                  "title": "Trump says he'll sign chip export control bill that Congress passed unanimously"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+                  "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill"
+                }
+              ]
+            },
+            {
+              "title_ko": "우크라이나 성탄 휴전 대체로 유지…푸틴 \"경미한 위반\" 인정, 크렘린은 연장 요청 거부",
+              "title_orig": "Russia-Ukraine Cease-Fire Mostly Holding As Kremlin Rebuffs Calls For Extension",
+              "summary": "아침 이후 나온 보도에 따르면 미국이 중재한 성탄 휴전은 25일 이른 시각까지 대체로 유지됐고, 젤렌스키 대통령은 러시아의 미사일·대규모 드론 공습은 없었지만 위반은 있었다고 밝혔다. 푸틴은 '경미한 위반'이 일부 있었음을 인정하면서 더 긴 휴전을 요청받은 적은 없다고 했고, 트럼프와 휴전 3회에 합의했다고 말했다. 휴전 직전 러시아의 대규모 공습으로 우크라이나 당국은 최소 20명이 숨졌다고 밝혔으며, 이후 휴전 일정은 매체별로 날짜 표기가 다르다.",
+              "published": "2026-12-25",
+              "event_date": "2026-12-25",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "RFE/RL",
+                  "url": "https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html",
+                  "title": "Russia-Ukraine Cease-Fire Mostly Holding As Kremlin Rebuffs Calls For Extension"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본 2027년도 예산안 각의 결정…일반회계 151조 6,587억 엔, 3년 연속 역대 최대",
+              "title_orig": "Japan Adopts Record 151-T.-Yen Draft Budget for FY 2027",
+              "summary": "아침 보도에서 '151조 엔대'로 전해진 2027년도 예산안이 25일 각의에서 일반회계 세출 151조 6,587억 엔으로 확정됐다. 2026년도 당초예산(122조 3,092억 엔)을 크게 웃도는 3년 연속 사상 최대이며, 방위비 증가와 성장 투자가 주된 증가 요인이다. 신규 국채 발행은 약 40조 엔 이내로 억제하고 세수는 100조 엔에 육박하며, 내년 4월부터 식품 소비세율 한시 인하가 포함됐다.",
+              "published": "2026-12-25",
+              "event_date": "2026-12-25",
+              "update": true,
+              "figure": "일반회계 151조 6,587억 엔 (2027년도 예산안)",
+              "source": "일본 정부",
+              "links": [
+                {
+                  "outlet": "Nippon.com",
+                  "url": "https://www.nippon.com/en/articles/-/59522",
+                  "title": "Japan Adopts Record 151-T.-Yen Draft Budget for FY 2027"
+                }
+              ]
+            },
+            {
+              "title_ko": "이란 혁명수비대 \"유조선 3척 기뢰에 폭발\"… 미국은 부인, 호르무즈 피해 놓고 공방",
+              "title_orig": "Explosions in Strait of Hormuz: Iran Reports Tankers Struck by Mines, US Counters",
+              "summary": "이란 혁명수비대 해군은 24일 미군 항공기 호위 속에 호르무즈 해협을 지나던 유조선 3척이 기뢰에 부딪혀 폭발·화재가 났다고 주장했고, 이란 정규군은 4척이 더 불탔다며 이틀간 모두 11척이 피해를 봤다고 밝혔다. 보도에 따르면 베선트 미 재무장관은 이를 '거짓'이라고 했고 미 중부사령부는 국제 항로의 기뢰를 제거했다는 입장이다. AFP는 개전 이후 약 200건의 선박 공격에서 기뢰 흔적을 찾지 못했다고 전했으며, 전문가들은 다수 피해를 미사일·드론 공격으로 본다.",
+              "published": "2026-12-25",
+              "event_date": "2026-12-24",
+              "links": [
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/world/mena/irgc-navy-claims-3-oil-tankers-suffered-after-striking-naval-mines-in-hormuz-1.500795626",
+                  "title": "Explosions in Strait of Hormuz: Iran Reports Tankers Struck by Mines, US Counters"
+                }
+              ]
+            },
+            {
+              "title_ko": "이라크 주르프 알사크르서 카타이브 헤즈볼라 차량 2대 피격, 5명 이상 사망… 미국 \"우리 아니다\"",
+              "title_orig": "US denies striking Iran-backed militia vehicles in Iraq as five die",
+              "summary": "24일 바그다드 남쪽 주르프 알사크르에서 이란 후원 민병대 카타이브 헤즈볼라 소속 차량 2대가 공격받아 최소 5명이 숨졌다고 로이터가 이라크 보안 소식통을 인용해 전했다. 미국 당국자는 자국군 소행이 아니라고 부인했고, 이라크 보안당국은 송유관 인근 차량 화재라며 공습 증거를 찾지 못했다고 밝혀 원인은 확인되지 않았다. 이라크 정부는 이 민병대에 해당 지역에서 철수하고 무기를 내놓으라고 압박해 왔다.",
+              "published": "2026-12-25",
+              "event_date": "2026-12-24",
+              "links": [
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/world/mena/us-denies-striking-iran-backed-militia-vehicles-in-iraq-as-five-die-1.500795630",
+                  "title": "US denies striking Iran-backed militia vehicles in Iraq as five die"
+                },
+                {
+                  "outlet": "Iran International",
+                  "url": "https://www.iranintl.com/en/202612243021",
+                  "title": "US denies striking Iran-backed militia's vehicles in Iraq"
+                }
+              ]
+            },
+            {
+              "title_ko": "페루 푸노 산가반 토석류 사망자 70명으로 늘어… 실종 약 50명 수색 계속",
+              "title_orig": "Huaico Puno: muertos se elevan a 70 y rescatistas buscan a otras 50 personas",
+              "summary": "아침 보도(사망 54명·실종 60명) 뒤 집계가 늘어, 24일 저녁 산가반 시장은 사망자가 70명이라고 밝혔다. 이 가운데 51구는 신원이 확인돼 유족에게 인도됐고 나머지 19구는 부패가 진행돼 마쿠사니로 옮겨졌다. 수색 대상은 약 50명이지만 운송회사들이 승객 명단을 주지 않아 유족 증언에 의존하고 있으며, 시장은 성탄 연휴에 수색이 중단될 수 있다고 말했다.",
+              "published": "2026-12-24",
+              "event_date": "2026-12-21",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "La República",
+                  "url": "https://larepublica.pe/sociedad/2026/12/24/huaico-puno-muertos-se-elevan-a-70-y-rescatistas-buscan-a-otras-50-personas-771456",
+                  "title": "Huaico Puno: muertos se elevan a 70 y rescatistas buscan a otras 50 personas"
+                }
+              ]
+            },
+            {
+              "title_ko": "크리스마스 겨울폭풍 사망 5명으로…조지아 커피카운티 댐 일부 붕괴·대피 권고",
+              "update": true,
+              "title_orig": "Death toll for Christmas week winter storm reaches 5; Dam failure is latest threat in Georgia",
+              "summary": "아침 이후 집계에서 크리스마스 주간 겨울폭풍 사망자가 5명으로 늘었다. 텍사스에서 4명(라레도 인근 창고 붕괴 3명, 재스퍼 카운티 EF-3 토네이도 1명)이, 미네소타에서 눈길 사고로 1명이 숨졌다. 조지아 커피카운티에서는 베이미도스 호수 댐이 일부 붕괴해 24일 밤 대피가 이뤄졌고 보안관실이 더글러스 일부 지역에 대피 권고를 냈으며, 한때 25만 가구가 정전되고 미국 내 항공편 약 700편이 결항했다.",
+              "published": "2026-12-25",
+              "event_date": "2026-12-24",
+              "links": [
+                {
+                  "outlet": "LiveNOW from FOX",
+                  "url": "https://www.livenowfox.com/news/death-toll-christmas-week-winter-storm-reaches-4-dam-failure-is-latest-threat-georgia",
+                  "title": "Death toll for Christmas week winter storm reaches 5; Dam failure is latest threat in Georgia"
+                },
+                {
+                  "outlet": "WALB",
+                  "url": "https://www.walb.com/2026/12/24/evacuation-advisory-issued-parts-douglas-due-serious-flooding/",
+                  "title": "Coffee County Sheriff's Office issues evacuation advisory for people living in parts of Douglas due to flooding"
+                }
+              ]
+            },
+            {
+              "title_ko": "포르투갈 최대 은행 CGD, 사이버 공격 나흘 만에 온라인·모바일 뱅킹 복구",
+              "title_orig": "Portugal's largest bank cyberattack online banking",
+              "summary": "포르투갈 최대 은행 카이샤제랄드데포지투스(CGD)는 20일 보안 시스템이 공격을 탐지해 웹사이트와 앱을 예방 차원에서 내렸고, 디지털 고객 260만 명의 온라인·모바일 뱅킹이 24일에야 복구됐다. 은행은 고객 자금이 안전하며 계정이나 개인정보에 무단 접근한 증거는 없다고 밝혔다. 공격 방식은 공개되지 않았고, 정부는 21일이 기한이던 세금을 24일까지 내면 연체료를 면제했다.",
+              "published": "2026-12-25",
+              "event_date": "2026-12-20",
+              "links": [
+                {
+                  "outlet": "Greek Reporter",
+                  "url": "https://greekreporter.com/2026/12/25/portugal-largest-bank-cyberattack-online-banking/",
+                  "title": "Portugal's largest bank hit by cyberattack, online banking restored"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "economy",
+      "part": "3. 경제",
+      "name": "경제",
+      "groups": [
+        {
+          "name": "헤드라인",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "한국 주식시장",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "미국 주식시장",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "주요 기업",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": "",
+      "dashboard": [
+        {
+          "id": "kr",
+          "name": "한국",
+          "en": "KOREA",
+          "tables": [
+            {
+              "name": "주식시장·환율",
+              "rows": [
+                {
+                  "name": "코스피",
+                  "value": "5,246.43",
+                  "change": "+0.44% (+22.99)",
+                  "period": "2026-12-24 종가 (12/25 성탄절 휴장)",
+                  "source": "한국거래소 (시사저널e 보도)",
+                  "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=426024"
+                },
+                {
+                  "name": "코스닥",
+                  "value": "737.23",
+                  "change": "-0.45% (-3.30)",
+                  "period": "2026-12-24 종가 (12/25 성탄절 휴장)",
+                  "source": "한국거래소 (시사저널e 보도)",
+                  "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=426024"
+                },
+                {
+                  "name": "원/달러 환율",
+                  "value": "1,335.4원",
+                  "change": "-3.5원 (전일 1,338.9원)",
+                  "period": "2026-12-24 15:30 종가 (12/25 성탄절 휴장)",
+                  "source": "서울외환시장 (뉴시스 보도)",
+                  "url": "https://mobile.newsis.com/view/NISX20261224_0003923369"
+                },
+                {
+                  "name": "국고채 3년물 금리",
+                  "value": "3.456%",
+                  "change": "-0.7bp (10년물 3.642%, -1.8bp)",
+                  "period": "2026-12-24 종가 (12/25 성탄절 휴장)",
+                  "source": "금융투자협회 (스페셜타임스 보도)",
+                  "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=502265"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us",
+          "name": "미국",
+          "en": "UNITED STATES",
+          "tables": [
+            {
+              "name": "주식시장",
+              "rows": [
+                {
+                  "name": "S&P 500",
+                  "value": "7,430.93",
+                  "change": "+0.71% (+52.49)",
+                  "period": "2026-12-24 종가 (오후 1시 조기 마감; 12/25 성탄절 휴장)",
+                  "source": "NYSE·나스닥 마감 (뉴스핌 보도)",
+                  "url": "https://www.newspim.com/news/view/20261225000006"
+                },
+                {
+                  "name": "다우존스 산업평균",
+                  "value": "50,539.15",
+                  "change": "+0.86% (+432.69)",
+                  "period": "2026-12-24 종가 (오후 1시 조기 마감; 12/25 성탄절 휴장)",
+                  "source": "NYSE·나스닥 마감 (뉴스핌 보도)",
+                  "url": "https://www.newspim.com/news/view/20261225000006"
+                },
+                {
+                  "name": "나스닥 종합",
+                  "value": "25,187.15",
+                  "change": "+0.63% (+158.19)",
+                  "period": "2026-12-24 종가 (오후 1시 조기 마감; 12/25 성탄절 휴장)",
+                  "source": "NYSE·나스닥 마감 (뉴스핌 보도)",
+                  "url": "https://www.newspim.com/news/view/20261225000006"
+                },
+                {
+                  "name": "러셀 2000",
+                  "value": "2,701.40",
+                  "change": "+0.47% (포인트 변동 미확인)",
+                  "period": "2026-12-24 종가 (오후 1시 조기 마감; 12/25 성탄절 휴장)",
+                  "source": "러셀 지수 (The Company Chronicle 보도)",
+                  "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+                },
+                {
+                  "name": "VIX(변동성지수)",
+                  "value": "14.86",
+                  "change": "-5.2% (-0.82; 전일 15.68)",
+                  "period": "2026-12-24 종가 (오후 1시 조기 마감; 12/25 성탄절 휴장)",
+                  "source": "Cboe (The Company Chronicle 보도)",
+                  "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+                },
+                {
+                  "name": "미 국채 10년물 금리",
+                  "value": "5.03%",
+                  "change": "보합 (5.028%; 전 거래일 5.024%, 2년물 4.86%)",
+                  "period": "2026-12-24 마감 (채권시장 오후 2시 조기 마감, 오후 시세; 12/25 성탄절 휴장)",
+                  "source": "미 국채 시장 (Briefs.co 보도)",
+                  "url": "https://www.briefs.co/news/treasuries-steady-as-investors-chew-on-hotter-than-expected/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "part": "5. 기술과학",
+      "name": "기술과학",
+      "groups": [
+        {
+          "name": "주요 기사",
+          "items": [
+            {
+              "title_ko": "중국 MiniMax, 최신 모델로 자국 반도체 설계 고도화…EDA 4개사 도구 결합",
+              "title_orig": "China's MiniMax is using its most advanced frontier model to enhance domestic chip design",
+              "summary": "중국 AI 업체 MiniMax가 최신 모델 M4를 중국 EDA 업체 4곳의 설계 도구와 묶어 반도체 설계에 쓰고 있다고 밝혔다. 10개가 넘는 EDA 도구를 모델 학습 환경에 통합했고 프로그래머블 AI 칩 두 종류를 검증했으며, 엔비디아 블랙웰용 CUDA 구현 실험에서 희소 어텐션 워크로드의 에너지 효율을 7.86배 높였다고 주장했다. 이 수치는 회사 측 주장으로 독립 검증은 나오지 않았고, 기사는 미국이 EDA 수출을 제한할 수 있다는 배경을 함께 짚었다.",
+              "published": "2026-12-25",
+              "links": [
+                {
+                  "outlet": "SiliconANGLE",
+                  "url": "https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design/",
+                  "title": "China's MiniMax is using its most advanced frontier model to enhance domestic chip design"
+                }
+              ]
+            },
+            {
+              "title_ko": "포르투갈 최대 은행 CGD, 사이버 공격 나흘 만에 온라인·모바일 뱅킹 복구",
+              "title_orig": "Portugal's largest bank cyberattack online banking",
+              "summary": "포르투갈 최대 은행 카이샤제랄드데포지투스(CGD)는 20일 보안 시스템이 공격을 탐지해 웹사이트와 앱을 예방 차원에서 내렸고, 디지털 고객 260만 명의 온라인·모바일 뱅킹이 24일에야 복구됐다. 은행은 고객 자금이 안전하며 계정이나 개인정보에 무단 접근한 증거는 없다고 밝혔다. 공격 방식은 공개되지 않았고, 정부는 21일이 기한이던 세금을 24일까지 내면 연체료를 면제했다.",
+              "published": "2026-12-25",
+              "event_date": "2026-12-20",
+              "links": [
+                {
+                  "outlet": "Greek Reporter",
+                  "url": "https://greekreporter.com/2026/12/25/portugal-largest-bank-cyberattack-online-banking/",
+                  "title": "Portugal's largest bank hit by cyberattack, online banking restored"
+                }
+              ]
+            },
+            {
+              "title_ko": "美 국방부 2026 사이버전략 요약본 공개…'서비스형 사이버 효과'로 민간 역할 확대",
+              "title_orig": "Pentagon's 2026 Cyber Strategy gives private companies a bigger role in cyber operations",
+              "summary": "국방부가 헤그세스 장관이 11월 20일 서명한 2026 사이버전략의 비기밀 요약본을 공개했다. 2023년 이후 첫 새 틀로, 국방부가 목표를 정하고 민간 기업이 기술·인프라·인력을 제공하는 '서비스형 사이버 효과'가 핵심이다. 사이버정책 차관보는 민간의 자체 보복(해킹백)이 아니며 모든 행동이 국방부 권한과 감독 아래 이뤄진다고 설명했고, 요약본은 위협국으로 중국만 지목했다.",
+              "published": "2026-12-24",
+              "links": [
+                {
+                  "outlet": "SiliconANGLE",
+                  "url": "https://siliconangle.com/2026/12/24/pentagons-2026-cyber-strategy-gives-private-companies-a-bigger-role-in-cyber-operations/",
+                  "title": "Pentagon's 2026 Cyber Strategy gives private companies a bigger role in cyber operations"
+                }
+              ]
+            },
+            {
+              "title_ko": "노출된 공격 서버가 드러낸 AI 에이전트의 美 정부기관 공격…51곳 겨냥",
+              "title_orig": "Exposed servers reveal how AI agents are going after the US government",
+              "summary": "보안업체 SOCRadar는 노출된 공격자 서버 5대를 분석해, 사람이 목표를 고르면 AI 에이전트가 스캔·침투·문서화를 맡는 캠페인 5건이 미국 정부 기관 51곳을 공격하거나 탐색했다고 밝혔다. 오픈소스 프레임워크 ARTEX가 주로 쓰였고, 국방 협력업체 3곳에서 코드 실행이, 외교 담당 연방 부처에서 파일 1,221건 유출이 확인됐다. SOCRadar는 국가 배후의 증거는 찾지 못했다고 했다.",
+              "published": "2026-12-24",
+              "links": [
+                {
+                  "outlet": "CyberScoop",
+                  "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+                  "title": "Exposed servers reveal how AI agents are going after the US government"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

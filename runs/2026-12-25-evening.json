@@ -38,9 +38,16 @@
     ]
   },
   "part4": {
-    "status": "",
+    "status": "partial",
     "startedAt": "2026-12-25T16:46:00+09:00",
-    "finishedAt": "",
-    "notes": []
+    "finishedAt": "2026-12-25T16:58:00+09:00",
+    "notes": [
+      "기준: Morning generatedAt 2026-12-25T06:15:01+09:00 이후. 성탄절(금) — 코스피·코스닥·원화 시장과 NYSE·나스닥 모두 휴장이라 시장 조사에 검색을 쓰지 않고 Morning 에 확인된 2026-12-24 종가(한국 15:30·미국 조기 마감)를 지표표에 그대로 쓰고 period 에 휴장 표기. 주말 예산 45회 적용: 보조 에이전트 1개(기술과학, extended 29회) + 직접 extended 약 12회. 경제 기사 4개 그룹은 휴장·Morning 중복으로 새 소식이 없어 빈 그룹(허용).",
+      "새 기사 27건(evening part1~3 포함 전체 기준), 업데이트 10건. part4 자체: 기술과학 4건(MiniMax 칩 설계, 포르투갈 CGD 사이버 공격 복구, 美 국방부 사이버전략, ARTEX AI 에이전트 공격), 헤드라인 8건(part1~3 업데이트·새 소식 7 + CGD). 모든 note 는 빈 문자열. 통합 상태 partial 은 빈 그룹이 많아서(스크립트 판정, 사유는 권역별 새 소식 부족).",
+      "제외(Morning 이전 게시, 기준 시각 전): SK하이닉스 100억 달러 AI·반도체 펀드 출자(Korea Herald 12/24 00:53 UTC), SpaceX 우크라이나 Starlink 속도 제한 인정(Engadget 12/24 07:53 UTC), Things MCP 지원(TechCrunch 12/24 15:00 UTC), 정부 2027 성장률 3.9%(Morning 수록). 제외(중복): 트럼프 칩법 서명 발언(Axios, part1 업데이트 항목으로 수록).",
+      "제외(확인 불가·신뢰도): Anthropic Claude 수학 능력 제한(Digital Today 영문판, 최초 인용 The Verge 원문 미확인·AI 보조 작성 표기·날짜 불일치), Ivanti 크리덴셜 남용(48시간 초과), 전술 다이제스트·집계 사이트(QUE.com, aitoolly 등), Nature·Phys.org·MIT Technology Review 새 기사는 열리지 않거나 12/24 21:15 UTC 이후 신규 없음. 생명과학·에너지·로봇 분야 새 기사 없음.",
+      "merge 경고 1건 처리: evening part1 의 http:// 링크(中国网, 같은 기사에 광명망 https 링크가 이미 있음)를 삭제하고 재실행해 경고 0건. 한계: ① CGD 항목은 Greek Reporter(12/25 03:18 UTC) 단독 링크이며 은행 공격 방식은 미공개, 기사에 인용된 Euronews 고객 반응은 미반영. ② MiniMax 7.86배 효율은 회사 주장, 독립 검증 없음. ③ ARTEX 항목은 SOCRadar 분석을 전한 CyberScoop 기준(SiliconANGLE 같은 사건 별도 보도는 매체 비중 때문에 미링크).",
+      "후속 권장: 26일 코스피 개장 및 연말 폐장(12/30) 흐름, 미국 증시 26일 개장 후 1월 연준 인상 확률, 트럼프 칩법 실제 서명, CGD 공격 배후·방식 공개 여부."
+    ]
   }
 }

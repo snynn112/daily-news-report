@@ -37,9 +37,15 @@
     ]
   },
   "part4": {
-    "status": "",
+    "status": "partial",
     "startedAt": "2026-12-26T16:46:00+09:00",
-    "finishedAt": "",
-    "notes": []
+    "finishedAt": "2026-12-26T17:15:00+09:00",
+    "notes": [
+      "기준: Morning generatedAt 2026-12-26T06:09:13+09:00 이후. 주말(토)이라 증시 휴장 — 시장 조사 검색 없이 Morning 표의 직전 거래일(12/24) 종가를 한국·미국 주식시장 표로 유지. 보조 에이전트 1개(기술과학, extended 30회) + 본 작업 extended 약 10회와 열람(합계 45회 안팎). allowed_domains 미사용, AP·POLITICO·연합뉴스 우회 없음.",
+      "작성: headline 7(update 5), economy 한국 주식시장 1(미국 주식시장·헤드라인·주요 기업 빈 그룹), tech 3. 기사 23건(그룹 중복 포함), 경고 0건. 새 기사·업데이트: tech 신규 3, 한국 증시 신규 1, headline은 part2·3의 update 5건 + 신규 2.",
+      "제외: 이투데이 주간증시전망(12/26 06:00, Morning 직전), Cointelegraph·Tenable은 12/25 게시라 보조 링크로만 사용, 중국 '단호한 대응' 경고 후속(Taipei Times·Daily Star는 12/26 02~06시대 게시로 Morning 직전·미수록 사실도 아님), PaperCut 제로데이(tech-insider.org 단독·2차), OpenAI 코덱스 한도 리셋(소규모 공지), Nature Anthropic 기사·Opus 5.6 기사(날짜 불명·미열람), MIT Technology Review·The Register·Reuters 검색은 신규 기사 못 찾음(연말 결산·다이제스트 위주).",
+      "빈 그룹 사유: 미국 증시 휴장, 주요 기업·경제 헤드라인 새 소식 확인 못 함. 단독·약한 출처: anacron 백도어는 Security Affairs 열람+Tenable 12/25 FAQ(BleepingComputer 열리지 않음), 코인베이스 피해액은 추적업체 추정(코인베이스 미확인), 코스피 외국인 비중은 글로벌경제신문(네이트 뉴스 재송고 다수) 단독 확인.",
+      "후속 권장: 28일(월) 코스피 재개장, 29일 배당락, 트럼프 칩법 서명과 중국 대응, 코인베이스 피해 규모 공식 확인, 우분투 26.10·칼리 anacron 패치."
+    ]
   }
 }

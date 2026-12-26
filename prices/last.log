@@ -1,4 +1,4 @@
-2026-12-27T00:00:57+09:00 evening
+2026-12-27T00:30:54+09:00 evening
 FAIL spym yahoo:SPYM HTTPError: HTTP Error 429: Too Many Requests
 FAIL spym nasdaq-info:SPYM TimeoutError: The read operation timed out
 FAIL spym nasdaq:SPYM TimeoutError: The read operation timed out
@@ -65,6 +65,6 @@ FAIL botz nasdaq:BOTZ TimeoutError: The read operation timed out
 TIME ufo 시간 초과
 TIME cibr 시간 초과
 TIME qtum 시간 초과
-OK   btc   coinbase-24h $49,305.00 2026-12-27 00:00 KST 기준 (24시간 변동)
-OK   eth   coinbase-24h $1,575.65 2026-12-27 00:00 KST 기준 (24시간 변동)
--> prices/2026-12-26-evening.json ok=12/28
+OK   btc   coinbase-24h $49,394.15 2026-12-27 00:30 KST 기준 (24시간 변동)
+OK   eth   coinbase-24h $1,576.78 2026-12-27 00:30 KST 기준 (24시간 변동)
+-> prices/2026-12-27-evening.json ok=12/28

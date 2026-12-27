@@ -1,7 +1,7 @@
 {
  "date": "2026-12-27",
  "edition": "evening",
- "generatedAt": "2026-12-27T16:56:16+09:00",
+ "generatedAt": "2026-12-27T23:49:45+09:00",
  "ok": 12,
  "total": 28,
  "dashboard": [
@@ -347,17 +347,17 @@
      "rows": [
       {
        "name": "BTC · 비트코인 (USD)",
-       "value": "$49,534.08",
-       "change": "+1.23% (+603.94)",
-       "period": "2026-12-27 16:56 KST 기준 (24시간 변동)",
+       "value": "$49,917.39",
+       "change": "+1.03% (+510.81)",
+       "period": "2026-12-27 23:49 KST 기준 (24시간 변동)",
        "source": "Coinbase",
        "url": "https://www.coinbase.com/price/btc"
       },
       {
        "name": "ETH · 이더리움 (USD)",
-       "value": "$1,589.76",
-       "change": "+2.04% (+31.84)",
-       "period": "2026-12-27 16:56 KST 기준 (24시간 변동)",
+       "value": "$1,597.00",
+       "change": "+1.26% (+19.91)",
+       "period": "2026-12-27 23:49 KST 기준 (24시간 변동)",
        "source": "Coinbase",
        "url": "https://www.coinbase.com/price/eth"
       }

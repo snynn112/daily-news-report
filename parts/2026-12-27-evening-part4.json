@@ -1,0 +1,363 @@
+{
+  "date": "2026-12-27",
+  "edition": "evening",
+  "part": 4,
+  "generatedAt": "2026-12-27T16:47:32+09:00",
+  "sections": [
+    {
+      "id": "headline",
+      "part": "1. 헤드라인",
+      "name": "헤드라인",
+      "groups": [
+        {
+          "name": "오늘의 헤드라인",
+          "items": [
+            {
+              "title_ko": "중국 1~11월 규모 이상 공업기업 이익 14.8% 증가…11월 단월은 4.9%로 둔화",
+              "title_orig": "2026年1—11月份全国规模以上工业企业利润增长14.8%",
+              "summary": "국가통계국이 27일 발표한 1~11월 규모 이상 공업기업 이익은 7조 4,548.5억 위안으로 전년 동기보다 14.8% 늘었다. 1~10월 누계 증가율(약 16%)보다 둔화했고 11월 한 달 증가율은 4.9%였다. 컴퓨터·통신·전자 제조업은 이익이 약 두 배로 늘고 비철금속 제련(+62.4%)도 크게 늘었지만, 자동차 제조(-28.5%)와 전력·열 생산·공급(-21.7%)은 감소했다.",
+              "published": "2026-12-27",
+              "event_date": "2026-12-27",
+              "figure": "14.8% (2026년 1~11월 누계, 전년동기비)",
+              "source": "국가통계국",
+              "links": [
+                {
+                  "outlet": "21세기경제보도",
+                  "url": "https://www.21jingji.com/article/20261227/herald/a6ca9c0492f75ba1a44939ee3f263064.html",
+                  "title": "2026年1—11月份全国规模以上工业企业利润增长14.8%"
+                },
+                {
+                  "outlet": "央广网",
+                  "url": "https://finance.cnr.cn/gundong/20261227/t20261227_527917558.shtml",
+                  "title": "1-11月全国规上工业企业利润总额出炉 总额74548.5亿元同比增14.8%"
+                }
+              ]
+            },
+            {
+              "title_ko": "여야, 29일 본회의 필리버스터 대치 예고…국민의힘 '대법원장 탄핵 취소 결의가 먼저'",
+              "title_orig": "여야, 29일 본회의서 필리버스터 대치 예고…'안 되면 네탓' 공방 여전",
+              "summary": "아침 이후 여야가 올해 마지막 본회의인 29일 본회의에서 일몰법안 8건과 파견 연장 동의안 4건을 두고 다시 맞붙을 것이 분명해졌다. 더불어민주당은 23일 필리버스터로 무산된 이 안건들의 처리를 밀어붙이며 파견 기간이 31일 끝난다고 강조한다. 국민의힘은 조희대 대법원장 탄핵소추 취소 결의가 먼저라는 입장으로 세부 방침을 28일 의원총회에서 정하기로 했고, 민주당 측은 탄핵이 국회 고유 권한이라며 지방세 감면 종료 시 약 7천억 원의 세 부담이 늘 수 있다고 주장한다.",
+              "published": "2026-12-27",
+              "event_date": "2026-12-27",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "매일일보",
+                  "url": "https://www.m-i.kr/news/articleView.html?idxno=2035429",
+                  "title": "여야, 29일 본회의서 필리버스터 대치 예고…'안 되면 네탓' 공방 여전"
+                },
+                {
+                  "outlet": "일간투데이",
+                  "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=813153",
+                  "title": "민주당, 조희대 탄핵 정당성 강조하며 여론전"
+                }
+              ]
+            },
+            {
+              "title_ko": "장동혁 국민의힘 대표, '조희대 탄핵 규탄' 나흘째 도보행진…28일 국회 도착",
+              "title_orig": "장동혁 '조희대 탄핵 규탄' 나흘째 도보행진…28일 국회 도착",
+              "summary": "장동혁 국민의힘 대표가 27일 수원역에서 안양을 거쳐 광명 철산역까지 37km를 걸으며 시국선언과 기자회견을 연다. 28일에는 철산역에서 여의도까지 17km를 걸어 국회에 도착한 뒤 대국민보고대회를 열 예정으로, 공주에서 시작한 행진은 총 190km에 이른다. 당 안팎에서는 지지층 결집에만 매달린다는 비판도 나온다고 매체는 전했다.",
+              "published": "2026-12-27",
+              "event_date": "2026-12-27",
+              "links": [
+                {
+                  "outlet": "매일일보",
+                  "url": "https://www.m-i.kr/news/articleView.html?idxno=2035491",
+                  "title": "장동혁 '조희대 탄핵 규탄' 나흘째 도보행진…28일 국회 도착"
+                }
+              ]
+            },
+            {
+              "title_ko": "러시아 추정 드론, 폴란드 영공 침범 후 남동부 추락…핀란드도 영공 침범 의심 조사",
+              "title_orig": "Poland and Finland report new Russian military airspace violations",
+              "summary": "폴란드군은 12월 26일 러시아 무인기가 영공을 침범했다고 밝혔고, 드론은 남동부 흐루비에슈프 남쪽에 추락한 것으로 보고 수색팀이 투입됐다. 초기 조사에서는 우크라이나의 전자신호 교란으로 경로가 바뀌었을 가능성이 크다고 봤으며, 투스크 총리는 국방·내무장관과 연락 중이라고 X에 밝혔다. 핀란드 국방부도 25일 핀란드만 포르보 인근에서 러시아 군용기의 영공 침범이 의심된다며 하카넨 국방장관이 즉각 조사를 시작했다고 발표했다.",
+              "published": "2026-12-27",
+              "event_date": "2026-12-26",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations",
+                  "title": "Poland and Finland report new Russian military airspace violations"
+                },
+                {
+                  "outlet": "Rzeczpospolita",
+                  "url": "https://www.rp.pl/konflikty-zbrojne/art45684321-przestrzen-powietrzna-polski-naruszona-kosiniak-kamysz-znaleziono-dron",
+                  "title": "Naruszenie przestrzeni powietrznej Polski. To prawdopodobnie rosyjski dron"
+                }
+              ]
+            },
+            {
+              "title_ko": "세르비아 27일 대통령 선거…학생운동 측 샤이치치 유력, 투표율이 관건",
+              "title_orig": "What's next for Serbia after the presidential election",
+              "summary": "아침 이후 27일 대선의 후보 구도와 투표율 예측이 구체적으로 확인됐다. 후보는 학생운동 측 라도미르 샤이치치(화학 교수), 사회당 이비차 다치치, 사업가 보골류브 카리치 3명이며 집권 세르비아진보당은 후보를 내지 않고 보이콧을 요구했다. 12월 23일 발표된 Latenta 여론조사(12월 8~16일, 성인 2,315명)는 샤이치치 76.7%, 다치치 11.9%, 카리치 7.6%와 투표율 약 40.1%를 예측했는데, 10월 총선 투표율은 68.9%였다. 개표 결과는 아직 확인되지 않았다.",
+              "published": "2026-12-27",
+              "event_date": "2026-12-27",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "News.az",
+                  "url": "https://news.az/news/whats-next-for-serbia-after-the-presidential-election",
+                  "title": "What's next for Serbia after the presidential election"
+                }
+              ]
+            },
+            {
+              "title_ko": "쿠바 인근 미군 전력 증강 포착…플로리다에 공중급유기 10여 대, 트럼프는 아직 결정 안 해",
+              "title_orig": "Could Trump launch a Venezuela-style operation in Cuba? US steps up military presence near island",
+              "summary": "아침 이후 CNN 보도를 인용한 현지 기사들에 따르면, 헬기를 실은 미 해군 함정 허셜 '우디' 윌리엄스호가 24일 쿠바 동쪽 해안 앞바다에서 포착됐고 이튿날 공중급유기 10여 대가 플로리다 기지에 도착했다. 미군은 사전에 발표한 카리브해 훈련의 일환이라고 설명하지만, 미 당국자들은 군사행동 준비가 강화됐을 뿐 트럼프 대통령이 무력 사용을 결정하지는 않았다고 CNN에 말했다. 검토 중인 선택지로 관타나모 미군을 위협할 수 있는 쿠바 드론 전력 타격이 거론되고, 디아스카넬 대통령은 침공군이 '지상의 지옥'을 맞을 것이라고 경고했으며 미 의회에서는 군사행동에 의회 승인이 필요하다는 지적이 나왔다.",
+              "published": "2026-12-27",
+              "event_date": "2026-12-25",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Week",
+                  "url": "https://www.theweek.in/news/world/2026/12/27/us-military-presence-near-cuba.html",
+                  "title": "Could Trump launch a Venezuela-style operation in Cuba? US steps up military presence near island"
+                },
+                {
+                  "outlet": "Business Standard",
+                  "url": "https://business-standard.com/amp/world-news/us-bolsters-military-presence-near-cuba-as-trump-weighs-possible-action-126122700057_1.html",
+                  "title": "US bolsters military presence near Cuba as Trump weighs possible action"
+                }
+              ]
+            },
+            {
+              "title_ko": "후티 \"사우디가 사나 대통령궁·발전소 공습\" 주장…7명 부상",
+              "title_orig": "Houthis claim Saudi Arabia struck presidential palace, other sites in Yemen's Sanaa",
+              "summary": "예멘 후티 반군 측 사바 통신은 일요일 사우디아라비아가 사나 타흐리르 지구의 대통령궁과 발전소, 비니하리스 지구의 의류 창고를 공격했다고 주장했다. 의류 창고에서 민방위 대원 3명과 민간인 4명 등 7명이 다쳤다고 하며, 대통령궁과 발전소의 피해 규모는 알려지지 않았다. 사우디 당국은 아직 입장을 내지 않았고 후티 측 주장은 독립적으로 확인되지 않았다.",
+              "published": "2026-12-27",
+              "event_date": "2026-12-27",
+              "links": [
+                {
+                  "outlet": "The Express Tribune",
+                  "url": "https://tribune.com.pk/story/2647627/houthis-claim-saudi-arabia-struck-presidential-palace-other-sites-in-yemens-sanaa",
+                  "title": "Houthis claim Saudi Arabia struck presidential palace, other sites in Yemen's Sanaa"
+                },
+                {
+                  "outlet": "Arab Times",
+                  "url": "https://www.arabtimesonline.com/news/iran-backed-houthis-say-saudi-strikes-hit-presidential-palace-power-plant-in-sanaa/",
+                  "title": "Iran-Backed Houthis Say Saudi Strikes Hit Presidential Palace, Power Plant in Sanaa"
+                }
+              ]
+            },
+            {
+              "title_ko": "가자 이스라엘 공격 사망 최소 10명 보도…하마스 서안 사령부 수장 알아위위 사살",
+              "title_orig": "10 said killed in Gaza; IDF says it struck terrorists, including a top Hamas commander",
+              "summary": "아침 이후 갱신된 타임스오브이스라엘 보도에 따르면, 팔레스타인 매체는 토요일 이스라엘군 사격으로 가자에서 최소 10명이 숨지고 27명이 다쳤다고 전해 아침 기사의 4명보다 늘었다. 이스라엘군은 가자시 리말 지구 공습으로 자신들이 하마스 서안 지구 지휘부 사령관이라고 부르는 샤키브 알아위위를 숨지게 했다고 밝혔고 하마스가 그의 사망을 확인했다. 별도로 베이트 라히야에서는 옐로 라인을 넘어 군에 접근한 무장대원 2명이 사살됐고, 이스라엘군은 이 중 1명이 이슬라믹 지하드 로켓 요원이라고 밝혔다.",
+              "published": "2026-12-27",
+              "event_date": "2026-12-26",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/4-reportedly-killed-in-gaza-idf-identifies-2-as-terror-operatives-who-crossed-yellow-line/",
+                  "title": "10 said killed in Gaza; IDF says it struck terrorists, including a top Hamas commander"
+                }
+              ]
+            },
+            {
+              "title_ko": "연말 한산한 증시…28일 대주주 양도세 마감, 29일 배당락, 30일 폐장",
+              "title_orig": "[마켓 ING]연말 한산한 증시, 배당락 등 주목",
+              "summary": "아침 이후 나온 증권가 분석은 올해 배당락 효과가 최근 2년보다 강할 수 있다는 점을 더했다. 아시아경제에 따르면 코스피는 지난주 1.86% 올라 5,200선을 되찾았지만 코스닥은 1.30% 내렸고, 지난주 일평균 거래대금 12.7조 원은 주간 기준 올해 최저였다. 하나증권은 삼성전자의 12월 말 배당(수익률 3.2%) 때문에 코스피 연말 배당수익률이 작년 1.0%에서 2.0%로 높아졌다고 봤다. 배당을 받으려면 28일까지 사야 하고 29일이 배당락일이며, 30일에는 미 FOMC 의사록이 공개된다.",
+              "published": "2026-12-27",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "아시아경제",
+                  "url": "https://view.asiae.co.kr/article/2026122716262428093",
+                  "title": "[마켓 ING]연말 한산한 증시, 배당락 등 주목"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "economy",
+      "part": "3. 경제",
+      "name": "경제",
+      "dashboard": [
+        {
+          "id": "kr",
+          "name": "한국",
+          "en": "KOREA",
+          "tables": [
+            {
+              "name": "주식시장·환율",
+              "rows": [
+                {
+                  "name": "코스피",
+                  "value": "5,246.43",
+                  "change": "+0.44% (+22.99)",
+                  "period": "2026-12-24 종가",
+                  "source": "한국거래소(아주경제 보도)",
+                  "url": "https://www.ajunews.com/view/20261224155633593"
+                },
+                {
+                  "name": "코스닥",
+                  "value": "737.23",
+                  "change": "-0.45% (-3.30)",
+                  "period": "2026-12-24 종가",
+                  "source": "한국거래소(아주경제 보도)",
+                  "url": "https://www.ajunews.com/view/20261224155633593"
+                },
+                {
+                  "name": "원/달러 환율",
+                  "value": "1,335.4원",
+                  "change": "-3.5원 (전 거래일 대비)",
+                  "period": "2026-12-24 15:30 종가",
+                  "source": "디지털데일리",
+                  "url": "https://www.ddaily.co.kr/page/view/2026122417424269462"
+                },
+                {
+                  "name": "국고채 3년물 금리",
+                  "value": "3.456%",
+                  "change": "-0.7bp",
+                  "period": "2026-12-24 종가",
+                  "source": "베타뉴스",
+                  "url": "https://www.betanews.net/article/view/beta202612240154"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us",
+          "name": "미국",
+          "en": "UNITED STATES",
+          "tables": [
+            {
+              "name": "주식시장",
+              "rows": [
+                {
+                  "name": "S&P 500",
+                  "value": "7,430.92",
+                  "change": "+0.71% (+52.48)",
+                  "period": "2026-12-24 종가(오후 1시 단축 마감)",
+                  "source": "로이터(N Globe 인용)",
+                  "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24"
+                },
+                {
+                  "name": "다우존스",
+                  "value": "50,539.15",
+                  "change": "+0.86% (+432.69)",
+                  "period": "2026-12-24 종가(오후 1시 단축 마감)",
+                  "source": "로이터(N Globe 인용)",
+                  "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24"
+                },
+                {
+                  "name": "나스닥 종합",
+                  "value": "25,187.15",
+                  "change": "+0.63% (+158.19)",
+                  "period": "2026-12-24 종가(오후 1시 단축 마감)",
+                  "source": "로이터(N Globe 인용)",
+                  "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24"
+                },
+                {
+                  "name": "VIX",
+                  "value": "14.83",
+                  "change": "-5.4%",
+                  "period": "2026-12-24 종가",
+                  "source": "TheStreet",
+                  "url": "https://pro.thestreet.com/stock-market-today/2026-12-24"
+                },
+                {
+                  "name": "미 국채 10년물 금리",
+                  "value": "5.03%",
+                  "change": "보합(마감 직전 기준)",
+                  "period": "2026-12-24 오후 장 후반",
+                  "source": "TheStreet",
+                  "url": "https://pro.thestreet.com/stock-market-today/2026-12-24"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "헤드라인",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "한국 주식시장",
+          "items": [
+            {
+              "title_ko": "연말 한산한 증시…28일 대주주 양도세 마감, 29일 배당락, 30일 폐장",
+              "title_orig": "[마켓 ING]연말 한산한 증시, 배당락 등 주목",
+              "summary": "아침 이후 나온 증권가 분석은 올해 배당락 효과가 최근 2년보다 강할 수 있다는 점을 더했다. 아시아경제에 따르면 코스피는 지난주 1.86% 올라 5,200선을 되찾았지만 코스닥은 1.30% 내렸고, 지난주 일평균 거래대금 12.7조 원은 주간 기준 올해 최저였다. 하나증권은 삼성전자의 12월 말 배당(수익률 3.2%) 때문에 코스피 연말 배당수익률이 작년 1.0%에서 2.0%로 높아졌다고 봤다. 배당을 받으려면 28일까지 사야 하고 29일이 배당락일이며, 30일에는 미 FOMC 의사록이 공개된다.",
+              "published": "2026-12-27",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "아시아경제",
+                  "url": "https://view.asiae.co.kr/article/2026122716262428093",
+                  "title": "[마켓 ING]연말 한산한 증시, 배당락 등 주목"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "미국 주식시장",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "주요 기업",
+          "items": [
+            {
+              "title_ko": "엔비디아의 2026년 결산…분기 매출 1,158억 달러, 젠슨 황 퇴임·복귀 소동과 주가 25% 하락",
+              "title_orig": "Nvidia in 2026: AI chip breakthroughs, growing competition and what lies ahead in 2027",
+              "summary": "유로뉴스는 엔비디아의 최근 분기 매출이 1,158억 달러로 1년 전보다 103% 늘었고 데이터센터 부문이 1,076억 달러를 차지했다고 전했다. 젠슨 황 CEO는 11월 첨단 칩의 중국 우회 반출 의혹과 얽힌 스파이 사건 속에 물러났다가 약 11일 뒤 복귀했으며, 베이징은 의혹을 부인한다. 올해 주가는 약 25% 내렸고, 미 상·하원의 칩 수출 감독 강화 법안과 마이크로소프트·메타·오픈AI의 자체 칩 개발이 내년의 부담으로 꼽혔다.",
+              "published": "2026-12-27",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/27/nvidia-in-2026-ai-chip-breakthroughs-growing-competition-and-what-lies-ahead-in-2027",
+                  "title": "Nvidia in 2026: AI chip breakthroughs, growing competition and what lies ahead in 2027"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "tech",
+      "part": "5. 기술과학",
+      "name": "기술과학",
+      "groups": [
+        {
+          "name": "주요 기사",
+          "items": [
+            {
+              "title_ko": "SK하이닉스, 8단 HBM4E 양산 개시…내년 예정이던 양산 시점 올해로 앞당겨",
+              "title_orig": "SK하이닉스, 차세대 HBM4E 조기 양산…기술 초격차 이어간다",
+              "summary": "SK하이닉스가 32Gb D램 8개를 쌓은 32GB 8단 HBM4E 양산에 들어갔다고 27일 밝혔다. 원래 내년으로 잡았던 양산을 올해로 당긴 것은 AI 가속기용 HBM 모듈 수요가 늘며 고객사가 8단 제품에 몰리고 있어서다. 이전 세대 HBM4보다 전력 효율이 20% 이상 개선됐고 핀당 16Gbps 이상의 속도를 낸다. 회사는 12단 제품도 준비하며 고객사별 맞춤형 HBM 개발을 추진한다.",
+              "published": "2026-12-27",
+              "event_date": "2026-12-27",
+              "links": [
+                {
+                  "outlet": "이투데이",
+                  "url": "https://www.etoday.co.kr/news/view/2665444",
+                  "title": "SK하이닉스, 차세대 HBM4E 조기 양산…기술 초격차 이어간다"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

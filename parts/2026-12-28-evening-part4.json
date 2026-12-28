@@ -1,0 +1,429 @@
+{
+  "date": "2026-12-28",
+  "edition": "evening",
+  "part": 4,
+  "generatedAt": "2026-12-28T16:49:50+09:00",
+  "sections": [
+    {
+      "id": "headline",
+      "part": "1. 헤드라인",
+      "name": "헤드라인",
+      "groups": [
+        {
+          "name": "오늘의 헤드라인",
+          "items": [
+            {
+              "title_ko": "트럼프, 칩 수출통제법 '서명 안 한다'…의회 통과 법안 그대로 두겠다며 입장 번복",
+              "title_orig": "Trump says he won't sign AI chip export bill, cites damage to farmers, China ties",
+              "summary": "트럼프 대통령이 27일(현지) 의회를 만장일치로 통과한 '2026 수출통제현대화법'에 서명하지 않겠다며, 법안이 불필요하고 미중 관계와 미국 농가에 해롭다고 소셜미디어에 밝혔다. 다만 거부권은 쓰지 않고 법안이 그대로 진행되게 두겠다는 입장이라, 서명 없이 발효 수순을 밟을 것으로 전해졌다. 24일 NBC 인터뷰에서는 법안에 문제가 많다면서도 거부하지는 않겠다고 했고, 중국 외교부는 25일 법이 발효되면 반드시 맞대응하겠다고 경고한 바 있다.",
+              "published": "2026-12-27",
+              "event_date": "2026-12-27",
+              "links": [
+                {
+                  "outlet": "Fox Business",
+                  "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties",
+                  "title": "Trump says he won't sign AI chip export bill, cites damage to farmers, China ties"
+                },
+                {
+                  "outlet": "澎湃新闻",
+                  "url": "https://www.thepaper.cn/newsDetail_forward_34799876",
+                  "title": "特朗普改口：我不会签署芯片限制法案"
+                }
+              ]
+            },
+            {
+              "title_ko": "코스피 2.05% 하락한 5,139.09 마감…칩 수출통제법 서명 거부에 반도체 대형주 급락",
+              "title_orig": "코스피, 반도체 하락에 5140선 아래로…2%대 하락 마감[fn마감시황]",
+              "summary": "아침 이후 28일 장이 마감해, 코스피는 전 거래일보다 107.34포인트(2.05%) 내린 5,139.09, 코스닥은 0.06% 오른 737.70으로 끝났다. 트럼프 대통령이 대중국 반도체 수출통제 법안에 서명하지 않으면서도 거부권은 쓰지 않겠다고 해 법안이 자동으로 효력을 갖게 될 가능성이 커졌고, 삼성전자는 2.72%, SK하이닉스는 3.74% 하락했다. 원/달러 환율 주간 종가는 1,335.8원이었다.",
+              "published": "2026-12-28",
+              "event_date": "2026-12-28",
+              "figure": "코스피 5,139.09(-2.05%), 코스닥 737.70(+0.06%)",
+              "source": "한국거래소",
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612281553229969",
+                  "title": "코스피, 반도체 하락에 5140선 아래로…2%대 하락 마감[fn마감시황]"
+                },
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/finance/market-exr/6400482",
+                  "title": "코스피, 2.05% 하락한 5139.09 마감…코스닥 0.06%↑(2보)"
+                }
+              ],
+              "update": true
+            },
+            {
+              "title_ko": "미국 부통령·재무장관, 이란에 '중재자 없는 직접 협상' 서한…이란은 공식 답 없어",
+              "title_orig": "Trump Sends Urgent Message to Tehran: Direct Talks or Risk Escalation",
+              "summary": "악시오스 보도에 따르면 밴스 부통령과 베선트 재무장관이 12월 5일자 비공개 서한으로 이란에 중재자 없이 직접 협상하자고 제안했고, 충돌 확대를 막으려면 며칠 안에 접촉이 필요하다는 취지를 담았다. 이란 고위 관리는 서한을 받았다고 로이터에 확인했지만 공식 답변은 아직 내놓지 않았고, 제재 해제·해상 봉쇄 중단·동결자산 해제 등을 먼저 요구하고 있다. 백악관은 공개 논평을 하지 않았으며 서한 전문은 독립적으로 확인되지 않았다.",
+              "published": "2026-12-28",
+              "event_date": "2026-12-05",
+              "links": [
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/world/mena/trump-sends-tehran-secret-urgent-message-report-1.500797734",
+                  "title": "Trump Sends Urgent Message to Tehran: Direct Talks or Risk Escalation"
+                }
+              ]
+            },
+            {
+              "title_ko": "세르비아 대선, 학생 운동 지지 사이치치 약 85%로 압승…투표율 33%대",
+              "title_orig": "Student movement-backed Radomir Saicic wins Serbian presidency, vows to be president for all",
+              "summary": "앞서 투표가 시작됐던 세르비아 대선에서 선거관리위원회 잠정 집계(개표율 98.5%) 기준 학생 운동이 지지한 라도미르 사이치치 후보가 84.75%로 당선권에 올랐다. 사회당의 이비차 다치치는 8.5%, 사업가 보골류프 카리치는 4.19%였고 시민단체 CRTA는 투표율을 33.2%로 추정해 10월 총선 때보다 크게 낮았다. 부치치 대통령의 진보당은 후보를 내지 않았고 공식 확정 결과는 아직 나오지 않았다.",
+              "published": "2026-12-28",
+              "event_date": "2026-12-27",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
+                  "title": "Student movement-backed Radomir Saicic wins Serbian presidency, vows to be president for all"
+                }
+              ]
+            },
+            {
+              "title_ko": "세키 문부과학상, 정치자금 파티 문제로 사임…후임에 다카이치 에미코 전 후생노동부대신",
+              "title_orig": "関文科相が辞任、後任に高階恵美子氏 パーティー問題、高市政権２人目",
+              "summary": "세키 요시히로 문부과학상이 28일 정치자금 파티를 둘러싼 의혹의 책임을 지고 사표를 냈고, 후임에는 자민당 다카이치 에미코 전 후생노동부대신이 기용되는 것으로 전해졌다. 다카이치 내각에서 각료가 물러나는 것은 두 번째다. 본인은 위법은 없다면서도 국회 심의에 지장을 줄 수 있다는 점을 사임 이유로 들었다.",
+              "published": "2026-12-28",
+              "event_date": "2026-12-28",
+              "links": [
+                {
+                  "outlet": "Jiji Press",
+                  "url": "https://www.nippon.com/en/articles/-/59609",
+                  "title": "Embattled Japanese Education Minister Seki Resigns"
+                }
+              ]
+            },
+            {
+              "title_ko": "전인대 상무위 제26차 회의서 인공지능법 초안 첫 심의 착수…6장 81조 규모",
+              "title_orig": "人工智能法草案提请全国人大常委会会议初次审议",
+              "summary": "아침 보도에서 예고됐던 전인대 상무위 회의가 28일 열려 인공지능법 초안이 첫 심의 안건으로 올랐다. 초안은 6장 81조로, 발전과 안전의 균형을 원칙으로 국가 AI 조정 메커니즘과 전 주기 안전 위험 방지 체계를 두고 분급·분류 감독, 윤리 준칙, 핵심 AI에 대한 특별 규정을 담았다. 국제 규칙 형성 참여와 안전 의무 위반에 대한 법적 책임도 명시했으며, 회의는 31일까지 이어진다.",
+              "published": "2026-12-28",
+              "event_date": "2026-12-28",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "新华网",
+                  "url": "https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+                  "title": "人大常委会丨人工智能法草案提请全国人大常委会会议初次审议"
+                },
+                {
+                  "outlet": "每日经济新闻",
+                  "url": "https://www.nbd.com.cn/articles/2026-12-28/4688813.html",
+                  "title": "人工智能法草案提请全国人大常委会会议初次审议"
+                }
+              ]
+            },
+            {
+              "title_ko": "수단 요청으로 유엔 안보리 긴급회의…수단-에티오피아 국경 긴장 서로 책임 공방",
+              "title_orig": "U.N. Security Council to meet on Sudan border crisis as Khartoum and Addis Ababa trade blame",
+              "summary": "아침 보도 이후 수단의 요청으로 유엔 안보리가 28일(뉴욕 기준) 수단-에티오피아 국경 충돌에 관한 긴급회의를 열고 구테흐스 사무총장의 브리핑을 듣기로 한 것으로 전해졌다. 수단 유엔대사는 에티오피아 드론의 영공 침범과 메텍마 인근 병력 증강을 주장하며 유엔헌장 51조상 자위권을 유보한다고 서한에서 밝혔고, 수단군은 12월 25~26일 갈라바트 국경 인근 공격을 막아냈다며 검문소를 무기한 폐쇄했다. 에티오피아는 12월 22일 서한에서 이런 주장을 '고의적 왜곡'이라고 반박했다.",
+              "published": "2026-12-28",
+              "event_date": "2026-12-28",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Sudan Tribune",
+                  "url": "https://sudantribune.com/article/322825",
+                  "title": "U.N. Security Council to meet on Sudan border crisis as Khartoum and Addis Ababa trade blame"
+                }
+              ]
+            },
+            {
+              "title_ko": "조희대 대법원장 탄핵심판 29일 첫 준비기일…국회 측 증인 32명 신청, 대법원장 측은 각하 주장",
+              "title_orig": "'曺 탄핵심판' 첫 변론준비기일 쟁점은…본안 전 각하·법관 증인 채택",
+              "summary": "Morning 보도 이후 나온 보도에 따르면 29일 오후 3시 헌법재판소에서 열리는 첫 준비기일에는 수명재판관 2명만 참석하고 조 대법원장은 출석하지 않는다. 국회 측은 전·현직 법관 26명과 현직 대법관 6명 등 증인 32명을 신청했지만, 대법원장 측은 소추권 남용을 이유로 본안 전 각하를 주장하며 증인 신문도 불필요하다는 입장이다. 국회 측은 주 2~3회 변론으로 2월 안에 마치고 3월 선고를 요구할 전망이다.",
+              "published": "2026-12-28",
+              "event_date": "2026-12-29",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612281124183062",
+                  "title": "'曺 탄핵심판' 첫 변론준비기일 쟁점은…본안 전 각하·법관 증인 채택"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "economy",
+      "part": "3. 경제",
+      "name": "경제",
+      "dashboard": [
+        {
+          "id": "kr",
+          "name": "한국",
+          "en": "KOREA",
+          "tables": [
+            {
+              "name": "주식시장·환율",
+              "rows": [
+                {
+                  "name": "코스피",
+                  "value": "5,139.09",
+                  "change": "-2.05% (-107.34)",
+                  "period": "2026-12-28 종가",
+                  "source": "한국거래소(뉴스1 보도)",
+                  "url": "https://www.news1.kr/finance/market-exr/6400482"
+                },
+                {
+                  "name": "코스닥",
+                  "value": "737.70",
+                  "change": "+0.06% (+0.47)",
+                  "period": "2026-12-28 종가",
+                  "source": "한국거래소(뉴스1 보도)",
+                  "url": "https://www.news1.kr/finance/market-exr/6400482"
+                },
+                {
+                  "name": "원/달러 환율",
+                  "value": "1,335.8원",
+                  "change": "+1.7원 (전 거래일 대비)",
+                  "period": "2026-12-28 15:30 종가",
+                  "source": "서울경제",
+                  "url": "https://m.sedaily.com/article/20131705"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us",
+          "name": "미국",
+          "en": "UNITED STATES",
+          "tables": [
+            {
+              "name": "주식시장",
+              "rows": [
+                {
+                  "name": "S&P 500",
+                  "value": "7,430.92",
+                  "change": "+0.71% (+52.48)",
+                  "period": "2026-12-24 종가(오후 1시 단축 마감)",
+                  "source": "로이터(N Globe 인용)",
+                  "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24"
+                },
+                {
+                  "name": "다우존스",
+                  "value": "50,539.15",
+                  "change": "+0.86% (+432.69)",
+                  "period": "2026-12-24 종가(오후 1시 단축 마감)",
+                  "source": "로이터(N Globe 인용)",
+                  "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24"
+                },
+                {
+                  "name": "나스닥 종합",
+                  "value": "25,187.15",
+                  "change": "+0.63% (+158.19)",
+                  "period": "2026-12-24 종가(오후 1시 단축 마감)",
+                  "source": "로이터(Business Recorder 게재)",
+                  "url": "https://www.brecorder.com/news/40455269/wall-street-ends-higher-on-christmas-eve-on-trade-optimism"
+                },
+                {
+                  "name": "VIX",
+                  "value": "14.83",
+                  "change": "-5.4%",
+                  "period": "2026-12-24 종가",
+                  "source": "TheStreet",
+                  "url": "https://pro.thestreet.com/stock-market-today/2026-12-24"
+                },
+                {
+                  "name": "미 국채 10년물 금리",
+                  "value": "5.03%",
+                  "change": "보합(마감 직전 기준)",
+                  "period": "2026-12-24 오후 장 후반",
+                  "source": "TheStreet",
+                  "url": "https://pro.thestreet.com/stock-market-today/2026-12-24"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "헤드라인",
+          "items": [
+            {
+              "title_ko": "외환당국·국민연금, 650억달러 외환스와프 내년 말까지 1년 연장",
+              "title_orig": "외환당국, 국민연금과 650달러 한도 외환스와프 1년 연장",
+              "summary": "한국은행과 재정경제부가 28일 국민연금과 맺은 650억 달러 한도의 외환스와프를 올해 말에서 내년 말까지 1년 더 연장한다고 발표했다. 환율 변동성이 커질 때 시장 안정에 도움이 되고 국민연금의 환위험 관리에도 보탬이 된다는 설명이다. 거래 기간에는 외환보유액이 거래액만큼 줄지만 만기에 전액 돌아온다.",
+              "published": "2026-12-28",
+              "event_date": "2026-12-28",
+              "figure": "650억 달러 한도, 1년 연장",
+              "source": "한국은행·재정경제부",
+              "links": [
+                {
+                  "outlet": "아시아경제",
+                  "url": "https://view.asiae.co.kr/article/2026122814315633506",
+                  "title": "외환당국, 국민연금과 650달러 한도 외환스와프 1년 연장"
+                }
+              ]
+            },
+            {
+              "title_ko": "원·달러 환율 1,340원 문턱에서 밀려 1,335.8원 마감…SK하이닉스 배당 송금 수요",
+              "title_orig": "1340원 문턱서 밀린 원·달러 환율…1.7원 오른 1335.8원 [김혜란의 FX]",
+              "summary": "28일 원·달러 환율은 주간 거래 종가 1,335.8원으로 전 거래일보다 1.7원 올랐다. 장중 1,339원까지 올랐지만 1,340원에 가까워지자 수출업체의 달러 매도가 나와 상승분 일부를 내줬다. 달러 강세와 수입업체 결제 수요, 29일 지급되는 SK하이닉스 배당금을 송금하려는 외국계 은행의 달러 매수가 오름세 요인이었다.",
+              "published": "2026-12-28",
+              "event_date": "2026-12-28",
+              "figure": "원/달러 1,335.8원 (+1.7원, 주간 종가)",
+              "links": [
+                {
+                  "outlet": "서울경제",
+                  "url": "https://m.sedaily.com/article/20131705",
+                  "title": "1340원 문턱서 밀린 원·달러 환율…1.7원 오른 1335.8원 [김혜란의 FX]"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "한국 주식시장",
+          "items": [
+            {
+              "title_ko": "코스피 2.05% 하락한 5,139.09 마감…칩 수출통제법 서명 거부에 반도체 대형주 급락",
+              "title_orig": "코스피, 반도체 하락에 5140선 아래로…2%대 하락 마감[fn마감시황]",
+              "summary": "아침 이후 28일 장이 마감해, 코스피는 전 거래일보다 107.34포인트(2.05%) 내린 5,139.09, 코스닥은 0.06% 오른 737.70으로 끝났다. 트럼프 대통령이 대중국 반도체 수출통제 법안에 서명하지 않으면서도 거부권은 쓰지 않겠다고 해 법안이 자동으로 효력을 갖게 될 가능성이 커졌고, 삼성전자는 2.72%, SK하이닉스는 3.74% 하락했다. 원/달러 환율 주간 종가는 1,335.8원이었다.",
+              "published": "2026-12-28",
+              "event_date": "2026-12-28",
+              "figure": "코스피 5,139.09(-2.05%), 코스닥 737.70(+0.06%)",
+              "source": "한국거래소",
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612281553229969",
+                  "title": "코스피, 반도체 하락에 5140선 아래로…2%대 하락 마감[fn마감시황]"
+                },
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/finance/market-exr/6400482",
+                  "title": "코스피, 2.05% 하락한 5139.09 마감…코스닥 0.06%↑(2보)"
+                }
+              ],
+              "update": true
+            },
+            {
+              "title_ko": "코스피, 반도체 규제 우려·연말 매물에 2% 하락…개인 2조원대 순매도",
+              "title_orig": "코스피, 반도체 규제우려·연말 매물에 2% 하락…개인 2.1조 ‘매도 폭탄’",
+              "summary": "코스피는 장중 5,125.49(-2.31%)까지 밀렸다가 5,139.09로 마감했다. 결산배당 마지막 매수일과 대주주 양도세 회피용 매도 마감일이 겹쳐 차익실현·절세 매물이 쏟아졌고, 시장은 법안 발효 뒤 중국의 보복 가능성을 주시했다. 개인이 2조 원 넘게 순매도하는 동안 기관(약 1.7조 원)과 외국인(약 5천억 원대)은 순매수했고, 셀트리온·삼성바이오로직스 같은 방어주는 올랐다.",
+              "published": "2026-12-28",
+              "event_date": "2026-12-28",
+              "links": [
+                {
+                  "outlet": "디지털타임스",
+                  "url": "https://www.dt.co.kr/article/12102748",
+                  "title": "코스피, 반도체 규제우려·연말 매물에 2% 하락…개인 2.1조 ‘매도 폭탄’"
+                }
+              ]
+            },
+            {
+              "title_ko": "현대차 4%대 급락…CES 앞 급등 뒤 차익실현, 4분기 실적 우려",
+              "title_orig": "[오늘의 주목주] '차익실현·4분기 실적 우려' 현대차 주가 4%대 내려, 코스피 '개인 매도'에 5130선 하락 마감",
+              "summary": "현대차는 28일 4.75% 내린 31만1,000원으로 마감해 코스피 시가총액 상위 30개 종목 중 낙폭이 가장 컸다. 12월 21일 로봇 사업 기대와 CES 2027을 앞두고 15% 넘게 급등한 데 대한 차익실현과 4분기 실적 부진 전망이 겹쳤다. 코스닥에서는 해킹 사고가 이어지며 안랩이 14.53% 급등했다.",
+              "published": "2026-12-28",
+              "event_date": "2026-12-28",
+              "figure": "현대차 -4.75%(31만1,000원), 안랩 +14.53%",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "비즈니스포스트",
+                  "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455439",
+                  "title": "[오늘의 주목주] '차익실현·4분기 실적 우려' 현대차 주가 4%대 내려, 코스피 '개인 매도'에 5130선 하락 마감"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "미국 주식시장",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "주요 기업",
+          "items": [
+            {
+              "title_ko": "삼성·SK·현대차·LG, 2027년 성장 전략 중심에 AI·로봇·데이터센터",
+              "title_orig": "Samsung, SK, Hyundai and LG put AI at center of 2027 growth plans",
+              "summary": "삼성, SK, 현대차, LG 4대 그룹이 AI와 반도체, 로봇, AI 인프라를 2027년 전략의 축으로 삼고 있다. 삼성은 휴머노이드 로봇과 데이터센터 냉난방 사업을, 현대차는 아틀라스 휴머노이드의 물류 확대를 내세우고, SK는 국내 AI 데이터센터 총 15GW 구축을 목표로 한다. LG는 엔비디아·마이크로소프트가 자사 냉각·에너지·네트워크 기술의 데이터센터 활용을 검토하고 있다고 밝혔다.",
+              "published": "2026-12-28",
+              "links": [
+                {
+                  "outlet": "Korea JoongAng Daily",
+                  "url": "https://www.koreajoongangdaily.com/business/hong-kong-vegas-robotics-and-data-centers-whats-next-for-koreas-corporate-giants-in-2027/13041478",
+                  "title": "Samsung, SK, Hyundai and LG put AI at center of 2027 growth plans"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "tech",
+      "part": "5. 기술과학",
+      "name": "기술과학",
+      "groups": [
+        {
+          "name": "주요 기사",
+          "items": [
+            {
+              "title_ko": "SK하이닉스, 세계 최초 HBM4E 양산 돌입…삼성은 12단 품질 테스트 통과",
+              "title_orig": "SK hynix Starts World's First HBM4E Output; Samsung Moves to 12-Layer",
+              "summary": "SK하이닉스가 27일 8단 HBM4E 개발을 마치고 양산에 들어갔다고 밝혔다. AI 가속기 수요가 8단 제품에 몰리면서 당초 2027년 1분기였던 일정을 앞당겼고, 엔비디아 루빈 울트라에 쓰일 예정이며 전력 효율은 이전 세대보다 20% 넘게 좋아졌다. 삼성전자도 12단 HBM4E 품질 테스트를 통과하고 양산 준비를 마쳐 내년 HBM 주도권 경쟁이 본격화될 전망이다.",
+              "published": "2026-12-28",
+              "event_date": "2026-12-27",
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/society/2026/12/28/sk-hynix-starts-worlds-first-hbm4e-output-samsung-moves-to",
+                  "title": "SK hynix Starts World's First HBM4E Output; Samsung Moves to 12-Layer"
+                }
+              ]
+            },
+            {
+              "title_ko": "미국 대중 반도체 규제 강화…국내 반도체·장비·AI 업계 셈법 복잡",
+              "title_orig": "美 대중 반도체 규제 강화…국내 반도체·장비·AI 업계 셈법 복잡",
+              "summary": "트럼프 대통령의 서명 거부로 주목받는 미국 반도체 수출통제 법안이 한국 산업에 미칠 영향을 업종별로 짚었다. 삼성전자·SK하이닉스는 중국 AI 투자 위축에 따른 중국향 메모리 수요 부담이 있지만 중국 업체의 추격이 늦어지는 효과를 기대할 수 있고, 동맹국에도 같은 수준의 통제를 요구하는 조항은 대중 수출이 늘어 온 장비업체에 악재다. 중국 기업의 해외 데이터센터 이용 제한은 국내 통신·클라우드 업체의 GPU 임대 사업에도 부담이 될 수 있다는 분석이다.",
+              "published": "2026-12-28",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "서울신문",
+                  "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/28/20261228500190",
+                  "title": "美 대중 반도체 규제 강화…국내 반도체·장비·AI 업계 셈법 복잡"
+                }
+              ]
+            },
+            {
+              "title_ko": "올해 국산 신약 4개 허가…5년 만에 최다, CAR-T·방사성의약품·GLP-1 비만약 포함",
+              "title_orig": "[2026 제약바이오 결산]국산 신약 4개 탄생…5년 만에 최다",
+              "summary": "2026년 국내 기업이 허가받은 국산 신약은 4개로 5년 만에 가장 많았고 누적 45개가 됐다. 국내 첫 CAR-T 혈액암 치료제 림카토는 12월 1일부터 건강보험이 적용됐고, 한미약품의 GLP-1 계열 비만약은 허가 후 첫 출하 약 2주 만에 공급가 기준 100억 원어치 초도물량이 소진됐다. 전립선암 진단 방사성의약품과 안구건조증 치료제도 포함됐다.",
+              "published": "2026-12-28",
+              "links": [
+                {
+                  "outlet": "비즈니스워치",
+                  "url": "https://news.bizwatch.co.kr/article/healthcare/2026/12/28/0004",
+                  "title": "[2026 제약바이오 결산]국산 신약 4개 탄생…5년 만에 최다"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

@@ -55,16 +55,19 @@ REGIONS = [
 ]
 HDR = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36', 'Accept': 'application/json'}
 
+_YH = [0]
 def get_chart(sym):
-    time.sleep(2.5)
+    if _YH[0] >= 3: raise RuntimeError('Yahoo 429 반복(이번 실행에서 건너뜀)')
+    time.sleep(0.5)
     last = None
-    for host in ('query1', 'query2'):
+    for host in ('query2', 'query1', 'query2'):
         url = f'https://{host}.finance.yahoo.com/v8/finance/chart/{sym}?range=1mo&interval=1d&includePrePost=false'
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=HDR), timeout=15) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=HDR), timeout=12) as r:
                 return json.load(r)['chart']['result'][0]
         except Exception as e:
-            last = e; time.sleep(1)
+            last = e; time.sleep(2 if '429' in str(e) else 0.5)
+    _YH[0] += 1 if '429' in str(last) else 0
     raise last
 
 def http(url):
@@ -74,6 +77,56 @@ def http(url):
 def stooq_bars(sym):
     rows = [l.split(',') for l in http(f'https://stooq.com/q/d/l/?s={sym}&i=d').strip().splitlines()[1:]]
     return [(dt.date.fromisoformat(r[0]), float(r[4])) for r in rows if len(r) >= 5 and r[4] not in ('', 'null')][-12:]
+
+def us_last_close_date():
+    """미국 정규장(뉴욕 16:00) 종료 후 가장 최근 거래일(공휴일은 반영하지 않음)."""
+    et = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=5)
+    d = et.date() if et.hour >= 16 else et.date() - dt.timedelta(days=1)
+    while d.weekday() >= 5: d -= dt.timedelta(days=1)
+    return d
+
+def naver_world_bars(sym):
+    """네이버 해외주식 일별 시세(종가·거래일 포함). 거래소 접미사(.K 아멕스/.O 나스닥/.N 뉴욕)를 차례로 시도."""
+    last = None
+    for suf in ('.K', '.O', '.N'):
+        try:
+            data = json.loads(http(f'https://api.stock.naver.com/stock/{sym}{suf}/price?page=1&pageSize=8'))
+            out = []
+            for r in data:
+                d = dt.date.fromisoformat(str(r['localTradedAt'])[:10]); out.append((d, float(str(r['closePrice']).replace(',', ''))))
+            out = sorted(set(out))
+            if len(out) >= 2: return out
+        except Exception as e:
+            last = e
+    raise last or ValueError('값 없음')
+
+_TV = {}
+def tv_bars(sym):
+    """TradingView 시세 조회(한 번에 모든 종목). 날짜는 미국 직전 거래일로 계산한다."""
+    if not _TV:
+        names = [v[1] for v in N.values() if v[1] and v[2] == 'usd']
+        body = json.dumps({"filter": [{"left": "name", "operation": "in_range", "right": names}],
+                           "columns": ["name", "close", "change_abs", "type"], "range": [0, 100]}).encode()
+        req = urllib.request.Request('https://scanner.tradingview.com/america/scan', data=body,
+                                     headers={'User-Agent': HDR['User-Agent'], 'Content-Type': 'application/json'})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            for it in json.load(r)['data']:
+                n, c, ch, ty = it['d']
+                if ty == 'fund' and c is not None and ch is not None: _TV.setdefault(n, (float(c), float(ch)))
+    c, ch = _TV[sym]
+    d = us_last_close_date(); p = d - dt.timedelta(days=1)
+    while p.weekday() >= 5: p -= dt.timedelta(days=1)
+    return [(p, c - ch), (d, c)]
+
+_NQ_DEAD = [False]
+def _nq(fn):
+    def w(*a):
+        if _NQ_DEAD[0]: raise RuntimeError('Nasdaq 응답 없음(이번 실행에서 건너뜀)')
+        try: return fn(*a)
+        except Exception as e:
+            if 'timed out' in str(e): _NQ_DEAD[0] = True
+            raise
+    return w
 
 def nasdaq_info_bars(sym):
     """Nasdaq info: 정규장 마감 직후부터 'Closed at ...' 값(종가·전일 대비)이 나온다(일별 이력보다 훨씬 빠름)."""
@@ -217,6 +270,25 @@ def fmt(key, bars, sym):
     return dict(name=N[key][0], value=v, change=chg, period=f'{d1.isoformat()} 종가',
                 source='Yahoo Finance', url=f'https://finance.yahoo.com/quote/{sym}')
 
+def prev_rows(name):
+    """오늘 못 받은 종목은 최근 7일 안의 마지막 정상값을 그대로 보여 준다(period 에 원래 기준일이 남는다)."""
+    import glob
+    files = []
+    for f in glob.glob('prices/20*.json'):
+        if os.path.basename(f)[:-5] == name: continue
+        try:
+            d = json.load(open(f, encoding='utf-8')); files.append((d.get('generatedAt', ''), d))
+        except Exception: pass
+    out = {}
+    lim = (dt.datetime.now(KST) - dt.timedelta(days=7)).isoformat()
+    for g, d in sorted(files, key=lambda x: x[0], reverse=True):
+        if g < lim: break
+        for reg in d.get('dashboard', []):
+            for t in reg.get('tables', []):
+                for r in t.get('rows', []):
+                    if r.get('value') and r['value'] != '확인 불가': out.setdefault(r['name'], r)
+    return out
+
 def main():
     ed = os.environ.get('EDITION', 'morning')
     today = dt.datetime.now(KST).date().isoformat()
@@ -226,11 +298,12 @@ def main():
     if os.environ.get('FORCE') != '1':  # 같은 이름의 파일이 이미 완성돼 있으면 다시 받지 않는다(여러 번 예약해 둔 실행이 중복 커밋하지 않게)
         try:
             old = json.load(open(f'prices/{name}.json', encoding='utf-8'))
-            if old.get('ok', 0) >= old.get('total', 1) - 2:
+            if old.get('fresh', old.get('ok', 0)) >= old.get('total', 1) - 2:
                 print(f'이미 있음: prices/{name}.json ok={old["ok"]}/{old["total"]} — 건너뜀'); return
         except Exception:
             pass
     rows, log = {}, []
+    prev = prev_rows(name); carried = 0
     for key, (nm, sym, cur) in N.items():
         row = None
         srcs = []
@@ -245,8 +318,11 @@ def main():
             cb, kr = CRYPTO[key]
             srcs.append(('coinbase', cb, lambda c=cb: coinbase_bars(c), f'https://www.coinbase.com/price/{cb.split("-")[0].lower()}', 'Coinbase'))
             srcs.append(('kraken', kr, lambda c=kr: kraken_bars(c), 'https://www.kraken.com/prices', 'Kraken'))
-        if cur == 'usd' and sym: srcs.append(('nasdaq-info', sym, lambda s=sym: nasdaq_info_bars(s), f'https://www.nasdaq.com/market-activity/etf/{sym.lower()}', 'Nasdaq'))
-        if cur == 'usd' and sym: srcs.append(('nasdaq', sym, lambda s=sym: nasdaq_bars(s), f'https://www.nasdaq.com/market-activity/etf/{sym.lower()}', 'Nasdaq'))
+        if cur == 'usd' and sym:
+            srcs.append(('naver-world', sym, lambda s=sym: naver_world_bars(s), f'https://m.stock.naver.com/worldstock/etf/{sym}', '네이버 증권(해외)'))
+            srcs.append(('tradingview', sym, lambda s=sym: tv_bars(s), f'https://www.tradingview.com/symbols/{sym}/', 'TradingView'))
+        if cur == 'usd' and sym: srcs.append(('nasdaq-info', sym, lambda s=sym: _nq(nasdaq_info_bars)(s), f'https://www.nasdaq.com/market-activity/etf/{sym.lower()}', 'Nasdaq'))
+        if cur == 'usd' and sym: srcs.append(('nasdaq', sym, lambda s=sym: _nq(nasdaq_bars)(s), f'https://www.nasdaq.com/market-activity/etf/{sym.lower()}', 'Nasdaq'))
         if key in GOOG: srcs.append(('google', GOOG[key], lambda q=GOOG[key]: google_bars(q), f'https://www.google.com/finance/quote/{GOOG[key]}', 'Google Finance'))
         if nv: srcs.append(('naver', nv, lambda c=nv, k=key: (naver_check(c, NAMECHK[k]) if k in NAMECHK else None) or naver_bars(c), f'https://finance.naver.com/item/main.naver?code={nv}', '네이버 증권'))
         if key == 'jp_h': srcs.append(('yahoojp', '2563.T', lambda: yjp_bars('2563.T'), 'https://finance.yahoo.co.jp/quote/2563.T', 'Yahoo!ファイナンス'))
@@ -269,17 +345,20 @@ def main():
                 log.append(f'OK   {key:5} {kind}:{code} {row["value"]} {row["period"]}'); break
             except Exception as e:
                 log.append(f'FAIL {key} {kind}:{code} {type(e).__name__}: {str(e)[:80]}')
+        if not row and nm in prev:
+            row = dict(prev[nm]); carried += 1; log.append(f'KEEP {key} 이전 수집값 사용 {row["value"]} {row.get("period","")}')
         rows[key] = row or dict(name=nm, value='확인 불가', change='', period='최신값 확인 못함', source='', url='')
     dash = [dict(id=i, name=n, tables=([dict(name='시세', rows=[rows[k] for k in ks])] if ks else [])) for i, n, ks in REGIONS]
     out = dict(date=today, edition=ed, generatedAt=dt.datetime.now(KST).isoformat(timespec='seconds'),
                ok=sum(1 for r in rows.values() if r['value'] != '확인 불가'), total=len(rows), dashboard=dash)
+    out['fresh'] = out['ok'] - carried
     os.makedirs('prices', exist_ok=True)
     with open(f'prices/{name}.json', 'w', encoding='utf-8') as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
-    if out['ok'] >= out['total'] - 2:  # 앱이 오늘 파일을 못 찾을 때 쓰는 최신본(날짜가 3일 안일 때만 사용)
+    if out['fresh'] >= out['total'] - 2:  # 앱이 오늘 파일을 못 찾을 때 쓰는 최신본(날짜가 3일 안일 때만 사용)
         with open(f'prices/latest-{"evening" if ed == "evening" else "morning"}.json', 'w', encoding='utf-8') as f:
             json.dump(out, f, ensure_ascii=False, indent=1)
-    msg = '\n'.join(log) + f'\n-> prices/{name}.json ok={out["ok"]}/{out["total"]}'
+    msg = '\n'.join(log) + f'\n-> prices/{name}.json ok={out["ok"]}/{out["total"]} fresh={out["fresh"]}'
     print(msg)
     open('prices/last.log', 'w', encoding='utf-8').write(dt.datetime.now(KST).isoformat(timespec='seconds') + ' ' + ed + '\n' + msg + '\n')
 

@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-29",
+  "edition": "evening",
+  "part": 1,
+  "generatedAt": "2026-12-29T14:50:00+09:00",
+  "sections": [
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "왕이 외교부장 \"미국의 쿠바 무력 사용 반대…국제법 위반 규탄\"",
+              "title_orig": "China says it opposes US action against Cuba",
+              "summary": "왕이 중국 외교부장이 베이징 댜오위타이에서 열린 중국 외교 세미나에서 미국의 쿠바에 대한 임의적 무력 사용에 반대하며 명백한 국제법 위반을 모두 규탄한다고 밝혔다. 중국 외교부는 전날에도 아바나 공습을 강하게 비판하고 군사작전 즉각 중단을 촉구했는데, 왕 부장은 같은 입장을 되풀이했다. 한편 그는 올해 정상회담을 거치며 미중 관계가 안정을 찾았다는 평가도 내놓았다.",
+              "published": "2026-12-29",
+              "event_date": "2026-12-29",
+              "links": [
+                {
+                  "outlet": "The Spokesman-Review",
+                  "url": "https://www.spokesman.com/stories/2026/dec/28/china-says-it-opposes-us-action-against-cuba/",
+                  "title": "China says it opposes US action against Cuba"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "A주 오전장 동반 상승…네트워크 보안주 급등, 리튬전지·부동산 하락",
+              "title_orig": "A股午评：科技爆发日，三大指数集体收涨，超3400只个股飘红",
+              "summary": "29일 오전장에서 상하이종합지수는 0.24%, 선전성분지수는 0.69%, 촉창업판지수는 1.02% 올라 3대 지수가 함께 상승했다. 오전 거래대금은 약 7,660억 위안이고 3,400여 종목이 올랐다. 네트워크 보안주가 급등하고 소프트웨어·통신장비·반도체가 강세였던 반면, 리튬전지와 항공·석탄·부동산 업종은 내렸다.",
+              "published": "2026-12-29",
+              "event_date": "2026-12-29",
+              "figure": "상하이종합 +0.24%, 선전성분 +0.69%, 창업판 +1.02% (2026-12-29 오전장 기준, 마감값 아님)",
+              "source": "중신망 보도",
+              "links": [
+                {
+                  "outlet": "中国新闻网",
+                  "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756483.shtml",
+                  "title": "A股午评：科技爆发日，三大指数集体收涨，超3400只个股飘红"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "쿠바 \"압박 아래 협상 없다\"…미 의회서는 전쟁권한결의안·루비오 증언 요구 움직임",
+              "title_orig": "Cuba attack live updates: Trump tells Cuba retaliation would be 'foolish'",
+              "summary": "아침 이후 쿠바의 디아스카넬 대통령이 강압이나 위협 아래에서는 대화하지 않겠다며 무력으로 방어하겠다고 밝혔고, 쿠바는 공격용 무기 보유를 부인하며 유엔에 긴급 회의를 요청했다. 트럼프 대통령은 보복하면 '치명적인' 공격을 받을 것이라고 경고하면서도 루비오 국무장관이 쿠바 지도부와 접촉했다고 말했다. 미 의회에서는 민주당이 다음 주 새 의회가 출범하면 전쟁권한결의안을 추진하겠다고 했고, 슈머 원내대표는 임박한 위협의 증거가 없었다고 비판했으며 쿠온스 상원의원은 1월 루비오 증언을 요구하겠다고 밝혔다.",
+              "published": "2026-12-29",
+              "event_date": "2026-12-28",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794",
+                  "title": "Cuba attack live updates: Trump tells Cuba retaliation would be 'foolish', Anthony Albanese calls for diplomacy"
+                },
+                {
+                  "outlet": "ABC News",
+                  "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+                  "title": "Cuba live updates: Trump says danger to homeland was not 'remote or theoretical'"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "미 증시 쿠바 공습·칩법 부담에 소폭 하락 마감…반도체는 낙폭 만회",
+              "title_orig": "Stock Market Today: December 28, 2026",
+              "summary": "아침 이후 12월 28일 미국 증시가 거래를 마치며 선물 하락이 소폭 약세 마감으로 이어졌다. S&P 500은 0.2% 내린 7,419, 나스닥은 0.4%, 다우는 0.1% 하락했고 알파벳·메타·테슬라 등 대형 기술주가 지수를 끌어내렸다. 반도체지수는 장 초반 1.7% 하락에서 0.8% 상승 마감으로 돌아섰고, 부진했던 2년·5년물 국채 입찰에도 10년물 금리는 5.03% 부근에서 거의 변하지 않았다.",
+              "published": "2026-12-28",
+              "event_date": "2026-12-28",
+              "update": true,
+              "figure": "S&P 500 7,419(-0.2%), 나스닥 -0.4%, 다우 -0.1% (2026-12-28, 마감 직전 업데이트 기준)",
+              "source": "TheStreet",
+              "links": [
+                {
+                  "outlet": "TheStreet",
+                  "url": "https://pro.thestreet.com/stock-market-today/2026-12-28",
+                  "title": "Stock Market Today: December 28, 2026"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

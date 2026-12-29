@@ -1,9 +1,9 @@
 {
  "date": "2026-12-29",
  "edition": "evening",
- "generatedAt": "2026-12-29T17:37:05+09:00",
- "ok": 28,
- "total": 28,
+ "generatedAt": "2026-12-29T17:42:34+09:00",
+ "ok": 35,
+ "total": 35,
  "dashboard": [
   {
    "id": "core",
@@ -268,8 +268,16 @@
    "name": "주요 ETF",
    "tables": [
     {
-     "name": "시세",
+     "name": "1. 첨단 연산",
      "rows": [
+      {
+       "name": "SMH · 반도체 (미국)",
+       "value": "$451.88",
+       "change": "+0.72% (+3.23)",
+       "period": "2026-12-28 종가",
+       "source": "네이버 증권(해외)",
+       "url": "https://m.stock.naver.com/worldstock/etf/SMH"
+      },
       {
        "name": "DTCR · 데이터센터·디지털 인프라 (미국)",
        "value": "$25.27",
@@ -279,7 +287,20 @@
        "url": "https://m.stock.naver.com/worldstock/etf/DTCR"
       },
       {
-       "name": "GRID · 스마트 그리드 (미국)",
+       "name": "QTUM · 양자컴퓨팅·머신러닝 (미국)",
+       "value": "$127.43",
+       "change": "-0.97% (-1.25)",
+       "period": "2026-12-28 종가",
+       "source": "네이버 증권(해외)",
+       "url": "https://m.stock.naver.com/worldstock/etf/QTUM"
+      }
+     ]
+    },
+    {
+     "name": "2. 에너지·전력",
+     "rows": [
+      {
+       "name": "GRID · 스마트그리드·전력망 (미국)",
        "value": "$160.98",
        "change": "-0.30% (-0.49)",
        "period": "2026-12-28 종가",
@@ -287,15 +308,36 @@
        "url": "https://m.stock.naver.com/worldstock/etf/GRID"
       },
       {
-       "name": "URA · 우라늄 (미국)",
+       "name": "URA · 원자력·우라늄 (미국)",
        "value": "$30.42",
        "change": "-0.94% (-0.29)",
        "period": "2026-12-28 종가",
        "source": "TradingView",
        "url": "https://www.tradingview.com/symbols/URA/"
+      }
+     ]
+    },
+    {
+     "name": "3. 자원안보",
+     "rows": [
+      {
+       "name": "COPX · 구리 (미국)",
+       "value": "$60.69",
+       "change": "-0.90% (-0.55)",
+       "period": "2026-12-28 종가",
+       "source": "네이버 증권(해외)",
+       "url": "https://m.stock.naver.com/worldstock/etf/COPX"
       },
       {
-       "name": "FIW · 수자원 (미국)",
+       "name": "REMX · 희토류·전략광물 (미국)",
+       "value": "$47.46",
+       "change": "+0.38% (+0.18)",
+       "period": "2026-12-28 종가",
+       "source": "네이버 증권(해외)",
+       "url": "https://m.stock.naver.com/worldstock/etf/REMX"
+      },
+      {
+       "name": "FIW · 수자원·수처리 (미국)",
        "value": "$114.81",
        "change": "-0.12% (-0.14)",
        "period": "2026-12-28 종가",
@@ -303,20 +345,38 @@
        "url": "https://www.tradingview.com/symbols/FIW/"
       },
       {
-       "name": "BOTZ · 로보틱스·AI (미국)",
+       "name": "MOO · 농업·식량 (미국)",
+       "value": "$78.58",
+       "change": "+0.03% (+0.02)",
+       "period": "2026-12-28 종가",
+       "source": "TradingView",
+       "url": "https://www.tradingview.com/symbols/MOO/"
+      }
+     ]
+    },
+    {
+     "name": "4. 첨단 제조",
+     "rows": [
+      {
+       "name": "BOTZ · 로봇·자동화 (미국)",
        "value": "$31.47",
        "change": "-1.32% (-0.42)",
        "period": "2026-12-28 종가",
        "source": "네이버 증권(해외)",
        "url": "https://m.stock.naver.com/worldstock/etf/BOTZ"
-      },
+      }
+     ]
+    },
+    {
+     "name": "5. 국가안보",
+     "rows": [
       {
-       "name": "UFO · 우주 (미국)",
-       "value": "$41.01",
-       "change": "-1.39% (-0.58)",
+       "name": "SHLD · 첨단 방위산업 (미국)",
+       "value": "$66.19",
+       "change": "-0.26% (-0.17)",
        "period": "2026-12-28 종가",
        "source": "네이버 증권(해외)",
-       "url": "https://m.stock.naver.com/worldstock/etf/UFO"
+       "url": "https://m.stock.naver.com/worldstock/etf/SHLD"
       },
       {
        "name": "CIBR · 사이버보안 (미국)",
@@ -327,12 +387,38 @@
        "url": "https://m.stock.naver.com/worldstock/etf/CIBR"
       },
       {
-       "name": "QTUM · 양자컴퓨팅 (미국)",
-       "value": "$127.43",
-       "change": "-0.97% (-1.25)",
+       "name": "UFO · 우주산업·위성 (미국)",
+       "value": "$41.01",
+       "change": "-1.39% (-0.58)",
        "period": "2026-12-28 종가",
        "source": "네이버 증권(해외)",
-       "url": "https://m.stock.naver.com/worldstock/etf/QTUM"
+       "url": "https://m.stock.naver.com/worldstock/etf/UFO"
+      }
+     ]
+    },
+    {
+     "name": "6. 생명과학",
+     "rows": [
+      {
+       "name": "XBI · 바이오테크놀로지 (미국)",
+       "value": "$155.30",
+       "change": "-1.17% (-1.84)",
+       "period": "2026-12-28 종가",
+       "source": "TradingView",
+       "url": "https://www.tradingview.com/symbols/XBI/"
+      }
+     ]
+    },
+    {
+     "name": "7. 글로벌 공급망",
+     "rows": [
+      {
+       "name": "BOAT · 해운·물류 (미국)",
+       "value": "$51.05",
+       "change": "+0.51% (+0.26)",
+       "period": "2026-12-28 종가",
+       "source": "네이버 증권(해외)",
+       "url": "https://m.stock.naver.com/worldstock/etf/BOAT"
       }
      ]
     }
@@ -347,17 +433,17 @@
      "rows": [
       {
        "name": "BTC · 비트코인 (USD)",
-       "value": "$48,584.03",
-       "change": "+1.29% (+616.71)",
-       "period": "2026-12-29 17:37 KST 기준 (24시간 변동)",
+       "value": "$48,755.55",
+       "change": "+1.64% (+788.23)",
+       "period": "2026-12-29 17:42 KST 기준 (24시간 변동)",
        "source": "Coinbase",
        "url": "https://www.coinbase.com/price/btc"
       },
       {
        "name": "ETH · 이더리움 (USD)",
-       "value": "$1,557.31",
-       "change": "+1.82% (+27.87)",
-       "period": "2026-12-29 17:37 KST 기준 (24시간 변동)",
+       "value": "$1,563.98",
+       "change": "+2.26% (+34.54)",
+       "period": "2026-12-29 17:42 KST 기준 (24시간 변동)",
        "source": "Coinbase",
        "url": "https://www.coinbase.com/price/eth"
       }
@@ -366,5 +452,5 @@
    ]
   }
  ],
- "fresh": 28
+ "fresh": 35
 }

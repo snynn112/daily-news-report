@@ -1,70 +1,54 @@
-2026-12-29T13:22:17+09:00 morning
+2026-12-29T17:37:05+09:00 evening
 FAIL spym yahoo:SPYM HTTPError: HTTP Error 429: Too Many Requests
-FAIL spym nasdaq-info:SPYM TimeoutError: The read operation timed out
-FAIL spym nasdaq:SPYM TimeoutError: The read operation timed out
-FAIL spym google:SPYM:NYSEARCA ValueError: 값 없음(구조 변경 또는 동의 화면)
-OK   jp_h  yahoojp:2563.T 387.8엔 2026-12-28 종가
+OK   spym  naver-world:SPYM $86.89 2026-12-28 종가
+OK   jp_h  yahoojp:2563.T 389.5엔 2026-12-29 종가
 OK   sppe  boerse-frankfurt 17.87유로 2026-12-28 종가
 FAIL qqqm yahoo:QQQM HTTPError: HTTP Error 429: Too Many Requests
-FAIL qqqm nasdaq-info:QQQM TimeoutError: The read operation timed out
-FAIL qqqm nasdaq:QQQM TimeoutError: The read operation timed out
-FAIL qqqm google:QQQM:NASDAQ ValueError: 값 없음(구조 변경 또는 동의 화면)
+OK   qqqm  naver-world:QQQM $279.49 2026-12-28 종가
 FAIL spmo yahoo:SPMO HTTPError: HTTP Error 429: Too Many Requests
-FAIL spmo nasdaq-info:SPMO TimeoutError: The read operation timed out
-FAIL spmo nasdaq:SPMO TimeoutError: The read operation timed out
-FAIL spmo google:SPMO:NYSEARCA ValueError: 값 없음(구조 변경 또는 동의 화면)
-FAIL schd yahoo:SCHD HTTPError: HTTP Error 429: Too Many Requests
-FAIL schd nasdaq-info:SCHD TimeoutError: The read operation timed out
-FAIL schd nasdaq:SCHD TimeoutError: The read operation timed out
-FAIL schd google:SCHD:NYSEARCA ValueError: 값 없음(구조 변경 또는 동의 화면)
-FAIL idev yahoo:IDEV HTTPError: HTTP Error 429: Too Many Requests
-FAIL idev nasdaq-info:IDEV TimeoutError: The read operation timed out
-FAIL idev nasdaq:IDEV TimeoutError: The read operation timed out
-FAIL idev google:IDEV:NYSEARCA ValueError: 값 없음(구조 변경 또는 동의 화면)
-FAIL iemg yahoo:IEMG HTTPError: HTTP Error 429: Too Many Requests
-FAIL iemg nasdaq-info:IEMG TimeoutError: The read operation timed out
-FAIL iemg nasdaq:IEMG TimeoutError: The read operation timed out
-FAIL iemg google:IEMG:NYSEARCA ValueError: 값 없음(구조 변경 또는 동의 화면)
-FAIL sgov yahoo:SGOV HTTPError: HTTP Error 429: Too Many Requests
-FAIL sgov nasdaq-info:SGOV TimeoutError: The read operation timed out
-FAIL sgov nasdaq:SGOV TimeoutError: The read operation timed out
-FAIL sgov google:SGOV:NYSEARCA ValueError: 값 없음(구조 변경 또는 동의 화면)
-FAIL vglt yahoo:VGLT HTTPError: HTTP Error 429: Too Many Requests
-FAIL vglt nasdaq-info:VGLT TimeoutError: The read operation timed out
-FAIL vglt nasdaq:VGLT TimeoutError: The read operation timed out
-FAIL vglt google:VGLT:NASDAQ ValueError: 값 없음(구조 변경 또는 동의 화면)
-OK   gold  naver:M04020000 155,640원/g 2026-12-29 종가
-FAIL t500 yahoo:360750.KS HTTPError: HTTP Error 429: Too Many Requests
-OK   t500  naver:360750 24,545원 2026-12-29 종가
-FAIL t100 yahoo:133690.KS HTTPError: HTTP Error 429: Too Many Requests
-OK   t100  naver:133690 164,770원 2026-12-29 종가
-FAIL tdiv yahoo:458730.KS HTTPError: HTTP Error 429: Too Many Requests
-OK   tdiv  naver:458730 14,790원 2026-12-29 종가
-FAIL kofr yahoo:423160.KS HTTPError: HTTP Error 429: Too Many Requests
-OK   kofr  naver:423160 110,672원 2026-12-29 종가
+OK   spmo  naver-world:SPMO $128.93 2026-12-28 종가
+FAIL schd yahoo:SCHD RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+OK   schd  naver-world:SCHD $34.93 2026-12-28 종가
+FAIL idev yahoo:IDEV RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+OK   idev  naver-world:IDEV $86.33 2026-12-28 종가
+FAIL iemg yahoo:IEMG RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+OK   iemg  naver-world:IEMG $69.15 2026-12-28 종가
+FAIL sgov yahoo:SGOV RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+OK   sgov  naver-world:SGOV $100.37 2026-12-28 종가
+FAIL vglt yahoo:VGLT RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+OK   vglt  naver-world:VGLT $51.28 2026-12-28 종가
+OK   gold  naver:M04020000 155,380원/g 2026-12-29 종가
+FAIL t500 yahoo:360750.KS RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+OK   t500  naver:360750 24,525원 2026-12-29 종가
+FAIL t100 yahoo:133690.KS RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+OK   t100  naver:133690 164,450원 2026-12-29 종가
+FAIL tdiv yahoo:458730.KS RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+OK   tdiv  naver:458730 14,765원 2026-12-29 종가
+FAIL kofr yahoo:423160.KS RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+OK   kofr  naver:423160 110,675원 2026-12-29 종가
 OK   kcd   naver:459580 1,073,630원 2026-12-29 종가
-FAIL kmom yahoo:0137V0.KS HTTPError: HTTP Error 429: Too Many Requests
-OK   kmom  naver:0137V0 9,630원 2026-12-29 종가
-FAIL ace yahoo:438100.KS HTTPError: HTTP Error 429: Too Many Requests
-OK   ace   naver:438100 14,090원 2026-12-29 종가
-FAIL dtcr yahoo:DTCR HTTPError: HTTP Error 429: Too Many Requests
-FAIL dtcr nasdaq-info:DTCR TimeoutError: The read operation timed out
-FAIL dtcr nasdaq:DTCR TimeoutError: The read operation timed out
-FAIL grid yahoo:GRID HTTPError: HTTP Error 429: Too Many Requests
-FAIL grid nasdaq-info:GRID TimeoutError: The read operation timed out
-FAIL grid nasdaq:GRID TimeoutError: The read operation timed out
-FAIL ura yahoo:URA HTTPError: HTTP Error 429: Too Many Requests
-FAIL ura nasdaq-info:URA TimeoutError: The read operation timed out
-FAIL ura nasdaq:URA TimeoutError: The read operation timed out
-FAIL fiw yahoo:FIW HTTPError: HTTP Error 429: Too Many Requests
-FAIL fiw nasdaq-info:FIW TimeoutError: The read operation timed out
-FAIL fiw nasdaq:FIW TimeoutError: The read operation timed out
-FAIL botz yahoo:BOTZ HTTPError: HTTP Error 429: Too Many Requests
-FAIL botz nasdaq-info:BOTZ TimeoutError: The read operation timed out
-FAIL botz nasdaq:BOTZ TimeoutError: The read operation timed out
-TIME ufo 시간 초과
-TIME cibr 시간 초과
-TIME qtum 시간 초과
-OK   btc   coinbase-24h $49,144.92 2026-12-29 13:22 KST 기준 (24시간 변동)
-OK   eth   coinbase-24h $1,579.40 2026-12-29 13:22 KST 기준 (24시간 변동)
--> prices/2026-12-29.json ok=12/28
+FAIL kmom yahoo:0137V0.KS RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+OK   kmom  naver:0137V0 9,650원 2026-12-29 종가
+FAIL ace yahoo:438100.KS RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+OK   ace   naver:438100 14,070원 2026-12-29 종가
+FAIL dtcr yahoo:DTCR RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+OK   dtcr  naver-world:DTCR $25.27 2026-12-28 종가
+FAIL grid yahoo:GRID RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+OK   grid  naver-world:GRID $160.98 2026-12-28 종가
+FAIL ura yahoo:URA RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+FAIL ura naver-world:URA HTTPError: HTTP Error 409: Conflict
+OK   ura   tradingview:URA $30.42 2026-12-28 종가
+FAIL fiw yahoo:FIW RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+FAIL fiw naver-world:FIW HTTPError: HTTP Error 409: Conflict
+OK   fiw   tradingview:FIW $114.81 2026-12-28 종가
+FAIL botz yahoo:BOTZ RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+OK   botz  naver-world:BOTZ $31.47 2026-12-28 종가
+FAIL ufo yahoo:UFO RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+OK   ufo   naver-world:UFO $41.01 2026-12-28 종가
+FAIL cibr yahoo:CIBR RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+OK   cibr  naver-world:CIBR $119.03 2026-12-28 종가
+FAIL qtum yahoo:QTUM RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+OK   qtum  naver-world:QTUM $127.43 2026-12-28 종가
+OK   btc   coinbase-24h $48,584.03 2026-12-29 17:37 KST 기준 (24시간 변동)
+OK   eth   coinbase-24h $1,557.31 2026-12-29 17:37 KST 기준 (24시간 변동)
+-> prices/2026-12-29-evening.json ok=28/28 fresh=28

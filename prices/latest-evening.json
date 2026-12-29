@@ -1,7 +1,7 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "edition": "evening",
- "generatedAt": "2026-12-29T17:42:34+09:00",
+ "generatedAt": "2026-12-30T00:52:51+09:00",
  "ok": 35,
  "total": 35,
  "dashboard": [
@@ -33,7 +33,7 @@
        "source": "Deutsche Börse",
        "url": "https://live.deutsche-boerse.com/en/etf/ie00byyw2v44",
        "value": "17.87유로",
-       "change": "+0.00% (+0.00)",
+       "change": "",
        "period": "2026-12-28 종가"
       },
       {
@@ -309,8 +309,8 @@
       },
       {
        "name": "URA · 원자력·우라늄 (미국)",
-       "value": "$30.42",
-       "change": "-0.94% (-0.29)",
+       "value": "$30.66",
+       "change": "+0.81% (+0.24)",
        "period": "2026-12-28 종가",
        "source": "TradingView",
        "url": "https://www.tradingview.com/symbols/URA/"
@@ -338,16 +338,16 @@
       },
       {
        "name": "FIW · 수자원·수처리 (미국)",
-       "value": "$114.81",
-       "change": "-0.12% (-0.14)",
+       "value": "$114.12",
+       "change": "-0.60% (-0.69)",
        "period": "2026-12-28 종가",
        "source": "TradingView",
        "url": "https://www.tradingview.com/symbols/FIW/"
       },
       {
        "name": "MOO · 농업·식량 (미국)",
-       "value": "$78.58",
-       "change": "+0.03% (+0.02)",
+       "value": "$78.43",
+       "change": "-0.19% (-0.15)",
        "period": "2026-12-28 종가",
        "source": "TradingView",
        "url": "https://www.tradingview.com/symbols/MOO/"
@@ -401,8 +401,8 @@
      "rows": [
       {
        "name": "XBI · 바이오테크놀로지 (미국)",
-       "value": "$155.30",
-       "change": "-1.17% (-1.84)",
+       "value": "$154.95",
+       "change": "-0.23% (-0.35)",
        "period": "2026-12-28 종가",
        "source": "TradingView",
        "url": "https://www.tradingview.com/symbols/XBI/"
@@ -433,17 +433,17 @@
      "rows": [
       {
        "name": "BTC · 비트코인 (USD)",
-       "value": "$48,755.55",
-       "change": "+1.64% (+788.23)",
-       "period": "2026-12-29 17:42 KST 기준 (24시간 변동)",
+       "value": "$48,186.63",
+       "change": "-0.60% (-291.23)",
+       "period": "2026-12-30 00:52 KST 기준 (24시간 변동)",
        "source": "Coinbase",
        "url": "https://www.coinbase.com/price/btc"
       },
       {
        "name": "ETH · 이더리움 (USD)",
-       "value": "$1,563.98",
-       "change": "+2.26% (+34.54)",
-       "period": "2026-12-29 17:42 KST 기준 (24시간 변동)",
+       "value": "$1,543.28",
+       "change": "+0.36% (+5.60)",
+       "period": "2026-12-30 00:52 KST 기준 (24시간 변동)",
        "source": "Coinbase",
        "url": "https://www.coinbase.com/price/eth"
       }

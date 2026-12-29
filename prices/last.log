@@ -1,9 +1,9 @@
-2026-12-29T06:13:33+09:00 morning
+2026-12-29T12:44:40+09:00 morning
 FAIL spym yahoo:SPYM HTTPError: HTTP Error 429: Too Many Requests
 FAIL spym nasdaq-info:SPYM TimeoutError: The read operation timed out
 FAIL spym nasdaq:SPYM TimeoutError: The read operation timed out
 FAIL spym google:SPYM:NYSEARCA ValueError: 값 없음(구조 변경 또는 동의 화면)
-OK   jp_h  yahoojp:2563.T 387.8엔 2026-12-28 종가
+FAIL jp_h yahoojp:2563.T HTTPError: HTTP Error 500: Internal Server Error
 OK   sppe  boerse-frankfurt 17.87유로 2026-12-28 종가
 FAIL qqqm yahoo:QQQM HTTPError: HTTP Error 429: Too Many Requests
 FAIL qqqm nasdaq-info:QQQM TimeoutError: The read operation timed out
@@ -33,20 +33,20 @@ FAIL vglt yahoo:VGLT HTTPError: HTTP Error 429: Too Many Requests
 FAIL vglt nasdaq-info:VGLT TimeoutError: The read operation timed out
 FAIL vglt nasdaq:VGLT TimeoutError: The read operation timed out
 FAIL vglt google:VGLT:NASDAQ ValueError: 값 없음(구조 변경 또는 동의 화면)
-OK   gold  naver:M04020000 155,770원/g 2026-12-28 종가
+OK   gold  naver:M04020000 155,550원/g 2026-12-29 종가
 FAIL t500 yahoo:360750.KS HTTPError: HTTP Error 429: Too Many Requests
-OK   t500  naver:360750 24,560원 2026-12-28 종가
+OK   t500  naver:360750 24,605원 2026-12-29 종가
 FAIL t100 yahoo:133690.KS HTTPError: HTTP Error 429: Too Many Requests
-OK   t100  naver:133690 164,325원 2026-12-28 종가
+OK   t100  naver:133690 165,365원 2026-12-29 종가
 FAIL tdiv yahoo:458730.KS HTTPError: HTTP Error 429: Too Many Requests
-OK   tdiv  naver:458730 14,820원 2026-12-28 종가
+OK   tdiv  naver:458730 14,815원 2026-12-29 종가
 FAIL kofr yahoo:423160.KS HTTPError: HTTP Error 429: Too Many Requests
-OK   kofr  naver:423160 110,950원 2026-12-28 종가
-OK   kcd   naver:459580 1,075,985원 2026-12-28 종가
+OK   kofr  naver:423160 110,675원 2026-12-29 종가
+OK   kcd   naver:459580 1,073,625원 2026-12-29 종가
 FAIL kmom yahoo:0137V0.KS HTTPError: HTTP Error 429: Too Many Requests
-OK   kmom  naver:0137V0 9,600원 2026-12-28 종가
+OK   kmom  naver:0137V0 9,650원 2026-12-29 종가
 FAIL ace yahoo:438100.KS HTTPError: HTTP Error 429: Too Many Requests
-OK   ace   naver:438100 14,400원 2026-12-28 종가
+OK   ace   naver:438100 14,135원 2026-12-29 종가
 FAIL dtcr yahoo:DTCR HTTPError: HTTP Error 429: Too Many Requests
 FAIL dtcr nasdaq-info:DTCR TimeoutError: The read operation timed out
 FAIL dtcr nasdaq:DTCR TimeoutError: The read operation timed out
@@ -61,10 +61,10 @@ FAIL fiw nasdaq-info:FIW TimeoutError: The read operation timed out
 FAIL fiw nasdaq:FIW TimeoutError: The read operation timed out
 FAIL botz yahoo:BOTZ HTTPError: HTTP Error 429: Too Many Requests
 FAIL botz nasdaq-info:BOTZ TimeoutError: The read operation timed out
-FAIL botz nasdaq:BOTZ TimeoutError: The read operation timed out
+TIME botz 시간 초과
 TIME ufo 시간 초과
 TIME cibr 시간 초과
 TIME qtum 시간 초과
-OK   btc   coinbase-24h $48,597.70 2026-12-29 06:13 KST 기준 (24시간 변동)
-OK   eth   coinbase-24h $1,556.13 2026-12-29 06:13 KST 기준 (24시간 변동)
--> prices/2026-12-29.json ok=12/28
+OK   btc   coinbase-24h $49,140.73 2026-12-29 12:44 KST 기준 (24시간 변동)
+OK   eth   coinbase-24h $1,583.79 2026-12-29 12:44 KST 기준 (24시간 변동)
+-> prices/2026-12-29.json ok=11/28

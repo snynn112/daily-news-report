@@ -1,22 +1,22 @@
-2026-12-30T00:52:51+09:00 evening
+2026-12-30T06:13:33+09:00 morning
 FAIL spym yahoo:SPYM HTTPError: HTTP Error 429: Too Many Requests
-OK   spym  naver-world:SPYM $86.89 2026-12-28 종가
+OK   spym  naver-world:SPYM $86.62 2026-12-29 종가
 OK   jp_h  yahoojp:2563.T 389.5엔 2026-12-29 종가
-OK   sppe  boerse-frankfurt 17.87유로 2026-12-28 종가
+OK   sppe  boerse-frankfurt 17.88유로 2026-12-29 종가
 FAIL qqqm yahoo:QQQM HTTPError: HTTP Error 429: Too Many Requests
-OK   qqqm  naver-world:QQQM $279.49 2026-12-28 종가
+OK   qqqm  naver-world:QQQM $277.83 2026-12-29 종가
 FAIL spmo yahoo:SPMO HTTPError: HTTP Error 429: Too Many Requests
-OK   spmo  naver-world:SPMO $128.93 2026-12-28 종가
+OK   spmo  naver-world:SPMO $128.15 2026-12-29 종가
 FAIL schd yahoo:SCHD RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
-OK   schd  naver-world:SCHD $34.93 2026-12-28 종가
+OK   schd  naver-world:SCHD $34.97 2026-12-29 종가
 FAIL idev yahoo:IDEV RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
-OK   idev  naver-world:IDEV $86.33 2026-12-28 종가
+OK   idev  naver-world:IDEV $86.11 2026-12-29 종가
 FAIL iemg yahoo:IEMG RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
-OK   iemg  naver-world:IEMG $69.15 2026-12-28 종가
+OK   iemg  naver-world:IEMG $69.06 2026-12-29 종가
 FAIL sgov yahoo:SGOV RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
-OK   sgov  naver-world:SGOV $100.37 2026-12-28 종가
+OK   sgov  naver-world:SGOV $100.39 2026-12-29 종가
 FAIL vglt yahoo:VGLT RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
-OK   vglt  naver-world:VGLT $51.28 2026-12-28 종가
+OK   vglt  naver-world:VGLT $51.15 2026-12-29 종가
 OK   gold  naver:M04020000 155,380원/g 2026-12-29 종가
 FAIL t500 yahoo:360750.KS RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
 OK   t500  naver:360750 24,525원 2026-12-29 종가
@@ -32,39 +32,39 @@ OK   kmom  naver:0137V0 9,650원 2026-12-29 종가
 FAIL ace yahoo:438100.KS RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
 OK   ace   naver:438100 14,070원 2026-12-29 종가
 FAIL smh yahoo:SMH RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
-OK   smh   naver-world:SMH $451.88 2026-12-28 종가
+OK   smh   naver-world:SMH $444.03 2026-12-29 종가
 FAIL dtcr yahoo:DTCR RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
-OK   dtcr  naver-world:DTCR $25.27 2026-12-28 종가
+OK   dtcr  naver-world:DTCR $24.94 2026-12-29 종가
 FAIL qtum yahoo:QTUM RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
-OK   qtum  naver-world:QTUM $127.43 2026-12-28 종가
+OK   qtum  naver-world:QTUM $126.54 2026-12-29 종가
 FAIL grid yahoo:GRID RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
-OK   grid  naver-world:GRID $160.98 2026-12-28 종가
+OK   grid  naver-world:GRID $160.55 2026-12-29 종가
 FAIL ura yahoo:URA RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
 FAIL ura naver-world:URA HTTPError: HTTP Error 409: Conflict
-OK   ura   tradingview:URA $30.66 2026-12-28 종가
+OK   ura   tradingview:URA $30.14 2026-12-29 종가
 FAIL copx yahoo:COPX RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
-OK   copx  naver-world:COPX $60.69 2026-12-28 종가
+OK   copx  naver-world:COPX $59.80 2026-12-29 종가
 FAIL remx yahoo:REMX RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
-OK   remx  naver-world:REMX $47.46 2026-12-28 종가
+OK   remx  naver-world:REMX $47.34 2026-12-29 종가
 FAIL fiw yahoo:FIW RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
 FAIL fiw naver-world:FIW HTTPError: HTTP Error 409: Conflict
-OK   fiw   tradingview:FIW $114.12 2026-12-28 종가
+OK   fiw   tradingview:FIW $114.48 2026-12-29 종가
 FAIL moo yahoo:MOO RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
 FAIL moo naver-world:MOO HTTPError: HTTP Error 409: Conflict
-OK   moo   tradingview:MOO $78.43 2026-12-28 종가
+OK   moo   tradingview:MOO $78.38 2026-12-29 종가
 FAIL botz yahoo:BOTZ RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
-OK   botz  naver-world:BOTZ $31.47 2026-12-28 종가
+OK   botz  naver-world:BOTZ $31.36 2026-12-29 종가
 FAIL shld yahoo:SHLD RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
-OK   shld  naver-world:SHLD $66.19 2026-12-28 종가
+OK   shld  naver-world:SHLD $66.41 2026-12-29 종가
 FAIL cibr yahoo:CIBR RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
-OK   cibr  naver-world:CIBR $119.03 2026-12-28 종가
+OK   cibr  naver-world:CIBR $120.64 2026-12-29 종가
 FAIL ufo yahoo:UFO RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
-OK   ufo   naver-world:UFO $41.01 2026-12-28 종가
+OK   ufo   naver-world:UFO $40.83 2026-12-29 종가
 FAIL xbi yahoo:XBI RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
 FAIL xbi naver-world:XBI HTTPError: HTTP Error 409: Conflict
-OK   xbi   tradingview:XBI $154.95 2026-12-28 종가
+OK   xbi   tradingview:XBI $154.75 2026-12-29 종가
 FAIL boat yahoo:BOAT RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
-OK   boat  naver-world:BOAT $51.05 2026-12-28 종가
-OK   btc   coinbase-24h $48,186.63 2026-12-30 00:52 KST 기준 (24시간 변동)
-OK   eth   coinbase-24h $1,543.28 2026-12-30 00:52 KST 기준 (24시간 변동)
--> prices/2026-12-30-evening.json ok=35/35 fresh=35
+OK   boat  naver-world:BOAT $53.25 2026-12-29 종가
+OK   btc   coinbase-24h $47,958.59 2026-12-30 06:13 KST 기준 (24시간 변동)
+OK   eth   coinbase-24h $1,534.67 2026-12-30 06:13 KST 기준 (24시간 변동)
+-> prices/2026-12-30.json ok=35/35 fresh=35

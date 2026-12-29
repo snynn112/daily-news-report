@@ -25,14 +25,21 @@ N = {
  'kcd':  ('KODEX CD금리액티브(합성)', None, 'krw'),
  'kmom': ('KIWOOM 미국S&P500모멘텀 (0137V0)', '0137V0.KS', 'krw'),
  'ace':  ('ACE 미국나스닥100미국채혼합50액티브 (438100)', '438100.KS', 'krw'),
+ 'smh':  ('SMH · 반도체 (미국)', 'SMH', 'usd'),
  'dtcr': ('DTCR · 데이터센터·디지털 인프라 (미국)', 'DTCR', 'usd'),
- 'grid': ('GRID · 스마트 그리드 (미국)', 'GRID', 'usd'),
- 'ura':  ('URA · 우라늄 (미국)', 'URA', 'usd'),
- 'fiw':  ('FIW · 수자원 (미국)', 'FIW', 'usd'),
- 'botz': ('BOTZ · 로보틱스·AI (미국)', 'BOTZ', 'usd'),
- 'ufo':  ('UFO · 우주 (미국)', 'UFO', 'usd'),
+ 'qtum': ('QTUM · 양자컴퓨팅·머신러닝 (미국)', 'QTUM', 'usd'),
+ 'grid': ('GRID · 스마트그리드·전력망 (미국)', 'GRID', 'usd'),
+ 'ura':  ('URA · 원자력·우라늄 (미국)', 'URA', 'usd'),
+ 'copx': ('COPX · 구리 (미국)', 'COPX', 'usd'),
+ 'remx': ('REMX · 희토류·전략광물 (미국)', 'REMX', 'usd'),
+ 'fiw':  ('FIW · 수자원·수처리 (미국)', 'FIW', 'usd'),
+ 'moo':  ('MOO · 농업·식량 (미국)', 'MOO', 'usd'),
+ 'botz': ('BOTZ · 로봇·자동화 (미국)', 'BOTZ', 'usd'),
+ 'shld': ('SHLD · 첨단 방위산업 (미국)', 'SHLD', 'usd'),
  'cibr': ('CIBR · 사이버보안 (미국)', 'CIBR', 'usd'),
- 'qtum': ('QTUM · 양자컴퓨팅 (미국)', 'QTUM', 'usd'),
+ 'ufo':  ('UFO · 우주산업·위성 (미국)', 'UFO', 'usd'),
+ 'xbi':  ('XBI · 바이오테크놀로지 (미국)', 'XBI', 'usd'),
+ 'boat': ('BOAT · 해운·물류 (미국)', 'BOAT', 'usd'),
  'btc':  ('BTC · 비트코인 (USD)', None, 'usd'),
  'eth':  ('ETH · 이더리움 (USD)', None, 'usd'),
 }
@@ -50,7 +57,8 @@ REGIONS = [
  ('reserve', '국내투자(예비자금)', ['kofr','kcd']),
  ('pension', '국내투자(연금저축)', ['tdiv','t500','kmom','t100']),
  ('irp', '국내투자(IRP)', ['tdiv','t500','kmom','ace']),
- ('etf', '주요 ETF', ['dtcr','grid','ura','fiw','botz','ufo','cibr','qtum']),
+ ('etf', '주요 ETF', [('1. 첨단 연산', ['smh','dtcr','qtum']), ('2. 에너지·전력', ['grid','ura']), ('3. 자원안보', ['copx','remx','fiw','moo']),
+                    ('4. 첨단 제조', ['botz']), ('5. 국가안보', ['shld','cibr','ufo']), ('6. 생명과학', ['xbi']), ('7. 글로벌 공급망', ['boat'])]),
  ('crypto', '가상화폐', ['btc','eth']),
 ]
 HDR = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36', 'Accept': 'application/json'}
@@ -348,7 +356,10 @@ def main():
         if not row and nm in prev:
             row = dict(prev[nm]); carried += 1; log.append(f'KEEP {key} 이전 수집값 사용 {row["value"]} {row.get("period","")}')
         rows[key] = row or dict(name=nm, value='확인 불가', change='', period='최신값 확인 못함', source='', url='')
-    dash = [dict(id=i, name=n, tables=([dict(name='시세', rows=[rows[k] for k in ks])] if ks else [])) for i, n, ks in REGIONS]
+    def tbls(ks):
+        if ks and isinstance(ks[0], tuple): return [dict(name=tn, rows=[rows[k] for k in kk]) for tn, kk in ks]
+        return [dict(name='시세', rows=[rows[k] for k in ks])] if ks else []
+    dash = [dict(id=i, name=n, tables=tbls(ks)) for i, n, ks in REGIONS]
     out = dict(date=today, edition=ed, generatedAt=dt.datetime.now(KST).isoformat(timespec='seconds'),
                ok=sum(1 for r in rows.values() if r['value'] != '확인 불가'), total=len(rows), dashboard=dash)
     out['fresh'] = out['ok'] - carried

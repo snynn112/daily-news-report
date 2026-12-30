@@ -1,0 +1,1143 @@
+{
+ "sectors": [
+  {
+   "no": 1,
+   "name": "디지털 플랫폼·클라우드",
+   "etf": [
+    "IGV",
+    "DTCR"
+   ]
+  },
+  {
+   "no": 2,
+   "name": "반도체 설계",
+   "etf": [
+    "SMH"
+   ]
+  },
+  {
+   "no": 3,
+   "name": "반도체 소재·제조·장비",
+   "etf": [
+    "SMH"
+   ]
+  },
+  {
+   "no": 4,
+   "name": "데이터센터·전력 인프라",
+   "etf": [
+    "DTCR",
+    "GRID"
+   ]
+  },
+  {
+   "no": 5,
+   "name": "로봇·산업 자동화",
+   "etf": [
+    "BOTZ"
+   ]
+  },
+  {
+   "no": 6,
+   "name": "배터리·전기차",
+   "etf": []
+  },
+  {
+   "no": 7,
+   "name": "우주·항공",
+   "etf": [
+    "UFO"
+   ]
+  },
+  {
+   "no": 8,
+   "name": "국방 소프트웨어·사이버보안",
+   "etf": [
+    "SHLD",
+    "CIBR"
+   ]
+  },
+  {
+   "no": 9,
+   "name": "석유·천연가스·원자력",
+   "etf": [
+    "URA"
+   ]
+  },
+  {
+   "no": 10,
+   "name": "전략광물·원자재",
+   "etf": [
+    "COPX",
+    "REMX"
+   ]
+  },
+  {
+   "no": 11,
+   "name": "농업·식량",
+   "etf": [
+    "MOO"
+   ]
+  },
+  {
+   "no": 12,
+   "name": "수자원·수처리",
+   "etf": [
+    "FIW"
+   ]
+  },
+  {
+   "no": 13,
+   "name": "해운·물류",
+   "etf": [
+    "BOAT"
+   ]
+  },
+  {
+   "no": 14,
+   "name": "제약·바이오·의료기기",
+   "etf": [
+    "XBI",
+    "IHI"
+   ]
+  },
+  {
+   "no": 15,
+   "name": "금융·결제·거래소",
+   "etf": []
+  },
+  {
+   "no": 16,
+   "name": "양자컴퓨팅",
+   "etf": [
+    "QTUM"
+   ]
+  }
+ ],
+ "companies": [
+  {
+   "no": 1,
+   "sec": 1,
+   "ticker": "AMZN",
+   "exch": "NASDAQ",
+   "tv": "NASDAQ:AMZN",
+   "mk": "america",
+   "ko": "아마존",
+   "desc": "AWS, 클라우드 인프라, 전자상거래",
+   "al": [
+    "아마존",
+    "Amazon",
+    "AWS",
+    "AMZN"
+   ]
+  },
+  {
+   "no": 2,
+   "sec": 1,
+   "ticker": "MSFT",
+   "exch": "NASDAQ",
+   "tv": "NASDAQ:MSFT",
+   "mk": "america",
+   "ko": "마이크로소프트",
+   "desc": "Azure, 기업용 AI, 소프트웨어",
+   "al": [
+    "마이크로소프트",
+    "Microsoft",
+    "MSFT",
+    "Azure"
+   ]
+  },
+  {
+   "no": 3,
+   "sec": 1,
+   "ticker": "GOOGL",
+   "exch": "NASDAQ",
+   "tv": "NASDAQ:GOOGL",
+   "mk": "america",
+   "ko": "알파벳",
+   "desc": "검색, 생성형 AI, 클라우드, TPU",
+   "al": [
+    "알파벳",
+    "Alphabet",
+    "구글",
+    "Google",
+    "GOOGL",
+    "Gemini",
+    "제미나이"
+   ]
+  },
+  {
+   "no": 4,
+   "sec": 1,
+   "ticker": "META",
+   "exch": "NASDAQ",
+   "tv": "NASDAQ:META",
+   "mk": "america",
+   "ko": "메타",
+   "desc": "소셜 플랫폼, AI 추천 알고리즘, 디지털 광고",
+   "al": [
+    "메타 플랫폼",
+    "메타플랫폼",
+    "Meta Platforms",
+    "페이스북",
+    "Facebook",
+    "인스타그램",
+    "Instagram",
+    "저커버그",
+    "Zuckerberg"
+   ]
+  },
+  {
+   "no": 5,
+   "sec": 1,
+   "ticker": "AAPL",
+   "exch": "NASDAQ",
+   "tv": "NASDAQ:AAPL",
+   "mk": "america",
+   "ko": "애플",
+   "desc": "소비자 단말, 자체 반도체, 온디바이스 AI",
+   "al": [
+    "애플",
+    "Apple",
+    "AAPL",
+    "아이폰",
+    "iPhone"
+   ]
+  },
+  {
+   "no": 6,
+   "sec": 1,
+   "ticker": "0700",
+   "exch": "홍콩",
+   "tv": "HKEX:700",
+   "mk": "hongkong",
+   "ko": "텐센트",
+   "desc": "메신저, 게임, 디지털 결제, 광고",
+   "al": [
+    "텐센트",
+    "Tencent",
+    "위챗",
+    "WeChat"
+   ]
+  },
+  {
+   "no": 7,
+   "sec": 1,
+   "ticker": "9988",
+   "exch": "홍콩",
+   "tv": "HKEX:9988",
+   "mk": "hongkong",
+   "ko": "알리바바",
+   "desc": "전자상거래, 중국 클라우드, AI",
+   "al": [
+    "알리바바",
+    "Alibaba",
+    "BABA"
+   ]
+  },
+  {
+   "no": 8,
+   "sec": 2,
+   "ticker": "SNPS",
+   "exch": "NASDAQ",
+   "tv": "NASDAQ:SNPS",
+   "mk": "america",
+   "ko": "시놉시스",
+   "desc": "반도체 설계자동화(EDA), 설계 IP",
+   "al": [
+    "시놉시스",
+    "Synopsys",
+    "SNPS"
+   ]
+  },
+  {
+   "no": 9,
+   "sec": 2,
+   "ticker": "NVDA",
+   "exch": "NASDAQ",
+   "tv": "NASDAQ:NVDA",
+   "mk": "america",
+   "ko": "엔비디아",
+   "desc": "GPU, AI 가속기, CUDA 생태계",
+   "al": [
+    "엔비디아",
+    "엔비디아",
+    "NVIDIA",
+    "Nvidia",
+    "NVDA",
+    "젠슨 황",
+    "Jensen Huang"
+   ]
+  },
+  {
+   "no": 10,
+   "sec": 2,
+   "ticker": "AMD",
+   "exch": "NASDAQ",
+   "tv": "NASDAQ:AMD",
+   "mk": "america",
+   "ko": "AMD",
+   "desc": "CPU, GPU, AI 가속기",
+   "al": [
+    "AMD",
+    "어드밴스드 마이크로",
+    "Advanced Micro Devices"
+   ]
+  },
+  {
+   "no": 11,
+   "sec": 2,
+   "ticker": "AVGO",
+   "exch": "NASDAQ",
+   "tv": "NASDAQ:AVGO",
+   "mk": "america",
+   "ko": "브로드컴",
+   "desc": "맞춤형 AI 반도체, 네트워크, 인프라 소프트웨어",
+   "al": [
+    "브로드컴",
+    "Broadcom",
+    "AVGO"
+   ]
+  },
+  {
+   "no": 12,
+   "sec": 3,
+   "ticker": "4063",
+   "exch": "도쿄",
+   "tv": "TSE:4063",
+   "mk": "japan",
+   "ko": "신에츠화학",
+   "desc": "실리콘 웨이퍼, 포토레지스트, 전자재료",
+   "al": [
+    "신에츠",
+    "Shin-Etsu",
+    "Shin Etsu",
+    "信越化学"
+   ]
+  },
+  {
+   "no": 13,
+   "sec": 3,
+   "ticker": "ASML",
+   "exch": "NASDAQ",
+   "tv": "NASDAQ:ASML",
+   "mk": "america",
+   "ko": "ASML",
+   "desc": "EUV·DUV 노광장비",
+   "al": [
+    "ASML"
+   ]
+  },
+  {
+   "no": 14,
+   "sec": 3,
+   "ticker": "AMAT",
+   "exch": "NASDAQ",
+   "tv": "NASDAQ:AMAT",
+   "mk": "america",
+   "ko": "어플라이드 머티어리얼즈",
+   "desc": "증착장비, 박막 형성, 반도체 재료 가공",
+   "al": [
+    "어플라이드 머티어리얼즈",
+    "Applied Materials",
+    "AMAT"
+   ]
+  },
+  {
+   "no": 15,
+   "sec": 3,
+   "ticker": "LRCX",
+   "exch": "NASDAQ",
+   "tv": "NASDAQ:LRCX",
+   "mk": "america",
+   "ko": "램리서치",
+   "desc": "식각, 증착, 세정장비",
+   "al": [
+    "램리서치",
+    "램 리서치",
+    "Lam Research",
+    "LRCX"
+   ]
+  },
+  {
+   "no": 16,
+   "sec": 3,
+   "ticker": "KLAC",
+   "exch": "NASDAQ",
+   "tv": "NASDAQ:KLAC",
+   "mk": "america",
+   "ko": "KLA",
+   "desc": "공정 결함 검사, 계측, 수율 관리",
+   "al": [
+    "KLA Corp",
+    "KLA 코퍼레이션",
+    "KLAC",
+    "KLA"
+   ]
+  },
+  {
+   "no": 17,
+   "sec": 3,
+   "ticker": "TSM",
+   "exch": "NYSE",
+   "tv": "NYSE:TSM",
+   "mk": "america",
+   "ko": "TSMC",
+   "desc": "첨단 파운드리, 첨단 패키징",
+   "al": [
+    "TSMC",
+    "대만반도체",
+    "대만 TSMC",
+    "Taiwan Semiconductor",
+    "台積電"
+   ]
+  },
+  {
+   "no": 18,
+   "sec": 3,
+   "ticker": "0981",
+   "exch": "홍콩",
+   "tv": "HKEX:981",
+   "mk": "hongkong",
+   "ko": "SMIC",
+   "desc": "중국 파운드리, 반도체 국산화",
+   "al": [
+    "SMIC",
+    "중신궁지",
+    "中芯"
+   ]
+  },
+  {
+   "no": 19,
+   "sec": 3,
+   "ticker": "MU",
+   "exch": "NASDAQ",
+   "tv": "NASDAQ:MU",
+   "mk": "america",
+   "ko": "마이크론",
+   "desc": "DRAM, NAND, HBM",
+   "al": [
+    "마이크론",
+    "Micron"
+   ]
+  },
+  {
+   "no": 20,
+   "sec": 3,
+   "ticker": "6857",
+   "exch": "도쿄",
+   "tv": "TSE:6857",
+   "mk": "japan",
+   "ko": "어드반테스트",
+   "desc": "SoC 및 메모리 반도체 테스트 장비",
+   "al": [
+    "어드반테스트",
+    "Advantest"
+   ]
+  },
+  {
+   "no": 21,
+   "sec": 4,
+   "ticker": "EQIX",
+   "exch": "NASDAQ",
+   "tv": "NASDAQ:EQIX",
+   "mk": "america",
+   "ko": "에퀴닉스",
+   "desc": "데이터센터 임대, 네트워크 상호연결",
+   "al": [
+    "에퀴닉스",
+    "Equinix",
+    "EQIX"
+   ]
+  },
+  {
+   "no": 22,
+   "sec": 4,
+   "ticker": "DLR",
+   "exch": "NYSE",
+   "tv": "NYSE:DLR",
+   "mk": "america",
+   "ko": "디지털 리얼티",
+   "desc": "대규모 데이터센터 개발 및 임대",
+   "al": [
+    "디지털 리얼티",
+    "Digital Realty"
+   ]
+  },
+  {
+   "no": 23,
+   "sec": 4,
+   "ticker": "VRT",
+   "exch": "NYSE",
+   "tv": "NYSE:VRT",
+   "mk": "america",
+   "ko": "버티브",
+   "desc": "서버 냉각, 무정전 전원장치",
+   "al": [
+    "버티브",
+    "Vertiv"
+   ]
+  },
+  {
+   "no": 24,
+   "sec": 4,
+   "ticker": "GEV",
+   "exch": "NYSE",
+   "tv": "NYSE:GEV",
+   "mk": "america",
+   "ko": "GE 버노바",
+   "desc": "발전용 가스터빈, 송전설비, 발전 인프라",
+   "al": [
+    "GE 버노바",
+    "GE버노바",
+    "GE Vernova",
+    "Vernova",
+    "GEV"
+   ]
+  },
+  {
+   "no": 25,
+   "sec": 4,
+   "ticker": "ETN",
+   "exch": "NYSE",
+   "tv": "NYSE:ETN",
+   "mk": "america",
+   "ko": "이튼",
+   "desc": "전력 분배, 차단, 보호 및 관리장비",
+   "al": [
+    "이튼",
+    "Eaton"
+   ]
+  },
+  {
+   "no": 26,
+   "sec": 4,
+   "ticker": "PWR",
+   "exch": "NYSE",
+   "tv": "NYSE:PWR",
+   "mk": "america",
+   "ko": "콴타 서비스",
+   "desc": "전력망 건설, 송배전 인프라 시공",
+   "al": [
+    "콴타 서비스",
+    "콴타서비스",
+    "Quanta Services"
+   ]
+  },
+  {
+   "no": 27,
+   "sec": 5,
+   "ticker": "6861",
+   "exch": "도쿄",
+   "tv": "TSE:6861",
+   "mk": "japan",
+   "ko": "키엔스",
+   "desc": "센서, 머신비전, 계측장비",
+   "al": [
+    "키엔스",
+    "Keyence"
+   ]
+  },
+  {
+   "no": 28,
+   "sec": 5,
+   "ticker": "6273",
+   "exch": "도쿄",
+   "tv": "TSE:6273",
+   "mk": "japan",
+   "ko": "SMC",
+   "desc": "공압기기, 실린더, 밸브, 자동화 구동부품",
+   "al": [
+    "SMC Corp",
+    "SMC 코퍼레이션"
+   ]
+  },
+  {
+   "no": 29,
+   "sec": 5,
+   "ticker": "300124",
+   "exch": "선전",
+   "tv": "SZSE:300124",
+   "mk": "china",
+   "ko": "회천기술(Inovance)",
+   "desc": "서보 드라이브, 인버터, 산업 자동화 제어",
+   "al": [
+    "회천기술",
+    "Inovance",
+    "汇川"
+   ]
+  },
+  {
+   "no": 30,
+   "sec": 5,
+   "ticker": "6954",
+   "exch": "도쿄",
+   "tv": "TSE:6954",
+   "mk": "japan",
+   "ko": "화낙",
+   "desc": "산업용 로봇, CNC, 공장 자동화",
+   "al": [
+    "화낙",
+    "Fanuc",
+    "FANUC"
+   ]
+  },
+  {
+   "no": 31,
+   "sec": 6,
+   "ticker": "300750",
+   "exch": "선전",
+   "tv": "SZSE:300750",
+   "mk": "china",
+   "ko": "CATL",
+   "desc": "전기차 배터리, 에너지저장장치(ESS)",
+   "al": [
+    "CATL",
+    "닝더스다이",
+    "寧德時代",
+    "宁德时代"
+   ]
+  },
+  {
+   "no": 32,
+   "sec": 6,
+   "ticker": "1211",
+   "exch": "홍콩",
+   "tv": "HKEX:1211",
+   "mk": "hongkong",
+   "ko": "BYD",
+   "desc": "배터리 및 완성차 수직계열화",
+   "al": [
+    "BYD",
+    "비야디"
+   ]
+  },
+  {
+   "no": 33,
+   "sec": 6,
+   "ticker": "TSLA",
+   "exch": "NASDAQ",
+   "tv": "NASDAQ:TSLA",
+   "mk": "america",
+   "ko": "테슬라",
+   "desc": "전기차, 자율주행, 에너지 저장",
+   "al": [
+    "테슬라",
+    "Tesla",
+    "TSLA",
+    "일론 머스크 테슬라"
+   ]
+  },
+  {
+   "no": 34,
+   "sec": 7,
+   "ticker": "SPCX",
+   "exch": "NASDAQ",
+   "tv": "NASDAQ:SPCX",
+   "mk": "america",
+   "ko": "스페이스X",
+   "desc": "재사용 발사체, 스타링크, 위성통신",
+   "al": [
+    "스페이스X",
+    "SpaceX",
+    "스타링크",
+    "Starlink",
+    "스타십",
+    "Starship",
+    "SPCX"
+   ]
+  },
+  {
+   "no": 35,
+   "sec": 7,
+   "ticker": "RKLB",
+   "exch": "NASDAQ",
+   "tv": "NASDAQ:RKLB",
+   "mk": "america",
+   "ko": "로켓랩",
+   "desc": "발사체, 위성 제작, 위성통신",
+   "al": [
+    "로켓랩",
+    "로켓 랩",
+    "Rocket Lab",
+    "RKLB"
+   ]
+  },
+  {
+   "no": 36,
+   "sec": 7,
+   "ticker": "PL",
+   "exch": "NYSE",
+   "tv": "NYSE:PL",
+   "mk": "america",
+   "ko": "플래닛랩스",
+   "desc": "지구관측, 위성영상, 지리정보 분석",
+   "al": [
+    "플래닛랩스",
+    "플래닛 랩스",
+    "Planet Labs"
+   ]
+  },
+  {
+   "no": 37,
+   "sec": 7,
+   "ticker": "BA",
+   "exch": "NYSE",
+   "tv": "NYSE:BA",
+   "mk": "america",
+   "ko": "보잉",
+   "desc": "민항기 및 항공우주 시스템 제조",
+   "al": [
+    "보잉",
+    "Boeing"
+   ]
+  },
+  {
+   "no": 38,
+   "sec": 7,
+   "ticker": "GE",
+   "exch": "NYSE",
+   "tv": "NYSE:GE",
+   "mk": "america",
+   "ko": "GE 에어로스페이스",
+   "desc": "항공엔진, 항공기 정비 및 서비스",
+   "al": [
+    "GE 에어로스페이스",
+    "GE에어로스페이스",
+    "GE Aerospace"
+   ]
+  },
+  {
+   "no": 39,
+   "sec": 8,
+   "ticker": "PLTR",
+   "exch": "NASDAQ",
+   "tv": "NASDAQ:PLTR",
+   "mk": "america",
+   "ko": "팔란티어",
+   "desc": "군사·정부·기업 데이터 분석, AI 의사결정",
+   "al": [
+    "팔란티어",
+    "Palantir",
+    "PLTR"
+   ]
+  },
+  {
+   "no": 40,
+   "sec": 8,
+   "ticker": "PANW",
+   "exch": "NASDAQ",
+   "tv": "NASDAQ:PANW",
+   "mk": "america",
+   "ko": "팔로알토 네트웍스",
+   "desc": "네트워크, 클라우드, 통합 사이버보안",
+   "al": [
+    "팔로알토",
+    "Palo Alto Networks",
+    "PANW"
+   ]
+  },
+  {
+   "no": 41,
+   "sec": 9,
+   "ticker": "XOM",
+   "exch": "NYSE",
+   "tv": "NYSE:XOM",
+   "mk": "america",
+   "ko": "엑슨모빌",
+   "desc": "원유 및 천연가스 생산, 정유, 석유화학",
+   "al": [
+    "엑슨모빌",
+    "엑손모빌",
+    "Exxon",
+    "ExxonMobil"
+   ]
+  },
+  {
+   "no": 42,
+   "sec": 9,
+   "ticker": "SHEL",
+   "exch": "런던",
+   "tv": "LSE:SHEL",
+   "mk": "uk",
+   "ko": "셸",
+   "desc": "LNG, 석유, 글로벌 에너지 거래",
+   "al": [
+    "셸",
+    "쉘",
+    "Shell plc",
+    "Shell PLC",
+    "Royal Dutch Shell",
+    "Shell LNG"
+   ]
+  },
+  {
+   "no": 43,
+   "sec": 9,
+   "ticker": "CCJ",
+   "exch": "NYSE",
+   "tv": "NYSE:CCJ",
+   "mk": "america",
+   "ko": "카메코",
+   "desc": "우라늄 채굴, 핵연료 공급",
+   "al": [
+    "카메코",
+    "Cameco"
+   ]
+  },
+  {
+   "no": 44,
+   "sec": 10,
+   "ticker": "GLEN",
+   "exch": "런던",
+   "tv": "LSE:GLEN",
+   "mk": "uk",
+   "ko": "글렌코어",
+   "desc": "구리 등 광물 생산, 글로벌 원자재 트레이딩",
+   "al": [
+    "글렌코어",
+    "Glencore"
+   ]
+  },
+  {
+   "no": 45,
+   "sec": 10,
+   "ticker": "MP",
+   "exch": "NYSE",
+   "tv": "NYSE:MP",
+   "mk": "america",
+   "ko": "MP 머티리얼즈",
+   "desc": "희토류 채굴, 분리, 영구자석 제조",
+   "al": [
+    "MP 머티리얼즈",
+    "MP머티리얼즈",
+    "MP Materials"
+   ]
+  },
+  {
+   "no": 46,
+   "sec": 11,
+   "ticker": "DE",
+   "exch": "NYSE",
+   "tv": "NYSE:DE",
+   "mk": "america",
+   "ko": "디어",
+   "desc": "농기계, 정밀농업, 농업 자동화",
+   "al": [
+    "존 디어",
+    "John Deere",
+    "Deere",
+    "디어 앤드 컴퍼니",
+    "디어앤컴퍼니"
+   ]
+  },
+  {
+   "no": 47,
+   "sec": 11,
+   "ticker": "ADM",
+   "exch": "NYSE",
+   "tv": "NYSE:ADM",
+   "mk": "america",
+   "ko": "아처 대니얼스 미들랜드",
+   "desc": "곡물 조달, 가공, 유통, 식량 공급망",
+   "al": [
+    "아처 대니얼스",
+    "Archer Daniels",
+    "Archer-Daniels"
+   ]
+  },
+  {
+   "no": 48,
+   "sec": 12,
+   "ticker": "XYL",
+   "exch": "NYSE",
+   "tv": "NYSE:XYL",
+   "mk": "america",
+   "ko": "자일럼",
+   "desc": "수처리, 펌프, 수자원 관리, 스마트 계량",
+   "al": [
+    "자일럼",
+    "Xylem"
+   ]
+  },
+  {
+   "no": 49,
+   "sec": 13,
+   "ticker": "9104",
+   "exch": "도쿄",
+   "tv": "TSE:9104",
+   "mk": "japan",
+   "ko": "미쓰이상선",
+   "desc": "벌크선, LNG선, 자동차선, 글로벌 해상운송",
+   "al": [
+    "미쓰이상선",
+    "미쓰이 O.S.K",
+    "Mitsui O.S.K",
+    "Mitsui OSK",
+    "商船三井"
+   ]
+  },
+  {
+   "no": 50,
+   "sec": 14,
+   "ticker": "LLY",
+   "exch": "NYSE",
+   "tv": "NYSE:LLY",
+   "mk": "america",
+   "ko": "일라이 릴리",
+   "desc": "비만, 당뇨, 대사질환 치료제",
+   "al": [
+    "일라이 릴리",
+    "일라이릴리",
+    "Eli Lilly",
+    "Lilly",
+    "젭바운드",
+    "마운자로",
+    "Zepbound",
+    "Mounjaro"
+   ]
+  },
+  {
+   "no": 51,
+   "sec": 14,
+   "ticker": "VRTX",
+   "exch": "NASDAQ",
+   "tv": "NASDAQ:VRTX",
+   "mk": "america",
+   "ko": "버텍스 파마슈티컬스",
+   "desc": "희귀질환, 유전자 편집 치료제",
+   "al": [
+    "버텍스",
+    "Vertex Pharmaceuticals",
+    "VRTX"
+   ]
+  },
+  {
+   "no": 52,
+   "sec": 14,
+   "ticker": "TMO",
+   "exch": "NYSE",
+   "tv": "NYSE:TMO",
+   "mk": "america",
+   "ko": "써모 피셔 사이언티픽",
+   "desc": "생명과학 연구장비, 시약, 의약품 개발 지원",
+   "al": [
+    "써모 피셔",
+    "서모 피셔",
+    "Thermo Fisher"
+   ]
+  },
+  {
+   "no": 53,
+   "sec": 14,
+   "ticker": "ISRG",
+   "exch": "NASDAQ",
+   "tv": "NASDAQ:ISRG",
+   "mk": "america",
+   "ko": "인튜이티브 서지컬",
+   "desc": "수술로봇, 의료 자동화, 수술용 기구",
+   "al": [
+    "인튜이티브 서지컬",
+    "Intuitive Surgical",
+    "다빈치 수술",
+    "da Vinci"
+   ]
+  },
+  {
+   "no": 54,
+   "sec": 15,
+   "ticker": "JPM",
+   "exch": "NYSE",
+   "tv": "NYSE:JPM",
+   "mk": "america",
+   "ko": "JP모건 체이스",
+   "desc": "상업은행, 기업금융, 투자은행",
+   "al": [
+    "JP모건",
+    "JPMorgan",
+    "JP Morgan",
+    "제이피모건",
+    "다이먼",
+    "Jamie Dimon"
+   ]
+  },
+  {
+   "no": 55,
+   "sec": 15,
+   "ticker": "V",
+   "exch": "NYSE",
+   "tv": "NYSE:V",
+   "mk": "america",
+   "ko": "비자",
+   "desc": "글로벌 디지털 결제망, 국제결제",
+   "al": [
+    "비자카드",
+    "비자(Visa)",
+    "Visa Inc",
+    "Visa and Mastercard",
+    "Visa, Mastercard",
+    "Visa와",
+    "Visa가"
+   ]
+  },
+  {
+   "no": 56,
+   "sec": 15,
+   "ticker": "CME",
+   "exch": "NASDAQ",
+   "tv": "NASDAQ:CME",
+   "mk": "america",
+   "ko": "CME 그룹",
+   "desc": "금리, 외환, 원자재 선물 및 옵션 거래소",
+   "al": [
+    "CME 그룹",
+    "CME그룹",
+    "CME Group",
+    "시카고상업거래소"
+   ]
+  },
+  {
+   "no": 57,
+   "sec": 16,
+   "ticker": "IONQ",
+   "exch": "NYSE",
+   "tv": "NYSE:IONQ",
+   "mk": "america",
+   "ko": "아이온큐",
+   "desc": "양자컴퓨터 개발 및 상용화",
+   "al": [
+    "아이온큐",
+    "IonQ",
+    "IONQ"
+   ]
+  }
+ ],
+ "etfs": [
+  {
+   "t": "SMH",
+   "ko": "반도체",
+   "grp": "core",
+   "tv": null,
+   "kw": "반도체|semiconductor|chipmaker|chip maker|\\bchips?\\b|파운드리|foundry|HBM|웨이퍼|wafer"
+  },
+  {
+   "t": "DTCR",
+   "ko": "데이터센터·디지털 인프라",
+   "grp": "core",
+   "tv": null,
+   "kw": "데이터센터|데이터 센터|data ?cent(er|re)|hyperscal|하이퍼스케일"
+  },
+  {
+   "t": "QTUM",
+   "ko": "양자컴퓨팅·머신러닝",
+   "grp": "core",
+   "tv": null,
+   "kw": "양자|quantum|큐비트|qubit"
+  },
+  {
+   "t": "GRID",
+   "ko": "스마트그리드·전력망",
+   "grp": "core",
+   "tv": null,
+   "kw": "전력망|송전|배전|변압기|스마트그리드|power grid|electric grid|transmission line|transformer shortage|utilities? capex"
+  },
+  {
+   "t": "URA",
+   "ko": "원자력·우라늄",
+   "grp": "core",
+   "tv": null,
+   "kw": "우라늄|원자력|원전|핵연료|uranium|nuclear (power|plant|reactor|energy)|\\bSMR\\b|소형모듈원전"
+  },
+  {
+   "t": "COPX",
+   "ko": "구리",
+   "grp": "core",
+   "tv": null,
+   "kw": "구리|\\bcopper\\b"
+  },
+  {
+   "t": "REMX",
+   "ko": "희토류·전략광물",
+   "grp": "core",
+   "tv": null,
+   "kw": "희토류|전략광물|핵심광물|리튬|코발트|니켈|rare earth|critical minerals?|strategic minerals?|lithium|cobalt|gallium|germanium|갈륨|게르마늄"
+  },
+  {
+   "t": "FIW",
+   "ko": "수자원·수처리",
+   "grp": "core",
+   "tv": null,
+   "kw": "수처리|수자원|상수도|하수|물 부족|water (treatment|scarcity|shortage|infrastructure|utilit)|desalination|담수화|가뭄|drought"
+  },
+  {
+   "t": "MOO",
+   "ko": "농업·식량",
+   "grp": "core",
+   "tv": null,
+   "kw": "식량|곡물|농업|비료|옥수수|대두|grain|fertili[sz]er|agricultur|wheat|corn futures|soybean|food security|식량안보"
+  },
+  {
+   "t": "BOTZ",
+   "ko": "로봇·자동화",
+   "grp": "core",
+   "tv": null,
+   "kw": "로봇|휴머노이드|자동화|robot|humanoid|automation"
+  },
+  {
+   "t": "SHLD",
+   "ko": "첨단 방위산업",
+   "grp": "core",
+   "tv": null,
+   "kw": "방산|방위산업|방위비|국방비|국방예산|미사일|전투기|무기 (수출|판매)|defen[cs]e (spending|contract|budget|stocks?|industry)|missile|fighter jet|NATO|나토|Golden Dome|골든돔"
+  },
+  {
+   "t": "CIBR",
+   "ko": "사이버보안",
+   "grp": "core",
+   "tv": null,
+   "kw": "사이버|해킹|랜섬웨어|보안 (사고|침해)|cyber|ransomware|data breach|hack(ed|ers?|ing)\\b|zero-day|제로데이"
+  },
+  {
+   "t": "UFO",
+   "ko": "우주산업·위성",
+   "grp": "core",
+   "tv": null,
+   "kw": "우주|위성|발사체|로켓|스타링크|space ?(launch|force|station|industry)|satellite|rocket launch|orbit|궤도"
+  },
+  {
+   "t": "XBI",
+   "ko": "바이오테크놀로지",
+   "grp": "core",
+   "tv": null,
+   "kw": "바이오|신약|임상|FDA|유전자 ?(치료|편집)|biotech|clinical trial|gene (therapy|editing)|CRISPR|mRNA|항체"
+  },
+  {
+   "t": "BOAT",
+   "ko": "해운·물류",
+   "grp": "core",
+   "tv": null,
+   "kw": "해운|운임|컨테이너선|홍해|수에즈|파나마 운하|호르무즈|항만|shipping|freight|container (ship|rates)|Red Sea|Suez|Panama Canal|Hormuz|port (congestion|strike)|tanker|유조선"
+  },
+  {
+   "t": "IGV",
+   "ko": "소프트웨어·클라우드",
+   "grp": "aux",
+   "tv": "CBOE:IGV",
+   "kw": "소프트웨어|SaaS|클라우드|software stocks?|cloud (computing|spending|software)"
+  },
+  {
+   "t": "PAVE",
+   "ko": "미국 인프라",
+   "grp": "aux",
+   "tv": "CBOE:PAVE",
+   "kw": "인프라 (투자|법안|예산)|infrastructure (bill|spending|investment)"
+  },
+  {
+   "t": "IHI",
+   "ko": "의료기기",
+   "grp": "aux",
+   "tv": "AMEX:IHI",
+   "kw": "의료기기|medical devices?|medtech|수술로봇"
+  }
+ ]
+}

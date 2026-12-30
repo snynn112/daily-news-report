@@ -12,7 +12,7 @@ on:
   workflow_dispatch:
     inputs:
       edition:
-        description: morning 또는 evening
+        description: morning, evening 또는 companies
         default: morning
 permissions:
   contents: write
@@ -28,7 +28,10 @@ jobs:
         env:
           EDITION: ${{ github.event.inputs.edition || (contains(fromJSON('["25 7 * * *","10 8 * * *","55 8 * * *"]'), github.event.schedule) && 'evening' || 'morning') }}
           FORCE: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
-        run: python3 scripts/fetch_prices.py
+        run: |
+          # edition: morning(펀드·ETF + 주요기업) / evening(펀드·ETF만) / companies(주요기업만)
+          if [ "$EDITION" != companies ]; then python3 scripts/fetch_prices.py; fi
+          if [ "$EDITION" != evening ]; then python3 scripts/fetch_companies.py; fi
       - name: 저장소에 반영
         run: |
           git config user.name "prices-bot"

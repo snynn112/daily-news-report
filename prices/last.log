@@ -1,7 +1,8 @@
-2026-12-30T06:13:33+09:00 morning
+2026-12-30T17:22:48+09:00 morning
 FAIL spym yahoo:SPYM HTTPError: HTTP Error 429: Too Many Requests
 OK   spym  naver-world:SPYM $86.62 2026-12-29 종가
-OK   jp_h  yahoojp:2563.T 389.5엔 2026-12-29 종가
+FAIL jp_h yahoojp:2563.T HTTPError: HTTP Error 500: Internal Server Error
+KEEP jp_h 이전 수집값 사용 389.5엔 2026-12-29 종가
 OK   sppe  boerse-frankfurt 17.88유로 2026-12-29 종가
 FAIL qqqm yahoo:QQQM HTTPError: HTTP Error 429: Too Many Requests
 OK   qqqm  naver-world:QQQM $277.83 2026-12-29 종가
@@ -17,20 +18,20 @@ FAIL sgov yahoo:SGOV RuntimeError: Yahoo 429 반복(이번 실행에서 건너�
 OK   sgov  naver-world:SGOV $100.39 2026-12-29 종가
 FAIL vglt yahoo:VGLT RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
 OK   vglt  naver-world:VGLT $51.15 2026-12-29 종가
-OK   gold  naver:M04020000 155,380원/g 2026-12-29 종가
+OK   gold  naver:M04020000 153,790원/g 2026-12-30 종가
 FAIL t500 yahoo:360750.KS RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
-OK   t500  naver:360750 24,525원 2026-12-29 종가
+OK   t500  naver:360750 24,510원 2026-12-30 종가
 FAIL t100 yahoo:133690.KS RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
-OK   t100  naver:133690 164,450원 2026-12-29 종가
+OK   t100  naver:133690 164,560원 2026-12-30 종가
 FAIL tdiv yahoo:458730.KS RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
-OK   tdiv  naver:458730 14,765원 2026-12-29 종가
+OK   tdiv  naver:458730 14,850원 2026-12-30 종가
 FAIL kofr yahoo:423160.KS RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
-OK   kofr  naver:423160 110,675원 2026-12-29 종가
-OK   kcd   naver:459580 1,073,630원 2026-12-29 종가
+OK   kofr  naver:423160 110,720원 2026-12-30 종가
+OK   kcd   naver:459580 1,073,735원 2026-12-30 종가
 FAIL kmom yahoo:0137V0.KS RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
-OK   kmom  naver:0137V0 9,650원 2026-12-29 종가
+OK   kmom  naver:0137V0 9,630원 2026-12-30 종가
 FAIL ace yahoo:438100.KS RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
-OK   ace   naver:438100 14,070원 2026-12-29 종가
+OK   ace   naver:438100 14,080원 2026-12-30 종가
 FAIL smh yahoo:SMH RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
 OK   smh   naver-world:SMH $444.03 2026-12-29 종가
 FAIL dtcr yahoo:DTCR RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
@@ -41,17 +42,17 @@ FAIL grid yahoo:GRID RuntimeError: Yahoo 429 반복(이번 실행에서 건너�
 OK   grid  naver-world:GRID $160.55 2026-12-29 종가
 FAIL ura yahoo:URA RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
 FAIL ura naver-world:URA HTTPError: HTTP Error 409: Conflict
-OK   ura   tradingview:URA $30.14 2026-12-29 종가
+OK   ura   tradingview:URA $30.13 2026-12-29 종가
 FAIL copx yahoo:COPX RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
 OK   copx  naver-world:COPX $59.80 2026-12-29 종가
 FAIL remx yahoo:REMX RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
 OK   remx  naver-world:REMX $47.34 2026-12-29 종가
 FAIL fiw yahoo:FIW RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
 FAIL fiw naver-world:FIW HTTPError: HTTP Error 409: Conflict
-OK   fiw   tradingview:FIW $114.48 2026-12-29 종가
+OK   fiw   tradingview:FIW $114.51 2026-12-29 종가
 FAIL moo yahoo:MOO RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
 FAIL moo naver-world:MOO HTTPError: HTTP Error 409: Conflict
-OK   moo   tradingview:MOO $78.38 2026-12-29 종가
+OK   moo   tradingview:MOO $78.30 2026-12-29 종가
 FAIL botz yahoo:BOTZ RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
 OK   botz  naver-world:BOTZ $31.36 2026-12-29 종가
 FAIL shld yahoo:SHLD RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
@@ -62,9 +63,9 @@ FAIL ufo yahoo:UFO RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
 OK   ufo   naver-world:UFO $40.83 2026-12-29 종가
 FAIL xbi yahoo:XBI RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
 FAIL xbi naver-world:XBI HTTPError: HTTP Error 409: Conflict
-OK   xbi   tradingview:XBI $154.75 2026-12-29 종가
+OK   xbi   tradingview:XBI $154.72 2026-12-29 종가
 FAIL boat yahoo:BOAT RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
 OK   boat  naver-world:BOAT $53.25 2026-12-29 종가
-OK   btc   coinbase-24h $47,958.59 2026-12-30 06:13 KST 기준 (24시간 변동)
-OK   eth   coinbase-24h $1,534.67 2026-12-30 06:13 KST 기준 (24시간 변동)
--> prices/2026-12-30.json ok=35/35 fresh=35
+OK   btc   coinbase-24h $48,641.94 2026-12-30 17:22 KST 기준 (24시간 변동)
+OK   eth   coinbase-24h $1,575.51 2026-12-30 17:22 KST 기준 (24시간 변동)
+-> prices/2026-12-30.json ok=35/35 fresh=34

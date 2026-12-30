@@ -370,3 +370,63 @@ Morning ④(05:55)와 Evening ④(16:43)는 각각 재시도 작업이 06:12·17
 - **Morning ④:** `parts/DATE-part4.json` 의 sections = headline·economy·tech. economy `dashboard` 는 한국(거시 / 주식시장·환율 / 가능하면 국내 유가)·미국(거시 / 주식시장)·세계(거시 / 국제 유가·원자재), 기사 그룹은 헤드라인·한국 주식시장·미국 주식시장·주요 기업 각 3~5개. tech 5~8개, headline 5~8개. 조사: 보조 에이전트 2개(경제 / 기술과학), 검색 합계 80회(경제 40 + 기술과학 40). part1~3 중 없는 권역은 같은 파일에 예산 안에서 채운다. 알림용 마지막 응답 3줄(`📰 YYYY. MM. DD. Daily News Report 준비 완료`, 상태·기사 수, 문제 요약, 주소 https://workingtorch-scheduler.netlify.app/#news).
 - **Evening ④:** `parts/DATE-evening-part4.json` 의 sections = headline·economy·tech, 모두 Morning 이후 새 소식·변화만. economy `dashboard` 는 한국 `주식시장·환율`(15:30 마감값)·미국 `주식시장`(직전 거래일 종가) 두 표만. 기사 그룹 최대 5개, tech 최대 8개, headline 5~8개. 조사: 평일 보조 에이전트 2개·검색 합계 60회, 주말 45회(주식시장 조사 생략). evening part1~3 이 없는 권역은 직접 조사하지 않는다. 알림용 3줄(`🌙 YYYY. MM. DD. Daily News Report · Evening 준비 완료`, 새 기사·업데이트 수, 문제 요약, 주소 …/#news-evening).
 - 공통: 주식 섹션은 쓰지 않는다. AP News·POLITICO·연합뉴스 차단(allowed_domains 금지). 링크는 확인한 실제 기사 원문, 요약은 한국어 2~3문장, 한 매체 25% 초과 금지, note 는 "".
+
+## 8. 주요기업 리포트 (Morning 전용, 하루 한 번)
+
+(앱 표시 순서는 …주식 → **주요기업 리포트** → 기술과학. 주요기업 리포트가 보이는 Morning 에서는 앱이 기술과학의 번호를 6으로 바꿔 보여 주므로 뉴스 파일의 `part` 는 그대로 `5. 기술과학` 로 둔다.)
+
+57개 해외기업(16개 섹터)을 매일 아침 한 번 조사해 `companies/DATE.json` 으로 올린다. 뉴스 리포트(`reports/`)와 **별도 파일**이라 뉴스 작업과 서로 영향을 주지 않는다. 앱은 주식 탭과 기술과학 탭 사이에 '주요기업 리포트'로 보여 준다. Evening 에는 만들지 않는다.
+
+- **관찰 목록:** `watch.json`(기업 57개·섹터 16개·참고 ETF 18개)이 유일한 기준이다. 기업·ETF 를 바꾸려면 `scripts/make_watch.py` 를 고쳐 다시 실행한다. **목록을 임의로 바꾸지 않는다.** 새 후보는 `issues` 가 아니라 `candidates` 에 적는다(앱에 표시).
+- **시세는 조사하지 않는다.** 종가·등락률·거래량·현지 거래일은 자동 수집(`scripts/fetch_companies.py` → `prices/DATE-companies.json`)이 채운다. 이 작업은 **원인과 의미(질적 분석)만** 쓴다. 거래량 비교 기준은 최근 30거래일 평균(TradingView 제공값)이다.
+- **우선 조사 대상:** 시세 파일에서 `|chg| ≥ 3` 이거나 `volx ≥ 2` 인 기업(앱의 '주요 주가 변동 기업' 표에 자동으로 올라간다), 그리고 시장·동종업계와 다르게 움직인 기업.
+- **조사 순서:** ① `git pull` ② `prices/DATE-companies.json` 이 없으면 `gh api -X POST repos/snynn112/daily-news-report/actions/workflows/448090899/dispatches -f ref=main -f 'inputs[edition]=companies'` 로 한 번 실행하고 최대 3분 기다린다(없어도 진행, 변동 원인은 뉴스로 판단) ③ 담당 기업 조사 ④ 파일 저장·검증·푸시.
+
+### 8-1. 작업 분담 (예약 작업 2개)
+
+| 작업 | 시각(KST) | 담당 | 결과 |
+|---|---|---|---|
+| 주요기업 ① | 06:20 | 섹터 01~08 (기업 1~40) | `parts/DATE-company1.json` |
+| 주요기업 ② | 06:50 | 섹터 09~16 (기업 41~57) + 전체 종합 + 합치기 | `parts/DATE-company2.json`, `companies/DATE.json` |
+
+- 멱등성: `companies/DATE.json` 의 `status` 가 `complete` 면 끝낸다. 자기 단계 `parts/` 파일이 있으면 그 단계는 다시 하지 않는다(②는 합치기만 다시 할 수 있다).
+- 한 번에 웹 검색 합계 상한: ① 90회(보조 에이전트 3개: 섹터 01~03 / 04~06 / 07~08, 각 30회), ② 90회(보조 에이전트 2개: 섹터 09~13 / 14~16 + 일정·거시, 각 45회). 기업당 2~3회가 목표다. 한도의 80%에서 새 검색을 멈춘다. 평일·주말 구분 없음(휴장 기업은 `halt`).
+- 출처·기준 기간은 2절과 같다(직전 24시간, 최대 48시간). 기업 IR·거래소 공시·정부·규제기관·신뢰 언론 우선, 영어·일본어·중국어 원문 활용. 확인하지 못한 가격·뉴스·수치를 만들지 않는다. 조사하지 못한 기업을 '특이사항 없음'으로 처리하지 않는다(`mark: "－"`).
+
+### 8-2. parts 파일 형식 (`parts/DATE-company1.json`, `company2.json`)
+```json
+{ "date": "DATE", "part": 1, "generatedAt": "ISO8601",
+  "notes": {
+    "NVDA": { "mark": "●", "text": "특이사항 한 줄(한국어)", "cause": "주가 변동 원인(변동이 크거나 거래량이 많았을 때만)", "meaning": "산업적 의미(위와 같은 때만)",
+              "links": [ { "outlet": "Reuters", "url": "https://…" } ] }
+  },
+  "sectors": { "02": "섹터 동향 2~4문장: 주요 뉴스·공시, 실적·수주, 경쟁구도 변화, 공급망 영향" },
+  "run": [ "작업 기록(앱에 표시 안 됨)" ] }
+```
+- `notes` 의 키는 티커. **담당 기업 전부**에 `mark` 를 쓴다: `●` 주요 변화 발생 / `○` 특이사항 없음 / `△` 일부 자료 미확인 / `－` 조사 불가·자료 미확인. 휴장·거래정지면 `"halt": "휴장"` 또는 `"거래정지"` 를 더한다. `○` 인 기업은 `text` 를 `"특이사항 없음"` 으로 쓰고 `links` 는 생략할 수 있다. `●`·`△` 는 `text` 와 `links` 가 필요하다.
+- **변동 원인을 확인하지 못했으면** `cause` 에 `"원인 미확인"` 이라고만 쓴다. 추측하지 않는다.
+- 사실·기업 전망·시장 전망·자체 분석을 구분해 쓴다(`text`·`cause` 안에서 "회사 전망", "시장 예상", "분석:" 으로 표시). 출처 없는 정보를 확정 사실로 쓰지 않는다.
+- 런던 상장 주가는 GBX(펜스)임을 헷갈리지 않는다(시세 파일이 단위를 붙여 준다).
+- 요약·`text` 에는 작업 메모("확인하지 못함", "대체함" 등)를 쓰지 않는다.
+
+### 8-3. 최종 파일 (`companies/DATE.json`, ②가 만든다)
+`python3 scripts/merge_companies.py DATE` 가 `parts/DATE-company1.json`·`company2.json` 과 ②가 쓴 `parts/DATE-company-final.json` 을 합친다. 손으로 합치지 않는다. 경고(링크 없음, 57개 누락·중복, `●` 인데 text 없음, 쓰지 않는 출처 등)가 나오면 해당 part 파일을 고쳐 없어질 때까지 다시 실행한다.
+
+`parts/DATE-company-final.json` (②가 직접 쓴다. 전체를 보고 종합):
+```json
+{ "date": "DATE",
+  "issues": [ { "title": "사건 제목", "event": "발생한 사건", "companies": ["NVDA","TSM"], "figures": "핵심 수치",
+                "why": "중요한 이유", "short": "단기적 영향", "long": "중장기적 영향", "watch": "향후 확인할 사항",
+                "links": [ { "outlet": "…", "url": "https://…" } ] } ],
+  "linkage": [ { "title": "산업 간 연결 제목", "chain": "A → B → C", "analysis": "분석", "korea": "삼성전자·SK하이닉스 등에 미칠 영향(관련 있을 때만)" } ],
+  "schedule": [ { "date": "2026-12-31", "time": "22:30 KST", "kind": "실적|제품·기술|경제지표|정책·규제|인허가|국제정치경제", "text": "내용" } ],
+  "candidates": [ "새 후보 기업과 이유(관찰 목록 변경 아님)" ] }
+```
+- `issues`: 가장 중요한 사건 최대 5개. `linkage`: 1~3개(분석 가설은 실제 자료로 검증하고 상관을 인과로 단정하지 않는다). `schedule`: 향후 7일, 한국시간 환산.
+- 최종 파일은 `{date, generatedAt, status, issues, linkage, schedule, candidates, sectors, notes}` 형태이며 앱이 `watch.json`·시세 파일과 합쳐 보여 준다. `status` 는 57개 기업이 모두 `notes` 에 있으면 `complete`, 아니면 `partial`.
+- `index.json` 의 `companies` 배열 맨 앞에 DATE 를 넣고 `latestCompanies` 를 갱신한다(스크립트가 한다).
+- 커밋 메시지: `DATE company1`, `DATE company2`.
+
+## 9. 뉴스의 관련 기업·ETF 표시
+
+앱이 `watch.json` 의 별칭·키워드로 모든 뉴스 항목(제목·요약)을 훑어 **관찰 기업 57개**와 **주요 ETF 15개 섹터(보조 3개 포함)** 에 해당하면 항목에 배지를 붙인다(`🏢 엔비디아`, `📈 반도체 SMH`). 뉴스 작성 작업은 따로 할 일이 없다. 다만 기사를 고를 때 관찰 기업·섹터와 관련된 기사를 빠뜨리지 않는다. 별칭·키워드 보완은 `scripts/make_watch.py` 에서 한다.

@@ -1088,7 +1088,7 @@
    "ko": "첨단 방위산업",
    "grp": "core",
    "tv": null,
-   "kw": "방산|방위산업|방위비|국방비|국방예산|미사일|전투기|무기 (수출|판매)|defen[cs]e (spending|contract|budget|stocks?|industry)|missile|fighter jet|NATO|나토|Golden Dome|골든돔"
+   "kw": "방산|방위산업|방위비|국방비|국방예산|전투기 (수출|도입)|무기 (수출|판매)|defen[cs]e (spending|contract|budget|stocks?|industry)|fighter jet|\\\\bNATO\\\\b|나토 (정상|회원국|국방)|Golden Dome|골든돔"
   },
   {
    "t": "CIBR",
@@ -1102,21 +1102,21 @@
    "ko": "우주산업·위성",
    "grp": "core",
    "tv": null,
-   "kw": "우주|위성|발사체|로켓|스타링크|space ?(launch|force|station|industry)|satellite|rocket launch|orbit|궤도"
+   "kw": "우주|위성|로켓 발사|발사체 (발사|개발)|스타링크|space ?(launch|force|station|industry)|satellite|rocket launch"
   },
   {
    "t": "XBI",
    "ko": "바이오테크놀로지",
    "grp": "core",
    "tv": null,
-   "kw": "바이오|신약|임상|FDA|유전자 ?(치료|편집)|biotech|clinical trial|gene (therapy|editing)|CRISPR|mRNA|항체"
+   "kw": "바이오|신약|임상 ?(시험|[0-9]상)|FDA|유전자 ?(치료|편집)|biotech|clinical trial|gene (therapy|editing)|CRISPR|mRNA|항체"
   },
   {
    "t": "BOAT",
    "ko": "해운·물류",
    "grp": "core",
    "tv": null,
-   "kw": "해운|운임|컨테이너선|홍해|수에즈|파나마 운하|호르무즈|항만|shipping|freight|container (ship|rates)|Red Sea|Suez|Panama Canal|Hormuz|port (congestion|strike)|tanker|유조선"
+   "kw": "해운|운임|컨테이너선|홍해|수에즈|파나마 운하|호르무즈|항만 (파업|적체|혼잡)|shipping (rates|lanes|route|industry|line)|freight|container (ship|rates)|Red Sea|Suez|Panama Canal|Hormuz|port (congestion|strike)|tanker|유조선"
   },
   {
    "t": "IGV",

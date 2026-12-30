@@ -62,7 +62,7 @@ for sid, part, name, gnames in SPEC:
 
 items = sum(n_items(s) for s in sections)
 empty = sum(1 for s in sections for g in s['groups'] if not g.get('items'))
-status = 'complete' if not missing and empty <= 3 and not ev else ('complete' if not missing and empty <= 3 else 'partial')
+status = 'complete' if not missing and (ev or empty <= 3) else 'partial'  # Evening 은 새 소식만 담아 빈 칸이 많은 것이 정상
 since = None
 if ev:
     mp = P('reports', date + '.json')
@@ -129,3 +129,12 @@ else:
                     if not row.get(k): W.append(f'지표 행 {k} 없음: {r["id"]}/{row.get("name")}')
 print(f'{tag}: status={status} items={items} emptyGroups={empty} missing={missing or "-"} parts={len(files)}')
 print('경고 %d건' % len(W)); [print(' -', w) for w in W[:40]]
+
+# ---- 오래된 중간 파일 정리: parts 는 합친 뒤에는 쓸모가 없어 3일 지난 것은 지운다(저장소 용량·clone 시간 절약) ----
+try:
+    cut = (now - datetime.timedelta(days=3)).strftime('%Y-%m-%d'); n = 0
+    for f in os.listdir(P('parts')):
+        m = re.match(r'(\d{4}-\d{2}-\d{2})', f)
+        if m and m.group(1) < cut: os.remove(P('parts', f)); n += 1
+    if n: print(f'오래된 parts {n}개 삭제')
+except Exception as e: print('parts 정리 건너뜀', e)

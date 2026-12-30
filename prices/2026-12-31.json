@@ -1,7 +1,7 @@
 {
  "date": "2026-12-31",
  "edition": "morning",
- "generatedAt": "2026-12-31T06:06:22+09:00",
+ "generatedAt": "2026-12-31T08:41:30+09:00",
  "ok": 15,
  "total": 15,
  "dashboard": [
@@ -51,8 +51,8 @@
       },
       {
        "name": "URA · 원자력·우라늄",
-       "value": "$29.59",
-       "change": "-1.79% (-0.54)",
+       "value": "$29.53",
+       "change": "-1.99% (-0.60)",
        "period": "2026-12-30 종가",
        "source": "TradingView",
        "url": "https://www.tradingview.com/symbols/URA/"
@@ -80,16 +80,16 @@
       },
       {
        "name": "FIW · 수자원·수처리",
-       "value": "$113.23",
-       "change": "-1.12% (-1.28)",
+       "value": "$113.19",
+       "change": "-1.15% (-1.32)",
        "period": "2026-12-30 종가",
        "source": "TradingView",
        "url": "https://www.tradingview.com/symbols/FIW/"
       },
       {
        "name": "MOO · 농업·식량",
-       "value": "$77.61",
-       "change": "-0.87% (-0.69)",
+       "value": "$77.62",
+       "change": "-0.87% (-0.68)",
        "period": "2026-12-30 종가",
        "source": "TradingView",
        "url": "https://www.tradingview.com/symbols/MOO/"
@@ -143,8 +143,8 @@
      "rows": [
       {
        "name": "XBI · 바이오테크놀로지",
-       "value": "$152.37",
-       "change": "-1.52% (-2.35)",
+       "value": "$152.63",
+       "change": "-1.35% (-2.09)",
        "period": "2026-12-30 종가",
        "source": "TradingView",
        "url": "https://www.tradingview.com/symbols/XBI/"

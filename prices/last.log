@@ -1,1 +1,36 @@
-개인 계좌 표는 공개 저장소에서 제거했습니다. 다음 자동 수집 때 새로 기록됩니다.
+2026-12-31T08:41:30+09:00 morning
+FAIL smh yahoo:SMH HTTPError: HTTP Error 429: Too Many Requests
+OK   smh   naver-world:SMH $437.14 2026-12-30 종가
+FAIL dtcr yahoo:DTCR HTTPError: HTTP Error 429: Too Many Requests
+OK   dtcr  naver-world:DTCR $22.86 2026-12-30 종가
+FAIL qtum yahoo:QTUM HTTPError: HTTP Error 429: Too Many Requests
+OK   qtum  naver-world:QTUM $126.00 2026-12-30 종가
+FAIL grid yahoo:GRID RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+OK   grid  naver-world:GRID $159.59 2026-12-30 종가
+FAIL ura yahoo:URA RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+FAIL ura naver-world:URA HTTPError: HTTP Error 409: Conflict
+OK   ura   tradingview:URA $29.53 2026-12-30 종가
+FAIL copx yahoo:COPX RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+OK   copx  naver-world:COPX $58.60 2026-12-30 종가
+FAIL remx yahoo:REMX RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+OK   remx  naver-world:REMX $47.24 2026-12-30 종가
+FAIL fiw yahoo:FIW RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+FAIL fiw naver-world:FIW HTTPError: HTTP Error 409: Conflict
+OK   fiw   tradingview:FIW $113.19 2026-12-30 종가
+FAIL moo yahoo:MOO RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+FAIL moo naver-world:MOO HTTPError: HTTP Error 409: Conflict
+OK   moo   tradingview:MOO $77.62 2026-12-30 종가
+FAIL botz yahoo:BOTZ RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+OK   botz  naver-world:BOTZ $30.89 2026-12-30 종가
+FAIL shld yahoo:SHLD RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+OK   shld  naver-world:SHLD $66.27 2026-12-30 종가
+FAIL cibr yahoo:CIBR RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+OK   cibr  naver-world:CIBR $124.30 2026-12-30 종가
+FAIL ufo yahoo:UFO RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+OK   ufo   naver-world:UFO $40.38 2026-12-30 종가
+FAIL xbi yahoo:XBI RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+FAIL xbi naver-world:XBI HTTPError: HTTP Error 409: Conflict
+OK   xbi   tradingview:XBI $152.63 2026-12-30 종가
+FAIL boat yahoo:BOAT RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
+OK   boat  naver-world:BOAT $49.62 2026-12-30 종가
+-> prices/2026-12-31.json ok=15/15 fresh=15

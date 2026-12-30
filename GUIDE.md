@@ -359,7 +359,7 @@ Evening은 **그날 Morning 리포트(`reports/DATE.json`) 이후에 새로 생�
 1. **시작 표시:** 조사에 들어가기 전에 `runs/DATE[-evening].json` 의 part4 에 `startedAt` 만 적어 바로 푸시한다(재시도 작업이 진행 중인지 알아본다).
 2. 조사: 2-6절 예산·보조 에이전트 수를 지킨다. Morning: 경제 지표표 전체(한국·미국·세계) + 경제 기사 + 기술과학 + 헤드라인. Evening: 주식시장 표(한국·미국)만 + 경제 기사 + 기술과학 + 헤드라인(6-1절).
 3. `parts/DATE[-evening]-part4.json`(형식은 parts 와 같음, `sections` 에 **headline·economy·tech** 만)을 쓴다. 앞 단계(part1~3)가 없는 권역은 Morning 만 예산 안에서 같은 파일에 함께 넣고, Evening 은 직접 조사하지 않는다.
-4. `python3 scripts/merge_report.py DATE [evening]` 를 실행한다. 경고(링크 없음·25% 초과·쓰지 않는 출처·Morning 과 겹침·작업 메모 의심 등)가 나오면 part4(또는 해당 part) 파일을 고쳐 경고가 없어질 때까지 다시 실행한다. 최종 리포트를 손으로 합치거나 고치지 않는다.
+4. `python3 scripts/merge_report.py DATE [evening]` 를 실행한다. 경고(링크 없음·25% 초과·쓰지 않는 출처·Morning 과 겹침·작업 메모 의심 등)가 나오면 part4(또는 해당 part) 파일을 고쳐 경고가 없어질 때까지 다시 실행한다. 최종 리포트를 손으로 합치거나 고치지 않는다. (합치기 스크립트가 3일 지난 `parts/` 파일도 자동으로 지운다.)
 5. `runs/DATE[-evening].json` part4 항목을 마무리하고 커밋·푸시한다(`DATE part4`, `DATE evening-part4`).
 6. 시세 파일 확인: `prices/DATE.json`(Morning) 또는 `prices/DATE-evening.json`(Evening)이 없으면 `gh api -X POST repos/snynn112/daily-news-report/actions/workflows/prices.yml/dispatches -f ref=main -f 'inputs[edition]=morning'`(Evening 은 `evening`)을 한 번 실행해 본다. 실패해도 무시한다(자동 수집이 따로 돈다).
 

@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-31",
+  "part": 2,
+  "generatedAt": "2026-12-31T06:55:55+09:00",
+  "notes": {
+    "XOM": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "SHEL": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "CCJ": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "GLEN": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "MP": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "XYL": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "LLY": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "VRTX": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "TMO": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "ISRG": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "JPM": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "V": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "CME": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "DE": {
+      "mark": "●",
+      "text": "트럼프가 중국의 미국 농산물 구매 확대는 끝났다고 밝혀 농가 수요 전망의 불확실성이 커졌다(보도).",
+      "links": [
+        {
+          "outlet": "Farm Policy News (일리노이대)",
+          "url": "https://farmpolicynews.illinois.edu/2026/12/expanded-china-farm-purchases-dead-after-ai-chip-crackdown-trump-says/"
+        },
+        {
+          "outlet": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+        }
+      ]
+    },
+    "ADM": {
+      "mark": "△",
+      "text": "업계 추정으로 중국 대두 약정 2,500만t 중 1,000만t 이상이 미선적이라 취소·지연 가능성이 거론된다.",
+      "links": [
+        {
+          "outlet": "Farm Policy News (일리노이대)",
+          "url": "https://farmpolicynews.illinois.edu/2026/12/expanded-china-farm-purchases-dead-after-ai-chip-crackdown-trump-says/"
+        }
+      ]
+    },
+    "9104": {
+      "mark": "●",
+      "text": "12월 30일 일본 해운 대형주가 일제히 오른 가운데 거래대금 상위에 올랐고 개별 재료 공시는 없었다.",
+      "cause": "분석: 상하이 컨테이너운임지수(SCFI)가 4년 5개월 만의 고점인 3881.2로 오른 업종 강세에 연동된 것으로 보임.",
+      "links": [
+        {
+          "outlet": "Zaikei(財経新聞)",
+          "url": "https://zaikei.co.jp/article/20261230/885063.html"
+        },
+        {
+          "outlet": "Zaikei(財経新聞)",
+          "url": "https://www.zaikei.co.jp/article/20261230/885040.html"
+        }
+      ]
+    },
+    "IONQ": {
+      "mark": "●",
+      "text": "S&P 미드캡400 편입이 발표돼(1월 4일 개장 전 발효) 지수 수급 기대가 부각됐다.",
+      "cause": "분석: 패시브 매수 기대가 반영된 것으로 보이며 회사의 새 사업 재료는 없었다.",
+      "links": [
+        {
+          "outlet": "S&P Dow Jones Indices",
+          "url": "https://press.spglobal.com/2026-12-28-C-O-R-R-E-C-T-I-O-N-S-P-Dow-Jones-Indices"
+        }
+      ]
+    }
+  },
+  "sectors": {
+    "09": "미 원유재고 증가로 국제유가가 1%대 내렸고, 후티의 사우디 시설 공격 주장에도 약세였다(사우디 측 확인은 없음).",
+    "11": "트럼프가 칩 수출통제법에 반발해 중국의 미국 농산물 구매 확대가 끝났다고 밝혀 대두 선적 물량이 변수로 떠올랐다.",
+    "13": "SCFI가 4년 5개월 만의 고점으로 오르며 12월 30일 일본 해운 대형주가 일제히 올랐다.",
+    "16": "IonQ의 S&P 미드캡400 편입 발표로 양자 업종에 관심이 쏠렸다. 분석: 지수 수급 재료라 실적 개선과는 구분해야 한다."
+  },
+  "run": [
+    "extended 검색 약 39회(에이전트 2개 17·18회 + 교차 확인 4회)",
+    "XOM·SHEL·GLEN·XYL 등 24~48시간 내 신뢰 출처 없어 ○",
+    "투자 홍보·재게재 출처 기사는 쓰지 않아 CCJ·MP·JPM은 ○ 처리"
+  ]
+}

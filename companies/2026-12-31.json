@@ -1,0 +1,525 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T06:55:55+09:00",
+  "status": "complete",
+  "issues": [
+    {
+      "title": "미국 칩 수출통제법, 서명 없이 법으로",
+      "event": "트럼프가 수출통제현대화법에 서명하지 않겠다면서도 거부권 없이 법으로 확정되게 두겠다고 밝혔다.",
+      "companies": [
+        "NVDA",
+        "AMD",
+        "TSM",
+        "MU"
+      ],
+      "figures": "하원 331-0 통과, 상원 만장일치",
+      "why": "엔비디아 블랙웰 등 최첨단 칩의 중국 수출 면허가 막히고 데이터센터 칩 추적이 의무화된다.",
+      "impact": "단기엔 반도체·장비주의 중국 매출 불안, 중장기엔 중국 자체 칩 개발 가속과 미중 갈등 장기화가 변수다(분석).",
+      "watch": "1월 1일 발효 시점과 중국의 구체적 대응 조치.",
+      "links": [
+        {
+          "outlet": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+        },
+        {
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+        }
+      ]
+    },
+    {
+      "title": "중국 농산물 구매 확대 무산 발언",
+      "event": "트럼프가 칩 법안을 이유로 중국의 미국 농산물 추가 구매 확대가 끝났다고 밝혔다.",
+      "companies": [
+        "DE",
+        "ADM"
+      ],
+      "figures": "중국 대두 약정 2,500만t 중 업계 추정 1,000~1,200만t 미선적",
+      "why": "대두·곡물 수출과 농가 소득이 미중 기술 갈등에 묶여 농기계·곡물 유통 수요의 불확실성이 커진다.",
+      "impact": "미선적 물량의 취소·지연 여부에 따라 곡물 유통사 물량과 농가 투자 심리가 달라질 수 있다(분석).",
+      "watch": "중국의 대두 선적·통관 동향과 양국 추가 발언.",
+      "links": [
+        {
+          "outlet": "Farm Policy News (일리노이대)",
+          "url": "https://farmpolicynews.illinois.edu/2026/12/expanded-china-farm-purchases-dead-after-ai-chip-crackdown-trump-says/"
+        }
+      ]
+    },
+    {
+      "title": "컨테이너 운임 4년 5개월 만의 고점",
+      "event": "SCFI가 3881.2로 올라 12월 30일 일본 해운 대형주가 일제히 상승했다.",
+      "companies": [
+        "9104"
+      ],
+      "figures": "SCFI 3881.2(전주 +1.8%)",
+      "why": "운임 강세가 해운사 수익 개선 기대로 이어진다.",
+      "impact": "홍해·중동 불안이 이어지면 운임 강세가 길어질 수 있으나 공급 증가와 수요 둔화가 상쇄 요인이다(분석).",
+      "watch": "다음 주 SCFI와 연초 운임 협상 동향.",
+      "links": [
+        {
+          "outlet": "Zaikei(財経新聞)",
+          "url": "https://zaikei.co.jp/article/20261230/885063.html"
+        }
+      ]
+    },
+    {
+      "title": "IonQ, S&P 미드캡400 편입",
+      "event": "S&P가 IonQ를 미드캡400에 편입한다고 발표했다(1월 4일 개장 전 발효).",
+      "companies": [
+        "IONQ"
+      ],
+      "figures": "6.24% 상승, 거래량 평균의 1.85배(전일 시세)",
+      "why": "편입으로 지수 추종 자금의 수요가 생기고 양자컴퓨팅이 제도권 투자 대상으로 인정받는 신호가 된다.",
+      "impact": "분석: 수급 재료라 사업 성과와 구분해야 하며, 장기 평가는 상용화 속도와 매출 성장이 좌우한다.",
+      "watch": "발효일 전후 수급과 다음 실적의 연간 가이던스 달성 여부.",
+      "links": [
+        {
+          "outlet": "S&P Dow Jones Indices",
+          "url": "https://press.spglobal.com/2026-12-28-C-O-R-R-E-C-T-I-O-N-S-P-Dow-Jones-Indices"
+        }
+      ]
+    },
+    {
+      "title": "유가, 재고 증가로 약세",
+      "event": "미 원유재고 증가로 국제유가가 1%대 내렸고, 후티의 사우디 시설 공격 주장에도 약세였다.",
+      "companies": [
+        "XOM",
+        "SHEL",
+        "9104"
+      ],
+      "figures": "",
+      "why": "지정학 위험보다 공급 과잉 신호가 가격에 더 크게 반영됐다.",
+      "impact": "분석: 정유·에너지 기업은 가격 변동성에, 해운은 우회 항로 리스크에 동시에 노출된다.",
+      "watch": "사우디의 사실 확인 여부와 다음 주 재고 통계.",
+      "links": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/oil-price-today-wti-brent-hormuz.html"
+        }
+      ]
+    }
+  ],
+  "linkage": [
+    {
+      "title": "기술 규제가 농산물·공급망 협상으로 번지는 구도",
+      "chain": "미국 칩 수출통제법 → 중국 대응 가능성 → 대두 선적·농기계 수요 → 희토류·자석 공급망 변수",
+      "analysis": "분석: 칩 규제와 농산물 구매가 한 협상 카드로 엮이는 모습이나, 중국의 구체적 보복 조치는 아직 나오지 않아 인과를 단정할 수 없다. 규제 세부 내용과 중국 대응이 확인돼야 한다.",
+      "korea": "삼성전자·SK하이닉스는 중국 내 사업과 AI 메모리 수요에 미칠 규제 세부 내용을 점검해야 한다."
+    },
+    {
+      "title": "중동 지정학과 유가·운임의 엇갈림",
+      "chain": "후티·사우디 시설 공격 주장 → 유가(재고 증가로 약세) / 운임(SCFI 고점) → 해운·에너지 기업 실적 기대",
+      "analysis": "분석: 같은 지정학 불안이 유가에는 약하게, 운임에는 강하게 나타난 것으로 상관일 뿐 인과는 검증되지 않았다.",
+      "korea": "HMM 등 한국 해운사도 운임 지수 흐름의 영향권에 있다."
+    }
+  ],
+  "schedule": [
+    {
+      "date": "2026-12-31",
+      "time": "22:30 KST",
+      "kind": "경제지표",
+      "text": "미국 주간 신규 실업수당 청구(12월 26일 마감 주)"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "종일",
+      "kind": "국제정치경제",
+      "text": "뉴욕·런던·프랑크푸르트 등 신정 휴장(도쿄는 연말연시 휴장 중)"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "종일",
+      "kind": "정책·규제",
+      "text": "수출통제현대화법 발효 예정(보도), 첨단 칩 대중 수출 면허 제한·추적 의무"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "종일",
+      "kind": "정책·규제",
+      "text": "미 국방 조달의 중국산 희토류 자석 사용 제한 시행 예정(MP 등 비중국 공급망 관련)"
+    },
+    {
+      "date": "2027-01-04",
+      "time": "23:30 KST(개장 전 발효)",
+      "kind": "정책·규제",
+      "text": "S&P 지수 정기 변경 발효: IonQ가 미드캡400 편입"
+    },
+    {
+      "date": "2027-01-06",
+      "time": "22:15 KST",
+      "kind": "경제지표",
+      "text": "미국 12월 ADP 민간고용"
+    },
+    {
+      "date": "2027-01-06",
+      "time": "미정",
+      "kind": "제품·기술",
+      "text": "CES 2027 개막(라스베이거스, 1월 6~9일 예정)"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "22:30 KST",
+      "kind": "경제지표",
+      "text": "미국 주간 신규 실업수당 청구와 11월 무역수지"
+    }
+  ],
+  "candidates": [
+    "리게티 컴퓨팅(RGTI)·디웨이브(QBTS): 양자 섹터 비교 후보. IonQ 편입 발표와 함께 거론됐으나 1차 출처는 미확인.",
+    "USA Rare Earth(USAR): 중국 외 희토류 자석 공급망 후보. 미 국방 조달 규정 시행을 앞두고 거론됨."
+  ],
+  "sectors": {
+    "01": "메타 AI 책임자의 유출 녹음 논란이 NYT 보도로 번졌으나 주가·회사 입장은 확인되지 않았다.",
+    "02": "중국 대상 AI칩 수출 제한 법안의 1월 1일 발효가 반도체 설계주의 공통 부담이다.",
+    "03": "같은 법안에 국방부의 CXMT 명단 제외까지 겹쳐 장비·메모리주가 약세였고, TSMC 2027년 투자 확대 보도는 회사 확인 전이다.",
+    "06": "중국의 2027년 신에너지차 구매 보조금 발표가 CATL·BYD 급등의 계기로 보도됐다(정책 원문 미확인).",
+    "07": "스페이스X가 앤트로픽 Claude 무단 증류 의혹 보도로 약세를 보였다(사실 확인 전).",
+    "09": "미 원유재고 증가로 국제유가가 1%대 내렸고, 후티의 사우디 시설 공격 주장에도 약세였다(사우디 측 확인은 없음).",
+    "11": "트럼프가 칩 수출통제법에 반발해 중국의 미국 농산물 구매 확대가 끝났다고 밝혀 대두 선적 물량이 변수로 떠올랐다.",
+    "13": "SCFI가 4년 5개월 만의 고점으로 오르며 12월 30일 일본 해운 대형주가 일제히 올랐다.",
+    "16": "IonQ의 S&P 미드캡400 편입 발표로 양자 업종에 관심이 쏠렸다. 분석: 지수 수급 재료라 실적 개선과는 구분해야 한다."
+  },
+  "notes": {
+    "AMZN": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "MSFT": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "GOOGL": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "AAPL": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "SNPS": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "AVGO": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "ASML": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "AMAT": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "KLAC": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "EQIX": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "VRT": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "GEV": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "ETN": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "PWR": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "300124": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "BA": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "GE": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "PLTR": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "0700": {
+      "mark": "－",
+      "text": "조사 자료 미확인"
+    },
+    "9988": {
+      "mark": "－",
+      "text": "조사 자료 미확인"
+    },
+    "4063": {
+      "mark": "－",
+      "text": "조사 자료 미확인"
+    },
+    "0981": {
+      "mark": "－",
+      "text": "조사 자료 미확인"
+    },
+    "6857": {
+      "mark": "－",
+      "text": "조사 자료 미확인"
+    },
+    "DLR": {
+      "mark": "－",
+      "text": "조사 자료 미확인"
+    },
+    "6861": {
+      "mark": "－",
+      "text": "조사 자료 미확인"
+    },
+    "6273": {
+      "mark": "－",
+      "text": "조사 자료 미확인"
+    },
+    "6954": {
+      "mark": "－",
+      "text": "조사 자료 미확인"
+    },
+    "PL": {
+      "mark": "－",
+      "text": "조사 자료 미확인"
+    },
+    "META": {
+      "mark": "●",
+      "text": "최고AI책임자 알렉산더 왕의 유출 녹음이 NYT 보도로 알려졌고, 왕은 12월 30일 X에서 사과했다(보도 인용, 메타 입장은 미확인).",
+      "cause": "원인 미확인",
+      "links": [
+        {
+          "outlet": "Android Headlines",
+          "url": "https://www.androidheadlines.com/2026/12/meta-alexandr-wang-leaked-audio-apology.html"
+        }
+      ]
+    },
+    "NVDA": {
+      "mark": "●",
+      "text": "중국 대상 AI칩 수출 제한 법안(하원 331-0 통과)이 1월 1일 발효 예정이며, 12월 28일 프리마켓에서 엔비디아는 약 2.5% 하락했다.",
+      "cause": "수출 제한 법안 발효 임박(시장 해석)",
+      "links": [
+        {
+          "outlet": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law"
+        }
+      ]
+    },
+    "AMD": {
+      "mark": "●",
+      "text": "같은 수출 제한 법안으로 AMD가 12월 21일 종가 이후 약 7% 하락했다는 보도다(12월 28일 기준).",
+      "cause": "수출 제한 법안 발효 임박(시장 해석)",
+      "links": [
+        {
+          "outlet": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law"
+        }
+      ]
+    },
+    "MU": {
+      "mark": "●",
+      "text": "미 국방부가 중국 D램 업체 CXMT를 '중국군 지원 기업' 명단에서 제외하자 12월 28일 마이크론이 3~5% 하락했다고 보도됐다.",
+      "cause": "CXMT 명단 제외로 경쟁 부담 부각(보도)",
+      "links": [
+        {
+          "outlet": "TechSpot",
+          "url": "https://techspot.com/news/115140-micron-sk-hynix-shares-fall-pentagon-takes-china.html"
+        }
+      ]
+    },
+    "TSM": {
+      "mark": "●",
+      "text": "대만 경제지 보도로는 기관투자자들이 TSMC의 2027년 설비투자를 800억~850억 달러로 예상한다(회사 확인 없음).",
+      "links": [
+        {
+          "outlet": "24/7 Wall St",
+          "url": "https://247wallst.com/investing/2026/12/30/tsmc-could-spend-85-billion-in-2027-and-chip-equipment-stocks-are-crashing-anyway/"
+        }
+      ]
+    },
+    "LRCX": {
+      "mark": "●",
+      "text": "수출 제한 법안 여파로 장비주가 약세이며 램리서치는 9월 30일 이후 약 45% 하락했다는 보도다.",
+      "cause": "수출 제한 법안 여파(매체 해석)",
+      "links": [
+        {
+          "outlet": "24/7 Wall St",
+          "url": "https://247wallst.com/investing/2026/12/30/tsmc-could-spend-85-billion-in-2027-and-chip-equipment-stocks-are-crashing-anyway/"
+        }
+      ]
+    },
+    "300750": {
+      "mark": "●",
+      "text": "중국이 2027년 신에너지차 첫 구매를 보조금 범위에 넣는다고 발표했고, 보도에 따르면 CATL A주가 4% 넘게 올랐다(정책 원문 미확인).",
+      "cause": "2027년 신에너지차 구매 보조금 발표(보도)",
+      "links": [
+        {
+          "outlet": "Longbridge",
+          "url": "https://longbridge.com/en/news/310056617"
+        }
+      ]
+    },
+    "1211": {
+      "mark": "●",
+      "text": "중국이 2027년 신에너지차 구매 보조금(가격의 6%, 최대 1.3만 위안)을 발표해 BYD 선전 상장주가 5.3% 올랐다고 보도됐다.",
+      "cause": "2027년 신에너지차 구매 보조금 발표(보도)",
+      "links": [
+        {
+          "outlet": "IBTimes Australia",
+          "url": "https://www.ibtimes.com.au/byd-shares-rise-china-electric-car-subsidies-1882417"
+        }
+      ]
+    },
+    "TSLA": {
+      "mark": "●",
+      "text": "상하이 기가팩토리가 12월 30일 올해 100만 번째 차량을 생산해 연간 100만 대를 처음 넘겼다.",
+      "links": [
+        {
+          "outlet": "CnEVPost",
+          "url": "https://cnevpost.com/2026/12/30/tesla-giga-shanghai-rolls-off-1-millionth-vehicle-2026/"
+        }
+      ]
+    },
+    "SPCX": {
+      "mark": "●",
+      "text": "NYT 보도로, 스페이스X가 앤트로픽 Claude로 Grok을 증류 학습시켰고 이의 제기 후 직원 접근을 막은 것으로 전해졌다.",
+      "cause": "해당 보도 후 오전장 3.1% 하락(Dow Jones)",
+      "links": [
+        {
+          "outlet": "Dow Jones(MarketScreener)",
+          "url": "https://marketscreener.com/news/spacex-shares-down-following-report-of-engineers-losing-claude-access-ce7959d8d088f726"
+        }
+      ]
+    },
+    "RKLB": {
+      "mark": "●",
+      "text": "로켓랩이 12월 27일 일렉트론 105번째 임무를 마쳐 올해 26회 발사에 모두 성공했고, 뉴트론 첫 발사는 2027년으로 밀렸다.",
+      "links": [
+        {
+          "outlet": "TheStreet",
+          "url": "https://www.thestreet.com/investing/stocks/rklb-rocket-lab-corporation-completes-record-26-launches-in-2026-targets-neutron-debut-in-2027"
+        }
+      ]
+    },
+    "PANW": {
+      "mark": "△",
+      "text": "StoneX가 투자의견을 중립으로 낮췄는데도 12월 30일 장중 사상 최고가를 찍었다는 보도다(교차 확인 못함).",
+      "links": [
+        {
+          "outlet": "Rolling Out",
+          "url": "https://rollingout.com/2026/12/30/palo-alto-stock-hits-record-high-despite/"
+        }
+      ]
+    },
+    "XOM": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "SHEL": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "CCJ": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "GLEN": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "MP": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "XYL": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "LLY": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "VRTX": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "TMO": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "ISRG": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "JPM": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "V": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "CME": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "DE": {
+      "mark": "●",
+      "text": "트럼프가 중국의 미국 농산물 구매 확대는 끝났다고 밝혀 농가 수요 전망의 불확실성이 커졌다(보도).",
+      "links": [
+        {
+          "outlet": "Farm Policy News (일리노이대)",
+          "url": "https://farmpolicynews.illinois.edu/2026/12/expanded-china-farm-purchases-dead-after-ai-chip-crackdown-trump-says/"
+        },
+        {
+          "outlet": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+        }
+      ]
+    },
+    "ADM": {
+      "mark": "△",
+      "text": "업계 추정으로 중국 대두 약정 2,500만t 중 1,000만t 이상이 미선적이라 취소·지연 가능성이 거론된다.",
+      "links": [
+        {
+          "outlet": "Farm Policy News (일리노이대)",
+          "url": "https://farmpolicynews.illinois.edu/2026/12/expanded-china-farm-purchases-dead-after-ai-chip-crackdown-trump-says/"
+        }
+      ]
+    },
+    "9104": {
+      "mark": "●",
+      "text": "12월 30일 일본 해운 대형주가 일제히 오른 가운데 거래대금 상위에 올랐고 개별 재료 공시는 없었다.",
+      "cause": "분석: 상하이 컨테이너운임지수(SCFI)가 4년 5개월 만의 고점인 3881.2로 오른 업종 강세에 연동된 것으로 보임.",
+      "links": [
+        {
+          "outlet": "Zaikei(財経新聞)",
+          "url": "https://zaikei.co.jp/article/20261230/885063.html"
+        },
+        {
+          "outlet": "Zaikei(財経新聞)",
+          "url": "https://www.zaikei.co.jp/article/20261230/885040.html"
+        }
+      ]
+    },
+    "IONQ": {
+      "mark": "●",
+      "text": "S&P 미드캡400 편입이 발표돼(1월 4일 개장 전 발효) 지수 수급 기대가 부각됐다.",
+      "cause": "분석: 패시브 매수 기대가 반영된 것으로 보이며 회사의 새 사업 재료는 없었다.",
+      "links": [
+        {
+          "outlet": "S&P Dow Jones Indices",
+          "url": "https://press.spglobal.com/2026-12-28-C-O-R-R-E-C-T-I-O-N-S-P-Dow-Jones-Indices"
+        }
+      ]
+    }
+  }
+}

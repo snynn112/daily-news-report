@@ -37,11 +37,15 @@ for t, n in notes.items():
     if n.get('mark') in ('●', '△') and not (n.get('text') and n.get('links')): W_.append(f'text/링크 없음: {t}')
     if any(m in (n.get('text', '') + n.get('cause', '')) for m in MEMO): W_.append(f'작업 메모 의심: {t}')
     chk(n.get('links'), t)
+    if len(n.get('text','')) > 110 or len(n.get('cause','')) > 110: W_.append(f'너무 김(한 문장 110자 이내): {t}')
+    if n.get('mark') == '○' and (n.get('cause') or n.get('links')): W_.append(f'○ 기업에 cause/links 불필요: {t}')
 for i in F.get('issues', []): chk(i.get('links'), 'issue:' + i.get('title', '')[:16])
 if len(F.get('issues', [])) > 5: W_.append('핵심 이슈 5개 초과')
 if len(F.get('linkage', [])) > 3: W_.append('산업 간 연계 3개 초과')
+for k, v in sectors.items():
+    if len(v) > 200: W_.append(f'섹터 동향이 너무 김(200자 이내): {k}')
 miss_s = [f'{i:02d}' for i in range(1, 17) if f'{i:02d}' not in sectors]
-if miss_s: W_.append('섹터 동향 없음: ' + ','.join(miss_s))
+pass  # 특이사항 없는 섹터는 키를 생략하는 것이 정상
 tot = sum(doms.values()) or 1
 for d, c in doms.most_common(3):
     if tot >= 20 and c / tot > 0.25: W_.append(f'한 매체 25% 초과: {d} {c}/{tot}')

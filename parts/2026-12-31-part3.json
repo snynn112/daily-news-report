@@ -1,0 +1,718 @@
+{
+  "date": "2026-12-31",
+  "part": 3,
+  "generatedAt": "2026-12-31T05:50:00+09:00",
+  "sections": [
+    {
+      "id": "latam",
+      "part": "2. 권역별 뉴스",
+      "name": "5) 중남미",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "유엔 안보리, 미국의 쿠바 공습 긴급회의…결의 없이 종료",
+              "title_orig": "Cuba Updates: Trump says U.S. is having \"extremely good talks\" with Cuba after airstrikes",
+              "summary": "유엔 안보리가 12월 29일 미국의 쿠바 공습을 두고 긴급회의를 열었으나 아무 조치 없이 끝났다. 구테흐스 사무총장은 공습이 국제법 위반이라고 비판했고, 트럼프 대통령은 쿠바와 \"매우 좋은 대화\"를 하고 있으며 루비오 국무장관이 쿠바 측과 수시로 접촉 중이라고 밝혔다. 유엔 주재 미국 대사는 사상자가 없었다고 주장했지만 독립적으로 확인되지는 않았다.",
+              "published": "2026-12-30",
+              "event_date": "2026-12-29",
+              "links": [
+                {
+                  "outlet": "CBS News",
+                  "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+                  "title": "Cuba Updates: Trump says U.S. is having \"extremely good talks\" with Cuba after airstrikes"
+                }
+              ]
+            },
+            {
+              "title_ko": "셰인바움 \"미국에 위험은 없었다\"…트럼프의 쿠바 공습 정당화 반박",
+              "title_orig": "\"No había riesgo para Estados Unidos\": Sheinbaum responde a Trump por ataque a Cuba",
+              "summary": "클라우디아 셰인바움 멕시코 대통령은 12월 30일 아침 기자회견에서 가진 정보로는 미국에 위험이 없었다며 트럼프 대통령의 공습 정당화를 반박하고, 유엔이 이를 확인해야 한다고 말했다. 멕시코는 쿠바에 대한 인도적 지원을 계속하겠다는 입장이다.",
+              "published": "2026-12-30",
+              "event_date": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "Expansión",
+                  "url": "https://politica.expansion.mx/presidencia/2026/12/30/sheinbaum-rechaza-justificacion-ataque-estados-unidos-cuba",
+                  "title": "\"No había riesgo para Estados Unidos\": Sheinbaum responde a Trump por ataque a Cuba"
+                }
+              ]
+            },
+            {
+              "title_ko": "칠레 카스트 정부, 2027년 의회 구도 불리…지지율 10%대",
+              "title_orig": "Congreso 2027: el adverso panorama que deberá enfrentar Gobierno de Kast",
+              "summary": "칠레 정부 지지 정당들은 하원 155석 중 76석을 차지해 과반에 2석 모자란다. 12월 여론조사에서 카스트 대통령 지지율은 Cadem 21%, 시민패널-UDD 19%, Pulso Ciudadano 17.1%, Criteria 15%로 조사기관별 차이는 있으나 모두 20% 안팎 이하다. 2027년 3월 상원의장직을 사회당에 넘기는 합의는 공화당 대표가 \"재검토 중\"이라고 밝혀 불투명하다.",
+              "published": "2026-12-29",
+              "links": [
+                {
+                  "outlet": "El Dínamo",
+                  "url": "https://www.eldinamo.cl/politica/2026/12/29/el-escenario-en-el-congreso-con-que-gobernara-kast-en-2027/",
+                  "title": "Congreso 2027: el adverso panorama que deberá enfrentar Gobierno de Kast"
+                }
+              ]
+            },
+            {
+              "title_ko": "멕시코 상원, 2026년 회기 안건 99% 미처리로 마감",
+              "title_orig": "Parálisis legislativa: Senado concluye 2026 con 99% de asuntos sin resolver",
+              "summary": "La Razón이 상원 입법정보시스템 자료를 분석한 결과, 9월 1일~12월 15일 회기에 등록된 1,107건 중 1,096건이 처리되지 않았고 승인된 것은 10건에 그쳤다. 정부가 7월 보낸 여성살해 방지 일반법안 등이 계류 중이며, 상설위원회의 다음 회의는 1월 7일이다. 상원이 직접 발표한 수치가 아니라 신문의 집계다.",
+              "published": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "La Razón de México",
+                  "url": "https://www.razon.com.mx/mexico/2026/12/30/paralisis-legislativa-senado-concluye-2026-con-99-de-asuntos-sin-resolver/",
+                  "title": "Parálisis legislativa: Senado concluye 2026 con 99% de asuntos sin resolver"
+                }
+              ]
+            },
+            {
+              "title_ko": "룰라, 미국의 쿠바 공격 규탄…디아스카넬에 전화해 연대 표명",
+              "title_orig": "Lula condena ataque dos EUA a Cuba e cobra ação da ONU agora",
+              "summary": "룰라 브라질 대통령은 12월 29일 밤 쿠바의 디아스카넬 대통령과 통화해 연대를 밝혔고, 대통령궁이 통화를 확인했다고 현지 매체가 전했다. 룰라는 미국의 군사행동이 용납할 수 없으며 중남미·카리브 \"평화지대\" 원칙에 어긋난다고 말하고 유엔의 즉각적인 조치를 촉구했다.",
+              "published": "2026-12-30",
+              "event_date": "2026-12-29",
+              "links": [
+                {
+                  "outlet": "NC News",
+                  "url": "https://ncnews.com.br/2026/12/30/lula-condena-ataque-eua-cuba-cobra-acao-onu-agora/",
+                  "title": "Lula condena ataque dos EUA a Cuba e cobra ação da ONU agora"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "멕시코 페소, 올해 9.5% 절하로 마감…기준금리 6.25% 동결",
+              "title_orig": "¿Cuánto perdió el peso mexicano frente al dólar en 2026? Así llega al cierre del año el tipo de cambio",
+              "summary": "12월 30일 낮 환율은 달러당 약 20.01페소였고, 모넥스에 따르면 12월 29일 기준 올해 페소는 달러 대비 9.5% 약세다(지난해는 15.7% 강세). 멕시코 중앙은행은 12월 17일 기준금리를 6.25%로 동결했고 위원 1명은 6.50% 인상을 주장하며 반대했다.",
+              "published": "2026-12-30",
+              "figure": "달러당 20.01페소 (12월 30일 정오), 연초 대비 -9.5% (12월 29일, 모넥스)",
+              "source": "Bloomberg Línea·모넥스",
+              "links": [
+                {
+                  "outlet": "Bloomberg Línea",
+                  "url": "https://www.bloomberglinea.com/latinoamerica/mexico/cuanto-perdio-el-peso-mexicano-frente-al-dolar-en-2026-asi-llega-al-cierre-del-ano-el-tipo-de-cambio/",
+                  "title": "¿Cuánto perdió el peso mexicano frente al dólar en 2026? Así llega al cierre del año el tipo de cambio"
+                }
+              ]
+            },
+            {
+              "title_ko": "아르헨티나 12월 물가, 약 10년 만의 최저 수준 전망",
+              "title_orig": "Un rubro da la sorpresa y Milei anotaría inflación más baja en casi 10 años para diciembre",
+              "summary": "민간 컨설팅사들은 아르헨티나의 12월 월간 물가상승률을 1.4~1.7%로 추정하며, 올해 연간 물가는 약 30%로 2017년 이후 가장 낮을 것으로 본다. 공식 INDEC 수치는 1월 14일 발표된다. 같은 기사는 UCA 자료로 3분기 빈곤율이 43.4%(1년 전 36.3%)로 올랐다고 전해, 물가 안정과 실물경기 부진이 함께 나타나고 있다.",
+              "published": "2026-12-29",
+              "figure": "12월 월간 물가 1.4~1.7% (민간 추정)",
+              "source": "민간 컨설팅사 추정, UCA",
+              "links": [
+                {
+                  "outlet": "iProfesional",
+                  "url": "https://www.iprofesional.com/economia/473561-milei-esta-por-anotar-la-inflacion-mas-baja-en-10-anos-para-diciembre",
+                  "title": "Un rubro da la sorpresa y Milei anotaría inflación más baja en casi 10 años para diciembre"
+                }
+              ]
+            },
+            {
+              "title_ko": "브라질 헤알, 올해 달러당 4.89~5.97헤알 등락…룰라 재선 직후 최약세",
+              "title_orig": "Guerras, relação com os EUA e eleição marcaram flutuação do dólar em 2026",
+              "summary": "브라질 중앙은행 PTAX 기준 올해 달러 환율은 5월 4.89헤알까지 내렸다가 룰라 대통령 재선 직후인 11월 5.97헤알까지 올랐다. 12월에는 12월 29일까지 5.56~5.78헤알 사이에서 움직였다. 매체는 전쟁, 미국과의 관계, 대선이 올해 환율 변동의 주된 요인이었다고 정리했다.",
+              "published": "2026-12-30",
+              "figure": "달러당 4.89~5.97헤알 (2026년, 중앙은행 PTAX)",
+              "source": "브라질 중앙은행",
+              "links": [
+                {
+                  "outlet": "Metrópoles",
+                  "url": "https://www.metropoles.com/brasil/guerras-relacao-com-os-eua-e-eleicao-marcaram-flutuacao-do-dolar-em-2026",
+                  "title": "Guerras, relação com os EUA e eleição marcaram flutuação do dólar em 2026"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "멕시코 '보편 보건 서비스(SUS)' 1월 1일 시행…24개 주 1차 진료는 1월 4일부터",
+              "title_orig": "Resumen de la Mañanera de Sheinbaum hoy 30 de diciembre: Entrada en vigor del SUS...",
+              "summary": "보건부 차관은 12월 30일 기자회견에서 보편 보건 서비스(SUS)가 IMSS-Bienestar가 운영하는 24개 주에서 1월 1일 시작되고 1차 진료는 1월 4일부터 이뤄진다고 설명했다. 응급진료, 치료 연속성, 보편 백신, 1차 진료, 무상 의약품이 주요 혜택으로 제시됐다. 셰인바움 대통령은 집권 후 고의 살인이 절반으로 줄었다고 주장했는데 이는 정부 측 주장이다.",
+              "published": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "Eje Central",
+                  "url": "https://www.ejecentral.com.mx/nuestro-eje/resumen-de-la-mananera-de-sheinbaum-hoy-30-de-diciembre-entrada-en-vigor-del-sus-insavion-a-cuba-escudo-de-las-americas-y-balance-de-su-gobierno-en-el-2026",
+                  "title": "Resumen de la Mañanera de Sheinbaum hoy 30 de diciembre: Entrada en vigor del SUS..."
+                }
+              ]
+            },
+            {
+              "title_ko": "칠레, 연말 시위 확산…카스트 정부 지지율 17%",
+              "title_orig": "El cierre de año del gobierno de Kast marcado por el alza de las protestas y su baja aprobación",
+              "summary": "12월 28~29일 칠레 곳곳의 시위에서 30명이 구금되고 버스가 불탔다. 고교생들은 예산 삭감에, 여성단체는 성범죄 형량 감경 논란에 항의했다. 안보장관은 새로운 \"사회 폭발\"은 멀다고 본 반면 야당 의원은 정부가 탄압을 정당화하려 한다고 비판했고, Pulso Ciudadano 조사(12월 26일) 대통령 지지율은 17.1%였다.",
+              "published": "2026-12-30",
+              "event_date": "2026-12-28",
+              "links": [
+                {
+                  "outlet": "BioBioChile",
+                  "url": "https://www.biobiochile.cl/biobiotv/programas/radiograma-biobiotv/2026/12/30/el-cierre-de-ano-del-gobierno-de-kast-marcado-por-el-alza-de-las-protestas-y-su-baja-aprobacion.shtml",
+                  "title": "El cierre de año del gobierno de Kast marcado por el alza de las protestas y su baja aprobación"
+                }
+              ]
+            },
+            {
+              "title_ko": "베네수엘라 2026년 결산: 12월 사면 이후 석방 249명, 정치범 92명 잔류",
+              "title_orig": "Venezuela se levantó en 2026 entre conmociones y metamorfosis política",
+              "summary": "엘디아리오는 12월 14일 사면령 이후 인권단체 포로페날 집계로 249명이 석방되고 정치범 92명이 남았다고 전했다(다른 단체 JEP 집계는 103명). 12월 17일 국제형사재판소가 체포영장을 발부했으나 정부는 이행하지 않았고 탈퇴를 시사했다. 모두 해당 매체와 단체들의 집계로, 별도 교차 확인은 이뤄지지 않았다.",
+              "published": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "El Diario",
+                  "url": "https://eldiario.com/2026/12/30/venezuela-2026-cambios-politicos/",
+                  "title": "Venezuela se levantó en 2026 entre conmociones y metamorfosis política"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "멕시코 마사틀란, 이틀간 최소 22명 피살…연방 병력 증파",
+              "title_orig": "Mazatlán recibe refuerzos federales: llegan 100 Murciélagos y anuncian 3 mil elementos",
+              "summary": "시날로아주 마사틀란에서 12월 28~29일 이틀간 최소 22명이 숨졌다고 현지 취재원이 전했으며 여성과 아동도 포함됐다(공식 확정 수치는 아니다). 국방부는 12월 29일 특수부대 100명을 보냈고 주정부는 군·방위군 3천 명을 추가 투입한다고 발표했다. 셰인바움 대통령은 일부 연방군이 다른 지역에 가 있었다고 설명했다.",
+              "published": "2026-12-30",
+              "event_date": "2026-12-29",
+              "links": [
+                {
+                  "outlet": "Expansión",
+                  "url": "https://politica.expansion.mx/mexico/2026/12/30/sedena-despliega-a-los-murcielagos-mazatlan",
+                  "title": "Mazatlán recibe refuerzos federales: llegan 100 Murciélagos y anuncian 3 mil elementos"
+                },
+                {
+                  "outlet": "La Jornada",
+                  "url": "https://www.jornada.com.mx/noticia/2026/12/30/politica/tras-dos-dias-de-violencia-en-mazatlan-sinaloa-gobierno-envia-mas-fuerzas-federales-informa-sheinbaum",
+                  "title": "Tras dos días de violencia en Mazatlán, Sinaloa, gobierno envía más fuerzas federales: Sheinbaum"
+                }
+              ]
+            },
+            {
+              "title_ko": "칠레 안글로 아메리칸 구리광산 유출 사고…마포초 강 오염, 정부 법적 대응",
+              "title_orig": "Kast enfrenta una caída histórica de popularidad mientras la crisis ambiental en Chile aumenta la presión sobre su Gobierno",
+              "summary": "안글로 아메리칸의 로스브론세스 구리광산에서 침출액이 마포초 강 유역으로 흘러 들어가 검사에서 망간·카드뮴·비소·납 등이 높게 나왔다고 한다. 당국은 작업을 중단시키고 관개수로 19곳을 예방적으로 닫았으며 산티아고 식수는 확보됐다고 밝혔다. 카스트 대통령은 법적 조치와 전면 배상을 지시했고, 환경감독청은 3건의 위반을 제기했다. 업계 매체는 광산이 칠레 구리 생산의 약 4%를 맡고 있어 가동 중단이 길어지면 성장에 부담이 된다고 전했다.",
+              "published": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "Semana",
+                  "url": "https://www.semana.com/mundo/articulo/kast-enfrenta-una-caida-historica-de-popularidad-mientras-la-crisis-ambiental-en-chile-aumenta-la-presion-sobre-su-gobierno/202654/",
+                  "title": "Kast enfrenta una caída histórica de popularidad mientras la crisis ambiental en Chile aumenta la presión sobre su Gobierno"
+                },
+                {
+                  "outlet": "Minería y Proyectos",
+                  "url": "https://mineriayproyectos.com/mineria/internacional/2026/12/28/anglo-american-mina-los-bronces-paralizacion-derrames-chile/",
+                  "title": "Anglo American: mina Los Bronces paralización derrames Chile"
+                }
+              ]
+            },
+            {
+              "title_ko": "브라질 마투그로수두술주, 엘니뇨 이상기후 관련 사망 6명",
+              "title_orig": "MS já contabiliza 6 mortes relacionadas a eventos extremos provocados pelo El Niño",
+              "summary": "브라질 마투그로수두술주에서 12월 홍수·폭풍으로 3명이, 서부의 40℃ 폭염으로 고령 여성 3명(소방 추정)이 숨졌다. 주정부 집계로 약 75개 시가 피해를 입었고 40개 시가 비상·재난 상태를 선포했다.",
+              "published": "2026-12-29",
+              "links": [
+                {
+                  "outlet": "Correio do Estado",
+                  "url": "https://correiodoestado.com.br/cidades/2026/12/29/ms-ja-contabiliza-6-mortes-relacionadas-a-eventos-extremos-provocados-pelo-el-nino.html",
+                  "title": "MS já contabiliza 6 mortes relacionadas a eventos extremos provocados pelo El Niño"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "middle-east",
+      "part": "2. 권역별 뉴스",
+      "name": "6) 중동",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "네타냐후, 후임 총리가 기다리는 국유 관저 퇴거 거부",
+              "title_orig": "Netanyahu refuses to leave state residence as successor waits to move in",
+              "summary": "이스라엘 매체들에 따르면 네타냐후 전 총리는 1월 10일까지 관저를 비우기로 아이젠코트 총리와 합의했으나, 예루살렘 사저의 보안공사가 끝나야 나갈 수 있다는 입장으로 돌아섰다. 네타냐후 측은 공사는 신베트가 요구한 것이고 지연은 총리실 절차 때문이라고 반박했으며, 총리실은 합의 기한이 1월 10일이라고 맞섰다. 아이젠코트 총리는 임시 숙소에 머물고 있다.",
+              "published": "2026-12-29",
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/news/mena/2026/12/29/netanyahu-refuses-to-leave-state-residence-as-successor-waits-to-move-in/",
+                  "title": "Netanyahu refuses to leave state residence as successor waits to move in"
+                },
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/netanyahu-reportedly-refusing-to-leave-state-owned-apartment-used-as-pms-residence/",
+                  "title": "Netanyahu reportedly refusing to leave state-owned apartment used as PM's residence"
+                }
+              ]
+            },
+            {
+              "title_ko": "단독: 밴스 부통령, 이스라엘 국가안보보좌관 면담…트럼프, 이란 재공격 저울질",
+              "title_orig": "Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran",
+              "summary": "악시오스는 익명의 미국 소식통 2명을 인용해, 밴스 부통령이 12월 29일 이스라엘 국가안보보좌관을 약 3시간 만났고 트럼프 대통령이 수주 안에 대규모 전투 재개를 검토 중이나 결정하지는 않았다고 전했다. 밴스와 재무장관은 이란에 직접 협상을 제안하는 서한을 보냈으나 이란은 아직 답하지 않았다. 걸프뉴스에 따르면 이란은 제재 완화와 해상 봉쇄 해제가 먼저라는 입장이다.",
+              "published": "2026-12-29",
+              "links": [
+                {
+                  "outlet": "Axios",
+                  "url": "https://axios.com/2026/12/29/vance-iran-war-meeting-israel",
+                  "title": "Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran"
+                },
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/world/mena/iran-war-us-israel-hold-closed-door-talks-as-trump-weighs-next-move-1.500800437",
+                  "title": "Iran war: US, Israel hold closed-door talks as Trump weighs next move"
+                }
+              ]
+            },
+            {
+              "title_ko": "트럼프, 이스라엘에 시리아와의 평화 압박…시리아는 정상화 거부",
+              "title_orig": "Trump is pushing Israel to make peace with Syria. Will it work?",
+              "summary": "트럼프 대통령은 12월 22일 아이젠코트 총리와 만나 이스라엘과 시리아가 \"잘 지내야 한다\"고 말하며 이스라엘이 안보 목적으로 점유한 영토를 돌려줄 수 있음을 시사했다. 아이젠코트는 영토 야욕이 없다고 하면서도 안보 이익 때문에 주둔한다고 밝혔다. 시리아 외무장관은 아브라함 협정 가입과 관계 정상화를 거부했고 골란고원 문제가 걸림돌이라는 입장이다.",
+              "published": "2026-12-29",
+              "links": [
+                {
+                  "outlet": "Jewish Telegraphic Agency",
+                  "url": "https://www.jta.org/2026/12/29/israel/trump-is-pushing-israel-to-make-peace-with-syria-will-it-work",
+                  "title": "Trump is pushing Israel to make peace with Syria. Will it work?"
+                }
+              ]
+            },
+            {
+              "title_ko": "단독: 이란, 정부 압박받는 이라크 민병대에 무기·자금 지원 확대",
+              "title_orig": "Exclusive-Iran boosts arms and cash to Iraqi militia ally facing government pressure",
+              "summary": "로이터는 이란 인근 인사 3명과 서방 외교관 1명의 익명 증언을 근거로, 이란이 이라크 총리의 무장해제 압박을 받는 카타이브 헤즈볼라에 미사일·드론 부품과 현금 지원을 늘렸다고 보도했다. 이라크 당국이 이달 압수한 드론은 181대이며, 이란 외무장관은 \"오해가 있다\"며 지원을 제안했다. 이라크 정부와 카타이브는 논평하지 않았다.",
+              "published": "2026-12-29",
+              "links": [
+                {
+                  "outlet": "Arab News",
+                  "url": "https://www.arabnews.com/middle-east/iran-boosts-arms-and-cash-to-iraqi-militia-ally-facing-government-pressure-3018182",
+                  "title": "Exclusive-Iran boosts arms and cash to Iraqi militia ally facing government pressure"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "이스라엘, 국방비 급증에 2년 예산안 추진…2027년 국방비 최소 1,850억 셰켈",
+              "title_orig": "Mounting Israeli defence costs prompts two-year budget proposal",
+              "summary": "벤호린 재무장관은 2027·2028년 2년 예산과 경제 개혁안을 내각에 올리겠다고 밝혔다. 2027년 국방비는 최소 1,850억 셰켈로 약 17% 늘며, 5월 9일까지 2027년 예산이 통과하지 못하면 크네세트가 자동 해산된다. 이임하는 중앙은행 총재는 증세나 지출 삭감 없이는 적자와 국가부채가 늘 수 있다고 경고했다.",
+              "published": "2026-12-29",
+              "figure": "2027년 국방비 최소 1,850억 셰켈",
+              "source": "벤호린 재무장관 발표·연정 합의",
+              "links": [
+                {
+                  "outlet": "The Jewish Chronicle",
+                  "url": "https://www.thejc.com/news/israel/mounting-israeli-defence-costs-prompts-two-year-budget-proposal-mveiiwoz",
+                  "title": "Mounting Israeli defence costs prompts two-year budget proposal"
+                },
+                {
+                  "outlet": "The Jerusalem Post",
+                  "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919678",
+                  "title": "Gadi Eisenkot seeks two-year state budget, could secure govt' stability through 2028"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘 재무부, 부가세 18%→19% 인상 검토 보도…장관은 의제에 없다고 밝혀",
+              "title_orig": "Israel faces record 19% VAT as Finance Ministry struggles to close budget gap",
+              "summary": "ynet에 따르면 재무부 고위 관계자들은 예산 격차를 메우기 위해 부가세를 18%에서 19%로 올리는 것이 '차악'이라고 말했다. 1%포인트 인상 시 연 약 85억 셰켈의 세수가 늘고 물가는 약 0.6% 오른다. 반면 재무장관은 부가세 인상이 예산 논의 의제에 없다고 말했다고 JPost 라이브블로그가 전해, 내부 관측과 공식 입장이 엇갈린다.",
+              "published": "2026-12-28",
+              "figure": "부가세 18%→19% 검토, 1%p당 연 약 85억 셰켈",
+              "links": [
+                {
+                  "outlet": "Ynetnews",
+                  "url": "https://www.ynetnews.com/business/article/ryb6wp1mxg",
+                  "title": "Israel faces record 19% VAT as Finance Ministry struggles to close budget gap"
+                }
+              ]
+            },
+            {
+              "title_ko": "유가 1% 넘게 하락…미 재고 증가에도 호르무즈 불안 지속",
+              "title_orig": "Oil prices drop more than 1% as US inventories increase",
+              "summary": "12월 30일 브렌트유는 1.05% 내린 배럴당 88.43달러, WTI는 78.28달러였다. API는 미 상업용 원유 재고가 예상과 달리 850만 배럴 늘었다고 밝혔고, 후티의 사우디 에너지 시설 공격과 호르무즈 유조선 피격은 가격을 떠받쳤다. Kpler 자료로 호르무즈 통과량은 하루 1,170만 배럴로 전쟁 전의 약 69% 수준이다.",
+              "published": "2026-12-30",
+              "figure": "브렌트 88.43달러, WTI 78.28달러 (12월 30일 오전)",
+              "source": "The National 인용 시세",
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/business/energy/2026/12/30/oil-prices-drop-more-than-1-as-us-inventories-increase/",
+                  "title": "Oil prices drop more than 1% as US inventories increase"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "2026년 이스라엘 알리야 2만1,127명…4년 연속 감소",
+              "title_orig": "2026 aliyah figures by country and city",
+              "summary": "12월 27일까지 올해 이스라엘로 이주한 유대인은 100여 개국에서 21,127명으로 지난해 22,262명보다 줄어 4년 연속 감소했다. 러시아 5,636명, 프랑스 4,654명, 미국·캐나다 약 4,150명, 영국 1,159명이며 서방 출신은 늘고 러시아·우크라이나 출신은 줄었다. 알리야부 장관은 향후 10년간 100만 명 수용 계획을 촉구했다.",
+              "published": "2026-12-29",
+              "figure": "21,127명 (2026년 12월 27일까지)",
+              "source": "이스라엘 당국 집계(Israel Hayom 인용)",
+              "links": [
+                {
+                  "outlet": "Israel Hayom",
+                  "url": "https://www.israelhayom.com/2026/12/29/aliyah-2026-russia-france-britain-immigration-figures",
+                  "title": "2026 aliyah figures by country and city"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘인 72% \"종전 후에도 안보 완충지대 유지\"…JCFA 조사",
+              "title_orig": "JCFA poll: 72% of Israelis back keeping IDF security zones",
+              "summary": "예루살렘안보외교센터가 12월 23~24일 유대인·아랍인 성인 701명(오차범위 ±3.7%p)을 조사한 결과 72%가 적대행위가 끝난 뒤에도 가자·레바논·시리아의 이스라엘군 완충지대를 유지해야 한다고 답했다. 57%는 무장세력의 군사력 해체를 종전의 최우선 조건으로 꼽았고 조건 없는 즉각 종전은 7%였다. 보수 성향 싱크탱크가 실시한 조사라는 점을 감안해야 한다.",
+              "published": "2026-12-30",
+              "event_date": "2026-12-24",
+              "figure": "72% (n=701, ±3.7%p, 12월 23~24일)",
+              "source": "예루살렘안보외교센터(JCFA)",
+              "links": [
+                {
+                  "outlet": "JNS",
+                  "url": "https://www.jns.org/news/israel-news/jcfa-poll-72-of-israelis-back-keeping-idf-security-zones",
+                  "title": "JCFA poll: 72% of Israelis back keeping IDF security zones"
+                }
+              ]
+            },
+            {
+              "title_ko": "텔아비브 우파 시위, 3주째 고속도로 봉쇄·충돌…네타냐후 \"아이젠코트 정부는 민주주의의 적\"",
+              "title_orig": "Hours of rioting for 3rd week as Netanyahu tells rally Eisenkot plans Iran-style dictatorship",
+              "summary": "12월 26일 밤 텔아비브에서 우파 반정부 시위대가 3주 연속 아얄론 고속도로를 7시간 넘게 막았고 경찰은 약 100명을 체포했다. 부상자 수는 매체마다 달라 확정하기 어렵다. 네타냐후는 영상 연설에서 아이젠코트 정부를 비판하면서도 폭력 자제를 촉구했고, 아이젠코트 총리는 단호하게 대응하겠다고 밝혔다.",
+              "published": "2026-12-27",
+              "event_date": "2026-12-26",
+              "links": [
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/hours-of-rioting-for-3rd-week-as-netanyahu-tells-rally-eisenkot-plans-iran-style-dictatorship/",
+                  "title": "Hours of rioting for 3rd week as Netanyahu tells rally Eisenkot plans Iran-style dictatorship"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "베이루트 남부 폭발, 헤즈볼라는 신발공장 화재 주장…드론 공장 폭발이라는 보도",
+              "title_orig": "Beirut explosion that Hezbollah blamed on shoe factory was actually drone factory blast -- reports",
+              "summary": "12월 28일 새벽 베이루트 남부 교외에서 세 차례 큰 폭발이 있었다. 이스라엘군은 해당 지역을 공습하지 않았다고 밝혔고, 헤즈볼라 의원은 신발공장의 화학물질 화재라고 설명했지만, 이스라엘 매체와 일부 외신은 익명 소식통을 인용해 헤즈볼라의 드론 제작시설 폭발이라고 보도했다. 원인은 확정되지 않았고 현장은 헤즈볼라가 통제 중이다.",
+              "published": "2026-12-29",
+              "event_date": "2026-12-28",
+              "links": [
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/beirut-explosion-that-hezbollah-blamed-on-shoe-factory-was-actually-drone-factory-blast-reports/",
+                  "title": "Beirut explosion that Hezbollah blamed on shoe factory was actually drone factory blast -- reports"
+                },
+                {
+                  "outlet": "L'Orient Today",
+                  "url": "https://today.lorientlejour.com/article/1559062/hezbollahs-account-of-a-shoe-factory-fire-turned-explosion-fails-to-convince.html",
+                  "title": "Hezbollah's account of a shoe factory fire turned explosion fails to convince"
+                }
+              ]
+            },
+            {
+              "title_ko": "이란 혁명수비대 \"유조선 3척, 호르무즈 해협서 기뢰 접촉\" 주장",
+              "title_orig": "IRGC claims three tankers struck naval mines near Strait of Hormuz",
+              "summary": "이란 혁명수비대 해군은 유조선 3척이 호르무즈 해협 인근에서 기뢰에 부딪혀 폭발과 화재가 났다고 주장했으나 독립 확인은 없다. 미 중부사령부는 12월 28일 기뢰 부설을 시도한 것으로 의심되는 이란 무인선을 파괴했다고 밝혔다. 국제해사기구는 전쟁 이후 상선 관련 사고 187건을 확인했다.",
+              "published": "2026-12-29",
+              "links": [
+                {
+                  "outlet": "Iran International",
+                  "url": "https://www.iranintl.com/en/202612299619",
+                  "title": "IRGC claims three tankers struck naval mines near Strait of Hormuz"
+                }
+              ]
+            },
+            {
+              "title_ko": "사우디 자잔 아람코 정유시설의 유조선, 발사체에 피격…후티는 사우디 에너지시설 공격 주장",
+              "title_orig": "Tanker at Aramco refinery struck by projectile, UKMTO says",
+              "summary": "영국 해상무역작전센터(UKMTO)에 따르면 12월 30일 새벽 사우디 홍해 연안 자잔의 아람코 정유시설에서 유조선이 발사체에 맞았으며 선원은 안전하고 환경 영향은 없다. 후티 군 대변인은 사우디 에너지 시설 등을 공격했다고 주장했지만 사우디는 확인하지 않았고, 이번 발사체가 후티 소행이라는 확인도 없다.",
+              "published": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/news/mena/2026/12/30/tanker-at-aramco-refinery-struck-by-projectile-ukmto-says/",
+                  "title": "Tanker at Aramco refinery struck by projectile, UKMTO says"
+                }
+              ]
+            },
+            {
+              "title_ko": "가자 북부서 10세 소녀, 이스라엘군 총격에 사망…팔레스타인 보건당국",
+              "title_orig": "Palestinian girl, 10, killed by Israeli gunfire in northern Gaza: health officials",
+              "summary": "팔레스타인 보건당국에 따르면 12월 28일 오후 가자 북부 베이트라히야에서 10세 소녀가 총에 맞아 숨졌다. 이스라엘군은 해당 사건을 알지 못한다고 밝혔다. 현지 보건당국은 지난해 10월 휴전 이후 이스라엘 작전으로 최소 1,851명이 숨졌다고 집계했다.",
+              "published": "2026-12-29",
+              "event_date": "2026-12-28",
+              "links": [
+                {
+                  "outlet": "Arab News",
+                  "url": "https://www.arabnews.pk/middle-east/palestinian-girl-10-killed-by-israeli-gunfire-in-northern-gaza-health-officials-3011378",
+                  "title": "Palestinian girl, 10, killed by Israeli gunfire in northern Gaza: health officials"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "africa",
+      "part": "2. 권역별 뉴스",
+      "name": "7) 아프리카",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "수단군은 왜 에티오피아가 반군 RSF를 지원한다고 비난하나",
+              "title_orig": "Why has Sudan's army accused Ethiopia of supporting rebel RSF?",
+              "summary": "수단은 12월 25일 가다레프주 갈라바트에서 RSF가 에티오피아 쪽에서 국경을 넘어 공격했다고 주장했고, 안보국방회의는 에티오피아를 \"침략국\"으로 규정했다. 수단은 국경 통로를 닫고 주에티오피아 대사를 소환했으며, 에티오피아는 RSF의 행동을 국가에 귀속시킬 수 없고 공격이 자국 땅에서 시작되지 않았다고 부인했다. 예일대 연구소가 주장을 뒷받침하는 위성사진을 공개했으나 알자지라는 이를 검증하지 못했다.",
+              "published": "2026-12-29",
+              "event_date": "2026-12-25",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf",
+                  "title": "Why has Sudan's army accused Ethiopia of supporting rebel RSF?"
+                }
+              ]
+            },
+            {
+              "title_ko": "나이지리아 2027 대선 18일 앞…야권 후보 구도 불투명",
+              "title_orig": "Nigeria 2027: Eighteen Days, Unfinished Battles And A Nation At A Crossroads",
+              "summary": "나이지리아 대통령·국회 선거는 2027년 1월 16일이며 독립선거관리위원장은 연기를 배제했다. 티누부 대통령이 재선에 도전하는 가운데, 아티쿠가 이끄는 ADC는 12월 23일 항소법원이 지도부를 무효로 판결해 대법원에 항소 중이다. 야권 13개 정당 연합은 1월 4일 단일 후보를 정한다고 밝혔고, 암네스티는 1~10월 선거 관련 사건 132건을 집계했다.",
+              "published": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "Channels Television",
+                  "url": "https://www.channelstv.com/2026/12/30/nigeria-2027-eighteen-days-unfinished-battles-and-a-nation-at-a-crossroads/",
+                  "title": "Nigeria 2027: Eighteen Days, Unfinished Battles And A Nation At A Crossroads"
+                }
+              ]
+            },
+            {
+              "title_ko": "루토 케냐 대통령, 2027 대선 앞두고 야권 \"의제 없는 구호뿐\" 비판",
+              "title_orig": "Ruto takes swipe at Sifuna, Matiang'i and Gachagua as 2027 race gathers pace",
+              "summary": "루토 대통령은 12월 30일 호마베이 카운티 행사에서 연합 야권이 정치 구호만 있고 의제가 없다고 비판하며 청년을 이용하지 말라고 말했다. 야권은 2027년 8월 10일 선거를 앞두고 단일 후보를 모색하고 있다. 기사에는 지목된 야권 인사들의 반응이 담기지 않았다.",
+              "published": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "The Star (Kenya)",
+                  "url": "https://www.the-star.co.ke/news/2026-12-30-ruto-takes-swipe-at-empty-opposition-as-2027-race-gathers-pace",
+                  "title": "Ruto takes swipe at empty opposition as 2027 race gathers pace"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "나이지리아 중앙은행, 2027년 성장률 5.13%·물가 둔화 전망",
+              "title_orig": "Nigeria's central bank expects economy to grow by 5.13% in 2027",
+              "summary": "나이지리아 중앙은행은 거시경제 전망 보고서에서 2027년 성장률을 5.13%로 예상했다(2026년 추정 4.63%). 평균 물가상승률은 2026년 약 15.25%에서 2027년 12.64%로 낮아질 것으로 봤다. 기준 가정은 유가 배럴당 84달러, 환율 달러당 1,320나이라이며, 선거 관련 지출과 식량 생산지 치안, 유가 변동을 위험 요인으로 꼽았다.",
+              "published": "2026-12-30",
+              "figure": "2027년 성장률 5.13%, 물가 12.64% (중앙은행 전망)",
+              "source": "나이지리아 중앙은행(로이터 보도)",
+              "links": [
+                {
+                  "outlet": "BusinessDay",
+                  "url": "https://www.businessday.co.za/world/africa/2026-12-30-nigerias-central-bank-expects-economy-to-grow-by-513-in-2027/",
+                  "title": "Nigeria's central bank expects economy to grow by 5.13% in 2027"
+                }
+              ]
+            },
+            {
+              "title_ko": "세네갈 유로본드 채권단 \"장기 구조조정 피하려면 더 많은 작업 필요\"",
+              "title_orig": "Senegal bondholder group says more work needed to avoid long restructuring",
+              "summary": "세네갈 유로본드 보유자 위원회(보유분 액면 약 32억 달러)는 12월 29일 성명에서 장기 구조조정을 피하려면 당사자들이 \"상당히 더\" 해야 한다고 밝혔다. 부채 범위의 명확화와 상업 채권자 협의를 포함한 강화된 G20 공통 틀 절차를 요구했다. IMF·세계은행 문서상 세네갈은 채권자로부터 약 65.5억 달러의 부채 경감이 필요하며, 이는 채권단 측 입장이다.",
+              "published": "2026-12-30",
+              "event_date": "2026-12-29",
+              "links": [
+                {
+                  "outlet": "CNBC Africa",
+                  "url": "https://www.cnbcafrica.com/2026/senegal-bondholder-group-says-more-work-needed-to-avoid-long-restructuring",
+                  "title": "Senegal bondholder group says more work needed to avoid long restructuring"
+                }
+              ]
+            },
+            {
+              "title_ko": "케냐, 2027년 4월부터 에탄올 혼합 연료 시작…루토 발표",
+              "title_orig": "Kenya to Begin Ethanol Blending in April 2027, Ruto Announces",
+              "summary": "루토 대통령은 12월 30일 미그리 카운티 행사에서 사탕수수 당밀 기반 에탄올을 차량 연료에 섞는 사업을 2027년 4월 시작한다고 밝혔다. 11월 발표 때의 목표(2027년 1월)보다 늦춰졌다. 국영 제당공장 부채 탕감과 사탕수수 압착량·설탕 생산 증가 등은 정부 측 수치로 독립적으로 검증되지 않았다.",
+              "published": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "Kenyans.co.ke",
+                  "url": "https://www.kenyans.co.ke/news/130599-kenya-begin-ethanol-blending-april-2027-ruto-announces",
+                  "title": "Kenya to Begin Ethanol Blending in April 2027, Ruto Announces"
+                }
+              ]
+            },
+            {
+              "title_ko": "미-쿠바 대치 여파로 랜드화 약세…남아공, 2027년 1월 AGOA 혜택 상실",
+              "title_orig": "US-Cuba confrontation triggers Rand volatility and South Africa's trade outlook",
+              "summary": "남아공 랜드는 12월 28일 달러당 17.90랜드로 2025년 8월 이후 최약세를 보인 뒤 12월 29일 아침 17.85랜드 부근에서 안정됐다. 남아공은 2027년 1월부터 미국의 AGOA 무역특혜를 잃게 되며, 외교부는 미국의 쿠바 공습을 \"침략 행위\"라고 비난했다.",
+              "published": "2026-12-29",
+              "figure": "달러당 약 17.85랜드 (12월 29일 아침)",
+              "source": "IOL",
+              "links": [
+                {
+                  "outlet": "IOL",
+                  "url": "https://iol.co.za/business/economy/2026-12-29-us-cuba-confrontation-triggers-rand-volatility-and-south-africas-trade-outlook/",
+                  "title": "US-Cuba confrontation triggers Rand volatility and South Africa's trade outlook"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "콩고민주공화국 에볼라 확진 1만4천 명 넘어…승인 백신 없는 분디부기오 변종",
+              "title_orig": "Ebola cases soar to 14,000 in DR Congo",
+              "summary": "콩고민주공화국 보건부는 5월 선포 이후 확진 14,001명, 사망 7,066명(12월 27일)이라고 밝혔고, 아프리카 CDC는 12월 28일 14,032명·사망 7,070명, 치명률 50.4%로 집계했다. 26개 주 중 8개 주가 영향을 받았고 이투리주가 확진 8,800명 이상으로 가장 크다. 승인된 백신이 없는 변종이며 WHO는 5월 이후 의료시설 공격 130건 이상을 집계했다.",
+              "published": "2026-12-27",
+              "event_date": "2026-12-28",
+              "figure": "확진 14,032명·사망 7,070명 (아프리카 CDC, 12월 28일)",
+              "source": "아프리카 CDC·콩고 보건부",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo",
+                  "title": "Ebola cases soar to 14,000 in DR Congo"
+                },
+                {
+                  "outlet": "Premium Times",
+                  "url": "https://www.premiumtimesng.com/health/health-news/935356-ebola-africa-cdc-reports-14032-cases-7070-deaths.html",
+                  "title": "Ebola: Africa CDC reports 14,032 cases, 7,070 deaths"
+                }
+              ]
+            },
+            {
+              "title_ko": "루토 \"라일라 오딩가 국제경기장 개장 막을 수 없다\"…다음 주 바이에른 뮌헨 친선경기",
+              "title_orig": "Ruto: No one will stop opening of Raila Odinga International Stadium",
+              "summary": "나이로비에 2년 만에 완공된 라일라 오딩가 국제경기장이 다음 주 바이에른 뮌헨과 아약스의 친선경기로 문을 연다. 루토 대통령은 12월 29일 축구대회 결승에서 개장을 막으려는 시도는 실패할 것이라고 말했으나 반대 세력을 구체적으로 지목하지는 않았다.",
+              "published": "2026-12-30",
+              "event_date": "2026-12-29",
+              "links": [
+                {
+                  "outlet": "The Star (Kenya)",
+                  "url": "https://www.the-star.co.ke/news/2026-12-30-ruto-no-one-will-stop-opening-of-raila-international-stadium",
+                  "title": "Ruto: No one will stop opening of Raila Odinga International Stadium"
+                }
+              ]
+            },
+            {
+              "title_ko": "물 위기에서 AI까지…남아공의 앞날을 바꿀 10대 요인",
+              "title_orig": "From water crises to AI threats: 10 forces recasting South Africa's future",
+              "summary": "데일리 마베릭은 전문가 10명의 진단으로 남아공의 향후 10년을 가른다. 국가 물 위기와 엘니뇨발 제한급수, 신규 원전 도입 시점(2040~42년경), 이주민 대상 폭력과 공공의료 인력난, 정부의 베네치아 비엔날레 작품 철회로 불거진 예술 자유 위축 등이 꼽혔다. 수치와 전망은 모두 해당 전문가들의 발언이다.",
+              "published": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "Daily Maverick",
+                  "url": "https://www.dailymaverick.co.za/article/2026-12-30-from-water-crises-to-ai-threats-10-forces-recasting-south-africas-future/",
+                  "title": "FUTURE HISTORY: From water crises to AI threats: 10 forces recasting South Africa's future"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "나이지리아 북서부 잠파라주 마을 습격, 최소 18명 사망",
+              "title_orig": "An attack by gunmen kills at least 18 people in northwestern Nigeria, a lawmaker and residents say",
+              "summary": "오토바이를 탄 무장괴한이 12월 27일 저녁 잠파라주 퉁가르 사케 마을을 습격해 최소 18명이 숨졌다고 주 의원이 밝혔고, 마을 추장은 21명을 매장했다고 전했다. 가옥과 상점이 불탔으며 주민에 따르면 납치됐던 여성 약 30명은 군 증원 후 풀려났다. 경찰·군의 공식 집계와 범행 주체 발표는 없다.",
+              "published": "2026-12-29",
+              "event_date": "2026-12-27",
+              "links": [
+                {
+                  "outlet": "Leadership",
+                  "url": "https://leadership.ng/gunmen-kill-18-in-zamfara-village",
+                  "title": "Gunmen kill 18 in Zamfara village"
+                },
+                {
+                  "outlet": "The Defense Post",
+                  "url": "https://thedefensepost.com/2026/12/29/gunmen-nigeria-zamfara-village/",
+                  "title": "Gunmen kill at least 18 in northwest Nigeria's Zamfara state"
+                }
+              ]
+            },
+            {
+              "title_ko": "수단 가다레프·센나르에 RSF 드론 공격…사상자 보고는 없어",
+              "title_orig": "RSF steps up offensive with drone attacks in eastern and southern Sudan",
+              "summary": "12월 30일 새벽 수단 동부 가다레프에서 폭발음이 들렸고 주민들은 군 주둔지와 활주로가 피격된 것으로 전했으며, 남부 센나르에서도 드론 공격 증언이 나왔다. 모두 주민·관계자 증언이고 양측은 즉각 논평하지 않았으며 사상자 보고도 없다. 가다레프 주정부 대변인은 민간인 공포 조성이 목적이라고 주장했다.",
+              "published": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/news/mena/2026/12/30/rsf-steps-up-offensive-with-drone-attacks-in-eastern-and-southern-sudan/",
+                  "title": "RSF steps up offensive with drone attacks in eastern and southern Sudan"
+                },
+                {
+                  "outlet": "Sudan Tribune",
+                  "url": "https://sudantribune.com/article/322921",
+                  "title": "RSF drones hit military, civilian sites in Sudan's Gedaref at dawn, sources say"
+                }
+              ]
+            },
+            {
+              "title_ko": "나이지리아 칼라바르 성탄절 압사, 최소 19명 사망",
+              "title_orig": "Nigeria crowd crush kills at least 19 in Calabar on Christmas Day",
+              "summary": "크로스리버주 칼라바르에서 쌀 배급 소문에 모인 군중이 압사해 최소 19명이 숨지고 12명이 다쳤다고 경찰이 밝혔다. 실제 배급은 없었고 촉발 원인은 확인되지 않았으며 경찰은 수사를 지시했다. 암네스티 나이지리아는 경제위기로 악화된 식량불안을 지적했다.",
+              "published": "2026-12-28",
+              "event_date": "2026-12-25",
+              "links": [
+                {
+                  "outlet": "Quartz",
+                  "url": "https://qz.com/nigeria-crowd-crush-kills-19-calabar-rice-distribution-122526",
+                  "title": "Nigeria crowd crush kills at least 19 in Calabar on Christmas Day"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

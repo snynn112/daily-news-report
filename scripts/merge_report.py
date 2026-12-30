@@ -31,8 +31,7 @@ SPEC = [
  ('stocks', '4. 주식', '주식', []),
  ('tech', '5. 기술과학', '기술과학', ['주요 기사']),
 ]
-STK = [('core', '해외투자(코어)'), ('hedge', '해외투자(헤지 및 방어)'), ('isa', '국내투자(ISA)'), ('reserve', '국내투자(예비자금)'),
-       ('pension', '국내투자(연금저축)'), ('irp', '국내투자(IRP)'), ('etf', '주요 ETF'), ('crypto', '가상화폐')]
+STK = [('etf', '주요 ETF')]
 def n_items(s): return sum(len(g.get('items', [])) for g in s.get('groups', []))
 
 found = {}

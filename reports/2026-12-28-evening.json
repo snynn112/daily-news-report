@@ -1,1215 +1,1180 @@
 {
-  "date": "2026-12-28",
-  "edition": "evening",
-  "title": "2026. 12. 28. Daily News Report · Evening",
-  "since": "2026-12-28T06:23:08+09:00",
-  "generatedAt": "2026-12-28T16:49:50+09:00",
-  "status": "partial",
-  "counts": {
-    "items": 48,
-    "emptyGroups": 17
-  },
-  "notes": [],
-  "sections": [
+ "date": "2026-12-28",
+ "edition": "evening",
+ "title": "2026. 12. 28. Daily News Report · Evening",
+ "since": "2026-12-28T06:23:08+09:00",
+ "generatedAt": "2026-12-28T16:49:50+09:00",
+ "status": "partial",
+ "counts": {
+  "items": 48,
+  "emptyGroups": 17
+ },
+ "notes": [],
+ "sections": [
+  {
+   "id": "headline",
+   "part": "1. 헤드라인",
+   "name": "헤드라인",
+   "groups": [
     {
-      "id": "headline",
-      "part": "1. 헤드라인",
-      "name": "헤드라인",
-      "groups": [
+     "name": "오늘의 헤드라인",
+     "items": [
+      {
+       "title_ko": "트럼프, 칩 수출통제법 '서명 안 한다'…의회 통과 법안 그대로 두겠다며 입장 번복",
+       "title_orig": "Trump says he won't sign AI chip export bill, cites damage to farmers, China ties",
+       "summary": "트럼프 대통령이 27일(현지) 의회를 만장일치로 통과한 '2026 수출통제현대화법'에 서명하지 않겠다며, 법안이 불필요하고 미중 관계와 미국 농가에 해롭다고 소셜미디어에 밝혔다. 다만 거부권은 쓰지 않고 법안이 그대로 진행되게 두겠다는 입장이라, 서명 없이 발효 수순을 밟을 것으로 전해졌다. 24일 NBC 인터뷰에서는 법안에 문제가 많다면서도 거부하지는 않겠다고 했고, 중국 외교부는 25일 법이 발효되면 반드시 맞대응하겠다고 경고한 바 있다.",
+       "published": "2026-12-27",
+       "event_date": "2026-12-27",
+       "links": [
         {
-          "name": "오늘의 헤드라인",
-          "items": [
-            {
-              "title_ko": "트럼프, 칩 수출통제법 '서명 안 한다'…의회 통과 법안 그대로 두겠다며 입장 번복",
-              "title_orig": "Trump says he won't sign AI chip export bill, cites damage to farmers, China ties",
-              "summary": "트럼프 대통령이 27일(현지) 의회를 만장일치로 통과한 '2026 수출통제현대화법'에 서명하지 않겠다며, 법안이 불필요하고 미중 관계와 미국 농가에 해롭다고 소셜미디어에 밝혔다. 다만 거부권은 쓰지 않고 법안이 그대로 진행되게 두겠다는 입장이라, 서명 없이 발효 수순을 밟을 것으로 전해졌다. 24일 NBC 인터뷰에서는 법안에 문제가 많다면서도 거부하지는 않겠다고 했고, 중국 외교부는 25일 법이 발효되면 반드시 맞대응하겠다고 경고한 바 있다.",
-              "published": "2026-12-27",
-              "event_date": "2026-12-27",
-              "links": [
-                {
-                  "outlet": "Fox Business",
-                  "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties",
-                  "title": "Trump says he won't sign AI chip export bill, cites damage to farmers, China ties"
-                },
-                {
-                  "outlet": "澎湃新闻",
-                  "url": "https://www.thepaper.cn/newsDetail_forward_34799876",
-                  "title": "特朗普改口：我不会签署芯片限制法案"
-                }
-              ]
-            },
-            {
-              "title_ko": "코스피 2.05% 하락한 5,139.09 마감…칩 수출통제법 서명 거부에 반도체 대형주 급락",
-              "title_orig": "코스피, 반도체 하락에 5140선 아래로…2%대 하락 마감[fn마감시황]",
-              "summary": "아침 이후 28일 장이 마감해, 코스피는 전 거래일보다 107.34포인트(2.05%) 내린 5,139.09, 코스닥은 0.06% 오른 737.70으로 끝났다. 트럼프 대통령이 대중국 반도체 수출통제 법안에 서명하지 않으면서도 거부권은 쓰지 않겠다고 해 법안이 자동으로 효력을 갖게 될 가능성이 커졌고, 삼성전자는 2.72%, SK하이닉스는 3.74% 하락했다. 원/달러 환율 주간 종가는 1,335.8원이었다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "figure": "코스피 5,139.09(-2.05%), 코스닥 737.70(+0.06%)",
-              "source": "한국거래소",
-              "links": [
-                {
-                  "outlet": "파이낸셜뉴스",
-                  "url": "https://www.fnnews.com/news/202612281553229969",
-                  "title": "코스피, 반도체 하락에 5140선 아래로…2%대 하락 마감[fn마감시황]"
-                },
-                {
-                  "outlet": "뉴스1",
-                  "url": "https://www.news1.kr/finance/market-exr/6400482",
-                  "title": "코스피, 2.05% 하락한 5139.09 마감…코스닥 0.06%↑(2보)"
-                }
-              ],
-              "update": true
-            },
-            {
-              "title_ko": "미국 부통령·재무장관, 이란에 '중재자 없는 직접 협상' 서한…이란은 공식 답 없어",
-              "title_orig": "Trump Sends Urgent Message to Tehran: Direct Talks or Risk Escalation",
-              "summary": "악시오스 보도에 따르면 밴스 부통령과 베선트 재무장관이 12월 5일자 비공개 서한으로 이란에 중재자 없이 직접 협상하자고 제안했고, 충돌 확대를 막으려면 며칠 안에 접촉이 필요하다는 취지를 담았다. 이란 고위 관리는 서한을 받았다고 로이터에 확인했지만 공식 답변은 아직 내놓지 않았고, 제재 해제·해상 봉쇄 중단·동결자산 해제 등을 먼저 요구하고 있다. 백악관은 공개 논평을 하지 않았으며 서한 전문은 독립적으로 확인되지 않았다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-05",
-              "links": [
-                {
-                  "outlet": "Gulf News",
-                  "url": "https://gulfnews.com/world/mena/trump-sends-tehran-secret-urgent-message-report-1.500797734",
-                  "title": "Trump Sends Urgent Message to Tehran: Direct Talks or Risk Escalation"
-                }
-              ]
-            },
-            {
-              "title_ko": "세르비아 대선, 학생 운동 지지 사이치치 약 85%로 압승…투표율 33%대",
-              "title_orig": "Student movement-backed Radomir Saicic wins Serbian presidency, vows to be president for all",
-              "summary": "앞서 투표가 시작됐던 세르비아 대선에서 선거관리위원회 잠정 집계(개표율 98.5%) 기준 학생 운동이 지지한 라도미르 사이치치 후보가 84.75%로 당선권에 올랐다. 사회당의 이비차 다치치는 8.5%, 사업가 보골류프 카리치는 4.19%였고 시민단체 CRTA는 투표율을 33.2%로 추정해 10월 총선 때보다 크게 낮았다. 부치치 대통령의 진보당은 후보를 내지 않았고 공식 확정 결과는 아직 나오지 않았다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-27",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "Euronews",
-                  "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
-                  "title": "Student movement-backed Radomir Saicic wins Serbian presidency, vows to be president for all"
-                }
-              ]
-            },
-            {
-              "title_ko": "세키 문부과학상, 정치자금 파티 문제로 사임…후임에 다카이치 에미코 전 후생노동부대신",
-              "title_orig": "関文科相が辞任、後任に高階恵美子氏 パーティー問題、高市政権２人目",
-              "summary": "세키 요시히로 문부과학상이 28일 정치자금 파티를 둘러싼 의혹의 책임을 지고 사표를 냈고, 후임에는 자민당 다카이치 에미코 전 후생노동부대신이 기용되는 것으로 전해졌다. 다카이치 내각에서 각료가 물러나는 것은 두 번째다. 본인은 위법은 없다면서도 국회 심의에 지장을 줄 수 있다는 점을 사임 이유로 들었다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "links": [
-                {
-                  "outlet": "Jiji Press",
-                  "url": "https://www.nippon.com/en/articles/-/59609",
-                  "title": "Embattled Japanese Education Minister Seki Resigns"
-                }
-              ]
-            },
-            {
-              "title_ko": "전인대 상무위 제26차 회의서 인공지능법 초안 첫 심의 착수…6장 81조 규모",
-              "title_orig": "人工智能法草案提请全国人大常委会会议初次审议",
-              "summary": "아침 보도에서 예고됐던 전인대 상무위 회의가 28일 열려 인공지능법 초안이 첫 심의 안건으로 올랐다. 초안은 6장 81조로, 발전과 안전의 균형을 원칙으로 국가 AI 조정 메커니즘과 전 주기 안전 위험 방지 체계를 두고 분급·분류 감독, 윤리 준칙, 핵심 AI에 대한 특별 규정을 담았다. 국제 규칙 형성 참여와 안전 의무 위반에 대한 법적 책임도 명시했으며, 회의는 31일까지 이어진다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "新华网",
-                  "url": "https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
-                  "title": "人大常委会丨人工智能法草案提请全国人大常委会会议初次审议"
-                },
-                {
-                  "outlet": "每日经济新闻",
-                  "url": "https://www.nbd.com.cn/articles/2026-12-28/4688813.html",
-                  "title": "人工智能法草案提请全国人大常委会会议初次审议"
-                }
-              ]
-            },
-            {
-              "title_ko": "수단 요청으로 유엔 안보리 긴급회의…수단-에티오피아 국경 긴장 서로 책임 공방",
-              "title_orig": "U.N. Security Council to meet on Sudan border crisis as Khartoum and Addis Ababa trade blame",
-              "summary": "아침 보도 이후 수단의 요청으로 유엔 안보리가 28일(뉴욕 기준) 수단-에티오피아 국경 충돌에 관한 긴급회의를 열고 구테흐스 사무총장의 브리핑을 듣기로 한 것으로 전해졌다. 수단 유엔대사는 에티오피아 드론의 영공 침범과 메텍마 인근 병력 증강을 주장하며 유엔헌장 51조상 자위권을 유보한다고 서한에서 밝혔고, 수단군은 12월 25~26일 갈라바트 국경 인근 공격을 막아냈다며 검문소를 무기한 폐쇄했다. 에티오피아는 12월 22일 서한에서 이런 주장을 '고의적 왜곡'이라고 반박했다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "Sudan Tribune",
-                  "url": "https://sudantribune.com/article/322825",
-                  "title": "U.N. Security Council to meet on Sudan border crisis as Khartoum and Addis Ababa trade blame"
-                }
-              ]
-            },
-            {
-              "title_ko": "조희대 대법원장 탄핵심판 29일 첫 준비기일…국회 측 증인 32명 신청, 대법원장 측은 각하 주장",
-              "title_orig": "'曺 탄핵심판' 첫 변론준비기일 쟁점은…본안 전 각하·법관 증인 채택",
-              "summary": "Morning 보도 이후 나온 보도에 따르면 29일 오후 3시 헌법재판소에서 열리는 첫 준비기일에는 수명재판관 2명만 참석하고 조 대법원장은 출석하지 않는다. 국회 측은 전·현직 법관 26명과 현직 대법관 6명 등 증인 32명을 신청했지만, 대법원장 측은 소추권 남용을 이유로 본안 전 각하를 주장하며 증인 신문도 불필요하다는 입장이다. 국회 측은 주 2~3회 변론으로 2월 안에 마치고 3월 선고를 요구할 전망이다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-29",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "파이낸셜뉴스",
-                  "url": "https://www.fnnews.com/news/202612281124183062",
-                  "title": "'曺 탄핵심판' 첫 변론준비기일 쟁점은…본안 전 각하·법관 증인 채택"
-                }
-              ]
-            }
-          ],
-          "note": ""
+         "outlet": "Fox Business",
+         "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties",
+         "title": "Trump says he won't sign AI chip export bill, cites damage to farmers, China ties"
+        },
+        {
+         "outlet": "澎湃新闻",
+         "url": "https://www.thepaper.cn/newsDetail_forward_34799876",
+         "title": "特朗普改口：我不会签署芯片限制法案"
         }
-      ],
-      "note": ""
-    },
-    {
-      "id": "asia-pacific",
-      "part": "2. 권역별 뉴스",
-      "name": "1) 아시아-태평양",
-      "groups": [
+       ]
+      },
+      {
+       "title_ko": "코스피 2.05% 하락한 5,139.09 마감…칩 수출통제법 서명 거부에 반도체 대형주 급락",
+       "title_orig": "코스피, 반도체 하락에 5140선 아래로…2%대 하락 마감[fn마감시황]",
+       "summary": "아침 이후 28일 장이 마감해, 코스피는 전 거래일보다 107.34포인트(2.05%) 내린 5,139.09, 코스닥은 0.06% 오른 737.70으로 끝났다. 트럼프 대통령이 대중국 반도체 수출통제 법안에 서명하지 않으면서도 거부권은 쓰지 않겠다고 해 법안이 자동으로 효력을 갖게 될 가능성이 커졌고, 삼성전자는 2.72%, SK하이닉스는 3.74% 하락했다. 원/달러 환율 주간 종가는 1,335.8원이었다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "figure": "코스피 5,139.09(-2.05%), 코스닥 737.70(+0.06%)",
+       "source": "한국거래소",
+       "links": [
         {
-          "name": "정치 및 외교",
-          "items": [
-            {
-              "title_ko": "세키 문부과학상, 정치자금 파티 문제로 사임…후임에 다카이치 에미코 전 후생노동부대신",
-              "title_orig": "関文科相が辞任、後任に高階恵美子氏 パーティー問題、高市政権２人目",
-              "summary": "세키 요시히로 문부과학상이 28일 정치자금 파티를 둘러싼 의혹의 책임을 지고 사표를 냈고, 후임에는 자민당 다카이치 에미코 전 후생노동부대신이 기용되는 것으로 전해졌다. 다카이치 내각에서 각료가 물러나는 것은 두 번째다. 본인은 위법은 없다면서도 국회 심의에 지장을 줄 수 있다는 점을 사임 이유로 들었다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "links": [
-                {
-                  "outlet": "Jiji Press",
-                  "url": "https://www.nippon.com/en/articles/-/59609",
-                  "title": "Embattled Japanese Education Minister Seki Resigns"
-                }
-              ]
-            },
-            {
-              "title_ko": "조희대 대법원장 탄핵심판 29일 첫 준비기일…국회 측 증인 32명 신청, 대법원장 측은 각하 주장",
-              "title_orig": "'曺 탄핵심판' 첫 변론준비기일 쟁점은…본안 전 각하·법관 증인 채택",
-              "summary": "Morning 보도 이후 나온 보도에 따르면 29일 오후 3시 헌법재판소에서 열리는 첫 준비기일에는 수명재판관 2명만 참석하고 조 대법원장은 출석하지 않는다. 국회 측은 전·현직 법관 26명과 현직 대법관 6명 등 증인 32명을 신청했지만, 대법원장 측은 소추권 남용을 이유로 본안 전 각하를 주장하며 증인 신문도 불필요하다는 입장이다. 국회 측은 주 2~3회 변론으로 2월 안에 마치고 3월 선고를 요구할 전망이다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-29",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "파이낸셜뉴스",
-                  "url": "https://www.fnnews.com/news/202612281124183062",
-                  "title": "'曺 탄핵심판' 첫 변론준비기일 쟁점은…본안 전 각하·법관 증인 채택"
-                }
-              ]
-            },
-            {
-              "title_ko": "올해 마지막 본회의 앞두고 일몰법 시한 사흘 남아…국민의힘 전면 필리버스터 vs 민주당 8건 처리 추진",
-              "title_orig": "일몰법 시한 사흘앞...여야 대치 속 막판 변수는",
-              "summary": "국민의힘은 조 대법원장 탄핵소추안을 철회하지 않으면 모든 법안에 필리버스터를 하겠다는 입장이며 28일 오후 의원총회에서 대상 조정 여부를 논의한다. 더불어민주당은 29일 본회의에서 청년고용촉진특별법·예금자보호법 등 일몰법안 8건 처리를 추진하고 있다. 전면 필리버스터가 이어지면 연내 처리 가능한 법안은 1~2건에 그쳐 나머지는 시한 만료로 효력을 잃게 된다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "links": [
-                {
-                  "outlet": "아시아경제",
-                  "url": "https://view.asiae.co.kr/article/2026122810322029583",
-                  "title": "일몰법 시한 사흘앞...여야 대치 속 막판 변수는"
-                }
-              ]
-            },
-            {
-              "title_ko": "이재명 대통령 \"독재 비난 전에 불법계엄부터 반성하라\"…공공기관 이전 발언 두고 여야 공방",
-              "title_orig": "李대통령 \"국민의힘, 독재 말하기 전 불법계엄 반성해야\"",
-              "summary": "이 대통령은 28일 X(옛 트위터)에 정당하고 합리적인 국정 수행을 독재라고 비난하기 전에 불법 계엄부터 반성하라는 글을 올렸다. 전날 공공기관 지방 이전을 강조하며 한 발언을 국민의힘이 독재 선언이라고 비판한 데 대한 반박이다. 개혁신당도 대통령의 권력관을 비판했고, 국민의힘은 본질을 외면한 물타기라고 맞섰다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "links": [
-                {
-                  "outlet": "쿠키뉴스",
-                  "url": "https://www.kukinews.com/article/view/kuk202612280008",
-                  "title": "李대통령 \"국민의힘, 독재 말하기 전 불법계엄 반성해야\""
-                }
-              ]
-            },
-            {
-              "title_ko": "리얼미터 이 대통령 지지율 31.6%로 5주 만에 반등…국민의힘 45.7%, 민주당 31.7%",
-              "title_orig": "李 대통령 지지율 31.6%, 5주 만 상승…민주 31.7%·국힘 45.7% [리얼미터]",
-              "summary": "리얼미터의 12월 4주차 조사(아시아경제 의뢰)에서 이 대통령 국정 긍정평가는 31.6%로 전주보다 2.3%포인트 올랐고 부정평가는 66.5%였다. 4주 연속 하락하던 흐름이 멈춘 것으로, 직전 주 29.3%는 취임 후 처음 20%대였다. 정당 지지도는 국민의힘 45.7%, 민주당 31.7%로 격차가 14.0%포인트이며 7주 연속 오차범위 밖이다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-24",
-              "links": [
-                {
-                  "outlet": "이투데이",
-                  "url": "https://www.etoday.co.kr/news/view/2665686",
-                  "title": "李 대통령 지지율 31.6%, 5주 만 상승…민주 31.7%·국힘 45.7% [리얼미터]"
-                }
-              ]
-            }
-          ],
-          "note": ""
+         "outlet": "파이낸셜뉴스",
+         "url": "https://www.fnnews.com/news/202612281553229969",
+         "title": "코스피, 반도체 하락에 5140선 아래로…2%대 하락 마감[fn마감시황]"
         },
         {
-          "name": "경제",
-          "items": [
-            {
-              "title_ko": "코스피 오후 장중 1%대 하락 5,150선…트럼프 칩 수출통제법 서명 거부에 반도체 대형주 약세",
-              "title_orig": "코스피, 반도체 투심 위축에 1.7% 하락…기관 1조원대 순매수[fn오후시황]",
-              "summary": "코스피는 28일 오후 2시께 전 거래일보다 1.7% 가까이 내린 5,158선에서 거래됐고 코스닥은 0.2%대 하락했다. 트럼프 미국 대통령이 대중 반도체 수출통제법에 서명하지 않겠다고 밝히면서 SK하이닉스가 3%대 약세를 보인 반면 삼성전자는 올랐고, 연말 배당 막차일과 대주주 양도세 회피 매물도 수급 부담으로 겹쳤다. 한국 기업이 소유·운영하는 제조시설은 장비 통제 대상에서 제외돼 삼성전자·SK하이닉스의 직접 영향은 일부 피할 것이라는 분석이 나왔다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "links": [
-                {
-                  "outlet": "파이낸셜뉴스",
-                  "url": "https://www.fnnews.com/news/202612281413251577",
-                  "title": "코스피, 반도체 투심 위축에 1.7% 하락…기관 1조원대 순매수[fn오후시황]"
-                },
-                {
-                  "outlet": "딜사이트",
-                  "url": "https://dealsite.co.kr/articles/175387",
-                  "title": "트럼프, 반도체 규제법 서명 거부…삼전닉스 안도, 장비업체 긴장"
-                }
-              ]
-            },
-            {
-              "title_ko": "미쓰이스미토모FG, 인도 예스뱅크 지분 60% 이상으로 확대 추진…총투자 1조 엔 넘을 듯",
-              "title_orig": "三井住友FG、インド大手銀買収へ 総額１兆円超、出資比率６割台に",
-              "summary": "미쓰이스미토모파이낸셜그룹이 인도 대형 은행 예스뱅크에 대한 출자 비율을 현재 24.9%에서 60% 이상으로 끌어올려 경영권을 확보할 계획이라고 지지통신이 관계자를 인용해 전했다. 2025년 9월 20% 취득 이후 투자액은 약 3000억 엔이며, 총투자액은 1조 엔을 넘을 전망이다. 확정 발표가 아니라 계획 보도다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "links": [
-                {
-                  "outlet": "Jiji Press",
-                  "url": "https://www.nippon.com/en/articles/-/59607",
-                  "title": "Sumitomo Mitsui to Acquire Major Indian Bank"
-                }
-              ]
-            },
-            {
-              "title_ko": "정부, 중소 조선사 지원책 발표…수출용 선수금환급보증 내년 1조 원 이상으로 확대",
-              "title_orig": "\"중소 조선사 살리자\"…정부, 일감 늘리고 수출보증 1조 지원",
-              "summary": "산업통상부와 해양수산부가 28일 부산에서 열린 조선·해운 상생발전 전략협의회에서 중소 조선소 일감 확대 방안을 내놨다. 무역보험공사의 선수금환급보증 특례보증은 올해 7,356억 원에서 내년 1조 원 이상으로 늘리고, 중소 해운사가 국내 중소 조선소에 발주하면 대출금리를 최대 0.2%포인트 낮춘다. 해외시장 진출에 1,030억 원, 완전자율운항선박 연구개발에 2032년까지 4,640억 원도 투입한다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "links": [
-                {
-                  "outlet": "뉴스핌",
-                  "url": "https://newspim.com/news/view/20261228000305",
-                  "title": "\"중소 조선사 살리자\"…정부, 일감 늘리고 수출보증 1조 지원"
-                }
-              ]
-            },
-            {
-              "title_ko": "호주 188년 역사 백화점 데이비드존스, 법정관리 후 매장 폐쇄 시작…38개 중 23곳 문 닫는다",
-              "title_orig": "David Jones closes several stores for the last time after entering administration",
-              "summary": "호주 백화점 데이비드존스가 28일 일부 매장의 마지막 영업을 마쳤다. 임대주와의 협상이 결렬돼 11월 법정관리에 들어간 뒤 38개 점포 중 23곳이 폐쇄 대상이 됐고, 관재인은 매각처를 찾고 있다. 앞서 19개점 폐쇄로 1,500명 이상이 일자리를 잃었으며 추가 4곳 폐쇄로 약 500명이 영향을 받는다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "links": [
-                {
-                  "outlet": "ABC News (Australia)",
-                  "url": "https://www.abc.net.au/news/2026-12-28/david-jones-closes-stores-for-the-last-time/107540098",
-                  "title": "David Jones closes several stores for the last time after entering administration"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "사회 및 문화",
-          "items": [
-            {
-              "title_ko": "일본 법무성, 사가미하라 장애인시설 살상 사건 우에마쓰 사토시 등 사형수 2명 사형 집행",
-              "title_orig": "相模原殺傷事件の植松聖死刑囚ら2人 死刑執行",
-              "summary": "일본 법무성은 28일 아침 사형수 2명의 형을 집행했다. 2016년 7월 가나가와현 사가미하라의 장애인 시설에서 입소자 19명을 살해하고 26명에게 부상을 입힌 우에마쓰 사토시 사형수가 포함됐으며, 다른 한 명은 히로시마 강도살인 사건의 사형수로 알려졌다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "links": [
-                {
-                  "outlet": "NHK",
-                  "url": "https://news.web.nhk/newsweb/na/nd-20261228de98740",
-                  "title": "相模原殺傷事件の植松聖死刑囚ら2人 死刑執行"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "사건사고",
-          "items": [
-            {
-              "title_ko": "홋카이도 이와나이초 화재, 가족 5명 연락 두절 속 수색 계속…사망자는 4명 그대로",
-              "title_orig": "岩内町 家族5人不明の火事 現場で逃げ遅れた人の捜索続く",
-              "summary": "Morning 보도 이후에도 경찰과 소방이 28일 아침부터 수색을 재개했지만 연락이 끊긴 가족 5명 가운데 다섯 번째 사람은 아직 확인되지 않았고 발견된 시신은 4구 그대로다. 상점가 6개 동이 불탔고 신문판매점 겸 주택에는 6명이 살고 있었다. 눈 제거 작업과 연기로 수색이 어렵다는 현장 소식도 전해진다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-27",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "NHK",
-                  "url": "https://news.web.nhk/newsweb/na/nd-20261228de98841",
-                  "title": "岩内町 家族5人不明の火事 現場で逃げ遅れた人の捜索続く"
-                }
-              ]
-            },
-            {
-              "title_ko": "전남 장흥 성탄절 화재 세 남매 발인…1차 부검 \"질식사 추정\", 발화 지점은 특정 못 해",
-              "title_orig": "성탄절 화재로 숨진 세 남매···눈물 속 마지막 배웅",
-              "summary": "Morning 보도 이후 28일 오전 숨진 세 남매의 발인이 치러졌다. 27일 국립과학수사연구원 1차 부검 소견은 유독가스 흡입에 따른 질식사 추정이며, 합동감식에서는 최초 발화 지점을 특정하지 못해 경찰이 시료를 정밀 감정할 방침이다. 아이들이 만 15세 미만이라 시·군민안전보험 사망보험금 대상에서 빠져 자치단체가 별도 지원을 찾고 있다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-25",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "서울신문",
-                  "url": "https://www.seoul.co.kr/news/society/2026/12/28/20261228500110",
-                  "title": "성탄절 화재로 숨진 세 남매···눈물 속 마지막 배웅"
-                }
-              ]
-            },
-            {
-              "title_ko": "오사카 사카이시 공동주택 화재로 1명 사망…교토에서도 화재 잇따라",
-              "title_orig": "大阪 堺と京都で火事相次ぐ 堺では1人が遺体で見つかる",
-              "summary": "28일 아침 오사카부 사카이시의 공동주택 2층에서 불이 나 70대 어머니와 50대 아들이 살던 방에서 1명이 숨진 채 발견됐다. 경찰은 어머니가 미처 대피하지 못한 것으로 보고 있다. 교토에서도 같은 날 화재가 났다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "links": [
-                {
-                  "outlet": "NHK",
-                  "url": "https://news.web.nhk/newsweb/na/nd-20261228de98853",
-                  "title": "大阪 堺と京都で火事相次ぐ 堺では1人が遺体で見つかる"
-                }
-              ]
-            },
-            {
-              "title_ko": "아오모리현 하치노헤시·난부초 주택 화재 2건에서 각 1명 사망",
-              "title_orig": "青森県で火災相次ぐ 八戸市と南部町であわせて2人死亡",
-              "summary": "27일 저녁 이후 아오모리현 하치노헤시와 난부초에서 주택 화재가 잇따라 전소한 집터에서 각각 1명이 숨진 채 발견됐다. 하치노헤시 시로가네초 화재는 27일 오후 6시께 신고됐다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-27",
-              "links": [
-                {
-                  "outlet": "NHK",
-                  "url": "https://news.web.nhk/newsweb/na/nd-20261228de98719",
-                  "title": "青森県で火災相次ぐ 八戸市と南部町であわせて2人死亡"
-                }
-              ]
-            }
-          ],
-          "note": ""
+         "outlet": "뉴스1",
+         "url": "https://www.news1.kr/finance/market-exr/6400482",
+         "title": "코스피, 2.05% 하락한 5139.09 마감…코스닥 0.06%↑(2보)"
         }
-      ],
-      "note": ""
-    },
-    {
-      "id": "china",
-      "part": "2. 권역별 뉴스",
-      "name": "2) 중국",
-      "groups": [
+       ],
+       "update": true
+      },
+      {
+       "title_ko": "미국 부통령·재무장관, 이란에 '중재자 없는 직접 협상' 서한…이란은 공식 답 없어",
+       "title_orig": "Trump Sends Urgent Message to Tehran: Direct Talks or Risk Escalation",
+       "summary": "악시오스 보도에 따르면 밴스 부통령과 베선트 재무장관이 12월 5일자 비공개 서한으로 이란에 중재자 없이 직접 협상하자고 제안했고, 충돌 확대를 막으려면 며칠 안에 접촉이 필요하다는 취지를 담았다. 이란 고위 관리는 서한을 받았다고 로이터에 확인했지만 공식 답변은 아직 내놓지 않았고, 제재 해제·해상 봉쇄 중단·동결자산 해제 등을 먼저 요구하고 있다. 백악관은 공개 논평을 하지 않았으며 서한 전문은 독립적으로 확인되지 않았다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-05",
+       "links": [
         {
-          "name": "정치 및 외교",
-          "items": [
-            {
-              "title_ko": "전인대 상무위 제26차 회의서 인공지능법 초안 첫 심의 착수…6장 81조 규모",
-              "title_orig": "人工智能法草案提请全国人大常委会会议初次审议",
-              "summary": "아침 보도에서 예고됐던 전인대 상무위 회의가 28일 열려 인공지능법 초안이 첫 심의 안건으로 올랐다. 초안은 6장 81조로, 발전과 안전의 균형을 원칙으로 국가 AI 조정 메커니즘과 전 주기 안전 위험 방지 체계를 두고 분급·분류 감독, 윤리 준칙, 핵심 AI에 대한 특별 규정을 담았다. 국제 규칙 형성 참여와 안전 의무 위반에 대한 법적 책임도 명시했으며, 회의는 31일까지 이어진다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "新华网",
-                  "url": "https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
-                  "title": "人大常委会丨人工智能法草案提请全国人大常委会会议初次审议"
-                },
-                {
-                  "outlet": "每日经济新闻",
-                  "url": "https://www.nbd.com.cn/articles/2026-12-28/4688813.html",
-                  "title": "人工智能法草案提请全国人大常委会会议初次审议"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "경제",
-          "items": [
-            {
-              "title_ko": "A股 28일 오전장 소폭 약세…상하이종합 3,554선, 광섬유·공작기계·희토류 강세",
-              "title_orig": "午评：主要股指震荡整理 光纤、工业母机板块涨幅靠前",
-              "summary": "28일 오전장 마감 기준 상하이종합지수는 3,554.36(-0.10%), 선전성분지수는 10,292.25(-0.17%)로 약보합이었고 촹예반지수는 2,199.78로 0.48% 올랐다. 상하이 거래대금은 약 3,470억 위안, 선전은 약 4,197억 위안이며 광섬유·공작기계·희토류가 앞섰고 귀금속·호텔외식은 부진했다. 증권사 중신증권은 공신부가 희토류 행정처벌 기준을 세분화했고 11월 희토류 영구자석 수출이 전월보다 6.9% 늘었다는 점을 희토류 강세 배경으로 꼽았다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "figure": "상하이종합 3,554.36 (-0.10%, 2026-12-28 오전장 마감)",
-              "source": "新华财经",
-              "links": [
-                {
-                  "outlet": "21经济网",
-                  "url": "https://www.21jingji.com/article/20261228/herald/d00560e810091332117af4f2844e564a.html",
-                  "title": "午评：主要股指震荡整理 光纤、工业母机板块涨幅靠前"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "사회 및 문화",
-          "items": [],
-          "note": ""
-        },
-        {
-          "name": "사건사고",
-          "items": [],
-          "note": ""
+         "outlet": "Gulf News",
+         "url": "https://gulfnews.com/world/mena/trump-sends-tehran-secret-urgent-message-report-1.500797734",
+         "title": "Trump Sends Urgent Message to Tehran: Direct Talks or Risk Escalation"
         }
-      ],
-      "note": ""
-    },
-    {
-      "id": "usa",
-      "part": "2. 권역별 뉴스",
-      "name": "3) 미국",
-      "groups": [
+       ]
+      },
+      {
+       "title_ko": "세르비아 대선, 학생 운동 지지 사이치치 약 85%로 압승…투표율 33%대",
+       "title_orig": "Student movement-backed Radomir Saicic wins Serbian presidency, vows to be president for all",
+       "summary": "앞서 투표가 시작됐던 세르비아 대선에서 선거관리위원회 잠정 집계(개표율 98.5%) 기준 학생 운동이 지지한 라도미르 사이치치 후보가 84.75%로 당선권에 올랐다. 사회당의 이비차 다치치는 8.5%, 사업가 보골류프 카리치는 4.19%였고 시민단체 CRTA는 투표율을 33.2%로 추정해 10월 총선 때보다 크게 낮았다. 부치치 대통령의 진보당은 후보를 내지 않았고 공식 확정 결과는 아직 나오지 않았다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-27",
+       "update": true,
+       "links": [
         {
-          "name": "정치 및 외교",
-          "items": [
-            {
-              "title_ko": "트럼프, 칩 수출통제법 '서명 안 한다'…의회 통과 법안 그대로 두겠다며 입장 번복",
-              "title_orig": "Trump says he won't sign AI chip export bill, cites damage to farmers, China ties",
-              "summary": "트럼프 대통령이 27일(현지) 의회를 만장일치로 통과한 '2026 수출통제현대화법'에 서명하지 않겠다며, 법안이 불필요하고 미중 관계와 미국 농가에 해롭다고 소셜미디어에 밝혔다. 다만 거부권은 쓰지 않고 법안이 그대로 진행되게 두겠다는 입장이라, 서명 없이 발효 수순을 밟을 것으로 전해졌다. 24일 NBC 인터뷰에서는 법안에 문제가 많다면서도 거부하지는 않겠다고 했고, 중국 외교부는 25일 법이 발효되면 반드시 맞대응하겠다고 경고한 바 있다.",
-              "published": "2026-12-27",
-              "event_date": "2026-12-27",
-              "links": [
-                {
-                  "outlet": "Fox Business",
-                  "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties",
-                  "title": "Trump says he won't sign AI chip export bill, cites damage to farmers, China ties"
-                },
-                {
-                  "outlet": "澎湃新闻",
-                  "url": "https://www.thepaper.cn/newsDetail_forward_34799876",
-                  "title": "特朗普改口：我不会签署芯片限制法案"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "경제",
-          "items": [],
-          "note": ""
-        },
-        {
-          "name": "사회 및 문화",
-          "items": [],
-          "note": ""
-        },
-        {
-          "name": "사건사고",
-          "items": [
-            {
-              "title_ko": "미 동북부 폭풍 재강화…전국 9만 3천 가구 정전, 뉴저지 전역 비상사태",
-              "title_orig": "US storm threat grows, 93,000 without power",
-              "summary": "아침 보도 이후 동북부 폭풍이 다시 거세지며 일요일 밤 기준 전국 약 9만 3천 가구가 정전을 겪었고, 4시간도 안 돼 3만 가구에서 불어난 수치로 버지니아가 약 5만 6천 가구로 가장 많았다. 뉴저지는 21개 카운티 전체에 비상사태를 선포하고 주 정부 사무실을 닫았으며 일부 해안에는 월요일 최대 1~2피트 침수 가능성의 홍수 경보가 내렸다. 플라이트어웨어 집계로 미국 관련 항공편 약 8,400편이 지연되고 406편이 결항했다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-27",
-              "update": true,
-              "figure": "약 93,000가구 정전 (2026-12-27 밤 기준, 원인 불문 집계)",
-              "source": "PowerOutage.us",
-              "links": [
-                {
-                  "outlet": "Gulf News",
-                  "url": "https://gulfnews.com/world/americas/us-storm-threat-grows-93000-without-power-1.500797838",
-                  "title": "US Winter Storm Causes Power Outages and Travel Chaos, 93,000 Without Electricity"
-                }
-              ]
-            }
-          ],
-          "note": ""
+         "outlet": "Euronews",
+         "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
+         "title": "Student movement-backed Radomir Saicic wins Serbian presidency, vows to be president for all"
         }
-      ],
-      "note": ""
-    },
-    {
-      "id": "eu-east",
-      "part": "2. 권역별 뉴스",
-      "name": "4) 유럽 (1) 동유럽",
-      "groups": [
+       ]
+      },
+      {
+       "title_ko": "세키 문부과학상, 정치자금 파티 문제로 사임…후임에 다카이치 에미코 전 후생노동부대신",
+       "title_orig": "関文科相が辞任、後任に高階恵美子氏 パーティー問題、高市政権２人目",
+       "summary": "세키 요시히로 문부과학상이 28일 정치자금 파티를 둘러싼 의혹의 책임을 지고 사표를 냈고, 후임에는 자민당 다카이치 에미코 전 후생노동부대신이 기용되는 것으로 전해졌다. 다카이치 내각에서 각료가 물러나는 것은 두 번째다. 본인은 위법은 없다면서도 국회 심의에 지장을 줄 수 있다는 점을 사임 이유로 들었다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "links": [
         {
-          "name": "정치 및 외교",
-          "items": [
-            {
-              "title_ko": "세르비아 대선, 학생 운동 지지 사이치치 약 85%로 압승…투표율 33%대",
-              "title_orig": "Student movement-backed Radomir Saicic wins Serbian presidency, vows to be president for all",
-              "summary": "앞서 투표가 시작됐던 세르비아 대선에서 선거관리위원회 잠정 집계(개표율 98.5%) 기준 학생 운동이 지지한 라도미르 사이치치 후보가 84.75%로 당선권에 올랐다. 사회당의 이비차 다치치는 8.5%, 사업가 보골류프 카리치는 4.19%였고 시민단체 CRTA는 투표율을 33.2%로 추정해 10월 총선 때보다 크게 낮았다. 부치치 대통령의 진보당은 후보를 내지 않았고 공식 확정 결과는 아직 나오지 않았다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-27",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "Euronews",
-                  "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
-                  "title": "Student movement-backed Radomir Saicic wins Serbian presidency, vows to be president for all"
-                }
-              ]
-            },
-            {
-              "title_ko": "피초 슬로바키아 총리, 예고 없이 모스크바행…28일 푸틴과 회담설",
-              "title_orig": "Slovakia's Fico travels to Moscow on unannounced trip amid reported Putin talks",
-              "summary": "비행 추적 정보에 따르면 슬로바키아 정부 항공기가 27일 저녁 모스크바 브누코보 공항에 착륙했고, 28일 피초 총리가 푸틴 대통령과 만날 것이라는 보도가 나왔다. 성사되면 2022년 이후 다섯 번째 회담이며 러시아 매체는 가스 공급과 우크라이나 문제가 의제라고 전했다. 슬로바키아 정부와 크렘린은 27일 밤까지 방문을 공식 확인하지 않았고 야당 지도자는 방문 취소를 촉구했다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "links": [
-                {
-                  "outlet": "EUalive",
-                  "url": "https://eualive.net/slovakias-fico-travels-to-moscow-on-unannounced-trip-amid-reported-putin-talks/",
-                  "title": "Slovakia's Fico travels to Moscow on unannounced trip amid reported Putin talks"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "경제",
-          "items": [],
-          "note": ""
-        },
-        {
-          "name": "사회 및 문화",
-          "items": [],
-          "note": ""
-        },
-        {
-          "name": "사건사고",
-          "items": [],
-          "note": ""
+         "outlet": "Jiji Press",
+         "url": "https://www.nippon.com/en/articles/-/59609",
+         "title": "Embattled Japanese Education Minister Seki Resigns"
         }
-      ],
-      "note": ""
-    },
-    {
-      "id": "eu-west",
-      "part": "2. 권역별 뉴스",
-      "name": "4) 유럽 (2) 서유럽",
-      "groups": [
+       ]
+      },
+      {
+       "title_ko": "전인대 상무위 제26차 회의서 인공지능법 초안 첫 심의 착수…6장 81조 규모",
+       "title_orig": "人工智能法草案提请全国人大常委会会议初次审议",
+       "summary": "아침 보도에서 예고됐던 전인대 상무위 회의가 28일 열려 인공지능법 초안이 첫 심의 안건으로 올랐다. 초안은 6장 81조로, 발전과 안전의 균형을 원칙으로 국가 AI 조정 메커니즘과 전 주기 안전 위험 방지 체계를 두고 분급·분류 감독, 윤리 준칙, 핵심 AI에 대한 특별 규정을 담았다. 국제 규칙 형성 참여와 안전 의무 위반에 대한 법적 책임도 명시했으며, 회의는 31일까지 이어진다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "update": true,
+       "links": [
         {
-          "name": "정치 및 외교",
-          "items": [
-            {
-              "title_ko": "스페인 국왕 정당 협의 개시…페이호 \"1월 11일 주간\" 인준 표결 희망, 5개 정당은 불참",
-              "title_orig": "Felipe VI inicia la ronda de consultas con los partidos para la investidura de Núñez Feijóo",
-              "summary": "앞서 예고된 펠리페 6세 국왕의 정당 협의가 28일 오전 10시 30분(현지) 시작돼 첫날 소수 정당 6곳을 만났고, 29일에는 복스·사회노동당(PSOE)·국민당(PP) 순으로 이어진다. 페이호 국민당 대표는 1월 11일 주간에 총리 인준 표결이 열리길 바라며, 1차 표결에는 과반 176석이 필요하고 부결되면 48시간 뒤 2차 표결에서는 찬성이 반대보다 많으면 된다. 카탈루냐공화좌파(ERC) 등 5개 정당은 협의에 불참한다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "Segre",
-                  "url": "https://segre.com/es/nacional-internacional/261228/felipe-vi-inicia-ronda-consultas-partidos-investidura-nunez-feijoo_1440278.html",
-                  "title": "Felipe VI inicia la ronda de consultas con los partidos para la investidura de Núñez Feijóo"
-                }
-              ]
-            }
-          ],
-          "note": ""
+         "outlet": "新华网",
+         "url": "https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+         "title": "人大常委会丨人工智能法草案提请全国人大常委会会议初次审议"
         },
         {
-          "name": "경제",
-          "items": [],
-          "note": ""
-        },
-        {
-          "name": "사회 및 문화",
-          "items": [],
-          "note": ""
-        },
-        {
-          "name": "사건사고",
-          "items": [],
-          "note": ""
+         "outlet": "每日经济新闻",
+         "url": "https://www.nbd.com.cn/articles/2026-12-28/4688813.html",
+         "title": "人工智能法草案提请全国人大常委会会议初次审议"
         }
-      ],
-      "note": ""
-    },
-    {
-      "id": "latam",
-      "part": "2. 권역별 뉴스",
-      "name": "5) 중남미",
-      "groups": [
+       ]
+      },
+      {
+       "title_ko": "수단 요청으로 유엔 안보리 긴급회의…수단-에티오피아 국경 긴장 서로 책임 공방",
+       "title_orig": "U.N. Security Council to meet on Sudan border crisis as Khartoum and Addis Ababa trade blame",
+       "summary": "아침 보도 이후 수단의 요청으로 유엔 안보리가 28일(뉴욕 기준) 수단-에티오피아 국경 충돌에 관한 긴급회의를 열고 구테흐스 사무총장의 브리핑을 듣기로 한 것으로 전해졌다. 수단 유엔대사는 에티오피아 드론의 영공 침범과 메텍마 인근 병력 증강을 주장하며 유엔헌장 51조상 자위권을 유보한다고 서한에서 밝혔고, 수단군은 12월 25~26일 갈라바트 국경 인근 공격을 막아냈다며 검문소를 무기한 폐쇄했다. 에티오피아는 12월 22일 서한에서 이런 주장을 '고의적 왜곡'이라고 반박했다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "update": true,
+       "links": [
         {
-          "name": "정치 및 외교",
-          "items": [
-            {
-              "title_ko": "카스트 칠레 대통령 \"마포초강 오염 책임은 앵글로아메리칸\"…여론조사는 정부 대응에도 부정적",
-              "title_orig": "“El responsable tiene nombre y apellido”: Kast vuelve a apuntar contra Anglo American por crisis del Mapocho y defiende respuesta del Ejecutivo",
-              "summary": "호세 안토니오 카스트 대통령은 27일 밤 대통령궁 성명에서 로스브론세스 광산 유출로 빚어진 마포초강 오염 사태의 책임이 앵글로아메리칸에 있다고 거듭 밝히고, 광업장관이 이끄는 전문가 패널 운영과 국가방어위원회 가동, 회사 최고경영진의 칠레 체류 요구 등 대응책을 설명했다. 그는 1월 말 눈 녹은 물로 인한 위험이 지날 때까지 대응을 이어가겠다고 했다. 같은 날 공개된 카뎀 조사에서는 응답자의 92%가 앵글로아메리칸의 대응에 반대했고, 76%는 정부의 대응이 늦었다고 답했다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-27",
-              "figure": "앵글로아메리칸 대응 반대 92%, 정부 대응 늦었다 76% (카뎀, 2026년 12월 넷째 주)",
-              "source": "Cadem",
-              "links": [
-                {
-                  "outlet": "La Tercera",
-                  "url": "https://www.latercera.com/nacional/noticia/el-responsable-tiene-nombre-y-apellido-kast-vuelve-a-responsabilizar-a-anglo-american-por-crisis-del-mapocho-y-defiende-respuesta-del-ejecutivo/",
-                  "title": "“El responsable tiene nombre y apellido”: Kast vuelve a apuntar contra Anglo American por crisis del Mapocho y defiende respuesta del Ejecutivo"
-                },
-                {
-                  "outlet": "24horas",
-                  "url": "https://24horas.cl/actualidad/nacional/cadem-92-desaprueba-gestion-de-anglo-american-en-el-mapocho",
-                  "title": "Cadem: 92% desaprueba gestión de Anglo American en el Mapocho y 74% rechaza labor del Presidente Kast"
-                }
-              ]
-            },
-            {
-              "title_ko": "트럼프 \"쿠바를 해방할 기회\"…쿠바 외무 \"쿠바는 위협 아니다\" 반박",
-              "title_orig": "Trump Says Cuba Is Developing Missiles and Drones",
-              "summary": "트럼프 미국 대통령은 폭스뉴스 전화 인터뷰에서 쿠바가 드론과 미사일을 계속 개발하고 있다며 미국에 '쿠바를 해방할 기회'가 있다고 말했으나, 구체적인 군사 행동에 대해서는 언급을 피했다. 쿠바의 브루노 로드리게스 외무장관은 X에서 이를 '냉소적이고 위험하다'고 비판하며 쿠바는 평화의 나라이고 위협이 아니라고 밝혔다. AFP 분석으로는 공중급유기 최소 22대가 플로리다 기지로 옮겨졌고, 미 의회에서는 캐시디 상원의원과 제프리스 하원의원 등이 군사행동에 반대했다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-27",
-              "links": [
-                {
-                  "outlet": "The Seoul Economic Daily",
-                  "url": "https://en.sedaily.com/world/2026/12/28/trump-says-cuba-is-developing-missiles-and-drones",
-                  "title": "Trump Says Cuba Is Developing Missiles and Drones"
-                },
-                {
-                  "outlet": "CiberCuba",
-                  "url": "https://en.cibercuba.com/noticias/2026-12-28-u1-e208512-s27061-nid349305-bruno-rodriguez-afirma-cuba-representa-amenaza",
-                  "title": "Bruno Rodríguez asserts that Cuba does not pose a military threat to the U.S. following statements from Trump"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "경제",
-          "items": [],
-          "note": ""
-        },
-        {
-          "name": "사회 및 문화",
-          "items": [],
-          "note": ""
-        },
-        {
-          "name": "사건사고",
-          "items": [],
-          "note": ""
+         "outlet": "Sudan Tribune",
+         "url": "https://sudantribune.com/article/322825",
+         "title": "U.N. Security Council to meet on Sudan border crisis as Khartoum and Addis Ababa trade blame"
         }
-      ],
-      "note": ""
-    },
-    {
-      "id": "middle-east",
-      "part": "2. 권역별 뉴스",
-      "name": "6) 중동",
-      "groups": [
+       ]
+      },
+      {
+       "title_ko": "조희대 대법원장 탄핵심판 29일 첫 준비기일…국회 측 증인 32명 신청, 대법원장 측은 각하 주장",
+       "title_orig": "'曺 탄핵심판' 첫 변론준비기일 쟁점은…본안 전 각하·법관 증인 채택",
+       "summary": "Morning 보도 이후 나온 보도에 따르면 29일 오후 3시 헌법재판소에서 열리는 첫 준비기일에는 수명재판관 2명만 참석하고 조 대법원장은 출석하지 않는다. 국회 측은 전·현직 법관 26명과 현직 대법관 6명 등 증인 32명을 신청했지만, 대법원장 측은 소추권 남용을 이유로 본안 전 각하를 주장하며 증인 신문도 불필요하다는 입장이다. 국회 측은 주 2~3회 변론으로 2월 안에 마치고 3월 선고를 요구할 전망이다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-29",
+       "update": true,
+       "links": [
         {
-          "name": "정치 및 외교",
-          "items": [
-            {
-              "title_ko": "미국 부통령·재무장관, 이란에 '중재자 없는 직접 협상' 서한…이란은 공식 답 없어",
-              "title_orig": "Trump Sends Urgent Message to Tehran: Direct Talks or Risk Escalation",
-              "summary": "악시오스 보도에 따르면 밴스 부통령과 베선트 재무장관이 12월 5일자 비공개 서한으로 이란에 중재자 없이 직접 협상하자고 제안했고, 충돌 확대를 막으려면 며칠 안에 접촉이 필요하다는 취지를 담았다. 이란 고위 관리는 서한을 받았다고 로이터에 확인했지만 공식 답변은 아직 내놓지 않았고, 제재 해제·해상 봉쇄 중단·동결자산 해제 등을 먼저 요구하고 있다. 백악관은 공개 논평을 하지 않았으며 서한 전문은 독립적으로 확인되지 않았다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-05",
-              "links": [
-                {
-                  "outlet": "Gulf News",
-                  "url": "https://gulfnews.com/world/mena/trump-sends-tehran-secret-urgent-message-report-1.500797734",
-                  "title": "Trump Sends Urgent Message to Tehran: Direct Talks or Risk Escalation"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "경제",
-          "items": [],
-          "note": ""
-        },
-        {
-          "name": "사회 및 문화",
-          "items": [
-            {
-              "title_ko": "이스라엘 갓셔 조사: '더 통합적인 지도자' 아이젠코트 46%, 네타냐후 30%",
-              "title_orig": "Gesher poll reveals Gadi Eisenkot seen as more unifying than Benjamin Netanyahu by Israelis",
-              "summary": "이스라엘 시민단체 게셔가 라자르 리서치에 의뢰해 12월 15~17일 성인 601명(유대인 451명, 아랍계 150명)을 조사한 '사회 긴장 지수'에서 더 통합적인 지도자로 아이젠코트 총리를 꼽은 응답이 46%, 네타냐후 총리가 30%, 미정이 24%였다. 초정통파 유대인은 51%가 네타냐후를, 아랍계는 69%가 아이젠코트를 골랐다. 유대인-아랍인 갈등을 가장 큰 사회 문제로 꼽은 비율은 아랍계가 44%로, 초정통파(17%)와 비초정통파 유대인(18%)보다 높았다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-17",
-              "figure": "아이젠코트 46% · 네타냐후 30% (게셔·라자르 리서치, 12월 15~17일, 오차 ±4.3%p)",
-              "source": "Gesher·Lazar Research",
-              "links": [
-                {
-                  "outlet": "The Jerusalem Post",
-                  "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919539",
-                  "title": "Gesher poll reveals Gadi Eisenkot seen as more unifying than Benjamin Netanyahu by Israelis"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "사건사고",
-          "items": [
-            {
-              "title_ko": "베이루트 남부 다히예서 폭발 3차례…헤즈볼라 \"신발 공장 화재\", 이스라엘군 \"공습 안 했다\"",
-              "title_orig": "Explosions in Beirut 'caused by fire at shoe factory'",
-              "summary": "28일 새벽 1시 20분쯤 베이루트 남부 교외 다히예의 하이 마디 지역에서 폭발음이 세 차례 들렸다. 헤즈볼라 계열 알마나르는 가연성 물질을 보관한 신발 공장의 화재가 원인이라고 전했고, 헤즈볼라 소속 의원은 이스라엘의 공습이 아니라고 밝혔다. 이스라엘군은 베이루트 일대를 공격하지 않았다고 했지만, 레바논 보안 소식통 2명은 로이터에 이스라엘 공습 의심 정황을 전했다. 헤즈볼라 군사 지휘관이 이스라엘 공습으로 숨진 다음 날 벌어진 일이어서 확전 우려가 커졌다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "links": [
-                {
-                  "outlet": "The National",
-                  "url": "https://www.thenationalnews.com/news/mena/2026/12/28/explosions-in-beirut-caused-by-fire-at-shoe-factory/",
-                  "title": "Explosions in Beirut 'caused by fire at shoe factory'"
-                },
-                {
-                  "outlet": "The Jerusalem Post",
-                  "url": "https://www.jpost.com/israel-news/defense-news/article-919538",
-                  "title": "IDF denies attacking Lebanon after reports of strikes on Hezbollah stronghold in Beirut"
-                }
-              ]
-            },
-            {
-              "title_ko": "사우디 주도 연합, 후티의 '사나 대통령궁 타격' 주장 부인…후티 매체는 11명 사망 주장",
-              "title_orig": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
-              "summary": "아침 보도 이후 사우디 주도 연합은 28일 후티가 주장한 사나 대통령궁 타격이 '오도'라고 부인하면서, 정당한 군사 목표를 계속 타격하겠다고 밝혔다. 후티 측은 사나 타히르 지구의 대통령궁과 발전소, 의류 창고가 공격받았다고 주장했고 후티 계열 사바통신은 창고 공습으로 7명이 다쳤다고 전했다. 후티 계열 TV는 사우디 공습으로 11명이 숨졌다고 보도했으나 독립적으로 확인되지 않았다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "The Express Tribune",
-                  "url": "https://tribune.com.pk/story/2647795/saudi-led-coalition-rejects-houthi-claims-it-targeted-presidential-palace-in-yemens-capital",
-                  "title": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports"
-                }
-              ]
-            },
-            {
-              "title_ko": "가자지구서 이스라엘군 공격으로 4명 사망…11세 소녀 포함",
-              "title_orig": "Israeli forces kill four in Gaza including girl, says civil defence",
-              "summary": "가자 민방위는 27일 이스라엘군의 총격과 드론 공격으로 11세 소녀를 포함해 4명이 숨졌다고 밝혔고, 이스라엘군은 내용을 확인 중이라고 답했다. 이스라엘군은 전날 가자시티에서 하마스 군사조직의 고위 간부를 사살했다고 발표했다. AFP 집계로는 아이젠코트 정부가 출범한 12월 10일 이후 팔레스타인인 최소 84명이, 지난해 10월 휴전 이후 최소 1,804명이 숨졌다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-27",
-              "figure": "12월 10일 이후 최소 84명, 휴전(2025년 10월) 이후 최소 1,804명 (AFP 집계)",
-              "source": "AFP",
-              "links": [
-                {
-                  "outlet": "Free Malaysia Today",
-                  "url": "https://www.freemalaysiatoday.com/category/world/2026/12/28/israeli-forces-kill-four-in-gaza-including-girl-says-civil-defence",
-                  "title": "Israeli forces kill four in Gaza including girl, says civil defence"
-                }
-              ]
-            }
-          ],
-          "note": ""
+         "outlet": "파이낸셜뉴스",
+         "url": "https://www.fnnews.com/news/202612281124183062",
+         "title": "'曺 탄핵심판' 첫 변론준비기일 쟁점은…본안 전 각하·법관 증인 채택"
         }
-      ],
-      "note": ""
-    },
-    {
-      "id": "africa",
-      "part": "2. 권역별 뉴스",
-      "name": "7) 아프리카",
-      "groups": [
-        {
-          "name": "정치 및 외교",
-          "items": [
-            {
-              "title_ko": "수단 요청으로 유엔 안보리 긴급회의…수단-에티오피아 국경 긴장 서로 책임 공방",
-              "title_orig": "U.N. Security Council to meet on Sudan border crisis as Khartoum and Addis Ababa trade blame",
-              "summary": "아침 보도 이후 수단의 요청으로 유엔 안보리가 28일(뉴욕 기준) 수단-에티오피아 국경 충돌에 관한 긴급회의를 열고 구테흐스 사무총장의 브리핑을 듣기로 한 것으로 전해졌다. 수단 유엔대사는 에티오피아 드론의 영공 침범과 메텍마 인근 병력 증강을 주장하며 유엔헌장 51조상 자위권을 유보한다고 서한에서 밝혔고, 수단군은 12월 25~26일 갈라바트 국경 인근 공격을 막아냈다며 검문소를 무기한 폐쇄했다. 에티오피아는 12월 22일 서한에서 이런 주장을 '고의적 왜곡'이라고 반박했다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "Sudan Tribune",
-                  "url": "https://sudantribune.com/article/322825",
-                  "title": "U.N. Security Council to meet on Sudan border crisis as Khartoum and Addis Ababa trade blame"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "경제",
-          "items": [],
-          "note": ""
-        },
-        {
-          "name": "사회 및 문화",
-          "items": [],
-          "note": ""
-        },
-        {
-          "name": "사건사고",
-          "items": [
-            {
-              "title_ko": "나이지리아 에보니주서 세 번째 성탄 압사…최소 12명 사망",
-              "title_orig": "Third Christmas stampede in Nigeria kills 12",
-              "summary": "아침 보도 이후 나이지리아 남동부 에보니주 오하우쿠 지역에서 지역 유력 인사를 맞으러 모인 인파가 몰려 최소 12명이 숨진 세 번째 성탄 압사 사고가 알려졌다. 경찰은 군중이 인사의 집 입구를 막아선 상태에서 사람들이 빠져나가려다 혼란이 생겼다고 밝혔고, 주지사는 경제적 지원 행사가 비극으로 끝났다고 유감을 표했다. 앞서 25일 남부에서 최소 19명, 26일 바우치주에서 최소 20명이 숨졌으며, 틴부 대통령은 앞의 두 사고에 대해서만 조사를 지시한 상태다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-26",
-              "figure": "사망 최소 12명 (경찰·주지사 발표 기준 보도)",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "Al Jazeera",
-                  "url": "https://aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12",
-                  "title": "Third Christmas stampede in Nigeria kills 12"
-                }
-              ]
-            },
-            {
-              "title_ko": "카메룬 야운데 경기장서 프랑스 래퍼 공연 앞두고 압사…최소 21명 사망",
-              "title_orig": "Stampede ahead of French rapper Tiakola's concert in Cameroon kills at least 21 people",
-              "summary": "카메룬 수도 야운데의 은고아에켈레 군 경기장에서 프랑스 래퍼 티아콜라의 공연을 앞두고 입구에 인파가 몰려 최소 21명이 숨지고 31명이 다쳤다. 정부는 입장권이 없는 관객이 많았다며 주최 측 관계자들을 체포했고, 폴 비야 대통령은 애도를 표했다. 티아콜라 측은 남은 아프리카 투어를 취소했다.",
-              "published": "2026-12-28",
-              "figure": "사망 최소 21명, 부상 31명 (카메룬 당국 잠정 집계)",
-              "source": "카메룬 정부",
-              "links": [
-                {
-                  "outlet": "The Korea Times",
-                  "url": "https://www.koreatimes.co.kr/world/20261228/stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon-kills-at-least-21-people",
-                  "title": "Stampede ahead of French rapper Tiakola's concert in Cameroon kills at least 21 people"
-                },
-                {
-                  "outlet": "CBS News",
-                  "url": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/",
-                  "title": "At least 21 dead in stampede ahead of French rapper's concert, authorities say"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        }
-      ],
-      "note": ""
-    },
-    {
-      "id": "economy",
-      "part": "3. 경제",
-      "name": "경제",
-      "dashboard": [
-        {
-          "id": "kr",
-          "name": "한국",
-          "en": "KOREA",
-          "tables": [
-            {
-              "name": "주식시장·환율",
-              "rows": [
-                {
-                  "name": "코스피",
-                  "value": "5,139.09",
-                  "change": "-2.05% (-107.34)",
-                  "period": "2026-12-28 종가",
-                  "source": "한국거래소(뉴스1 보도)",
-                  "url": "https://www.news1.kr/finance/market-exr/6400482"
-                },
-                {
-                  "name": "코스닥",
-                  "value": "737.70",
-                  "change": "+0.06% (+0.47)",
-                  "period": "2026-12-28 종가",
-                  "source": "한국거래소(뉴스1 보도)",
-                  "url": "https://www.news1.kr/finance/market-exr/6400482"
-                },
-                {
-                  "name": "원/달러 환율",
-                  "value": "1,335.8원",
-                  "change": "+1.7원 (전 거래일 대비)",
-                  "period": "2026-12-28 15:30 종가",
-                  "source": "서울경제",
-                  "url": "https://m.sedaily.com/article/20131705"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "us",
-          "name": "미국",
-          "en": "UNITED STATES",
-          "tables": [
-            {
-              "name": "주식시장",
-              "rows": [
-                {
-                  "name": "S&P 500",
-                  "value": "7,430.92",
-                  "change": "+0.71% (+52.48)",
-                  "period": "2026-12-24 종가(오후 1시 단축 마감)",
-                  "source": "로이터(N Globe 인용)",
-                  "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24"
-                },
-                {
-                  "name": "다우존스",
-                  "value": "50,539.15",
-                  "change": "+0.86% (+432.69)",
-                  "period": "2026-12-24 종가(오후 1시 단축 마감)",
-                  "source": "로이터(N Globe 인용)",
-                  "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24"
-                },
-                {
-                  "name": "나스닥 종합",
-                  "value": "25,187.15",
-                  "change": "+0.63% (+158.19)",
-                  "period": "2026-12-24 종가(오후 1시 단축 마감)",
-                  "source": "로이터(Business Recorder 게재)",
-                  "url": "https://www.brecorder.com/news/40455269/wall-street-ends-higher-on-christmas-eve-on-trade-optimism"
-                },
-                {
-                  "name": "VIX",
-                  "value": "14.83",
-                  "change": "-5.4%",
-                  "period": "2026-12-24 종가",
-                  "source": "TheStreet",
-                  "url": "https://pro.thestreet.com/stock-market-today/2026-12-24"
-                },
-                {
-                  "name": "미 국채 10년물 금리",
-                  "value": "5.03%",
-                  "change": "보합(마감 직전 기준)",
-                  "period": "2026-12-24 오후 장 후반",
-                  "source": "TheStreet",
-                  "url": "https://pro.thestreet.com/stock-market-today/2026-12-24"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "groups": [
-        {
-          "name": "헤드라인",
-          "items": [
-            {
-              "title_ko": "외환당국·국민연금, 650억달러 외환스와프 내년 말까지 1년 연장",
-              "title_orig": "외환당국, 국민연금과 650달러 한도 외환스와프 1년 연장",
-              "summary": "한국은행과 재정경제부가 28일 국민연금과 맺은 650억 달러 한도의 외환스와프를 올해 말에서 내년 말까지 1년 더 연장한다고 발표했다. 환율 변동성이 커질 때 시장 안정에 도움이 되고 국민연금의 환위험 관리에도 보탬이 된다는 설명이다. 거래 기간에는 외환보유액이 거래액만큼 줄지만 만기에 전액 돌아온다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "figure": "650억 달러 한도, 1년 연장",
-              "source": "한국은행·재정경제부",
-              "links": [
-                {
-                  "outlet": "아시아경제",
-                  "url": "https://view.asiae.co.kr/article/2026122814315633506",
-                  "title": "외환당국, 국민연금과 650달러 한도 외환스와프 1년 연장"
-                }
-              ]
-            },
-            {
-              "title_ko": "원·달러 환율 1,340원 문턱에서 밀려 1,335.8원 마감…SK하이닉스 배당 송금 수요",
-              "title_orig": "1340원 문턱서 밀린 원·달러 환율…1.7원 오른 1335.8원 [김혜란의 FX]",
-              "summary": "28일 원·달러 환율은 주간 거래 종가 1,335.8원으로 전 거래일보다 1.7원 올랐다. 장중 1,339원까지 올랐지만 1,340원에 가까워지자 수출업체의 달러 매도가 나와 상승분 일부를 내줬다. 달러 강세와 수입업체 결제 수요, 29일 지급되는 SK하이닉스 배당금을 송금하려는 외국계 은행의 달러 매수가 오름세 요인이었다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "figure": "원/달러 1,335.8원 (+1.7원, 주간 종가)",
-              "links": [
-                {
-                  "outlet": "서울경제",
-                  "url": "https://m.sedaily.com/article/20131705",
-                  "title": "1340원 문턱서 밀린 원·달러 환율…1.7원 오른 1335.8원 [김혜란의 FX]"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "한국 주식시장",
-          "items": [
-            {
-              "title_ko": "코스피 2.05% 하락한 5,139.09 마감…칩 수출통제법 서명 거부에 반도체 대형주 급락",
-              "title_orig": "코스피, 반도체 하락에 5140선 아래로…2%대 하락 마감[fn마감시황]",
-              "summary": "아침 이후 28일 장이 마감해, 코스피는 전 거래일보다 107.34포인트(2.05%) 내린 5,139.09, 코스닥은 0.06% 오른 737.70으로 끝났다. 트럼프 대통령이 대중국 반도체 수출통제 법안에 서명하지 않으면서도 거부권은 쓰지 않겠다고 해 법안이 자동으로 효력을 갖게 될 가능성이 커졌고, 삼성전자는 2.72%, SK하이닉스는 3.74% 하락했다. 원/달러 환율 주간 종가는 1,335.8원이었다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "figure": "코스피 5,139.09(-2.05%), 코스닥 737.70(+0.06%)",
-              "source": "한국거래소",
-              "links": [
-                {
-                  "outlet": "파이낸셜뉴스",
-                  "url": "https://www.fnnews.com/news/202612281553229969",
-                  "title": "코스피, 반도체 하락에 5140선 아래로…2%대 하락 마감[fn마감시황]"
-                },
-                {
-                  "outlet": "뉴스1",
-                  "url": "https://www.news1.kr/finance/market-exr/6400482",
-                  "title": "코스피, 2.05% 하락한 5139.09 마감…코스닥 0.06%↑(2보)"
-                }
-              ],
-              "update": true
-            },
-            {
-              "title_ko": "코스피, 반도체 규제 우려·연말 매물에 2% 하락…개인 2조원대 순매도",
-              "title_orig": "코스피, 반도체 규제우려·연말 매물에 2% 하락…개인 2.1조 ‘매도 폭탄’",
-              "summary": "코스피는 장중 5,125.49(-2.31%)까지 밀렸다가 5,139.09로 마감했다. 결산배당 마지막 매수일과 대주주 양도세 회피용 매도 마감일이 겹쳐 차익실현·절세 매물이 쏟아졌고, 시장은 법안 발효 뒤 중국의 보복 가능성을 주시했다. 개인이 2조 원 넘게 순매도하는 동안 기관(약 1.7조 원)과 외국인(약 5천억 원대)은 순매수했고, 셀트리온·삼성바이오로직스 같은 방어주는 올랐다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "links": [
-                {
-                  "outlet": "디지털타임스",
-                  "url": "https://www.dt.co.kr/article/12102748",
-                  "title": "코스피, 반도체 규제우려·연말 매물에 2% 하락…개인 2.1조 ‘매도 폭탄’"
-                }
-              ]
-            },
-            {
-              "title_ko": "현대차 4%대 급락…CES 앞 급등 뒤 차익실현, 4분기 실적 우려",
-              "title_orig": "[오늘의 주목주] '차익실현·4분기 실적 우려' 현대차 주가 4%대 내려, 코스피 '개인 매도'에 5130선 하락 마감",
-              "summary": "현대차는 28일 4.75% 내린 31만1,000원으로 마감해 코스피 시가총액 상위 30개 종목 중 낙폭이 가장 컸다. 12월 21일 로봇 사업 기대와 CES 2027을 앞두고 15% 넘게 급등한 데 대한 차익실현과 4분기 실적 부진 전망이 겹쳤다. 코스닥에서는 해킹 사고가 이어지며 안랩이 14.53% 급등했다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "figure": "현대차 -4.75%(31만1,000원), 안랩 +14.53%",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "비즈니스포스트",
-                  "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455439",
-                  "title": "[오늘의 주목주] '차익실현·4분기 실적 우려' 현대차 주가 4%대 내려, 코스피 '개인 매도'에 5130선 하락 마감"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "미국 주식시장",
-          "items": [],
-          "note": ""
-        },
-        {
-          "name": "주요 기업",
-          "items": [
-            {
-              "title_ko": "삼성·SK·현대차·LG, 2027년 성장 전략 중심에 AI·로봇·데이터센터",
-              "title_orig": "Samsung, SK, Hyundai and LG put AI at center of 2027 growth plans",
-              "summary": "삼성, SK, 현대차, LG 4대 그룹이 AI와 반도체, 로봇, AI 인프라를 2027년 전략의 축으로 삼고 있다. 삼성은 휴머노이드 로봇과 데이터센터 냉난방 사업을, 현대차는 아틀라스 휴머노이드의 물류 확대를 내세우고, SK는 국내 AI 데이터센터 총 15GW 구축을 목표로 한다. LG는 엔비디아·마이크로소프트가 자사 냉각·에너지·네트워크 기술의 데이터센터 활용을 검토하고 있다고 밝혔다.",
-              "published": "2026-12-28",
-              "links": [
-                {
-                  "outlet": "Korea JoongAng Daily",
-                  "url": "https://www.koreajoongangdaily.com/business/hong-kong-vegas-robotics-and-data-centers-whats-next-for-koreas-corporate-giants-in-2027/13041478",
-                  "title": "Samsung, SK, Hyundai and LG put AI at center of 2027 growth plans"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        }
-      ],
-      "note": ""
-    },
-    {
-      "id": "stocks",
-      "part": "4. 주식",
-      "name": "주식",
-      "groups": [],
-      "note": "",
-      "dashboard": [
-        {
-          "id": "core",
-          "name": "해외투자(코어)",
-          "tables": []
-        },
-        {
-          "id": "hedge",
-          "name": "해외투자(헤지 및 방어)",
-          "tables": []
-        },
-        {
-          "id": "isa",
-          "name": "국내투자(ISA)",
-          "tables": []
-        },
-        {
-          "id": "reserve",
-          "name": "국내투자(예비자금)",
-          "tables": []
-        },
-        {
-          "id": "pension",
-          "name": "국내투자(연금저축)",
-          "tables": []
-        },
-        {
-          "id": "irp",
-          "name": "국내투자(IRP)",
-          "tables": []
-        },
-        {
-          "id": "etf",
-          "name": "주요 ETF",
-          "tables": []
-        },
-        {
-          "id": "crypto",
-          "name": "가상화폐",
-          "tables": []
-        }
-      ]
-    },
-    {
-      "id": "tech",
-      "part": "5. 기술과학",
-      "name": "기술과학",
-      "groups": [
-        {
-          "name": "주요 기사",
-          "items": [
-            {
-              "title_ko": "SK하이닉스, 세계 최초 HBM4E 양산 돌입…삼성은 12단 품질 테스트 통과",
-              "title_orig": "SK hynix Starts World's First HBM4E Output; Samsung Moves to 12-Layer",
-              "summary": "SK하이닉스가 27일 8단 HBM4E 개발을 마치고 양산에 들어갔다고 밝혔다. AI 가속기 수요가 8단 제품에 몰리면서 당초 2027년 1분기였던 일정을 앞당겼고, 엔비디아 루빈 울트라에 쓰일 예정이며 전력 효율은 이전 세대보다 20% 넘게 좋아졌다. 삼성전자도 12단 HBM4E 품질 테스트를 통과하고 양산 준비를 마쳐 내년 HBM 주도권 경쟁이 본격화될 전망이다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-27",
-              "links": [
-                {
-                  "outlet": "Seoul Economic Daily",
-                  "url": "https://en.sedaily.com/society/2026/12/28/sk-hynix-starts-worlds-first-hbm4e-output-samsung-moves-to",
-                  "title": "SK hynix Starts World's First HBM4E Output; Samsung Moves to 12-Layer"
-                }
-              ]
-            },
-            {
-              "title_ko": "미국 대중 반도체 규제 강화…국내 반도체·장비·AI 업계 셈법 복잡",
-              "title_orig": "美 대중 반도체 규제 강화…국내 반도체·장비·AI 업계 셈법 복잡",
-              "summary": "트럼프 대통령의 서명 거부로 주목받는 미국 반도체 수출통제 법안이 한국 산업에 미칠 영향을 업종별로 짚었다. 삼성전자·SK하이닉스는 중국 AI 투자 위축에 따른 중국향 메모리 수요 부담이 있지만 중국 업체의 추격이 늦어지는 효과를 기대할 수 있고, 동맹국에도 같은 수준의 통제를 요구하는 조항은 대중 수출이 늘어 온 장비업체에 악재다. 중국 기업의 해외 데이터센터 이용 제한은 국내 통신·클라우드 업체의 GPU 임대 사업에도 부담이 될 수 있다는 분석이다.",
-              "published": "2026-12-28",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "서울신문",
-                  "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/28/20261228500190",
-                  "title": "美 대중 반도체 규제 강화…국내 반도체·장비·AI 업계 셈법 복잡"
-                }
-              ]
-            },
-            {
-              "title_ko": "올해 국산 신약 4개 허가…5년 만에 최다, CAR-T·방사성의약품·GLP-1 비만약 포함",
-              "title_orig": "[2026 제약바이오 결산]국산 신약 4개 탄생…5년 만에 최다",
-              "summary": "2026년 국내 기업이 허가받은 국산 신약은 4개로 5년 만에 가장 많았고 누적 45개가 됐다. 국내 첫 CAR-T 혈액암 치료제 림카토는 12월 1일부터 건강보험이 적용됐고, 한미약품의 GLP-1 계열 비만약은 허가 후 첫 출하 약 2주 만에 공급가 기준 100억 원어치 초도물량이 소진됐다. 전립선암 진단 방사성의약품과 안구건조증 치료제도 포함됐다.",
-              "published": "2026-12-28",
-              "links": [
-                {
-                  "outlet": "비즈니스워치",
-                  "url": "https://news.bizwatch.co.kr/article/healthcare/2026/12/28/0004",
-                  "title": "[2026 제약바이오 결산]국산 신약 4개 탄생…5년 만에 최다"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        }
-      ],
-      "note": ""
+       ]
+      }
+     ],
+     "note": ""
     }
-  ]
+   ],
+   "note": ""
+  },
+  {
+   "id": "asia-pacific",
+   "part": "2. 권역별 뉴스",
+   "name": "1) 아시아-태평양",
+   "groups": [
+    {
+     "name": "정치 및 외교",
+     "items": [
+      {
+       "title_ko": "세키 문부과학상, 정치자금 파티 문제로 사임…후임에 다카이치 에미코 전 후생노동부대신",
+       "title_orig": "関文科相が辞任、後任に高階恵美子氏 パーティー問題、高市政権２人目",
+       "summary": "세키 요시히로 문부과학상이 28일 정치자금 파티를 둘러싼 의혹의 책임을 지고 사표를 냈고, 후임에는 자민당 다카이치 에미코 전 후생노동부대신이 기용되는 것으로 전해졌다. 다카이치 내각에서 각료가 물러나는 것은 두 번째다. 본인은 위법은 없다면서도 국회 심의에 지장을 줄 수 있다는 점을 사임 이유로 들었다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "links": [
+        {
+         "outlet": "Jiji Press",
+         "url": "https://www.nippon.com/en/articles/-/59609",
+         "title": "Embattled Japanese Education Minister Seki Resigns"
+        }
+       ]
+      },
+      {
+       "title_ko": "조희대 대법원장 탄핵심판 29일 첫 준비기일…국회 측 증인 32명 신청, 대법원장 측은 각하 주장",
+       "title_orig": "'曺 탄핵심판' 첫 변론준비기일 쟁점은…본안 전 각하·법관 증인 채택",
+       "summary": "Morning 보도 이후 나온 보도에 따르면 29일 오후 3시 헌법재판소에서 열리는 첫 준비기일에는 수명재판관 2명만 참석하고 조 대법원장은 출석하지 않는다. 국회 측은 전·현직 법관 26명과 현직 대법관 6명 등 증인 32명을 신청했지만, 대법원장 측은 소추권 남용을 이유로 본안 전 각하를 주장하며 증인 신문도 불필요하다는 입장이다. 국회 측은 주 2~3회 변론으로 2월 안에 마치고 3월 선고를 요구할 전망이다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-29",
+       "update": true,
+       "links": [
+        {
+         "outlet": "파이낸셜뉴스",
+         "url": "https://www.fnnews.com/news/202612281124183062",
+         "title": "'曺 탄핵심판' 첫 변론준비기일 쟁점은…본안 전 각하·법관 증인 채택"
+        }
+       ]
+      },
+      {
+       "title_ko": "올해 마지막 본회의 앞두고 일몰법 시한 사흘 남아…국민의힘 전면 필리버스터 vs 민주당 8건 처리 추진",
+       "title_orig": "일몰법 시한 사흘앞...여야 대치 속 막판 변수는",
+       "summary": "국민의힘은 조 대법원장 탄핵소추안을 철회하지 않으면 모든 법안에 필리버스터를 하겠다는 입장이며 28일 오후 의원총회에서 대상 조정 여부를 논의한다. 더불어민주당은 29일 본회의에서 청년고용촉진특별법·예금자보호법 등 일몰법안 8건 처리를 추진하고 있다. 전면 필리버스터가 이어지면 연내 처리 가능한 법안은 1~2건에 그쳐 나머지는 시한 만료로 효력을 잃게 된다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "links": [
+        {
+         "outlet": "아시아경제",
+         "url": "https://view.asiae.co.kr/article/2026122810322029583",
+         "title": "일몰법 시한 사흘앞...여야 대치 속 막판 변수는"
+        }
+       ]
+      },
+      {
+       "title_ko": "이재명 대통령 \"독재 비난 전에 불법계엄부터 반성하라\"…공공기관 이전 발언 두고 여야 공방",
+       "title_orig": "李대통령 \"국민의힘, 독재 말하기 전 불법계엄 반성해야\"",
+       "summary": "이 대통령은 28일 X(옛 트위터)에 정당하고 합리적인 국정 수행을 독재라고 비난하기 전에 불법 계엄부터 반성하라는 글을 올렸다. 전날 공공기관 지방 이전을 강조하며 한 발언을 국민의힘이 독재 선언이라고 비판한 데 대한 반박이다. 개혁신당도 대통령의 권력관을 비판했고, 국민의힘은 본질을 외면한 물타기라고 맞섰다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "links": [
+        {
+         "outlet": "쿠키뉴스",
+         "url": "https://www.kukinews.com/article/view/kuk202612280008",
+         "title": "李대통령 \"국민의힘, 독재 말하기 전 불법계엄 반성해야\""
+        }
+       ]
+      },
+      {
+       "title_ko": "리얼미터 이 대통령 지지율 31.6%로 5주 만에 반등…국민의힘 45.7%, 민주당 31.7%",
+       "title_orig": "李 대통령 지지율 31.6%, 5주 만 상승…민주 31.7%·국힘 45.7% [리얼미터]",
+       "summary": "리얼미터의 12월 4주차 조사(아시아경제 의뢰)에서 이 대통령 국정 긍정평가는 31.6%로 전주보다 2.3%포인트 올랐고 부정평가는 66.5%였다. 4주 연속 하락하던 흐름이 멈춘 것으로, 직전 주 29.3%는 취임 후 처음 20%대였다. 정당 지지도는 국민의힘 45.7%, 민주당 31.7%로 격차가 14.0%포인트이며 7주 연속 오차범위 밖이다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-24",
+       "links": [
+        {
+         "outlet": "이투데이",
+         "url": "https://www.etoday.co.kr/news/view/2665686",
+         "title": "李 대통령 지지율 31.6%, 5주 만 상승…민주 31.7%·국힘 45.7% [리얼미터]"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "경제",
+     "items": [
+      {
+       "title_ko": "코스피 오후 장중 1%대 하락 5,150선…트럼프 칩 수출통제법 서명 거부에 반도체 대형주 약세",
+       "title_orig": "코스피, 반도체 투심 위축에 1.7% 하락…기관 1조원대 순매수[fn오후시황]",
+       "summary": "코스피는 28일 오후 2시께 전 거래일보다 1.7% 가까이 내린 5,158선에서 거래됐고 코스닥은 0.2%대 하락했다. 트럼프 미국 대통령이 대중 반도체 수출통제법에 서명하지 않겠다고 밝히면서 SK하이닉스가 3%대 약세를 보인 반면 삼성전자는 올랐고, 연말 배당 막차일과 대주주 양도세 회피 매물도 수급 부담으로 겹쳤다. 한국 기업이 소유·운영하는 제조시설은 장비 통제 대상에서 제외돼 삼성전자·SK하이닉스의 직접 영향은 일부 피할 것이라는 분석이 나왔다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "links": [
+        {
+         "outlet": "파이낸셜뉴스",
+         "url": "https://www.fnnews.com/news/202612281413251577",
+         "title": "코스피, 반도체 투심 위축에 1.7% 하락…기관 1조원대 순매수[fn오후시황]"
+        },
+        {
+         "outlet": "딜사이트",
+         "url": "https://dealsite.co.kr/articles/175387",
+         "title": "트럼프, 반도체 규제법 서명 거부…삼전닉스 안도, 장비업체 긴장"
+        }
+       ]
+      },
+      {
+       "title_ko": "미쓰이스미토모FG, 인도 예스뱅크 지분 60% 이상으로 확대 추진…총투자 1조 엔 넘을 듯",
+       "title_orig": "三井住友FG、インド大手銀買収へ 総額１兆円超、出資比率６割台に",
+       "summary": "미쓰이스미토모파이낸셜그룹이 인도 대형 은행 예스뱅크에 대한 출자 비율을 현재 24.9%에서 60% 이상으로 끌어올려 경영권을 확보할 계획이라고 지지통신이 관계자를 인용해 전했다. 2025년 9월 20% 취득 이후 투자액은 약 3000억 엔이며, 총투자액은 1조 엔을 넘을 전망이다. 확정 발표가 아니라 계획 보도다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "links": [
+        {
+         "outlet": "Jiji Press",
+         "url": "https://www.nippon.com/en/articles/-/59607",
+         "title": "Sumitomo Mitsui to Acquire Major Indian Bank"
+        }
+       ]
+      },
+      {
+       "title_ko": "정부, 중소 조선사 지원책 발표…수출용 선수금환급보증 내년 1조 원 이상으로 확대",
+       "title_orig": "\"중소 조선사 살리자\"…정부, 일감 늘리고 수출보증 1조 지원",
+       "summary": "산업통상부와 해양수산부가 28일 부산에서 열린 조선·해운 상생발전 전략협의회에서 중소 조선소 일감 확대 방안을 내놨다. 무역보험공사의 선수금환급보증 특례보증은 올해 7,356억 원에서 내년 1조 원 이상으로 늘리고, 중소 해운사가 국내 중소 조선소에 발주하면 대출금리를 최대 0.2%포인트 낮춘다. 해외시장 진출에 1,030억 원, 완전자율운항선박 연구개발에 2032년까지 4,640억 원도 투입한다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "links": [
+        {
+         "outlet": "뉴스핌",
+         "url": "https://newspim.com/news/view/20261228000305",
+         "title": "\"중소 조선사 살리자\"…정부, 일감 늘리고 수출보증 1조 지원"
+        }
+       ]
+      },
+      {
+       "title_ko": "호주 188년 역사 백화점 데이비드존스, 법정관리 후 매장 폐쇄 시작…38개 중 23곳 문 닫는다",
+       "title_orig": "David Jones closes several stores for the last time after entering administration",
+       "summary": "호주 백화점 데이비드존스가 28일 일부 매장의 마지막 영업을 마쳤다. 임대주와의 협상이 결렬돼 11월 법정관리에 들어간 뒤 38개 점포 중 23곳이 폐쇄 대상이 됐고, 관재인은 매각처를 찾고 있다. 앞서 19개점 폐쇄로 1,500명 이상이 일자리를 잃었으며 추가 4곳 폐쇄로 약 500명이 영향을 받는다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "links": [
+        {
+         "outlet": "ABC News (Australia)",
+         "url": "https://www.abc.net.au/news/2026-12-28/david-jones-closes-stores-for-the-last-time/107540098",
+         "title": "David Jones closes several stores for the last time after entering administration"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "사회 및 문화",
+     "items": [
+      {
+       "title_ko": "일본 법무성, 사가미하라 장애인시설 살상 사건 우에마쓰 사토시 등 사형수 2명 사형 집행",
+       "title_orig": "相模原殺傷事件の植松聖死刑囚ら2人 死刑執行",
+       "summary": "일본 법무성은 28일 아침 사형수 2명의 형을 집행했다. 2016년 7월 가나가와현 사가미하라의 장애인 시설에서 입소자 19명을 살해하고 26명에게 부상을 입힌 우에마쓰 사토시 사형수가 포함됐으며, 다른 한 명은 히로시마 강도살인 사건의 사형수로 알려졌다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "links": [
+        {
+         "outlet": "NHK",
+         "url": "https://news.web.nhk/newsweb/na/nd-20261228de98740",
+         "title": "相模原殺傷事件の植松聖死刑囚ら2人 死刑執行"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "사건사고",
+     "items": [
+      {
+       "title_ko": "홋카이도 이와나이초 화재, 가족 5명 연락 두절 속 수색 계속…사망자는 4명 그대로",
+       "title_orig": "岩内町 家族5人不明の火事 現場で逃げ遅れた人の捜索続く",
+       "summary": "Morning 보도 이후에도 경찰과 소방이 28일 아침부터 수색을 재개했지만 연락이 끊긴 가족 5명 가운데 다섯 번째 사람은 아직 확인되지 않았고 발견된 시신은 4구 그대로다. 상점가 6개 동이 불탔고 신문판매점 겸 주택에는 6명이 살고 있었다. 눈 제거 작업과 연기로 수색이 어렵다는 현장 소식도 전해진다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-27",
+       "update": true,
+       "links": [
+        {
+         "outlet": "NHK",
+         "url": "https://news.web.nhk/newsweb/na/nd-20261228de98841",
+         "title": "岩内町 家族5人不明の火事 現場で逃げ遅れた人の捜索続く"
+        }
+       ]
+      },
+      {
+       "title_ko": "전남 장흥 성탄절 화재 세 남매 발인…1차 부검 \"질식사 추정\", 발화 지점은 특정 못 해",
+       "title_orig": "성탄절 화재로 숨진 세 남매···눈물 속 마지막 배웅",
+       "summary": "Morning 보도 이후 28일 오전 숨진 세 남매의 발인이 치러졌다. 27일 국립과학수사연구원 1차 부검 소견은 유독가스 흡입에 따른 질식사 추정이며, 합동감식에서는 최초 발화 지점을 특정하지 못해 경찰이 시료를 정밀 감정할 방침이다. 아이들이 만 15세 미만이라 시·군민안전보험 사망보험금 대상에서 빠져 자치단체가 별도 지원을 찾고 있다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-25",
+       "update": true,
+       "links": [
+        {
+         "outlet": "서울신문",
+         "url": "https://www.seoul.co.kr/news/society/2026/12/28/20261228500110",
+         "title": "성탄절 화재로 숨진 세 남매···눈물 속 마지막 배웅"
+        }
+       ]
+      },
+      {
+       "title_ko": "오사카 사카이시 공동주택 화재로 1명 사망…교토에서도 화재 잇따라",
+       "title_orig": "大阪 堺と京都で火事相次ぐ 堺では1人が遺体で見つかる",
+       "summary": "28일 아침 오사카부 사카이시의 공동주택 2층에서 불이 나 70대 어머니와 50대 아들이 살던 방에서 1명이 숨진 채 발견됐다. 경찰은 어머니가 미처 대피하지 못한 것으로 보고 있다. 교토에서도 같은 날 화재가 났다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "links": [
+        {
+         "outlet": "NHK",
+         "url": "https://news.web.nhk/newsweb/na/nd-20261228de98853",
+         "title": "大阪 堺と京都で火事相次ぐ 堺では1人が遺体で見つかる"
+        }
+       ]
+      },
+      {
+       "title_ko": "아오모리현 하치노헤시·난부초 주택 화재 2건에서 각 1명 사망",
+       "title_orig": "青森県で火災相次ぐ 八戸市と南部町であわせて2人死亡",
+       "summary": "27일 저녁 이후 아오모리현 하치노헤시와 난부초에서 주택 화재가 잇따라 전소한 집터에서 각각 1명이 숨진 채 발견됐다. 하치노헤시 시로가네초 화재는 27일 오후 6시께 신고됐다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-27",
+       "links": [
+        {
+         "outlet": "NHK",
+         "url": "https://news.web.nhk/newsweb/na/nd-20261228de98719",
+         "title": "青森県で火災相次ぐ 八戸市と南部町であわせて2人死亡"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "china",
+   "part": "2. 권역별 뉴스",
+   "name": "2) 중국",
+   "groups": [
+    {
+     "name": "정치 및 외교",
+     "items": [
+      {
+       "title_ko": "전인대 상무위 제26차 회의서 인공지능법 초안 첫 심의 착수…6장 81조 규모",
+       "title_orig": "人工智能法草案提请全国人大常委会会议初次审议",
+       "summary": "아침 보도에서 예고됐던 전인대 상무위 회의가 28일 열려 인공지능법 초안이 첫 심의 안건으로 올랐다. 초안은 6장 81조로, 발전과 안전의 균형을 원칙으로 국가 AI 조정 메커니즘과 전 주기 안전 위험 방지 체계를 두고 분급·분류 감독, 윤리 준칙, 핵심 AI에 대한 특별 규정을 담았다. 국제 규칙 형성 참여와 안전 의무 위반에 대한 법적 책임도 명시했으며, 회의는 31일까지 이어진다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "update": true,
+       "links": [
+        {
+         "outlet": "新华网",
+         "url": "https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+         "title": "人大常委会丨人工智能法草案提请全国人大常委会会议初次审议"
+        },
+        {
+         "outlet": "每日经济新闻",
+         "url": "https://www.nbd.com.cn/articles/2026-12-28/4688813.html",
+         "title": "人工智能法草案提请全国人大常委会会议初次审议"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "경제",
+     "items": [
+      {
+       "title_ko": "A股 28일 오전장 소폭 약세…상하이종합 3,554선, 광섬유·공작기계·희토류 강세",
+       "title_orig": "午评：主要股指震荡整理 光纤、工业母机板块涨幅靠前",
+       "summary": "28일 오전장 마감 기준 상하이종합지수는 3,554.36(-0.10%), 선전성분지수는 10,292.25(-0.17%)로 약보합이었고 촹예반지수는 2,199.78로 0.48% 올랐다. 상하이 거래대금은 약 3,470억 위안, 선전은 약 4,197억 위안이며 광섬유·공작기계·희토류가 앞섰고 귀금속·호텔외식은 부진했다. 증권사 중신증권은 공신부가 희토류 행정처벌 기준을 세분화했고 11월 희토류 영구자석 수출이 전월보다 6.9% 늘었다는 점을 희토류 강세 배경으로 꼽았다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "figure": "상하이종합 3,554.36 (-0.10%, 2026-12-28 오전장 마감)",
+       "source": "新华财经",
+       "links": [
+        {
+         "outlet": "21经济网",
+         "url": "https://www.21jingji.com/article/20261228/herald/d00560e810091332117af4f2844e564a.html",
+         "title": "午评：主要股指震荡整理 光纤、工业母机板块涨幅靠前"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "사회 및 문화",
+     "items": [],
+     "note": ""
+    },
+    {
+     "name": "사건사고",
+     "items": [],
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "usa",
+   "part": "2. 권역별 뉴스",
+   "name": "3) 미국",
+   "groups": [
+    {
+     "name": "정치 및 외교",
+     "items": [
+      {
+       "title_ko": "트럼프, 칩 수출통제법 '서명 안 한다'…의회 통과 법안 그대로 두겠다며 입장 번복",
+       "title_orig": "Trump says he won't sign AI chip export bill, cites damage to farmers, China ties",
+       "summary": "트럼프 대통령이 27일(현지) 의회를 만장일치로 통과한 '2026 수출통제현대화법'에 서명하지 않겠다며, 법안이 불필요하고 미중 관계와 미국 농가에 해롭다고 소셜미디어에 밝혔다. 다만 거부권은 쓰지 않고 법안이 그대로 진행되게 두겠다는 입장이라, 서명 없이 발효 수순을 밟을 것으로 전해졌다. 24일 NBC 인터뷰에서는 법안에 문제가 많다면서도 거부하지는 않겠다고 했고, 중국 외교부는 25일 법이 발효되면 반드시 맞대응하겠다고 경고한 바 있다.",
+       "published": "2026-12-27",
+       "event_date": "2026-12-27",
+       "links": [
+        {
+         "outlet": "Fox Business",
+         "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties",
+         "title": "Trump says he won't sign AI chip export bill, cites damage to farmers, China ties"
+        },
+        {
+         "outlet": "澎湃新闻",
+         "url": "https://www.thepaper.cn/newsDetail_forward_34799876",
+         "title": "特朗普改口：我不会签署芯片限制法案"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "경제",
+     "items": [],
+     "note": ""
+    },
+    {
+     "name": "사회 및 문화",
+     "items": [],
+     "note": ""
+    },
+    {
+     "name": "사건사고",
+     "items": [
+      {
+       "title_ko": "미 동북부 폭풍 재강화…전국 9만 3천 가구 정전, 뉴저지 전역 비상사태",
+       "title_orig": "US storm threat grows, 93,000 without power",
+       "summary": "아침 보도 이후 동북부 폭풍이 다시 거세지며 일요일 밤 기준 전국 약 9만 3천 가구가 정전을 겪었고, 4시간도 안 돼 3만 가구에서 불어난 수치로 버지니아가 약 5만 6천 가구로 가장 많았다. 뉴저지는 21개 카운티 전체에 비상사태를 선포하고 주 정부 사무실을 닫았으며 일부 해안에는 월요일 최대 1~2피트 침수 가능성의 홍수 경보가 내렸다. 플라이트어웨어 집계로 미국 관련 항공편 약 8,400편이 지연되고 406편이 결항했다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-27",
+       "update": true,
+       "figure": "약 93,000가구 정전 (2026-12-27 밤 기준, 원인 불문 집계)",
+       "source": "PowerOutage.us",
+       "links": [
+        {
+         "outlet": "Gulf News",
+         "url": "https://gulfnews.com/world/americas/us-storm-threat-grows-93000-without-power-1.500797838",
+         "title": "US Winter Storm Causes Power Outages and Travel Chaos, 93,000 Without Electricity"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "eu-east",
+   "part": "2. 권역별 뉴스",
+   "name": "4) 유럽 (1) 동유럽",
+   "groups": [
+    {
+     "name": "정치 및 외교",
+     "items": [
+      {
+       "title_ko": "세르비아 대선, 학생 운동 지지 사이치치 약 85%로 압승…투표율 33%대",
+       "title_orig": "Student movement-backed Radomir Saicic wins Serbian presidency, vows to be president for all",
+       "summary": "앞서 투표가 시작됐던 세르비아 대선에서 선거관리위원회 잠정 집계(개표율 98.5%) 기준 학생 운동이 지지한 라도미르 사이치치 후보가 84.75%로 당선권에 올랐다. 사회당의 이비차 다치치는 8.5%, 사업가 보골류프 카리치는 4.19%였고 시민단체 CRTA는 투표율을 33.2%로 추정해 10월 총선 때보다 크게 낮았다. 부치치 대통령의 진보당은 후보를 내지 않았고 공식 확정 결과는 아직 나오지 않았다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-27",
+       "update": true,
+       "links": [
+        {
+         "outlet": "Euronews",
+         "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
+         "title": "Student movement-backed Radomir Saicic wins Serbian presidency, vows to be president for all"
+        }
+       ]
+      },
+      {
+       "title_ko": "피초 슬로바키아 총리, 예고 없이 모스크바행…28일 푸틴과 회담설",
+       "title_orig": "Slovakia's Fico travels to Moscow on unannounced trip amid reported Putin talks",
+       "summary": "비행 추적 정보에 따르면 슬로바키아 정부 항공기가 27일 저녁 모스크바 브누코보 공항에 착륙했고, 28일 피초 총리가 푸틴 대통령과 만날 것이라는 보도가 나왔다. 성사되면 2022년 이후 다섯 번째 회담이며 러시아 매체는 가스 공급과 우크라이나 문제가 의제라고 전했다. 슬로바키아 정부와 크렘린은 27일 밤까지 방문을 공식 확인하지 않았고 야당 지도자는 방문 취소를 촉구했다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "links": [
+        {
+         "outlet": "EUalive",
+         "url": "https://eualive.net/slovakias-fico-travels-to-moscow-on-unannounced-trip-amid-reported-putin-talks/",
+         "title": "Slovakia's Fico travels to Moscow on unannounced trip amid reported Putin talks"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "경제",
+     "items": [],
+     "note": ""
+    },
+    {
+     "name": "사회 및 문화",
+     "items": [],
+     "note": ""
+    },
+    {
+     "name": "사건사고",
+     "items": [],
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "eu-west",
+   "part": "2. 권역별 뉴스",
+   "name": "4) 유럽 (2) 서유럽",
+   "groups": [
+    {
+     "name": "정치 및 외교",
+     "items": [
+      {
+       "title_ko": "스페인 국왕 정당 협의 개시…페이호 \"1월 11일 주간\" 인준 표결 희망, 5개 정당은 불참",
+       "title_orig": "Felipe VI inicia la ronda de consultas con los partidos para la investidura de Núñez Feijóo",
+       "summary": "앞서 예고된 펠리페 6세 국왕의 정당 협의가 28일 오전 10시 30분(현지) 시작돼 첫날 소수 정당 6곳을 만났고, 29일에는 복스·사회노동당(PSOE)·국민당(PP) 순으로 이어진다. 페이호 국민당 대표는 1월 11일 주간에 총리 인준 표결이 열리길 바라며, 1차 표결에는 과반 176석이 필요하고 부결되면 48시간 뒤 2차 표결에서는 찬성이 반대보다 많으면 된다. 카탈루냐공화좌파(ERC) 등 5개 정당은 협의에 불참한다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "update": true,
+       "links": [
+        {
+         "outlet": "Segre",
+         "url": "https://segre.com/es/nacional-internacional/261228/felipe-vi-inicia-ronda-consultas-partidos-investidura-nunez-feijoo_1440278.html",
+         "title": "Felipe VI inicia la ronda de consultas con los partidos para la investidura de Núñez Feijóo"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "경제",
+     "items": [],
+     "note": ""
+    },
+    {
+     "name": "사회 및 문화",
+     "items": [],
+     "note": ""
+    },
+    {
+     "name": "사건사고",
+     "items": [],
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "latam",
+   "part": "2. 권역별 뉴스",
+   "name": "5) 중남미",
+   "groups": [
+    {
+     "name": "정치 및 외교",
+     "items": [
+      {
+       "title_ko": "카스트 칠레 대통령 \"마포초강 오염 책임은 앵글로아메리칸\"…여론조사는 정부 대응에도 부정적",
+       "title_orig": "“El responsable tiene nombre y apellido”: Kast vuelve a apuntar contra Anglo American por crisis del Mapocho y defiende respuesta del Ejecutivo",
+       "summary": "호세 안토니오 카스트 대통령은 27일 밤 대통령궁 성명에서 로스브론세스 광산 유출로 빚어진 마포초강 오염 사태의 책임이 앵글로아메리칸에 있다고 거듭 밝히고, 광업장관이 이끄는 전문가 패널 운영과 국가방어위원회 가동, 회사 최고경영진의 칠레 체류 요구 등 대응책을 설명했다. 그는 1월 말 눈 녹은 물로 인한 위험이 지날 때까지 대응을 이어가겠다고 했다. 같은 날 공개된 카뎀 조사에서는 응답자의 92%가 앵글로아메리칸의 대응에 반대했고, 76%는 정부의 대응이 늦었다고 답했다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-27",
+       "figure": "앵글로아메리칸 대응 반대 92%, 정부 대응 늦었다 76% (카뎀, 2026년 12월 넷째 주)",
+       "source": "Cadem",
+       "links": [
+        {
+         "outlet": "La Tercera",
+         "url": "https://www.latercera.com/nacional/noticia/el-responsable-tiene-nombre-y-apellido-kast-vuelve-a-responsabilizar-a-anglo-american-por-crisis-del-mapocho-y-defiende-respuesta-del-ejecutivo/",
+         "title": "“El responsable tiene nombre y apellido”: Kast vuelve a apuntar contra Anglo American por crisis del Mapocho y defiende respuesta del Ejecutivo"
+        },
+        {
+         "outlet": "24horas",
+         "url": "https://24horas.cl/actualidad/nacional/cadem-92-desaprueba-gestion-de-anglo-american-en-el-mapocho",
+         "title": "Cadem: 92% desaprueba gestión de Anglo American en el Mapocho y 74% rechaza labor del Presidente Kast"
+        }
+       ]
+      },
+      {
+       "title_ko": "트럼프 \"쿠바를 해방할 기회\"…쿠바 외무 \"쿠바는 위협 아니다\" 반박",
+       "title_orig": "Trump Says Cuba Is Developing Missiles and Drones",
+       "summary": "트럼프 미국 대통령은 폭스뉴스 전화 인터뷰에서 쿠바가 드론과 미사일을 계속 개발하고 있다며 미국에 '쿠바를 해방할 기회'가 있다고 말했으나, 구체적인 군사 행동에 대해서는 언급을 피했다. 쿠바의 브루노 로드리게스 외무장관은 X에서 이를 '냉소적이고 위험하다'고 비판하며 쿠바는 평화의 나라이고 위협이 아니라고 밝혔다. AFP 분석으로는 공중급유기 최소 22대가 플로리다 기지로 옮겨졌고, 미 의회에서는 캐시디 상원의원과 제프리스 하원의원 등이 군사행동에 반대했다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-27",
+       "links": [
+        {
+         "outlet": "The Seoul Economic Daily",
+         "url": "https://en.sedaily.com/world/2026/12/28/trump-says-cuba-is-developing-missiles-and-drones",
+         "title": "Trump Says Cuba Is Developing Missiles and Drones"
+        },
+        {
+         "outlet": "CiberCuba",
+         "url": "https://en.cibercuba.com/noticias/2026-12-28-u1-e208512-s27061-nid349305-bruno-rodriguez-afirma-cuba-representa-amenaza",
+         "title": "Bruno Rodríguez asserts that Cuba does not pose a military threat to the U.S. following statements from Trump"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "경제",
+     "items": [],
+     "note": ""
+    },
+    {
+     "name": "사회 및 문화",
+     "items": [],
+     "note": ""
+    },
+    {
+     "name": "사건사고",
+     "items": [],
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "middle-east",
+   "part": "2. 권역별 뉴스",
+   "name": "6) 중동",
+   "groups": [
+    {
+     "name": "정치 및 외교",
+     "items": [
+      {
+       "title_ko": "미국 부통령·재무장관, 이란에 '중재자 없는 직접 협상' 서한…이란은 공식 답 없어",
+       "title_orig": "Trump Sends Urgent Message to Tehran: Direct Talks or Risk Escalation",
+       "summary": "악시오스 보도에 따르면 밴스 부통령과 베선트 재무장관이 12월 5일자 비공개 서한으로 이란에 중재자 없이 직접 협상하자고 제안했고, 충돌 확대를 막으려면 며칠 안에 접촉이 필요하다는 취지를 담았다. 이란 고위 관리는 서한을 받았다고 로이터에 확인했지만 공식 답변은 아직 내놓지 않았고, 제재 해제·해상 봉쇄 중단·동결자산 해제 등을 먼저 요구하고 있다. 백악관은 공개 논평을 하지 않았으며 서한 전문은 독립적으로 확인되지 않았다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-05",
+       "links": [
+        {
+         "outlet": "Gulf News",
+         "url": "https://gulfnews.com/world/mena/trump-sends-tehran-secret-urgent-message-report-1.500797734",
+         "title": "Trump Sends Urgent Message to Tehran: Direct Talks or Risk Escalation"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "경제",
+     "items": [],
+     "note": ""
+    },
+    {
+     "name": "사회 및 문화",
+     "items": [
+      {
+       "title_ko": "이스라엘 갓셔 조사: '더 통합적인 지도자' 아이젠코트 46%, 네타냐후 30%",
+       "title_orig": "Gesher poll reveals Gadi Eisenkot seen as more unifying than Benjamin Netanyahu by Israelis",
+       "summary": "이스라엘 시민단체 게셔가 라자르 리서치에 의뢰해 12월 15~17일 성인 601명(유대인 451명, 아랍계 150명)을 조사한 '사회 긴장 지수'에서 더 통합적인 지도자로 아이젠코트 총리를 꼽은 응답이 46%, 네타냐후 총리가 30%, 미정이 24%였다. 초정통파 유대인은 51%가 네타냐후를, 아랍계는 69%가 아이젠코트를 골랐다. 유대인-아랍인 갈등을 가장 큰 사회 문제로 꼽은 비율은 아랍계가 44%로, 초정통파(17%)와 비초정통파 유대인(18%)보다 높았다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-17",
+       "figure": "아이젠코트 46% · 네타냐후 30% (게셔·라자르 리서치, 12월 15~17일, 오차 ±4.3%p)",
+       "source": "Gesher·Lazar Research",
+       "links": [
+        {
+         "outlet": "The Jerusalem Post",
+         "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919539",
+         "title": "Gesher poll reveals Gadi Eisenkot seen as more unifying than Benjamin Netanyahu by Israelis"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "사건사고",
+     "items": [
+      {
+       "title_ko": "베이루트 남부 다히예서 폭발 3차례…헤즈볼라 \"신발 공장 화재\", 이스라엘군 \"공습 안 했다\"",
+       "title_orig": "Explosions in Beirut 'caused by fire at shoe factory'",
+       "summary": "28일 새벽 1시 20분쯤 베이루트 남부 교외 다히예의 하이 마디 지역에서 폭발음이 세 차례 들렸다. 헤즈볼라 계열 알마나르는 가연성 물질을 보관한 신발 공장의 화재가 원인이라고 전했고, 헤즈볼라 소속 의원은 이스라엘의 공습이 아니라고 밝혔다. 이스라엘군은 베이루트 일대를 공격하지 않았다고 했지만, 레바논 보안 소식통 2명은 로이터에 이스라엘 공습 의심 정황을 전했다. 헤즈볼라 군사 지휘관이 이스라엘 공습으로 숨진 다음 날 벌어진 일이어서 확전 우려가 커졌다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "links": [
+        {
+         "outlet": "The National",
+         "url": "https://www.thenationalnews.com/news/mena/2026/12/28/explosions-in-beirut-caused-by-fire-at-shoe-factory/",
+         "title": "Explosions in Beirut 'caused by fire at shoe factory'"
+        },
+        {
+         "outlet": "The Jerusalem Post",
+         "url": "https://www.jpost.com/israel-news/defense-news/article-919538",
+         "title": "IDF denies attacking Lebanon after reports of strikes on Hezbollah stronghold in Beirut"
+        }
+       ]
+      },
+      {
+       "title_ko": "사우디 주도 연합, 후티의 '사나 대통령궁 타격' 주장 부인…후티 매체는 11명 사망 주장",
+       "title_orig": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
+       "summary": "아침 보도 이후 사우디 주도 연합은 28일 후티가 주장한 사나 대통령궁 타격이 '오도'라고 부인하면서, 정당한 군사 목표를 계속 타격하겠다고 밝혔다. 후티 측은 사나 타히르 지구의 대통령궁과 발전소, 의류 창고가 공격받았다고 주장했고 후티 계열 사바통신은 창고 공습으로 7명이 다쳤다고 전했다. 후티 계열 TV는 사우디 공습으로 11명이 숨졌다고 보도했으나 독립적으로 확인되지 않았다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "update": true,
+       "links": [
+        {
+         "outlet": "The Express Tribune",
+         "url": "https://tribune.com.pk/story/2647795/saudi-led-coalition-rejects-houthi-claims-it-targeted-presidential-palace-in-yemens-capital",
+         "title": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports"
+        }
+       ]
+      },
+      {
+       "title_ko": "가자지구서 이스라엘군 공격으로 4명 사망…11세 소녀 포함",
+       "title_orig": "Israeli forces kill four in Gaza including girl, says civil defence",
+       "summary": "가자 민방위는 27일 이스라엘군의 총격과 드론 공격으로 11세 소녀를 포함해 4명이 숨졌다고 밝혔고, 이스라엘군은 내용을 확인 중이라고 답했다. 이스라엘군은 전날 가자시티에서 하마스 군사조직의 고위 간부를 사살했다고 발표했다. AFP 집계로는 아이젠코트 정부가 출범한 12월 10일 이후 팔레스타인인 최소 84명이, 지난해 10월 휴전 이후 최소 1,804명이 숨졌다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-27",
+       "figure": "12월 10일 이후 최소 84명, 휴전(2025년 10월) 이후 최소 1,804명 (AFP 집계)",
+       "source": "AFP",
+       "links": [
+        {
+         "outlet": "Free Malaysia Today",
+         "url": "https://www.freemalaysiatoday.com/category/world/2026/12/28/israeli-forces-kill-four-in-gaza-including-girl-says-civil-defence",
+         "title": "Israeli forces kill four in Gaza including girl, says civil defence"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "africa",
+   "part": "2. 권역별 뉴스",
+   "name": "7) 아프리카",
+   "groups": [
+    {
+     "name": "정치 및 외교",
+     "items": [
+      {
+       "title_ko": "수단 요청으로 유엔 안보리 긴급회의…수단-에티오피아 국경 긴장 서로 책임 공방",
+       "title_orig": "U.N. Security Council to meet on Sudan border crisis as Khartoum and Addis Ababa trade blame",
+       "summary": "아침 보도 이후 수단의 요청으로 유엔 안보리가 28일(뉴욕 기준) 수단-에티오피아 국경 충돌에 관한 긴급회의를 열고 구테흐스 사무총장의 브리핑을 듣기로 한 것으로 전해졌다. 수단 유엔대사는 에티오피아 드론의 영공 침범과 메텍마 인근 병력 증강을 주장하며 유엔헌장 51조상 자위권을 유보한다고 서한에서 밝혔고, 수단군은 12월 25~26일 갈라바트 국경 인근 공격을 막아냈다며 검문소를 무기한 폐쇄했다. 에티오피아는 12월 22일 서한에서 이런 주장을 '고의적 왜곡'이라고 반박했다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "update": true,
+       "links": [
+        {
+         "outlet": "Sudan Tribune",
+         "url": "https://sudantribune.com/article/322825",
+         "title": "U.N. Security Council to meet on Sudan border crisis as Khartoum and Addis Ababa trade blame"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "경제",
+     "items": [],
+     "note": ""
+    },
+    {
+     "name": "사회 및 문화",
+     "items": [],
+     "note": ""
+    },
+    {
+     "name": "사건사고",
+     "items": [
+      {
+       "title_ko": "나이지리아 에보니주서 세 번째 성탄 압사…최소 12명 사망",
+       "title_orig": "Third Christmas stampede in Nigeria kills 12",
+       "summary": "아침 보도 이후 나이지리아 남동부 에보니주 오하우쿠 지역에서 지역 유력 인사를 맞으러 모인 인파가 몰려 최소 12명이 숨진 세 번째 성탄 압사 사고가 알려졌다. 경찰은 군중이 인사의 집 입구를 막아선 상태에서 사람들이 빠져나가려다 혼란이 생겼다고 밝혔고, 주지사는 경제적 지원 행사가 비극으로 끝났다고 유감을 표했다. 앞서 25일 남부에서 최소 19명, 26일 바우치주에서 최소 20명이 숨졌으며, 틴부 대통령은 앞의 두 사고에 대해서만 조사를 지시한 상태다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-26",
+       "figure": "사망 최소 12명 (경찰·주지사 발표 기준 보도)",
+       "update": true,
+       "links": [
+        {
+         "outlet": "Al Jazeera",
+         "url": "https://aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12",
+         "title": "Third Christmas stampede in Nigeria kills 12"
+        }
+       ]
+      },
+      {
+       "title_ko": "카메룬 야운데 경기장서 프랑스 래퍼 공연 앞두고 압사…최소 21명 사망",
+       "title_orig": "Stampede ahead of French rapper Tiakola's concert in Cameroon kills at least 21 people",
+       "summary": "카메룬 수도 야운데의 은고아에켈레 군 경기장에서 프랑스 래퍼 티아콜라의 공연을 앞두고 입구에 인파가 몰려 최소 21명이 숨지고 31명이 다쳤다. 정부는 입장권이 없는 관객이 많았다며 주최 측 관계자들을 체포했고, 폴 비야 대통령은 애도를 표했다. 티아콜라 측은 남은 아프리카 투어를 취소했다.",
+       "published": "2026-12-28",
+       "figure": "사망 최소 21명, 부상 31명 (카메룬 당국 잠정 집계)",
+       "source": "카메룬 정부",
+       "links": [
+        {
+         "outlet": "The Korea Times",
+         "url": "https://www.koreatimes.co.kr/world/20261228/stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon-kills-at-least-21-people",
+         "title": "Stampede ahead of French rapper Tiakola's concert in Cameroon kills at least 21 people"
+        },
+        {
+         "outlet": "CBS News",
+         "url": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/",
+         "title": "At least 21 dead in stampede ahead of French rapper's concert, authorities say"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "economy",
+   "part": "3. 경제",
+   "name": "경제",
+   "dashboard": [
+    {
+     "id": "kr",
+     "name": "한국",
+     "en": "KOREA",
+     "tables": [
+      {
+       "name": "주식시장·환율",
+       "rows": [
+        {
+         "name": "코스피",
+         "value": "5,139.09",
+         "change": "-2.05% (-107.34)",
+         "period": "2026-12-28 종가",
+         "source": "한국거래소(뉴스1 보도)",
+         "url": "https://www.news1.kr/finance/market-exr/6400482"
+        },
+        {
+         "name": "코스닥",
+         "value": "737.70",
+         "change": "+0.06% (+0.47)",
+         "period": "2026-12-28 종가",
+         "source": "한국거래소(뉴스1 보도)",
+         "url": "https://www.news1.kr/finance/market-exr/6400482"
+        },
+        {
+         "name": "원/달러 환율",
+         "value": "1,335.8원",
+         "change": "+1.7원 (전 거래일 대비)",
+         "period": "2026-12-28 15:30 종가",
+         "source": "서울경제",
+         "url": "https://m.sedaily.com/article/20131705"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "us",
+     "name": "미국",
+     "en": "UNITED STATES",
+     "tables": [
+      {
+       "name": "주식시장",
+       "rows": [
+        {
+         "name": "S&P 500",
+         "value": "7,430.92",
+         "change": "+0.71% (+52.48)",
+         "period": "2026-12-24 종가(오후 1시 단축 마감)",
+         "source": "로이터(N Globe 인용)",
+         "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24"
+        },
+        {
+         "name": "다우존스",
+         "value": "50,539.15",
+         "change": "+0.86% (+432.69)",
+         "period": "2026-12-24 종가(오후 1시 단축 마감)",
+         "source": "로이터(N Globe 인용)",
+         "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24"
+        },
+        {
+         "name": "나스닥 종합",
+         "value": "25,187.15",
+         "change": "+0.63% (+158.19)",
+         "period": "2026-12-24 종가(오후 1시 단축 마감)",
+         "source": "로이터(Business Recorder 게재)",
+         "url": "https://www.brecorder.com/news/40455269/wall-street-ends-higher-on-christmas-eve-on-trade-optimism"
+        },
+        {
+         "name": "VIX",
+         "value": "14.83",
+         "change": "-5.4%",
+         "period": "2026-12-24 종가",
+         "source": "TheStreet",
+         "url": "https://pro.thestreet.com/stock-market-today/2026-12-24"
+        },
+        {
+         "name": "미 국채 10년물 금리",
+         "value": "5.03%",
+         "change": "보합(마감 직전 기준)",
+         "period": "2026-12-24 오후 장 후반",
+         "source": "TheStreet",
+         "url": "https://pro.thestreet.com/stock-market-today/2026-12-24"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "name": "헤드라인",
+     "items": [
+      {
+       "title_ko": "외환당국·국민연금, 650억달러 외환스와프 내년 말까지 1년 연장",
+       "title_orig": "외환당국, 국민연금과 650달러 한도 외환스와프 1년 연장",
+       "summary": "한국은행과 재정경제부가 28일 국민연금과 맺은 650억 달러 한도의 외환스와프를 올해 말에서 내년 말까지 1년 더 연장한다고 발표했다. 환율 변동성이 커질 때 시장 안정에 도움이 되고 국민연금의 환위험 관리에도 보탬이 된다는 설명이다. 거래 기간에는 외환보유액이 거래액만큼 줄지만 만기에 전액 돌아온다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "figure": "650억 달러 한도, 1년 연장",
+       "source": "한국은행·재정경제부",
+       "links": [
+        {
+         "outlet": "아시아경제",
+         "url": "https://view.asiae.co.kr/article/2026122814315633506",
+         "title": "외환당국, 국민연금과 650달러 한도 외환스와프 1년 연장"
+        }
+       ]
+      },
+      {
+       "title_ko": "원·달러 환율 1,340원 문턱에서 밀려 1,335.8원 마감…SK하이닉스 배당 송금 수요",
+       "title_orig": "1340원 문턱서 밀린 원·달러 환율…1.7원 오른 1335.8원 [김혜란의 FX]",
+       "summary": "28일 원·달러 환율은 주간 거래 종가 1,335.8원으로 전 거래일보다 1.7원 올랐다. 장중 1,339원까지 올랐지만 1,340원에 가까워지자 수출업체의 달러 매도가 나와 상승분 일부를 내줬다. 달러 강세와 수입업체 결제 수요, 29일 지급되는 SK하이닉스 배당금을 송금하려는 외국계 은행의 달러 매수가 오름세 요인이었다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "figure": "원/달러 1,335.8원 (+1.7원, 주간 종가)",
+       "links": [
+        {
+         "outlet": "서울경제",
+         "url": "https://m.sedaily.com/article/20131705",
+         "title": "1340원 문턱서 밀린 원·달러 환율…1.7원 오른 1335.8원 [김혜란의 FX]"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "한국 주식시장",
+     "items": [
+      {
+       "title_ko": "코스피 2.05% 하락한 5,139.09 마감…칩 수출통제법 서명 거부에 반도체 대형주 급락",
+       "title_orig": "코스피, 반도체 하락에 5140선 아래로…2%대 하락 마감[fn마감시황]",
+       "summary": "아침 이후 28일 장이 마감해, 코스피는 전 거래일보다 107.34포인트(2.05%) 내린 5,139.09, 코스닥은 0.06% 오른 737.70으로 끝났다. 트럼프 대통령이 대중국 반도체 수출통제 법안에 서명하지 않으면서도 거부권은 쓰지 않겠다고 해 법안이 자동으로 효력을 갖게 될 가능성이 커졌고, 삼성전자는 2.72%, SK하이닉스는 3.74% 하락했다. 원/달러 환율 주간 종가는 1,335.8원이었다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "figure": "코스피 5,139.09(-2.05%), 코스닥 737.70(+0.06%)",
+       "source": "한국거래소",
+       "links": [
+        {
+         "outlet": "파이낸셜뉴스",
+         "url": "https://www.fnnews.com/news/202612281553229969",
+         "title": "코스피, 반도체 하락에 5140선 아래로…2%대 하락 마감[fn마감시황]"
+        },
+        {
+         "outlet": "뉴스1",
+         "url": "https://www.news1.kr/finance/market-exr/6400482",
+         "title": "코스피, 2.05% 하락한 5139.09 마감…코스닥 0.06%↑(2보)"
+        }
+       ],
+       "update": true
+      },
+      {
+       "title_ko": "코스피, 반도체 규제 우려·연말 매물에 2% 하락…개인 2조원대 순매도",
+       "title_orig": "코스피, 반도체 규제우려·연말 매물에 2% 하락…개인 2.1조 ‘매도 폭탄’",
+       "summary": "코스피는 장중 5,125.49(-2.31%)까지 밀렸다가 5,139.09로 마감했다. 결산배당 마지막 매수일과 대주주 양도세 회피용 매도 마감일이 겹쳐 차익실현·절세 매물이 쏟아졌고, 시장은 법안 발효 뒤 중국의 보복 가능성을 주시했다. 개인이 2조 원 넘게 순매도하는 동안 기관(약 1.7조 원)과 외국인(약 5천억 원대)은 순매수했고, 셀트리온·삼성바이오로직스 같은 방어주는 올랐다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "links": [
+        {
+         "outlet": "디지털타임스",
+         "url": "https://www.dt.co.kr/article/12102748",
+         "title": "코스피, 반도체 규제우려·연말 매물에 2% 하락…개인 2.1조 ‘매도 폭탄’"
+        }
+       ]
+      },
+      {
+       "title_ko": "현대차 4%대 급락…CES 앞 급등 뒤 차익실현, 4분기 실적 우려",
+       "title_orig": "[오늘의 주목주] '차익실현·4분기 실적 우려' 현대차 주가 4%대 내려, 코스피 '개인 매도'에 5130선 하락 마감",
+       "summary": "현대차는 28일 4.75% 내린 31만1,000원으로 마감해 코스피 시가총액 상위 30개 종목 중 낙폭이 가장 컸다. 12월 21일 로봇 사업 기대와 CES 2027을 앞두고 15% 넘게 급등한 데 대한 차익실현과 4분기 실적 부진 전망이 겹쳤다. 코스닥에서는 해킹 사고가 이어지며 안랩이 14.53% 급등했다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "figure": "현대차 -4.75%(31만1,000원), 안랩 +14.53%",
+       "update": true,
+       "links": [
+        {
+         "outlet": "비즈니스포스트",
+         "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455439",
+         "title": "[오늘의 주목주] '차익실현·4분기 실적 우려' 현대차 주가 4%대 내려, 코스피 '개인 매도'에 5130선 하락 마감"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "미국 주식시장",
+     "items": [],
+     "note": ""
+    },
+    {
+     "name": "주요 기업",
+     "items": [
+      {
+       "title_ko": "삼성·SK·현대차·LG, 2027년 성장 전략 중심에 AI·로봇·데이터센터",
+       "title_orig": "Samsung, SK, Hyundai and LG put AI at center of 2027 growth plans",
+       "summary": "삼성, SK, 현대차, LG 4대 그룹이 AI와 반도체, 로봇, AI 인프라를 2027년 전략의 축으로 삼고 있다. 삼성은 휴머노이드 로봇과 데이터센터 냉난방 사업을, 현대차는 아틀라스 휴머노이드의 물류 확대를 내세우고, SK는 국내 AI 데이터센터 총 15GW 구축을 목표로 한다. LG는 엔비디아·마이크로소프트가 자사 냉각·에너지·네트워크 기술의 데이터센터 활용을 검토하고 있다고 밝혔다.",
+       "published": "2026-12-28",
+       "links": [
+        {
+         "outlet": "Korea JoongAng Daily",
+         "url": "https://www.koreajoongangdaily.com/business/hong-kong-vegas-robotics-and-data-centers-whats-next-for-koreas-corporate-giants-in-2027/13041478",
+         "title": "Samsung, SK, Hyundai and LG put AI at center of 2027 growth plans"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "stocks",
+   "part": "4. 주식",
+   "name": "주식",
+   "groups": [],
+   "note": "",
+   "dashboard": [
+    {
+     "id": "etf",
+     "name": "주요 ETF",
+     "tables": []
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "part": "5. 기술과학",
+   "name": "기술과학",
+   "groups": [
+    {
+     "name": "주요 기사",
+     "items": [
+      {
+       "title_ko": "SK하이닉스, 세계 최초 HBM4E 양산 돌입…삼성은 12단 품질 테스트 통과",
+       "title_orig": "SK hynix Starts World's First HBM4E Output; Samsung Moves to 12-Layer",
+       "summary": "SK하이닉스가 27일 8단 HBM4E 개발을 마치고 양산에 들어갔다고 밝혔다. AI 가속기 수요가 8단 제품에 몰리면서 당초 2027년 1분기였던 일정을 앞당겼고, 엔비디아 루빈 울트라에 쓰일 예정이며 전력 효율은 이전 세대보다 20% 넘게 좋아졌다. 삼성전자도 12단 HBM4E 품질 테스트를 통과하고 양산 준비를 마쳐 내년 HBM 주도권 경쟁이 본격화될 전망이다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-27",
+       "links": [
+        {
+         "outlet": "Seoul Economic Daily",
+         "url": "https://en.sedaily.com/society/2026/12/28/sk-hynix-starts-worlds-first-hbm4e-output-samsung-moves-to",
+         "title": "SK hynix Starts World's First HBM4E Output; Samsung Moves to 12-Layer"
+        }
+       ]
+      },
+      {
+       "title_ko": "미국 대중 반도체 규제 강화…국내 반도체·장비·AI 업계 셈법 복잡",
+       "title_orig": "美 대중 반도체 규제 강화…국내 반도체·장비·AI 업계 셈법 복잡",
+       "summary": "트럼프 대통령의 서명 거부로 주목받는 미국 반도체 수출통제 법안이 한국 산업에 미칠 영향을 업종별로 짚었다. 삼성전자·SK하이닉스는 중국 AI 투자 위축에 따른 중국향 메모리 수요 부담이 있지만 중국 업체의 추격이 늦어지는 효과를 기대할 수 있고, 동맹국에도 같은 수준의 통제를 요구하는 조항은 대중 수출이 늘어 온 장비업체에 악재다. 중국 기업의 해외 데이터센터 이용 제한은 국내 통신·클라우드 업체의 GPU 임대 사업에도 부담이 될 수 있다는 분석이다.",
+       "published": "2026-12-28",
+       "update": true,
+       "links": [
+        {
+         "outlet": "서울신문",
+         "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/28/20261228500190",
+         "title": "美 대중 반도체 규제 강화…국내 반도체·장비·AI 업계 셈법 복잡"
+        }
+       ]
+      },
+      {
+       "title_ko": "올해 국산 신약 4개 허가…5년 만에 최다, CAR-T·방사성의약품·GLP-1 비만약 포함",
+       "title_orig": "[2026 제약바이오 결산]국산 신약 4개 탄생…5년 만에 최다",
+       "summary": "2026년 국내 기업이 허가받은 국산 신약은 4개로 5년 만에 가장 많았고 누적 45개가 됐다. 국내 첫 CAR-T 혈액암 치료제 림카토는 12월 1일부터 건강보험이 적용됐고, 한미약품의 GLP-1 계열 비만약은 허가 후 첫 출하 약 2주 만에 공급가 기준 100억 원어치 초도물량이 소진됐다. 전립선암 진단 방사성의약품과 안구건조증 치료제도 포함됐다.",
+       "published": "2026-12-28",
+       "links": [
+        {
+         "outlet": "비즈니스워치",
+         "url": "https://news.bizwatch.co.kr/article/healthcare/2026/12/28/0004",
+         "title": "[2026 제약바이오 결산]국산 신약 4개 탄생…5년 만에 최다"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    }
+   ],
+   "note": ""
+  }
+ ]
 }

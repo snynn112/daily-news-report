@@ -1,1537 +1,1502 @@
 {
-  "date": "2026-12-29",
-  "edition": "evening",
-  "title": "2026. 12. 29. Daily News Report · Evening",
-  "since": "2026-12-29T06:04:53+09:00",
-  "generatedAt": "2026-12-29T16:58:12+09:00",
-  "status": "partial",
-  "counts": {
-    "items": 70,
-    "emptyGroups": 9
-  },
-  "notes": [],
-  "sections": [
+ "date": "2026-12-29",
+ "edition": "evening",
+ "title": "2026. 12. 29. Daily News Report · Evening",
+ "since": "2026-12-29T06:04:53+09:00",
+ "generatedAt": "2026-12-29T16:58:12+09:00",
+ "status": "partial",
+ "counts": {
+  "items": 70,
+  "emptyGroups": 9
+ },
+ "notes": [],
+ "sections": [
+  {
+   "id": "headline",
+   "part": "1. 헤드라인",
+   "name": "헤드라인",
+   "groups": [
     {
-      "id": "headline",
-      "part": "1. 헤드라인",
-      "name": "헤드라인",
-      "groups": [
+     "name": "오늘의 헤드라인",
+     "items": [
+      {
+       "title_ko": "쿠바 \"압박 아래 협상 없다\"…미 의회서는 전쟁권한결의안·루비오 증언 요구 움직임",
+       "title_orig": "Cuba attack live updates: Trump tells Cuba retaliation would be 'foolish'",
+       "summary": "아침 이후 쿠바의 디아스카넬 대통령이 강압이나 위협 아래에서는 대화하지 않겠다며 무력으로 방어하겠다고 밝혔고, 쿠바는 공격용 무기 보유를 부인하며 유엔에 긴급 회의를 요청했다. 트럼프 대통령은 보복하면 '치명적인' 공격을 받을 것이라고 경고하면서도 루비오 국무장관이 쿠바 지도부와 접촉했다고 말했다. 미 의회에서는 민주당이 다음 주 새 의회가 출범하면 전쟁권한결의안을 추진하겠다고 했고, 슈머 원내대표는 임박한 위협의 증거가 없었다고 비판했으며 쿠온스 상원의원은 1월 루비오 증언을 요구하겠다고 밝혔다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-28",
+       "update": true,
+       "links": [
         {
-          "name": "오늘의 헤드라인",
-          "items": [
-            {
-              "title_ko": "쿠바 \"압박 아래 협상 없다\"…미 의회서는 전쟁권한결의안·루비오 증언 요구 움직임",
-              "title_orig": "Cuba attack live updates: Trump tells Cuba retaliation would be 'foolish'",
-              "summary": "아침 이후 쿠바의 디아스카넬 대통령이 강압이나 위협 아래에서는 대화하지 않겠다며 무력으로 방어하겠다고 밝혔고, 쿠바는 공격용 무기 보유를 부인하며 유엔에 긴급 회의를 요청했다. 트럼프 대통령은 보복하면 '치명적인' 공격을 받을 것이라고 경고하면서도 루비오 국무장관이 쿠바 지도부와 접촉했다고 말했다. 미 의회에서는 민주당이 다음 주 새 의회가 출범하면 전쟁권한결의안을 추진하겠다고 했고, 슈머 원내대표는 임박한 위협의 증거가 없었다고 비판했으며 쿠온스 상원의원은 1월 루비오 증언을 요구하겠다고 밝혔다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-28",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "ABC News (Australia)",
-                  "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794",
-                  "title": "Cuba attack live updates: Trump tells Cuba retaliation would be 'foolish', Anthony Albanese calls for diplomacy"
-                },
-                {
-                  "outlet": "ABC News",
-                  "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
-                  "title": "Cuba live updates: Trump says danger to homeland was not 'remote or theoretical'"
-                }
-              ]
-            },
-            {
-              "title_ko": "브라질·멕시코·캐나다 외무부 공동성명 \"쿠바에 추가 군사행동 말라\"…룰라 \"용납 못 해\"",
-              "title_orig": "Brasil, México y Canadá piden evitar \"nuevas acciones militares\" en Cuba",
-              "summary": "브라질·멕시코·캐나다 외무부는 공동성명으로 미국에 쿠바에 대한 추가 군사행동을 피하고 자제와 긴장 완화로 외교의 공간을 열라고 촉구했다. 쿠바 국민이 외부 간섭 없이 평화롭게 미래를 정해야 하며 쿠바 민간인·민간 기반시설 보호와 인도적 지원 접근이 우선이라고 했고, 유엔 지원 아래 대화를 돕겠다고 제안했다. 룰라 브라질 대통령은 별도로 미국의 군사행동을 '용납할 수 없다'고 비판했다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-28",
-              "links": [
-                {
-                  "outlet": "Unitel (AFP)",
-                  "url": "https://unitel.bo/noticias/agencias/brasil-mexico-y-canada-piden-evitar-nuevas-acciones-militares-en-cuba-EI25786255",
-                  "title": "Brasil, México y Canadá piden evitar \"nuevas acciones militares\" en Cuba"
-                },
-                {
-                  "outlet": "The Times of Israel",
-                  "url": "https://www.timesofisrael.com/liveblog_entry/brazil-canada-mexico-issue-joint-call-on-us-to-avoid-further-military-action-in-cuba",
-                  "title": "Brazil, Canada, Mexico issue joint call on US to avoid 'further military action' in Cuba"
-                }
-              ]
-            },
-            {
-              "title_ko": "트럼프 \"호르무즈 완전 통제\"…이란 \"제재·봉쇄 해제 없인 협상 없다\", 7개 조건 거론",
-              "title_orig": "Trump claims 'total control' of Hormuz as two more tankers come under attack off Oman",
-              "summary": "아침 이후 트럼프 대통령은 미국이 호르무즈 해협을 '완전히 통제'하고 있고 전쟁 전보다 더 많은 원유가 빠져나가고 있다고 주장했으나 수치는 제시하지 않았다. 이란 외무부 대변인 바가이는 제재 해제, 해군 봉쇄 종료, 전 전선의 적대행위 중단 없이는 협상하지 않겠다고 재확인했고, 이란 국영TV는 동결자산 해제 등 7개 조건을 보도했다. 협상은 교착 상태이며 이란 외무장관은 오만 외무장관과 통화했다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "Gulf News",
-                  "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954",
-                  "title": "Trump claims 'total control' of Hormuz as two more tankers come under attack off Oman"
-                }
-              ]
-            },
-            {
-              "title_ko": "코스피 1.93% 반등한 5,238.44 마감…쿠바 공습·반도체 규제 우려에도 저가 매수",
-              "title_orig": "Seoul shares rebound nearly 2% despite chip curbs, Cuba strikes",
-              "summary": "아침 이후 29일 장이 마감해, 코스피는 전 거래일보다 99.35포인트(1.93%) 오른 5,238.44로 끝났다. 전날 급락 뒤 반도체 저가 매수가 몰려 삼성전자가 1.34%, SK하이닉스가 2.03% 올랐고, 상승 563종목·하락 314종목에 거래대금은 12조 3,900억 원이었다. 수급 집계는 매체마다 차이가 있다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "figure": "코스피 5,238.44(+1.93%)",
-              "source": "한국거래소",
-              "links": [
-                {
-                  "outlet": "The Korea Herald",
-                  "url": "https://www.koreaherald.com/article/10983279",
-                  "title": "Seoul shares rebound nearly 2% despite chip curbs, Cuba strikes"
-                }
-              ],
-              "update": true
-            },
-            {
-              "title_ko": "조희대 탄핵심판 첫 준비기일, 재판관 회피 없이 9인 체제로 진행",
-              "title_orig": "'회피 없이' 조희대 탄핵심판 진행…법조계 \"재판관 완전체 결론 의지\"",
-              "summary": "아침 보도에서 예고된 헌법재판소의 첫 준비기일이 29일 오후 3시 열린다. 헌재는 이해충돌 논란에도 재판관 회피 없이 9인 체제로 심리를 이어가기로 했고, 조 대법원장 측은 기피 신청을 하지 않았다. 국회 측은 증인 32명을 신청하고 2월 종결·3월 선고를 바라는 반면 조 대법원장 측은 증인 없이 본안 전 각하를 주장한다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "뉴스1",
-                  "url": "https://news1.kr/society/court-prosecution/6401535",
-                  "title": "'회피 없이' 조희대 탄핵심판 진행…법조계 \"재판관 완전체 결론 의지\""
-                }
-              ]
-            },
-            {
-              "title_ko": "방글라데시, 하시나 귀국 저지…충돌로 최소 7명 사망",
-              "title_orig": "Bangladesh blocks Hasina's return as violence erupts",
-              "summary": "아침에 귀국이 예고됐던 하시나 전 총리가 인도 서벵골 국경 검문소에서 입국하지 못했고, 방글라데시 당국이 국경 게이트를 막고 병력 1,500명 이상을 배치했다. 지지 기반인 고팔간지 인근 충돌로 최소 7명이 숨지고 60여 명이 다쳤다. 철도 27개 노선이 이달 말까지 운행이 중단됐다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-28",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "Dawn",
-                  "url": "https://www.dawn.com/news/2054519/bangladesh-blocks-hasinas-return-as-violence-erupts",
-                  "title": "Bangladesh blocks Hasina's return as violence erupts"
-                }
-              ]
-            },
-            {
-              "title_ko": "슬로바키아, 쿠바 사태 \"자제 촉구\" EU 27개국 성명 가로막아…26개국만 발표",
-              "title_orig": "Slovakia blocks EU27 statement calling for restraint in Cuba",
-              "summary": "아침 이후 미국의 쿠바 공습에 대한 EU 공동 대응에서 새 사실이 나왔다. 피초 슬로바키아 총리가 거부해 27개국 합의가 무산됐고, 26개국이 칼라스 EU 외교안보 대표를 통해 자제와 확전 방지를 촉구하는 입장을 냈다. 성명은 국제법 존중과 함께 쿠바의 인권 상황 개선과 정치범 석방도 요구했지만 공식 EU 입장은 아니다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-28",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "Euronews",
-                  "url": "https://www.euronews.com/2026/12/29/slovakia-blocks-eu27-statement-calling-for-restraint-in-cuba",
-                  "title": "Slovakia blocks EU27 statement calling for restraint in Cuba"
-                }
-              ]
-            }
-          ],
-          "note": ""
+         "outlet": "ABC News (Australia)",
+         "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794",
+         "title": "Cuba attack live updates: Trump tells Cuba retaliation would be 'foolish', Anthony Albanese calls for diplomacy"
+        },
+        {
+         "outlet": "ABC News",
+         "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+         "title": "Cuba live updates: Trump says danger to homeland was not 'remote or theoretical'"
         }
-      ],
-      "note": ""
-    },
-    {
-      "id": "asia-pacific",
-      "part": "2. 권역별 뉴스",
-      "name": "1) 아시아-태평양",
-      "groups": [
+       ]
+      },
+      {
+       "title_ko": "브라질·멕시코·캐나다 외무부 공동성명 \"쿠바에 추가 군사행동 말라\"…룰라 \"용납 못 해\"",
+       "title_orig": "Brasil, México y Canadá piden evitar \"nuevas acciones militares\" en Cuba",
+       "summary": "브라질·멕시코·캐나다 외무부는 공동성명으로 미국에 쿠바에 대한 추가 군사행동을 피하고 자제와 긴장 완화로 외교의 공간을 열라고 촉구했다. 쿠바 국민이 외부 간섭 없이 평화롭게 미래를 정해야 하며 쿠바 민간인·민간 기반시설 보호와 인도적 지원 접근이 우선이라고 했고, 유엔 지원 아래 대화를 돕겠다고 제안했다. 룰라 브라질 대통령은 별도로 미국의 군사행동을 '용납할 수 없다'고 비판했다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-28",
+       "links": [
         {
-          "name": "정치 및 외교",
-          "items": [
-            {
-              "title_ko": "다카시나 에미코 신임 문부과학상 취임회견…\"정치자금 파티 연 적 없다\"",
-              "title_orig": "高階新文科相「清廉潔白に」＝政治パーティー開催歴なし",
-              "summary": "아침 이후 세키 요시히로 사임의 후임이 다카시나 에미코 자민당 의원(전 후생노동 부대신)으로 확인됐다. 다카시나 신임 장관은 28일 문부과학성에서 취임회견을 열고 정치자금 파티를 개최한 적이 없고 청렴하게 임하겠다고 밝혔다. 다카이치 내각은 정치자금 문제로 각료가 두 번째로 교체되는 부담을 안게 됐다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "Nippon.com (시사통신)",
-                  "url": "https://www.nippon.com/ja/articles/-/59640",
-                  "title": "高階新文科相「清廉潔白に」＝政治パーティー開催歴なし"
-                }
-              ]
-            },
-            {
-              "title_ko": "다카이치 총리, 연내 공저 머물며 짧은 연말연시 휴식…1월 초 후쿠이서 한일 정상회담 준비",
-              "title_orig": "Japan PM Takaichi Begins Brief Winter Break",
-              "summary": "다카이치 총리가 29일부터 짧은 휴식에 들어가 연내 공저에 머문다. 예외는 30일 도쿄증권거래소 대납회 행사 참석이다. 지지통신은 1월 초 후쿠이현에서 이재명 한국 대통령과의 정상회담을 준비 중이며, 다음 정기국회는 2027년 1월 21일 소집이 예상된다고 전했다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "links": [
-                {
-                  "outlet": "Nippon.com (시사통신)",
-                  "url": "https://www.nippon.com/en/articles/-/59647",
-                  "title": "Japan PM Takaichi Begins Brief Winter Break"
-                }
-              ]
-            },
-            {
-              "title_ko": "조희대 탄핵심판 첫 준비기일, 재판관 회피 없이 9인 체제로 진행",
-              "title_orig": "'회피 없이' 조희대 탄핵심판 진행…법조계 \"재판관 완전체 결론 의지\"",
-              "summary": "아침 보도에서 예고된 헌법재판소의 첫 준비기일이 29일 오후 3시 열린다. 헌재는 이해충돌 논란에도 재판관 회피 없이 9인 체제로 심리를 이어가기로 했고, 조 대법원장 측은 기피 신청을 하지 않았다. 국회 측은 증인 32명을 신청하고 2월 종결·3월 선고를 바라는 반면 조 대법원장 측은 증인 없이 본안 전 각하를 주장한다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "뉴스1",
-                  "url": "https://news1.kr/society/court-prosecution/6401535",
-                  "title": "'회피 없이' 조희대 탄핵심판 진행…법조계 \"재판관 완전체 결론 의지\""
-                }
-              ]
-            },
-            {
-              "title_ko": "국회 올해 마지막 본회의…일몰법 8건·파병 연장안 처리 주목",
-              "title_orig": "국회, 올해 마지막 본회의…일몰법 8건·파병 연장안 처리 주목",
-              "summary": "29일 올해 마지막 본회의에 일몰 연장 법안 8건과 청해부대·아크부대 등 파병 연장 동의안 4건이 오른다. 파병 부대의 파견 기간은 31일 끝난다. 국민의힘이 조희대 탄핵에 반발해 파병안을 뺀 안건에 필리버스터를 예고해 처리 여부가 관건이다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "links": [
-                {
-                  "outlet": "아시아경제",
-                  "url": "https://view.asiae.co.kr/article/2026122907593322133",
-                  "title": "국회, 올해 마지막 본회의…일몰법 8건·파병 연장안 처리 주목"
-                }
-              ]
-            },
-            {
-              "title_ko": "선관위 특검 수사기간 2027년 2월 3일까지 연장…영장 14건 기각, 직원 2명 영장심사 30일",
-              "title_orig": "구속영장 14건 기각·기소 1명…선관위 특검, 마지막 연장에도 \"30일 더\"",
-              "summary": "아침 보도된 선관위 직원 2명의 구속영장 청구와 관련해 영장실질심사가 30일 서울중앙지법에서 열린다. 특검 수사기간은 2027년 2월 3일까지 늘어 현행법상 마지막 연장이 됐고, 심사가 끝난 영장 16건 중 14건이 기각됐다. 특검은 국회의 법 개정을 전제로 30일 추가 연장을 요청하고 있다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-28",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "시사저널",
-                  "url": "https://www.sisajournal.com/news/articleView.html?idxno=399053",
-                  "title": "구속영장 14건 기각·기소 1명…선관위 특검, 마지막 연장에도 \"30일 더\""
-                }
-              ]
-            },
-            {
-              "title_ko": "안와르 총리, 소폭 개각 명단 공개…고등교육부 장관에 루카니스만 아왕",
-              "title_orig": "Anwar unveils latest Cabinet line-up, Lukanisman Awang appointed Higher Education Minister",
-              "summary": "아침에 예고된 말레이시아 안와르 총리의 소폭 개각 명단이 29일 공개됐다. 루카니스만 아왕 사우니가 고등교육부 장관에 임명되고 잠브리 압둘 카디르는 빠졌으며, 아흐마드 자히드 하미디에게는 총리실 소속 장관직이 제안됐다. 국왕이 정부 현상 유지를 결정한 데 이은 조치다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "The Star",
-                  "url": "https://www.thestar.com.my/news/nation/2026/12/29/anwar-unveils-latest-cabinet-line-up-lukanisman-awang-appointed-higher-education-minister",
-                  "title": "Anwar unveils latest Cabinet line-up, Lukanisman Awang appointed Higher Education Minister"
-                }
-              ]
-            },
-            {
-              "title_ko": "방글라데시, 하시나 귀국 저지…충돌로 최소 7명 사망",
-              "title_orig": "Bangladesh blocks Hasina's return as violence erupts",
-              "summary": "아침에 귀국이 예고됐던 하시나 전 총리가 인도 서벵골 국경 검문소에서 입국하지 못했고, 방글라데시 당국이 국경 게이트를 막고 병력 1,500명 이상을 배치했다. 지지 기반인 고팔간지 인근 충돌로 최소 7명이 숨지고 60여 명이 다쳤다. 철도 27개 노선이 이달 말까지 운행이 중단됐다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-28",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "Dawn",
-                  "url": "https://www.dawn.com/news/2054519/bangladesh-blocks-hasinas-return-as-violence-erupts",
-                  "title": "Bangladesh blocks Hasina's return as violence erupts"
-                }
-              ]
-            }
-          ],
-          "note": ""
+         "outlet": "Unitel (AFP)",
+         "url": "https://unitel.bo/noticias/agencias/brasil-mexico-y-canada-piden-evitar-nuevas-acciones-militares-en-cuba-EI25786255",
+         "title": "Brasil, México y Canadá piden evitar \"nuevas acciones militares\" en Cuba"
         },
         {
-          "name": "경제",
-          "items": [
-            {
-              "title_ko": "청와대 '월급방위대' 1호 과제…소득세 과표 구간 6~7% 상향·식대 비과세 월 25만원",
-              "title_orig": "靑 ‘월급방위대’ 1호 과제…소득세 과표 구간 6~7% 상향·식대 비과세 월 25만원",
-              "summary": "청와대가 근로소득세 하위 두 과표 구간 상단을 약 6~7% 올리고 이후 2년마다 물가에 연동해 조정하는 방안을 내놨다. 식대 비과세 한도도 월 20만원에서 25만원으로 높인다. 2023년 이후 소비자물가 누적 상승분을 반영한 것으로, 2027년 소득분부터 적용하며 소득세법 개정안을 서둘러 발의해 국회와 협의할 계획이다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "links": [
-                {
-                  "outlet": "헤럴드경제",
-                  "url": "https://biz.heraldcorp.com/article/10982965",
-                  "title": "靑 ‘월급방위대’ 1호 과제…소득세 과표 구간 6~7% 상향·식대 비과세 월 25만원"
-                },
-                {
-                  "outlet": "서울경제",
-                  "url": "https://m.sedaily.com/article/20132099",
-                  "title": "靑, 직장인 ‘스텔스 증세’ 손본다…2년마다 소득세 과표구간 물가연동 조정"
-                }
-              ]
-            },
-            {
-              "title_ko": "코스피 12/29 장중 5,220선 반등…개인 4,700억 순매수·반도체 강세",
-              "title_orig": "개미 4700억 '사자'에 반도체 반등…코스피 5220선 등락[장중시황]",
-              "summary": "전날 2.05% 급락했던 코스피가 29일 정오 무렵 5,220선에서 등락하며 반등했다. 개인이 약 4,700억원을 순매수했고 외국인·기관은 합계 약 4,600억원을 팔았다. SK하이닉스가 3%대, 삼성전자가 1%대 올랐으며 이 기사는 장중(12시) 기준이다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "뉴스1",
-                  "url": "https://www.news1.kr/finance/market-exr/6401521",
-                  "title": "개미 4700억 '사자'에 반도체 반등…코스피 5220선 등락[장중시황]"
-                }
-              ]
-            },
-            {
-              "title_ko": "부동산 PF 연체율 4.58%로 소폭 상승…한시 금융규제 완화 6건 내년 6월까지 연장",
-              "title_orig": "부동산 PF 연체율 4.58% 소폭 상승…금융규제 완화 6개월 연장",
-              "summary": "9월 말 기준 부동산 PF 대출 연체율이 4.58%로 직전 분기보다 0.02%포인트 올랐고, 대출 잔액은 118.4조원으로 2.6조원 늘었다. 연말 종료 예정이던 한시 규제 완화 6건은 내년 6월 말까지 연장된다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "links": [
-                {
-                  "outlet": "뉴스핌",
-                  "url": "https://www.newspim.com/news/view/20261229000227",
-                  "title": "부동산 PF 연체율 4.58% 소폭 상승…금융규제 완화 6개월 연장"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "사회 및 문화",
-          "items": [
-            {
-              "title_ko": "제주항공 참사 2주기 기억식…유가족 \"진실·책임 없는 2년\"",
-              "title_orig": "\"진실·책임없는 2년\"…12·29 여객기 참사 2주기 기억식 엄수",
-              "summary": "아침에 2주기를 앞두고 장례 소식이 전해졌던 무안공항 참사의 기억식이 29일 무안국제공항에서 열렸다. 약 700명이 참석해 참사 시각인 오전 9시 3분에 1분간 묵념했고, 유가족은 원인·책임 규명을 요구하며 정부 주관 추모식은 보이콧했다. 사망자는 179명이다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "아시아경제",
-                  "url": "https://view.asiae.co.kr/article/2026122910261743602",
-                  "title": "\"진실·책임없는 2년\"…12·29 여객기 참사 2주기 기억식 엄수"
-                }
-              ]
-            },
-            {
-              "title_ko": "'조희대 탄핵' 규탄 학생총회 잇따라 성사…경북대 5,746명 참석",
-              "title_orig": "경북대 5746명…새벽까지 이어진 '조희대 탄핵소추 규탄' 학생총회",
-              "summary": "아침에 예정으로 전해졌던 대학 학생총회 결과가 나왔다. 경북대는 약 12년 만의 학생총회에 5,746명이 모여 규탄 결의안을 4,844명 찬성으로 가결했고, 전북대·KAIST·강원대 등도 90%대 찬성으로 통과시켰다. 조선대·목포대는 정족수에 못 미쳤고 29일에는 홍익대·국민대·인하대 등에서 추가 총회가 예정돼 있다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "이투데이",
-                  "url": "https://www.etoday.co.kr/news/view/2666083",
-                  "title": "경북대 5746명…새벽까지 이어진 '조희대 탄핵소추 규탄' 학생총회"
-                }
-              ]
-            },
-            {
-              "title_ko": "경주시 공무원 캄보디아서 구금…시는 12일간 비공개해 논란",
-              "title_orig": "캄보디아에 공무원 구금된 경주시, 12일간 비공개 논란",
-              "summary": "계절근로자 문제를 해결하러 캄보디아에 간 경주시 팀장이 인신매매 미수 혐의로 구금돼 프놈펜 교도소에 있는 것으로 알려졌다. 사건은 12월 23일 프놈펜 법원에 회부됐다. 시는 12월 16일 구금을 확인하고도 약 12일 뒤 언론 보도 후에야 공개해 논란이 됐다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-12",
-              "links": [
-                {
-                  "outlet": "오마이뉴스",
-                  "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298186",
-                  "title": "캄보디아에 공무원 구금된 경주시, 12일간 비공개 논란"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "사건사고",
-          "items": [
-            {
-              "title_ko": "충남 예산 예당산단 화학공장 폭발·화재…1명 사망 2명 부상",
-              "title_orig": "충남 예산 예당산단 화학공장 폭발 사고로 1명 사망",
-              "summary": "29일 오전 10시 46분쯤 충남 예산군 예당일반산업단지의 화학공장에서 폭발에 이은 화재가 나 노동자 1명이 숨지고 2명이 다쳤다. 불은 완전히 꺼졌고 예산군은 인근 주민에게 연기 흡입 주의 안전문자를 보냈다. 소방당국이 정확한 원인을 조사 중이다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "links": [
-                {
-                  "outlet": "오마이뉴스",
-                  "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298322&PAGE_CD=N0002&CMPT_CD=M0117",
-                  "title": "충남 예산 예당산단 화학공장 폭발 사고로 1명 사망"
-                }
-              ]
-            },
-            {
-              "title_ko": "호주 빅토리아·남호주 '파국적' 산불 위험…폭염 46도·대규모 정전",
-              "title_orig": "Vic and SA extreme heat live updates: Firefighters respond to fires in Winslow in Victoria's west and Wirrina Cove on Fleurieu Peninsula",
-              "summary": "호주 남동부에서 최고 46.5도의 폭염과 강풍 속에 빅토리아와 남호주 일부 지역의 산불 위험이 '파국적' 등급으로 올랐다. 빅토리아 서부에는 실내 대피를 안내하는 비상경보가 유지됐고 남호주 워리나 코브 화재는 40헥타르에서 확산이 멈췄다. 빅토리아 약 1만 6천 가구, 남호주 약 2,300가구가 정전을 겪었다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "links": [
-                {
-                  "outlet": "ABC News (Australia)",
-                  "url": "https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346",
-                  "title": "Vic and SA extreme heat live updates: Firefighters respond to fires in Winslow in Victoria's west and Wirrina Cove on Fleurieu Peninsula"
-                }
-              ]
-            },
-            {
-              "title_ko": "홋카이도 이와나이초 화재, 29일도 1명 수색 계속",
-              "title_orig": "岩内町家族5人不明の火事 現場では29日も捜索続く",
-              "summary": "27일 홋카이도 이와나이초 주택 화재에서 4명의 시신이 발견된 데 이어, 연락이 끊긴 가족 중 나머지 1명의 행방은 29일에도 파악되지 않은 채 경찰 등이 현장 수색을 이어갔다. 사망자 신원과 불이 난 원인은 아직 보도되지 않았다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-27",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "NHK",
-                  "url": "https://news.web.nhk/newsweb/na/nd-20261229de99201",
-                  "title": "岩内町家族5人不明の火事 現場では29日も捜索続く"
-                }
-              ]
-            }
-          ],
-          "note": ""
+         "outlet": "The Times of Israel",
+         "url": "https://www.timesofisrael.com/liveblog_entry/brazil-canada-mexico-issue-joint-call-on-us-to-avoid-further-military-action-in-cuba",
+         "title": "Brazil, Canada, Mexico issue joint call on US to avoid 'further military action' in Cuba"
         }
-      ],
-      "note": ""
-    },
-    {
-      "id": "china",
-      "part": "2. 권역별 뉴스",
-      "name": "2) 중국",
-      "groups": [
+       ]
+      },
+      {
+       "title_ko": "트럼프 \"호르무즈 완전 통제\"…이란 \"제재·봉쇄 해제 없인 협상 없다\", 7개 조건 거론",
+       "title_orig": "Trump claims 'total control' of Hormuz as two more tankers come under attack off Oman",
+       "summary": "아침 이후 트럼프 대통령은 미국이 호르무즈 해협을 '완전히 통제'하고 있고 전쟁 전보다 더 많은 원유가 빠져나가고 있다고 주장했으나 수치는 제시하지 않았다. 이란 외무부 대변인 바가이는 제재 해제, 해군 봉쇄 종료, 전 전선의 적대행위 중단 없이는 협상하지 않겠다고 재확인했고, 이란 국영TV는 동결자산 해제 등 7개 조건을 보도했다. 협상은 교착 상태이며 이란 외무장관은 오만 외무장관과 통화했다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "update": true,
+       "links": [
         {
-          "name": "정치 및 외교",
-          "items": [
-            {
-              "title_ko": "왕이 외교부장 \"미국의 쿠바 무력 사용 반대…국제법 위반 규탄\"",
-              "title_orig": "China says it opposes US action against Cuba",
-              "summary": "왕이 중국 외교부장이 베이징 댜오위타이에서 열린 중국 외교 세미나에서 미국의 쿠바에 대한 임의적 무력 사용에 반대하며 명백한 국제법 위반을 모두 규탄한다고 밝혔다. 중국 외교부는 전날에도 아바나 공습을 강하게 비판하고 군사작전 즉각 중단을 촉구했는데, 왕 부장은 같은 입장을 되풀이했다. 한편 그는 올해 정상회담을 거치며 미중 관계가 안정을 찾았다는 평가도 내놓았다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "links": [
-                {
-                  "outlet": "The Spokesman-Review",
-                  "url": "https://www.spokesman.com/stories/2026/dec/28/china-says-it-opposes-us-action-against-cuba/",
-                  "title": "China says it opposes US action against Cuba"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "경제",
-          "items": [
-            {
-              "title_ko": "A주 오전장 동반 상승…네트워크 보안주 급등, 리튬전지·부동산 하락",
-              "title_orig": "A股午评：科技爆发日，三大指数集体收涨，超3400只个股飘红",
-              "summary": "29일 오전장에서 상하이종합지수는 0.24%, 선전성분지수는 0.69%, 촉창업판지수는 1.02% 올라 3대 지수가 함께 상승했다. 오전 거래대금은 약 7,660억 위안이고 3,400여 종목이 올랐다. 네트워크 보안주가 급등하고 소프트웨어·통신장비·반도체가 강세였던 반면, 리튬전지와 항공·석탄·부동산 업종은 내렸다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "figure": "상하이종합 +0.24%, 선전성분 +0.69%, 창업판 +1.02% (2026-12-29 오전장 기준, 마감값 아님)",
-              "source": "중신망 보도",
-              "links": [
-                {
-                  "outlet": "中国新闻网",
-                  "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756483.shtml",
-                  "title": "A股午评：科技爆发日，三大指数集体收涨，超3400只个股飘红"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "사회 및 문화",
-          "items": [],
-          "note": ""
-        },
-        {
-          "name": "사건사고",
-          "items": [],
-          "note": ""
+         "outlet": "Gulf News",
+         "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954",
+         "title": "Trump claims 'total control' of Hormuz as two more tankers come under attack off Oman"
         }
-      ],
-      "note": ""
-    },
-    {
-      "id": "usa",
-      "part": "2. 권역별 뉴스",
-      "name": "3) 미국",
-      "groups": [
+       ]
+      },
+      {
+       "title_ko": "코스피 1.93% 반등한 5,238.44 마감…쿠바 공습·반도체 규제 우려에도 저가 매수",
+       "title_orig": "Seoul shares rebound nearly 2% despite chip curbs, Cuba strikes",
+       "summary": "아침 이후 29일 장이 마감해, 코스피는 전 거래일보다 99.35포인트(1.93%) 오른 5,238.44로 끝났다. 전날 급락 뒤 반도체 저가 매수가 몰려 삼성전자가 1.34%, SK하이닉스가 2.03% 올랐고, 상승 563종목·하락 314종목에 거래대금은 12조 3,900억 원이었다. 수급 집계는 매체마다 차이가 있다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "figure": "코스피 5,238.44(+1.93%)",
+       "source": "한국거래소",
+       "links": [
         {
-          "name": "정치 및 외교",
-          "items": [
-            {
-              "title_ko": "쿠바 \"압박 아래 협상 없다\"…미 의회서는 전쟁권한결의안·루비오 증언 요구 움직임",
-              "title_orig": "Cuba attack live updates: Trump tells Cuba retaliation would be 'foolish'",
-              "summary": "아침 이후 쿠바의 디아스카넬 대통령이 강압이나 위협 아래에서는 대화하지 않겠다며 무력으로 방어하겠다고 밝혔고, 쿠바는 공격용 무기 보유를 부인하며 유엔에 긴급 회의를 요청했다. 트럼프 대통령은 보복하면 '치명적인' 공격을 받을 것이라고 경고하면서도 루비오 국무장관이 쿠바 지도부와 접촉했다고 말했다. 미 의회에서는 민주당이 다음 주 새 의회가 출범하면 전쟁권한결의안을 추진하겠다고 했고, 슈머 원내대표는 임박한 위협의 증거가 없었다고 비판했으며 쿠온스 상원의원은 1월 루비오 증언을 요구하겠다고 밝혔다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-28",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "ABC News (Australia)",
-                  "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794",
-                  "title": "Cuba attack live updates: Trump tells Cuba retaliation would be 'foolish', Anthony Albanese calls for diplomacy"
-                },
-                {
-                  "outlet": "ABC News",
-                  "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
-                  "title": "Cuba live updates: Trump says danger to homeland was not 'remote or theoretical'"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "경제",
-          "items": [
-            {
-              "title_ko": "미 증시 쿠바 공습·칩법 부담에 소폭 하락 마감…반도체는 낙폭 만회",
-              "title_orig": "Stock Market Today: December 28, 2026",
-              "summary": "아침 이후 12월 28일 미국 증시가 거래를 마치며 선물 하락이 소폭 약세 마감으로 이어졌다. S&P 500은 0.2% 내린 7,419, 나스닥은 0.4%, 다우는 0.1% 하락했고 알파벳·메타·테슬라 등 대형 기술주가 지수를 끌어내렸다. 반도체지수는 장 초반 1.7% 하락에서 0.8% 상승 마감으로 돌아섰고, 부진했던 2년·5년물 국채 입찰에도 10년물 금리는 5.03% 부근에서 거의 변하지 않았다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "update": true,
-              "figure": "S&P 500 7,419(-0.2%), 나스닥 -0.4%, 다우 -0.1% (2026-12-28, 마감 직전 업데이트 기준)",
-              "source": "TheStreet",
-              "links": [
-                {
-                  "outlet": "TheStreet",
-                  "url": "https://pro.thestreet.com/stock-market-today/2026-12-28",
-                  "title": "Stock Market Today: December 28, 2026"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "사회 및 문화",
-          "items": [],
-          "note": ""
-        },
-        {
-          "name": "사건사고",
-          "items": [],
-          "note": ""
+         "outlet": "The Korea Herald",
+         "url": "https://www.koreaherald.com/article/10983279",
+         "title": "Seoul shares rebound nearly 2% despite chip curbs, Cuba strikes"
         }
-      ],
-      "note": ""
-    },
-    {
-      "id": "eu-east",
-      "part": "2. 권역별 뉴스",
-      "name": "4) 유럽 (1) 동유럽",
-      "groups": [
+       ],
+       "update": true
+      },
+      {
+       "title_ko": "조희대 탄핵심판 첫 준비기일, 재판관 회피 없이 9인 체제로 진행",
+       "title_orig": "'회피 없이' 조희대 탄핵심판 진행…법조계 \"재판관 완전체 결론 의지\"",
+       "summary": "아침 보도에서 예고된 헌법재판소의 첫 준비기일이 29일 오후 3시 열린다. 헌재는 이해충돌 논란에도 재판관 회피 없이 9인 체제로 심리를 이어가기로 했고, 조 대법원장 측은 기피 신청을 하지 않았다. 국회 측은 증인 32명을 신청하고 2월 종결·3월 선고를 바라는 반면 조 대법원장 측은 증인 없이 본안 전 각하를 주장한다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "update": true,
+       "links": [
         {
-          "name": "정치 및 외교",
-          "items": [
-            {
-              "title_ko": "슬로바키아, 쿠바 사태 \"자제 촉구\" EU 27개국 성명 가로막아…26개국만 발표",
-              "title_orig": "Slovakia blocks EU27 statement calling for restraint in Cuba",
-              "summary": "아침 이후 미국의 쿠바 공습에 대한 EU 공동 대응에서 새 사실이 나왔다. 피초 슬로바키아 총리가 거부해 27개국 합의가 무산됐고, 26개국이 칼라스 EU 외교안보 대표를 통해 자제와 확전 방지를 촉구하는 입장을 냈다. 성명은 국제법 존중과 함께 쿠바의 인권 상황 개선과 정치범 석방도 요구했지만 공식 EU 입장은 아니다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-28",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "Euronews",
-                  "url": "https://www.euronews.com/2026/12/29/slovakia-blocks-eu27-statement-calling-for-restraint-in-cuba",
-                  "title": "Slovakia blocks EU27 statement calling for restraint in Cuba"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "경제",
-          "items": [],
-          "note": ""
-        },
-        {
-          "name": "사회 및 문화",
-          "items": [],
-          "note": ""
-        },
-        {
-          "name": "사건사고",
-          "items": [
-            {
-              "title_ko": "러시아, 우크라이나 구호 전달 뒤 킨부른 곶 민간인 30여 명 강제 이주…우크라이나군 주장",
-              "title_orig": "Russia forcibly relocates over 30 civilians from Kinburn Spit after Ukrainian humanitarian mission delivers aid, Ukrainian military says",
-              "summary": "우크라이나군 남부방위군은 러시아가 킨부른 곶에서 최소 33명의 민간인을 이주시켜 FSB 시설로 보냈다고 주장했다. 우크라이나는 12월 초 드론으로 잔류 주민 85명에게 구호품 700kg을 전달했는데, 러시아가 크리스마스 휴전을 틈타 이주를 진행했다는 것이다. 우크라이나 측 주장만 있고 독립 검증은 되지 않았다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-28",
-              "links": [
-                {
-                  "outlet": "The Kyiv Independent",
-                  "url": "https://kyivindependent.com/russia-forcibly-relocates-over-30-civilians-from-kinburn-spit-after-ukrainian-humanitarian-mission-delivers-aid-ukrainian-military-says/",
-                  "title": "Russia forcibly relocates over 30 civilians from Kinburn Spit after Ukrainian humanitarian mission delivers aid, Ukrainian military says"
-                }
-              ]
-            }
-          ],
-          "note": ""
+         "outlet": "뉴스1",
+         "url": "https://news1.kr/society/court-prosecution/6401535",
+         "title": "'회피 없이' 조희대 탄핵심판 진행…법조계 \"재판관 완전체 결론 의지\""
         }
-      ],
-      "note": ""
-    },
-    {
-      "id": "eu-west",
-      "part": "2. 권역별 뉴스",
-      "name": "4) 유럽 (2) 서유럽",
-      "groups": [
+       ]
+      },
+      {
+       "title_ko": "방글라데시, 하시나 귀국 저지…충돌로 최소 7명 사망",
+       "title_orig": "Bangladesh blocks Hasina's return as violence erupts",
+       "summary": "아침에 귀국이 예고됐던 하시나 전 총리가 인도 서벵골 국경 검문소에서 입국하지 못했고, 방글라데시 당국이 국경 게이트를 막고 병력 1,500명 이상을 배치했다. 지지 기반인 고팔간지 인근 충돌로 최소 7명이 숨지고 60여 명이 다쳤다. 철도 27개 노선이 이달 말까지 운행이 중단됐다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-28",
+       "update": true,
+       "links": [
         {
-          "name": "정치 및 외교",
-          "items": [
-            {
-              "title_ko": "EU 예산 협상 1월 하순으로 연기…선거철 맞아 4가지 시나리오",
-              "title_orig": "No budget, no deal? Four scenarios for the EU budget as Europe heads into election season",
-              "summary": "코스타 유럽이사회 상임의장이 EU 중기예산 핵심 협상을 12월에서 1월 하순으로 미뤘고 정상회의 일정은 정해지지 않았다. 유로뉴스는 1~2월 타결부터 2028년 1월까지 예산 없는 상태가 이어지는 경우까지 네 가지 시나리오를 제시했다. 프랑스·이탈리아·폴란드 등 7개 회원국이 2027년에 선거를 치르는 점이 변수다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "links": [
-                {
-                  "outlet": "Euronews",
-                  "url": "https://www.euronews.com/2026/12/29/no-budget-no-deal-four-scenarios-for-the-eu-budget-as-europe-heads-into-election-season",
-                  "title": "No budget, no deal? Four scenarios for the EU budget as Europe heads into election season"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "경제",
-          "items": [
-            {
-              "title_ko": "2027년 실질임금 전망: 동유럽은 오르고 이탈리아는 EU 최저",
-              "title_orig": "Real wages in 2027: Where in Europe will workers be better or worse off?",
-              "summary": "EU 집행위 가을 전망에 따르면 2027년 실질임금 상승률은 리투아니아 3.4%, 슬로베니아 3.3%, 헝가리 3.2%로 높은 반면 이탈리아는 -0.2%로 EU에서 가장 낮다. 독일 0.7%, 프랑스·스페인·아일랜드는 0.3%, 영국은 0.1%로 서유럽은 전반적으로 정체한다. EU 평균은 명목 3.7%, 실질 0.6%다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "links": [
-                {
-                  "outlet": "Euronews",
-                  "url": "https://www.euronews.com/2026/12/29/real-wages-in-2027-where-in-europe-will-workers-be-better-or-worse-off",
-                  "title": "Real wages in 2027: Where in Europe will workers be better or worse off?"
-                }
-              ]
-            },
-            {
-              "title_ko": "영국 운전자, 이란 전쟁 이후 연료비 130억 파운드 더 냈다…RAC 재단 추산",
-              "title_orig": "War in Iran 'has added more than £13bn to petrol and diesel bills in the UK'",
-              "summary": "RAC 재단은 2월 말 이란 전쟁이 시작된 뒤 영국 운전자의 휘발유·경유 추가 지출이 130억 파운드를 넘는다고 추산했다. 휘발유 약 39억, 경유 약 92억 파운드이며 재무부에는 추가 부가세 약 22억 파운드가 걷혔다. 12월 21일 기준 가격은 휘발유 리터당 148.3펜스, 경유 181.7펜스다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "links": [
-                {
-                  "outlet": "LBC",
-                  "url": "https://www.lbc.co.uk/article/war-in-iran-has-added-more-than-13bn-to-petrol-and-diesel-bills-in-the-uk-5HjdpzJ_2/",
-                  "title": "War in Iran 'has added more than £13bn to petrol and diesel bills in the UK'"
-                }
-              ]
-            },
-            {
-              "title_ko": "1월 1일 영국 에너지 요금 상한 26% 인상…스코틀랜드 장관 \"대책 불충분\"",
-              "title_orig": "'Not enough action' on energy bills, says Scottish minister",
-              "summary": "Ofgem 가격상한이 1월 1일 26% 오르면 직불 가구의 연간 요금이 1,723파운드에서 2,166파운드로 늘어난다. 영국 정부는 카운슬세 A~D 등급 가구에 100파운드를 지급하고 스코틀랜드는 대상을 넓히기로 했지만, 스코틀랜드 에너지 장관은 이것만으로는 충분하지 않다며 사회적 요금제와 전력망 개선을 요구했다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "links": [
-                {
-                  "outlet": "LBC",
-                  "url": "https://www.lbc.co.uk/article/53f8f3cc9bc14b3eb9b1ce9a60b6e411-5HjdpzG_2/",
-                  "title": "'Not enough action' on energy bills, says Scottish minister"
-                }
-              ]
-            },
-            {
-              "title_ko": "유럽 식품업계, 미국 법안이 고다·카망베르 명칭 훼손할까 우려",
-              "title_orig": "European food producers fear U.S. law could undermine Gouda and Camembert",
-              "summary": "약 1,000쪽 분량의 미국 법안이 미국 농가가 고다·카망베르·프로슈토 등 유럽 지리적 표시 명칭을 통용 명칭으로 쓰도록 허용한다. 네덜란드·프랑스·이탈리아 업계는 저가 미국산 제품에 밀려 자국 제품의 가치가 떨어질 것을 걱정한다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "links": [
-                {
-                  "outlet": "NL Times",
-                  "url": "https://nltimes.nl/2026/12/29/european-food-producers-fear-us-law-undermine-gouda-camembert",
-                  "title": "European food producers fear U.S. law could undermine Gouda and Camembert"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "사회 및 문화",
-          "items": [
-            {
-              "title_ko": "영국 암 환자, NHS 정신건강 지원 평균 114일 대기",
-              "title_orig": "Cancer patients waiting months for NHS mental health support",
-              "summary": "암 환자 지원 단체 매기스(Maggie's)가 잉글랜드 NHS 병원 35곳의 자료를 분석한 결과 정신건강 지원을 받기까지 평균 114.5일을 기다렸고 일부는 18개월을 넘었다. 10월 의심 암 긴급 의뢰의 78.2%만 28일 안에 진단 또는 배제돼 목표 80%에 못 미쳤다. NHS 측은 국가 암 계획 안에서 지원이 이뤄진다고 답했다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "links": [
-                {
-                  "outlet": "LBC",
-                  "url": "https://www.lbc.co.uk/article/cancer-patients-waiting-months-for-nhs-mental-health-support-5HjdpzK_2/",
-                  "title": "Cancer patients waiting months for NHS mental health support"
-                }
-              ]
-            },
-            {
-              "title_ko": "네덜란드 대기업, 처음으로 단체협약에 AI 조항 포함",
-              "title_orig": "For the first time, major Dutch employers include AI rules in labor agreements",
-              "summary": "올해 단체협약(CAO) 협상에서 네덜란드 대기업 여러 곳이 처음으로 직원 교육과 챗봇 사용 등 AI 관련 조항을 넣었다. 노조는 보호가 부족하다며 AI 도입 시기·방식에 대한 영향력과 이익 분배를 요구하고, 사용자단체 AWVN은 노조 요구가 지나치게 경직돼 있다고 반박했다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "links": [
-                {
-                  "outlet": "NL Times",
-                  "url": "https://nltimes.nl/2026/12/29/first-time-major-dutch-employers-include-ai-rules-labor-agreements",
-                  "title": "For the first time, major Dutch employers include AI rules in labor agreements"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "사건사고",
-          "items": [
-            {
-              "title_ko": "독일 레버쿠젠 주택 붕괴, 사망 최소 2명 유지·실종자 10명에서 6명으로 정정",
-              "title_orig": "Mindestens zwei Tote und zehn Vermisste nach Hauseinsturz in Leverkusen",
-              "summary": "아침 보도 이후 레버쿠젠 건물 붕괴 현장의 실종자 수가 10명에서 6명으로 줄었고, 사망자는 최소 2명으로 그대로다. 소방은 거주자 명부가 정확하지 않고 일부는 집에 없었다고 설명했다. 구조대원 200명 이상이 밤샘 수색했으며 붕괴 원인은 밝혀지지 않았고 쾰른 경찰이 수사에 들어갔다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-28",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "Der Standard (dpa)",
-                  "url": "https://www.derstandard.de/story/3000000356188/mindestens-zwei-tote-und-zehn-vermisste-nach-hauseinsturz-in-leverkusen",
-                  "title": "Mindestens zwei Tote und zehn Vermisste nach Hauseinsturz in Leverkusen"
-                }
-              ]
-            },
-            {
-              "title_ko": "네덜란드 아이벤스 은행, \"사이버 활동 증가\"로 예금자 접속 차단…NIBC·BNG도 영향",
-              "title_orig": "Ayvens Bank locks savers out over \"increased cyber activity\"",
-              "summary": "아이벤스 은행이 사이버 활동 증가를 감지해 예금자 로그인과 신규 계좌 개설을 막았고 재개 시점은 정해지지 않았다. 예금 피해나 자금 이상은 없다는 입장이다. NIBC 예금자도 접속이 안 되고, 지방정부 은행 BNG는 보안 사고로 일부 시스템을 닫아 일부 지자체가 급여·수당을 지급하지 못했다. 세 건의 연관성은 불명이다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-28",
-              "links": [
-                {
-                  "outlet": "DutchNews",
-                  "url": "https://www.dutchnews.nl/2026/12/ayvens-bank-locks-savers-out-over-increased-cyber-activity/",
-                  "title": "Ayvens Bank locks savers out over \"increased cyber activity\""
-                }
-              ]
-            }
-          ],
-          "note": ""
+         "outlet": "Dawn",
+         "url": "https://www.dawn.com/news/2054519/bangladesh-blocks-hasinas-return-as-violence-erupts",
+         "title": "Bangladesh blocks Hasina's return as violence erupts"
         }
-      ],
-      "note": ""
-    },
-    {
-      "id": "latam",
-      "part": "2. 권역별 뉴스",
-      "name": "5) 중남미",
-      "groups": [
+       ]
+      },
+      {
+       "title_ko": "슬로바키아, 쿠바 사태 \"자제 촉구\" EU 27개국 성명 가로막아…26개국만 발표",
+       "title_orig": "Slovakia blocks EU27 statement calling for restraint in Cuba",
+       "summary": "아침 이후 미국의 쿠바 공습에 대한 EU 공동 대응에서 새 사실이 나왔다. 피초 슬로바키아 총리가 거부해 27개국 합의가 무산됐고, 26개국이 칼라스 EU 외교안보 대표를 통해 자제와 확전 방지를 촉구하는 입장을 냈다. 성명은 국제법 존중과 함께 쿠바의 인권 상황 개선과 정치범 석방도 요구했지만 공식 EU 입장은 아니다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-28",
+       "update": true,
+       "links": [
         {
-          "name": "정치 및 외교",
-          "items": [
-            {
-              "title_ko": "디아스카넬 \"대화 나섰다는 건 완전한 거짓…압박 속에선 대화 안 한다\"",
-              "title_orig": "Díaz-Canel sobre diálogo tras ataque: «Es totalmente falso. No dialogamos bajo presión»",
-              "summary": "아침 이후 쿠바 지도부의 공식 부인이 나왔다. 미겔 디아스카넬 대통령은 12월 28일 아바나 주재 미국 대사관 앞 집회에서, 공습 뒤 쿠바가 미국과 대화에 나섰다는 주장은 '완전한 거짓'이며 압박이나 강압 아래서는 협상하지 않는다고 말했다. 다만 상호 존중과 불간섭에 바탕한 이해에는 열려 있다고 덧붙였고, 집회에는 주로 국가기관 직원인 수천 명이 모였다고 EFE가 전했다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-28",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "Última Hora",
-                  "url": "https://www.ultimahora.es/noticias/internacional/2026/12/29/2778483/diaz-canel-sobre-dialogo-tras-ataque-totalmente-falso-dialogamos-bajo-presion.html",
-                  "title": "Díaz-Canel sobre diálogo tras ataque: «Es totalmente falso. No dialogamos bajo presión»"
-                }
-              ]
-            },
-            {
-              "title_ko": "브라질·멕시코·캐나다 외무부 공동성명 \"쿠바에 추가 군사행동 말라\"…룰라 \"용납 못 해\"",
-              "title_orig": "Brasil, México y Canadá piden evitar \"nuevas acciones militares\" en Cuba",
-              "summary": "브라질·멕시코·캐나다 외무부는 공동성명으로 미국에 쿠바에 대한 추가 군사행동을 피하고 자제와 긴장 완화로 외교의 공간을 열라고 촉구했다. 쿠바 국민이 외부 간섭 없이 평화롭게 미래를 정해야 하며 쿠바 민간인·민간 기반시설 보호와 인도적 지원 접근이 우선이라고 했고, 유엔 지원 아래 대화를 돕겠다고 제안했다. 룰라 브라질 대통령은 별도로 미국의 군사행동을 '용납할 수 없다'고 비판했다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-28",
-              "links": [
-                {
-                  "outlet": "Unitel (AFP)",
-                  "url": "https://unitel.bo/noticias/agencias/brasil-mexico-y-canada-piden-evitar-nuevas-acciones-militares-en-cuba-EI25786255",
-                  "title": "Brasil, México y Canadá piden evitar \"nuevas acciones militares\" en Cuba"
-                },
-                {
-                  "outlet": "The Times of Israel",
-                  "url": "https://www.timesofisrael.com/liveblog_entry/brazil-canada-mexico-issue-joint-call-on-us-to-avoid-further-military-action-in-cuba",
-                  "title": "Brazil, Canada, Mexico issue joint call on US to avoid 'further military action' in Cuba"
-                }
-              ]
-            },
-            {
-              "title_ko": "트럼프, 마라라고에서 '아메리카 방패' 정상 만찬…엘니뇨·홍수로 다수 정상 불참",
-              "title_orig": "Trump recibe a los líderes del Escudo de las Américas en Florida tras la operación militar de EEUU contra objetivos militares en Cuba",
-              "summary": "트럼프 대통령은 12월 29일 오후 6시(현지) 플로리다 팜비치 마라라고에서 마약·국제조직범죄 공조 구상인 '아메리카 방패' 참여국 정상들을 맞는다. 14개국이 초청됐지만 블룸버그 보도 기준 대통령 참석이 확인된 곳은 파나마·도미니카공화국·온두라스뿐이다. 에콰도르·파라과이·페루는 엘니뇨와 홍수 대응으로, 콜롬비아·코스타리카는 국내 사정 등으로 부통령이나 장관급을 보내고 칠레 카스트 대통령도 불참한다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "links": [
-                {
-                  "outlet": "Infobae",
-                  "url": "https://www.infobae.com/estados-unidos/2026/12/29/trump-recibe-a-los-lideres-del-escudo-de-las-americas-en-florida-tras-la-operacion-militar-de-eeuu-contra-objetivos-militares-en-cuba/",
-                  "title": "Trump recibe a los líderes del Escudo de las Américas en Florida tras la operación militar de EEUU contra objetivos militares en Cuba"
-                }
-              ]
-            },
-            {
-              "title_ko": "칠레 국가구조위, 부처 25개→17개 통폐합 초안…카스트 정부 겸임부처 번복과 충돌",
-              "title_orig": "De 25 a 17 ministerios: la ambiciosa propuesta de fusión que choca con el fracaso de los biministerios",
-              "summary": "칠레 '국가 새 구조 위원회'가 현재 25개인 부처를 17개로 줄이는 초안을 마련했고 최종 보고서는 다음 주 카스트 대통령에게 제출될 예정이다. 공공사업·교통·주택·국유재산을 묶은 인프라·연결부, 경제·광업·에너지 통합, 사회개발·문화·체육 통합 등이 담겼다. 정부가 초기에 도입한 겸임 부처 여러 곳을 되돌린 터라 실현 가능성에 의문이 나오고, 공화당·UDI 의원은 환영했으나 RN 의원은 체육과 문화 통합에 의문을 제기했다.",
-              "published": "2026-12-29",
-              "links": [
-                {
-                  "outlet": "BioBioChile",
-                  "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/29/de-25-a-17-ministerios-la-ambiciosa-propuesta-de-fusion-que-choca-con-el-fracaso-de-los-biministerios.shtml",
-                  "title": "De 25 a 17 ministerios: la ambiciosa propuesta de fusión que choca con el fracaso de los biministerios"
-                }
-              ]
-            },
-            {
-              "title_ko": "콜롬비아 대통령 \"무장단체 드론 쿠바산인지 조사\"…페트로 \"드론은 슈퍼마켓에서도 판다\"",
-              "title_orig": "Petro cuestionó a Abelardo por pedir investigar si los drones utilizados en Colombia vienen de Cuba",
-              "summary": "아벨라르도 데라에스프리엘라 콜롬비아 대통령은 무장단체가 민간인과 군경에 쓰는 드론이 쿠바에서 왔는지 조사하라고 요청하며 미국의 쿠바 시설 공격에 지지를 밝혔다. 구스타보 페트로 전 대통령은 X에서 드론은 슈퍼마켓에서도 팔리고 무장단체 드론은 콜롬비아에서 만든다며 가설을 반박했다. 쿠바산이라는 근거는 확인되지 않았고, 인용된 엘 파이스 보도에 따르면 전문가들도 증거를 찾지 못했다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-28",
-              "links": [
-                {
-                  "outlet": "Publimetro",
-                  "url": "https://www.publimetro.co/noticias/2026/12/29/mucho-est-petro-cuestiono-la-hipotesis-de-abelardo-sobre-cuba-y-el-origen-de-los-drones-en-colombia/",
-                  "title": "Petro cuestionó a Abelardo por pedir investigar si los drones utilizados en Colombia vienen de Cuba"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "경제",
-          "items": [
-            {
-              "title_ko": "아르헨티나, 연말 환율·금융시장 안정…국가위험 800 아래",
-              "title_orig": "La Argentina termina el año con calma cambiaria y financiera pese a las dudas globales por una ley clave de EEUU",
-              "summary": "아르헨티나 금융시장이 연말에 안정세를 보였다. 도매환율은 중앙은행 개입 없이 달러당 1,630페소로 유지됐고 블루달러는 15페소(0.9%) 올라 1,720페소, 국가위험지수는 약 795포인트로 800 아래였다. 시장은 1월 1일 발효 예정인 미국의 대중 첨단 반도체 수출 금지법에 대한 트럼프 대통령의 거부권 행사 여부와 1월 채권 이자 지급을 주시하고 있다.",
-              "published": "2026-12-29",
-              "figure": "도매환율 1,630페소/달러, 블루달러 1,720페소, 국가위험 약 795포인트",
-              "source": "Infobae(F2 컨설팅 인용)",
-              "links": [
-                {
-                  "outlet": "Infobae",
-                  "url": "https://www.infobae.com/economia/2026/12/29/la-argentina-termina-el-ano-con-calma-cambiaria-y-financiera-pese-a-las-dudas-globales-por-una-ley-clave-de-eeuu/",
-                  "title": "La Argentina termina el año con calma cambiaria y financiera pese a las dudas globales por una ley clave de EEUU"
-                }
-              ]
-            },
-            {
-              "title_ko": "브라질 보베스파 0.01% 상승한 166,997 마감…달러는 5.68헤알로 상승",
-              "title_orig": "Brazil Stocks Edge Up 0.01% as Real Weakens",
-              "summary": "브라질 보베스파 지수는 성탄 연휴 뒤 첫 거래일인 12월 28일 0.01% 오른 166,997포인트로 마감했고 달러는 0.56% 올라 5.68헤알 안팎이 됐다. 미 달러지수 상승과 10년물 미 국채금리 5.03% 부근의 고금리가 신흥국 자금 유출 요인으로 꼽혔고, 프리우의 약 2억 달러 배당과 최대 10% 자사주 매입 발표가 개별 호재였다. 쿠바 공습이 브라질 증시에 미친 영향은 가늠하기 어렵다는 분석이다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-28",
-              "figure": "보베스파 166,997포인트(+0.01%), 달러 R$5.68(+0.56%) (2026-12-28 종가)",
-              "source": "B3, Rio Times",
-              "links": [
-                {
-                  "outlet": "The Rio Times",
-                  "url": "https://www.riotimesonline.com/brazil-markets-ibovespa-real-monday-december-28-2026/",
-                  "title": "Brazil Stocks Edge Up 0.01% as Real Weakens"
-                },
-                {
-                  "outlet": "Jovem Pan",
-                  "url": "https://jovempan.com.br/economia/ibovespa-fecha-28-12-2026/",
-                  "title": "Ibovespa fecha em alta de 0,01%, aos 166.997 pontos, nesta segunda-feira (28/12)"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "사회 및 문화",
-          "items": [
-            {
-              "title_ko": "파라과이 홍수 사망 약 30명…아순시온 강 수위 9.23m로 기록 또 경신",
-              "title_orig": "El río Paraguay marca un récord y agrava las inundaciones en Asunción",
-              "summary": "아침 이후 집계에서 파라과이 홍수 사망자가 약 30명으로 늘고, 파라과이강 수위가 아순시온 관측소에서 9.23m로 1983년 기록을 다시 넘어섰다. 아순시온에서만 1만 2,814세대(4만 4,849명)가 174개 대피소에 머물고 전국 피해 가구는 4만 9,895세대에 이른다. 시 당국자는 강이 1월 초 10m 안팎까지 오를 것으로 내다봤다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "figure": "사망 약 30명, 수위 9.23m, 피해 4만 9,895세대",
-              "source": "EFE",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "El Tribuno",
-                  "url": "https://www.eltribuno.com/internacionales/2026-12-28-20-26-0-nivel-del-rio-paraguay-sigue-subiendo-en-asuncion-donde-mas-familias-quedan-damnificadas",
-                  "title": "El río Paraguay marca un récord y agrava las inundaciones en Asunción"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "사건사고",
-          "items": [],
-          "note": ""
+         "outlet": "Euronews",
+         "url": "https://www.euronews.com/2026/12/29/slovakia-blocks-eu27-statement-calling-for-restraint-in-cuba",
+         "title": "Slovakia blocks EU27 statement calling for restraint in Cuba"
         }
-      ],
-      "note": ""
-    },
-    {
-      "id": "middle-east",
-      "part": "2. 권역별 뉴스",
-      "name": "6) 중동",
-      "groups": [
-        {
-          "name": "정치 및 외교",
-          "items": [
-            {
-              "title_ko": "트럼프 \"호르무즈 완전 통제\"…이란 \"제재·봉쇄 해제 없인 협상 없다\", 7개 조건 거론",
-              "title_orig": "Trump claims 'total control' of Hormuz as two more tankers come under attack off Oman",
-              "summary": "아침 이후 트럼프 대통령은 미국이 호르무즈 해협을 '완전히 통제'하고 있고 전쟁 전보다 더 많은 원유가 빠져나가고 있다고 주장했으나 수치는 제시하지 않았다. 이란 외무부 대변인 바가이는 제재 해제, 해군 봉쇄 종료, 전 전선의 적대행위 중단 없이는 협상하지 않겠다고 재확인했고, 이란 국영TV는 동결자산 해제 등 7개 조건을 보도했다. 협상은 교착 상태이며 이란 외무장관은 오만 외무장관과 통화했다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "Gulf News",
-                  "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954",
-                  "title": "Trump claims 'total control' of Hormuz as two more tankers come under attack off Oman"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "경제",
-          "items": [
-            {
-              "title_ko": "브렌트유 90달러대 초반 소폭 상승…호르무즈 유조선 피격에 공급 우려, 미 전략비축유 사상 최저",
-              "title_orig": "Oil edges up as Hormuz attacks stoke supply concern",
-              "summary": "아침 이후 12월 29일 아시아 장 초반 브렌트유는 0.5% 올라 배럴당 90.56달러, WTI는 80.33달러로 거래됐다(월요일 정산가 브렌트 90.15달러). 오만 앞바다 유조선 2척 피격과 이란의 협상 거부가 공급 우려를 유지시켰고 쿠바 공습발 급등은 가라앉았다. 미 전략비축유는 2억 5,570만 배럴로 1982년 집계 이래 최저로 떨어졌다.",
-              "published": "2026-12-29",
-              "figure": "브렌트 $90.56, WTI $80.33 (2026-12-29 01:05 GMT)",
-              "source": "로이터",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "Business Recorder (로이터)",
-                  "url": "https://www.brecorder.com/news/40455779/oil-edges-up-as-hormuz-attacks-stoke-supply-concern",
-                  "title": "Oil edges up as Hormuz attacks stoke supply concern"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "사회 및 문화",
-          "items": [],
-          "note": ""
-        },
-        {
-          "name": "사건사고",
-          "items": [
-            {
-              "title_ko": "미 중부사령부, 기뢰 부설 의심 이란 무인정 격추…혁명수비대는 \"유조선 3척 기뢰 폭발\" 주장",
-              "title_orig": "US forces destroy suspected Iranian mine-laying sea drone in Strait of Hormuz; tanker also reported hit",
-              "summary": "아침 이후 미 중부사령부가 12월 28일 호르무즈 해협에서 기뢰 부설이 의심되는 이란 무인 수상정을 정밀 타격으로 파괴했다고 밝혔다. 사령부는 혁명수비대가 이란 중부 해안에서 발진시켰다고 했고, 영국 해사무역작전센터는 해협을 빠져나가던 유조선이 미상 발사체에 맞았으나 승조원은 안전하다고 전했다. 이란 혁명수비대 해군은 별도로 유조선 3척이 기뢰에 걸려 폭발·화재가 났다고 주장했으나 독립적 확인은 없다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-28",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "The Tribune (ANI)",
-                  "url": "https://tribuneindia.com/news/world/us-forces-destroy-suspected-iranian-mine-laying-sea-drone-in-strait-of-hormuz-tanker-also-reported-hit",
-                  "title": "US forces destroy suspected Iranian mine-laying sea drone in Strait of Hormuz; tanker also reported hit"
-                },
-                {
-                  "outlet": "Iran International",
-                  "url": "https://www.iranintl.com/en/202612299619",
-                  "title": "IRGC claims three tankers struck naval mines near Strait of Hormuz"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        }
-      ],
-      "note": ""
-    },
-    {
-      "id": "africa",
-      "part": "2. 권역별 뉴스",
-      "name": "7) 아프리카",
-      "groups": [
-        {
-          "name": "정치 및 외교",
-          "items": [
-            {
-              "title_ko": "수단, 에티오피아 주재 대사 소환…국경 피란민 3,550명 추가, 유엔 사무총장 \"적대행위 중단\" 촉구",
-              "title_orig": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
-              "summary": "아침 이후 수단이 12월 28일 에티오피아 주재 대사를 협의 차 소환했다고 AFP가 전했다. 국제이주기구는 12월 26~27일 가다레프주에서 3,550명이 추가로 피란했다고 밝혔고(바순다 2,550명, 동갈라바트 일대 1,000명), 구테흐스 유엔 사무총장은 즉각적인 적대행위 중단을 촉구했다. 에티오피아는 즉각 휴전과 협상을 요구하며 RSF가 자국 영토에서 공격하지 않았다고 반박했고, 카타르·사우디·이집트 등 6개국은 확전 우려를 표명했다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-28",
-              "update": true,
-              "links": [
-                {
-                  "outlet": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise",
-                  "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise"
-                },
-                {
-                  "outlet": "Taipei Times (AFP)",
-                  "url": "https://www.taipeitimes.com/News/world/archives/2026/12/29/2003870278",
-                  "title": "Sudan blames RSF raids on Ethiopia; withdraws envoy"
-                }
-              ]
-            },
-            {
-              "title_ko": "잠비아 시민사회, 대통령 임기제한 폐지 개헌 검토 동의안에 반발…'블랙 선데이' 캠페인",
-              "title_orig": "Zambia's Civil Society Rallies Against Bid to Scrap Presidential Term Limits",
-              "summary": "잠비아 의회가 12월 22일 대통령 2회 임기 제한을 없애고 의원 임기를 연장하는 개헌 검토를 정부에 요구하는 동의안을 채택하자 시민사회가 반발하고 있다. 오아시스 포럼과 변호사협회는 반대 입장을 밝히며 법적 대응 가능성을 거론했고, 활동가들은 검은 옷 사진을 올리는 '블랙 선데이' 온라인 캠페인을 시작했다. 집권 UPND는 히체일레마 대통령의 임기 연장 의도를 부인했고 경찰은 거리 시위를 경고했으며, 이 표결 자체가 헌법을 바꾸는 것은 아니다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-22",
-              "links": [
-                {
-                  "outlet": "allAfrica (RFI)",
-                  "url": "https://allafrica.com/stories/202612290020.html",
-                  "title": "Zambia's Civil Society Rallies Against Bid to Scrap Presidential Term Limits"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "경제",
-          "items": [
-            {
-              "title_ko": "티누부 대통령, 오늘 오후 2027년 예산안 국회 제출…취임 후 네 번째",
-              "title_orig": "Nigeria: Tinubu Arrives Abuja Ahead of 2027 Budget Presentation",
-              "summary": "볼라 티누부 나이지리아 대통령이 12월 28일 라고스에서 아부자로 돌아왔고, 29일 오후 1시(현지) 상·하원 합동회의에서 2027년 예산안을 제출할 예정이다. 취임 후 네 번째 연례 예산안으로 세입 전망과 경제 가정, 지출 우선순위가 담길 것으로 예상되며 총액은 아직 공개되지 않았다. 앞서 12월 16일 서명된 개정 2026년 예산법(66.45조 나이라)은 집행 기한이 2027년 3월 31일로 연장됐다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "links": [
-                {
-                  "outlet": "allAfrica (Vanguard)",
-                  "url": "https://allafrica.com/stories/202612290130.html",
-                  "title": "Nigeria: Tinubu Arrives Abuja Ahead of 2027 Budget Presentation"
-                },
-                {
-                  "outlet": "Vanguard",
-                  "url": "https://www.vanguardngr.com/2026/12/tinubu-arrives-abuja-ahead-of-2027-budget-presentation/",
-                  "title": "Tinubu arrives Abuja ahead of 2027 budget presentation"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        },
-        {
-          "name": "사회 및 문화",
-          "items": [],
-          "note": ""
-        },
-        {
-          "name": "사건사고",
-          "items": [
-            {
-              "title_ko": "나이지리아 북서부 잠파라 마을 무장 습격 최소 21명 사망…1월 16일 선거 앞두고 불안",
-              "title_orig": "Gunmen kill at least 21 in Nigeria's northwest ahead of election rally",
-              "summary": "나이지리아 북서부 잠파라주 북쿠윰 지역 퉁가르 사케 마을에서 무장 '산적' 조직의 습격으로 최소 21명이 숨졌다고 알자지라가 전했다(다른 보도는 18명). 주민에 따르면 18명이 총에 맞고 3명이 불에 타 숨졌으며 습격은 약 5시간 이어지다 군이 개입하며 끝났다. 이튿날 시마 부통령이 인근 구사우에서 유세하며 평화 회복을 약속했고, 대통령·의회 선거는 1월 16일로 예정돼 있다.",
-              "published": "2026-12-28",
-              "links": [
-                {
-                  "outlet": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally",
-                  "title": "Gunmen kill at least 21 in Nigeria's northwest ahead of election rally"
-                },
-                {
-                  "outlet": "TimesLIVE",
-                  "url": "https://www.timeslive.co.za/news/africa/2026-12-28-gunmen-kill-at-least-18-in-nigeria-village-legislator-and-residents-say/",
-                  "title": "Gunmen kill at least 18 in Nigeria village, legislator and residents say"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        }
-      ],
-      "note": ""
-    },
-    {
-      "id": "economy",
-      "part": "3. 경제",
-      "name": "경제",
-      "dashboard": [
-        {
-          "id": "kr",
-          "name": "한국",
-          "en": "KOREA",
-          "tables": [
-            {
-              "name": "주식시장·환율",
-              "rows": [
-                {
-                  "name": "코스피",
-                  "value": "5,238.44",
-                  "change": "+1.93% (+99.35)",
-                  "period": "2026-12-29 종가",
-                  "source": "한국거래소(Seoul Economic Daily 보도)",
-                  "url": "https://en.sedaily.com/market/2026/12/29/kospi-closes-up-193-percent-at-523844"
-                },
-                {
-                  "name": "코스닥",
-                  "value": "761.80",
-                  "change": "+3.27% (+24.10)",
-                  "period": "2026-12-29 종가",
-                  "source": "한국거래소(Seoul Economic Daily 보도)",
-                  "url": "https://en.sedaily.com/market/2026/12/29/retail-buying-of-520-billion-won-lifts-kospi-back-above-5200"
-                },
-                {
-                  "name": "원/달러 환율",
-                  "value": "1,330.3원",
-                  "change": "-5.5원 (전 거래일 대비)",
-                  "period": "2026-12-29 15:30 종가",
-                  "source": "서울외환시장(Seoul Economic Daily 보도)",
-                  "url": "https://en.sedaily.com/economy/2026/12/29/won-firms-55-to-13303-despite-us-strikes-on-cuba"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "us",
-          "name": "미국",
-          "en": "UNITED STATES",
-          "tables": [
-            {
-              "name": "주식시장",
-              "rows": [
-                {
-                  "name": "S&P 500",
-                  "value": "7,418.97",
-                  "change": "-0.16% (-11.96)",
-                  "period": "2026-12-28 종가",
-                  "source": "로이터(Free Malaysia Today 게재)",
-                  "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/wall-street-ends-lower-as-cuba-attack-dampens-risk-appetite"
-                },
-                {
-                  "name": "다우존스",
-                  "value": "50,481.92",
-                  "change": "-0.11% (-57.23)",
-                  "period": "2026-12-28 종가",
-                  "source": "로이터(Free Malaysia Today 게재)",
-                  "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/wall-street-ends-lower-as-cuba-attack-dampens-risk-appetite"
-                },
-                {
-                  "name": "나스닥 종합",
-                  "value": "25,090.63",
-                  "change": "-0.38% (-96.52)",
-                  "period": "2026-12-28 종가",
-                  "source": "로이터(Free Malaysia Today 게재)",
-                  "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/wall-street-ends-lower-as-cuba-attack-dampens-risk-appetite"
-                },
-                {
-                  "name": "VIX",
-                  "value": "15.43",
-                  "change": "+4.12% (+0.61)",
-                  "period": "2026-12-28 종가",
-                  "source": "The Rio Times",
-                  "url": "https://riotimesonline.com/global-economy-briefing-december-29-2026"
-                },
-                {
-                  "name": "미 국채 10년물 금리",
-                  "value": "5.029%",
-                  "change": "-0.2bp",
-                  "period": "2026-12-28 마감 무렵",
-                  "source": "The Rio Times",
-                  "url": "https://riotimesonline.com/global-economy-briefing-december-29-2026"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "groups": [
-        {
-          "name": "헤드라인",
-          "note": "",
-          "items": [
-            {
-              "title_ko": "한국 12월 기업경기실사지수 2년 만에 최대 낙폭…전산업 업황 BSI 100.7",
-              "title_orig": "Korea Business Sentiment Posts Sharpest Drop in Two Years",
-              "summary": "한국은행 12월 조사에서 전산업 업황 BSI가 2.8포인트 떨어진 100.7로 2개월 연속 내렸고, 낙폭은 2년 만에 가장 컸다. 제조업은 4.0포인트 하락한 100.8, 도소매는 7포인트 급락한 83이었으며 내수 부진이 가장 큰 애로로 꼽혔다. 1월 전망 BSI는 97.7로 3개월 만에 기준선 100 아래로 내려갔다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "figure": "전산업 업황 BSI 100.7 (2026년 12월, 전월비 -2.8p)",
-              "source": "한국은행",
-              "links": [
-                {
-                  "outlet": "Seoul Economic Daily",
-                  "url": "https://en.sedaily.com/economy/2026/12/29/korea-business-sentiment-posts-sharpest-drop-in-two-years",
-                  "title": "Korea Business Sentiment Posts Sharpest Drop in Two Years"
-                }
-              ]
-            },
-            {
-              "title_ko": "4대 경제단체장 신년사 \"수출 호조만으로는 지속 성장 어렵다\"",
-              "title_orig": "Business group chiefs warn exports alone cannot sustain growth",
-              "summary": "상의·경총·무협·전경련 수장들이 신년사에서 사상 최대 수출만으로는 국내 번영을 보장할 수 없다고 경고했다. 무협은 미국 관세와 EU의 자국 제품 우대가 공급망을 바꾸고 있다며 민간 통상외교를 강조했고, 경제단체들은 정부와 국회에 규제 개혁과 노동·규제 완화를 요구했다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "links": [
-                {
-                  "outlet": "The Korea Herald",
-                  "url": "https://www.koreaherald.com/article/10983184",
-                  "title": "Business group chiefs warn exports alone cannot sustain growth"
-                }
-              ]
-            },
-            {
-              "title_ko": "현물 금 3,602달러로 소폭 반등…달러 랠리 숨 고르기, 1월 연준 인상 확률 83%",
-              "title_orig": "Gold ticks up as dollar rally pauses",
-              "summary": "29일 아시아 시간대 현물 금은 0.3% 오른 온스당 3,602달러로, 전날 1% 넘게 떨어진 뒤 숨을 골랐다. 달러가 21개월 고점 부근에 있고 CME 페드워치는 1월 금리 인상 확률을 83%로 반영했으며, 연준 12월 의사록이 한국시간 31일 공개된다. 금은 올해 16% 넘게 내려 2013년 이후 최대 연간 하락폭이 예상된다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "links": [
-                {
-                  "outlet": "Business Recorder",
-                  "url": "https://www.brecorder.com/news/40455784/gold-ticks-up-as-dollar-rally-pauses",
-                  "title": "Gold ticks up as dollar rally pauses"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "한국 주식시장",
-          "note": "",
-          "items": [
-            {
-              "title_ko": "코스피 1.93% 반등한 5,238.44 마감…쿠바 공습·반도체 규제 우려에도 저가 매수",
-              "title_orig": "Seoul shares rebound nearly 2% despite chip curbs, Cuba strikes",
-              "summary": "아침 이후 29일 장이 마감해, 코스피는 전 거래일보다 99.35포인트(1.93%) 오른 5,238.44로 끝났다. 전날 급락 뒤 반도체 저가 매수가 몰려 삼성전자가 1.34%, SK하이닉스가 2.03% 올랐고, 상승 563종목·하락 314종목에 거래대금은 12조 3,900억 원이었다. 수급 집계는 매체마다 차이가 있다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "figure": "코스피 5,238.44(+1.93%)",
-              "source": "한국거래소",
-              "links": [
-                {
-                  "outlet": "The Korea Herald",
-                  "url": "https://www.koreaherald.com/article/10983279",
-                  "title": "Seoul shares rebound nearly 2% despite chip curbs, Cuba strikes"
-                }
-              ],
-              "update": true
-            },
-            {
-              "title_ko": "서울 증시 상승, 미국 쿠바 공습에도 흔들리지 않아…코스닥 3.27% 급등",
-              "title_orig": "Seoul stocks rise, shrugging off US strikes on Cuba",
-              "summary": "아침 이후 마감한 29일 장에서 코스피는 1.93%, 코스닥은 3.27% 올랐고 원/달러 환율은 5.5원 내린 1,330.3원이었다. 개인이 5,248억 원 순매수했고 외국인(-4,150억 원)과 기관(-918억 원)은 팔았다. 한화시스템(+13.12%), 현대로템(+6.49%), LIG넥스원(+6.18%) 등 방산주가 두드러졌다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "links": [
-                {
-                  "outlet": "The Korea Times",
-                  "url": "https://www.koreatimes.co.kr/economy/20261229/seoul-stocks-rise-shrugging-off-us-strikes-on-cuba",
-                  "title": "Seoul stocks rise, shrugging off US strikes on Cuba"
-                }
-              ],
-              "update": true
-            },
-            {
-              "title_ko": "개인 5,200억 순매수에 코스피 5,200 회복…코스닥 이달 처음 760선 위 마감",
-              "title_orig": "Retail Buying of 520 Billion Won Lifts KOSPI Back Above 5,200",
-              "summary": "전날 2조 원 넘게 팔았던 개인이 29일 코스피에서 약 5,195억 원을 순매수하며 반등을 이끌었고, 코스닥은 761.80으로 이달 처음 760선 위에서 끝났다. 코스닥에서는 외국인과 기관이 순매수했고 방산·원전·태양광주와 바이오·2차전지가 강세였다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "links": [
-                {
-                  "outlet": "Seoul Economic Daily",
-                  "url": "https://en.sedaily.com/market/2026/12/29/retail-buying-of-520-billion-won-lifts-kospi-back-above-5200",
-                  "title": "Retail Buying of 520 Billion Won Lifts KOSPI Back Above 5,200"
-                }
-              ],
-              "update": true
-            },
-            {
-              "title_ko": "서울·타이베이 반도체 반등에 신흥 아시아 증시 상승…인니 루피아 사상 최저",
-              "title_orig": "Emerging Markets: Chip Rally in Seoul, Taiwan Boosts Emerging Asia; Rupiah Hits Fresh Low",
-              "summary": "서울과 타이베이의 반도체주 반등으로 MSCI 신흥 아시아 지수가 장중 최대 1.5% 올라 일주일 만에 가장 좋은 하루를 보냈다. 인도네시아 루피아는 달러당 18,487루피아로 사상 최저를 기록했고 자카르타 종합지수는 2% 가까이 내렸다. 원화는 0.3% 올랐다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "links": [
-                {
-                  "outlet": "Entrepreneur APAC",
-                  "url": "https://apac.entrepreneur.com/business-news/emerging-markets-chip-rally-in-seoul-taiwan-boosts-emerging-asia-rupiah-hits-fresh-low",
-                  "title": "Emerging Markets: Chip Rally in Seoul, Taiwan Boosts Emerging Asia; Rupiah Hits Fresh Low"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "미국 주식시장",
-          "note": "",
-          "items": [
-            {
-              "title_ko": "월가, 쿠바 공격에 위험 선호 위축으로 하락 마감…S&P 500 -0.16%",
-              "title_orig": "Wall Street ends lower as Cuba attack dampens risk appetite",
-              "summary": "아침 리포트의 장중 소식 이후 28일 뉴욕 증시가 마감해 S&P 500이 0.16%, 다우가 0.11%, 나스닥이 0.38% 내렸다. 트럼프 대통령이 칩 규제법을 그대로 두겠다고 하면서 기술주가 가장 약했지만 반도체주는 초반 낙폭을 줄이고 소폭 오른 채 마쳤다. 중국의 희토류 수출 제한 검토 보도에 크리티컬 메탈스(+19.4%)와 USA 레어어스(+13.1%)가 급등했다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-28",
-              "figure": "S&P 500 7,418.97(-0.16%)",
-              "source": "Reuters",
-              "links": [
-                {
-                  "outlet": "Free Malaysia Today",
-                  "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/wall-street-ends-lower-as-cuba-attack-dampens-risk-appetite",
-                  "title": "Wall Street ends lower as Cuba attack dampens risk appetite"
-                }
-              ],
-              "update": true
-            }
-          ]
-        },
-        {
-          "name": "주요 기업",
-          "note": "",
-          "items": [
-            {
-              "title_ko": "삼성SDI 11.9% 급등…중국 배터리 공급과잉 완화 기대에 코스피 대형주 1위",
-              "title_orig": "[오늘의 주목주] '중국 배터리 공급과잉 완화 기대' 삼성SDI 주가 11%대 올라, 코스피 '개인 매수'에 5230선 상승 마감",
-              "summary": "삼성SDI가 29일 11.89% 오른 47만 500원으로 마감해 코스피 시총 상위 30개 종목 중 상승률 1위였고, 에코프로비엠(+7.85%)과 LG에너지솔루션(+3.65%)도 올랐다. 중국 공업정보화부가 태양광·리튬배터리 생산능력 조정을 2027년 핵심 과제로 꼽은 점이 공급과잉 완화 기대로 이어졌다. 코스닥에서는 세진시스템이 상한가를 기록했다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "links": [
-                {
-                  "outlet": "비즈니스포스트",
-                  "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455538",
-                  "title": "[오늘의 주목주] '중국 배터리 공급과잉 완화 기대' 삼성SDI 주가 11%대 올라, 코스피 '개인 매수'에 5230선 상승 마감"
-                }
-              ]
-            },
-            {
-              "title_ko": "카운터포인트 \"맞춤형 AI칩용 HBM 수요 2028년까지 35배\"…2027년 삼성 점유율 40% 전망",
-              "title_orig": "AJP Factbox: HBM demand for custom AI chips to surge 35-fold",
-              "summary": "카운터포인트리서치는 ASIC 기반 AI 서버용 HBM 수요가 2024년 대비 2028년 비트 기준 35배로 늘 것으로 내다봤다. 2027년 글로벌 HBM 출하 점유율은 삼성전자 40%, SK하이닉스 37%로 삼성이 앞설 것으로 전망했고, 경쟁 축이 속도에서 용량으로 옮겨갈 것이라고 한다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "links": [
-                {
-                  "outlet": "Ajupress",
-                  "url": "https://ajupress.com/view/20261229105918075",
-                  "title": "AJP Factbox: HBM demand for custom AI chips to surge 35-fold"
-                }
-              ]
-            },
-            {
-              "title_ko": "HL D&I 수주 공시 등 12월 29일 주요 기업 공시",
-              "title_orig": "Corporate Filings [Dec. 29]",
-              "summary": "HL D&I가 고양-은평 광역철도 1구간(2,389억 원)과 시흥시청역 인근 복합개발(4,407억 원) 수주를 공시했다. 대륜E&S는 두산퓨얼셀과 670억 원 규모 도시가스 공급 계약을, CJ씨푸드는 CJ제일제당과 1,711억 원 규모 공급 계약을 맺었다. B2EN은 5대 1 액면병합을 결정했다.",
-              "published": "2026-12-29",
-              "event_date": "2026-12-29",
-              "links": [
-                {
-                  "outlet": "Seoul Economic Daily",
-                  "url": "https://en.sedaily.com/market/2026/12/29/corporate-filings-dec-29",
-                  "title": "Corporate Filings [Dec. 29]"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "note": ""
-    },
-    {
-      "id": "stocks",
-      "part": "4. 주식",
-      "name": "주식",
-      "groups": [],
-      "note": "",
-      "dashboard": [
-        {
-          "id": "core",
-          "name": "해외투자(코어)",
-          "tables": []
-        },
-        {
-          "id": "hedge",
-          "name": "해외투자(헤지 및 방어)",
-          "tables": []
-        },
-        {
-          "id": "isa",
-          "name": "국내투자(ISA)",
-          "tables": []
-        },
-        {
-          "id": "reserve",
-          "name": "국내투자(예비자금)",
-          "tables": []
-        },
-        {
-          "id": "pension",
-          "name": "국내투자(연금저축)",
-          "tables": []
-        },
-        {
-          "id": "irp",
-          "name": "국내투자(IRP)",
-          "tables": []
-        },
-        {
-          "id": "etf",
-          "name": "주요 ETF",
-          "tables": []
-        },
-        {
-          "id": "crypto",
-          "name": "가상화폐",
-          "tables": []
-        }
-      ]
-    },
-    {
-      "id": "tech",
-      "part": "5. 기술과학",
-      "name": "기술과학",
-      "groups": [
-        {
-          "name": "주요 기사",
-          "items": [
-            {
-              "title_ko": "스웨덴 연구진, 위암 유발 헬리코박터균 표적 백신으로 쥐 실험서 위암 예방",
-              "title_orig": "This Experimental Vaccine May Stop Stomach Cancer in Its Tracks",
-              "summary": "스웨덴 우메오대 연구팀이 Science Translational Medicine에 실은 논문 두 편을 소개한 기사다. 감염된 사람의 혈액에서 헬리코박터균 부착 단백질 BabA를 막는 항체가 발견됐고, 이 항체가 적을수록 만성 궤양과 위암 위험이 높았다. BabA를 겨냥한 백신을 쥐에 투여하자 항체가 생기고 만성 염증이 줄었으며 새 위암 발생도 막았지만, 사람에서의 안전성과 효과는 아직 확인되지 않았다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "links": [
-                {
-                  "outlet": "Gizmodo",
-                  "url": "https://gizmodo.com/this-experimental-vaccine-may-stop-stomach-cancer-in-its-tracks-2000857211",
-                  "title": "This Experimental Vaccine May Stop Stomach Cancer in Its Tracks"
-                }
-              ]
-            },
-            {
-              "title_ko": "싱가포르, 엔비디아 칩 불법 이전 혐의로 메가스피드 형사 기소",
-              "title_orig": "Singapore Becomes the First Country to File Criminal Charges Against Nvidia Partner Megaspeed",
-              "summary": "수출통제법 논란 속에 싱가포르 경찰이 메가스피드를 엔비디아 H800 서버 576대(약 1억 6,100만 달러 상당)를 불법 이전하는 데 공모한 혐의 2건으로 기소했다. 메가스피드를 형사 기소한 첫 국가이며, 이 사건으로 기소된 업체는 다른 6곳을 합쳐 모두 7곳이다. 미국에서는 아직 메가스피드가 형사 기소되지 않았다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "links": [
-                {
-                  "outlet": "Gizmodo",
-                  "url": "https://gizmodo.com/singapore-becomes-the-first-country-to-file-criminal-charges-against-nvidia-partner-megaspeed-2000857069",
-                  "title": "Singapore Becomes the First Country to File Criminal Charges Against Nvidia Partner Megaspeed"
-                }
-              ],
-              "update": true
-            },
-            {
-              "title_ko": "페이퍼컷 NG/MF 제로데이, AI 보조 공격에 악용",
-              "title_orig": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-              "summary": "인쇄 관리 소프트웨어 페이퍼컷이 NG와 MF의 제로데이 취약점이 여러 단계의 공격 체인에 악용되고 있다고 경고했다. 앤트로픽 보안 연구진이 Claude로 공격 가능성을 찾아 재현한 뒤 회사에 알렸고, 회사는 침해 지표를 공개했다. 26.0.8·25.0.15 패치가 예정돼 있으며 버전 24 이하는 패치 대상이 아니라 업그레이드가 필요하다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "links": [
-                {
-                  "outlet": "SecurityWeek",
-                  "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
-                  "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks"
-                }
-              ]
-            },
-            {
-              "title_ko": "2027년 우주 전망: 아르테미스 III·스타십·궤도 데이터센터",
-              "title_orig": "What's next in space for 2027",
-              "summary": "2027년 우주 분야 주요 일정을 짚은 연말 기획 기사다. 아르테미스 III는 4명이 지구 궤도에서 블루오리진·스페이스X 착륙선과의 도킹을 시험하고, 베이슨의 상업 우주정거장 Haven-1 발사와 스타십 개발, 구글 Project Suncatcher 같은 궤도 데이터센터 시험이 예상된다. 유럽 Plato 우주망원경은 4월 발사 예정이다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "links": [
-                {
-                  "outlet": "MIT Technology Review",
-                  "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-                  "title": "What's next in space for 2027"
-                }
-              ]
-            },
-            {
-              "title_ko": "NASA 아르테미스 III 로켓 발사대로 이동…1월 6일 연료 주입 시험",
-              "title_orig": "NASA's Artemis III rocket heads to the pad to test a fix for fuel leaks",
-              "summary": "NASA가 28일 아르테미스 III 코어 스테이지와 부스터 2기를 39B 발사대로 옮기기 시작했다. 1월 6일 액체수소·산소를 주입해 카운트다운 마지막 10분을 시험하며, 앞선 두 임무를 늦춘 수소 누출을 막으려 이음매 밀봉을 한 겹에서 두 겹으로 바꿨다. 이 임무는 달 착륙 없이 약 14일간 지구 궤도에서 착륙선 도킹을 시험하며 발사 목표는 2027년 중반이다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-28",
-              "links": [
-                {
-                  "outlet": "The Next Web",
-                  "url": "https://thenextweb.com/news/artemis-iii-rocket-rollout-hydrogen-leak-test",
-                  "title": "NASA's Artemis III rocket heads to the pad to test a fix for fuel leaks"
-                }
-              ]
-            },
-            {
-              "title_ko": "미스트랄 AI, 코딩 도구 Vibe 클라우드 샌드박스 침해 공개",
-              "title_orig": "Mistral AI Discloses Security Breach Affecting Vibe Users",
-              "summary": "미스트랄 AI는 코딩·생산성 도구 Vibe의 일부 클라우드 샌드박스에 무단 접근이 있었다고 밝혔다. 11월 3~4일 생성돼 공격 당시 활성 상태였던 환경으로, GitHub 저장소의 소스 코드와 업로드 파일, 세션 기록이 노출됐을 수 있다. 회사는 탈취된 자격증명을 폐기하고 해당 샌드박스를 해체했으며 고객에게 비밀 정보 교체를 권고했다.",
-              "published": "2026-12-28",
-              "event_date": "2026-12-24",
-              "links": [
-                {
-                  "outlet": "SecurityWeek",
-                  "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
-                  "title": "Mistral AI Discloses Security Breach Affecting Vibe Users"
-                }
-              ]
-            }
-          ],
-          "note": ""
-        }
-      ],
-      "note": ""
+       ]
+      }
+     ],
+     "note": ""
     }
-  ]
+   ],
+   "note": ""
+  },
+  {
+   "id": "asia-pacific",
+   "part": "2. 권역별 뉴스",
+   "name": "1) 아시아-태평양",
+   "groups": [
+    {
+     "name": "정치 및 외교",
+     "items": [
+      {
+       "title_ko": "다카시나 에미코 신임 문부과학상 취임회견…\"정치자금 파티 연 적 없다\"",
+       "title_orig": "高階新文科相「清廉潔白に」＝政治パーティー開催歴なし",
+       "summary": "아침 이후 세키 요시히로 사임의 후임이 다카시나 에미코 자민당 의원(전 후생노동 부대신)으로 확인됐다. 다카시나 신임 장관은 28일 문부과학성에서 취임회견을 열고 정치자금 파티를 개최한 적이 없고 청렴하게 임하겠다고 밝혔다. 다카이치 내각은 정치자금 문제로 각료가 두 번째로 교체되는 부담을 안게 됐다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "update": true,
+       "links": [
+        {
+         "outlet": "Nippon.com (시사통신)",
+         "url": "https://www.nippon.com/ja/articles/-/59640",
+         "title": "高階新文科相「清廉潔白に」＝政治パーティー開催歴なし"
+        }
+       ]
+      },
+      {
+       "title_ko": "다카이치 총리, 연내 공저 머물며 짧은 연말연시 휴식…1월 초 후쿠이서 한일 정상회담 준비",
+       "title_orig": "Japan PM Takaichi Begins Brief Winter Break",
+       "summary": "다카이치 총리가 29일부터 짧은 휴식에 들어가 연내 공저에 머문다. 예외는 30일 도쿄증권거래소 대납회 행사 참석이다. 지지통신은 1월 초 후쿠이현에서 이재명 한국 대통령과의 정상회담을 준비 중이며, 다음 정기국회는 2027년 1월 21일 소집이 예상된다고 전했다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "links": [
+        {
+         "outlet": "Nippon.com (시사통신)",
+         "url": "https://www.nippon.com/en/articles/-/59647",
+         "title": "Japan PM Takaichi Begins Brief Winter Break"
+        }
+       ]
+      },
+      {
+       "title_ko": "조희대 탄핵심판 첫 준비기일, 재판관 회피 없이 9인 체제로 진행",
+       "title_orig": "'회피 없이' 조희대 탄핵심판 진행…법조계 \"재판관 완전체 결론 의지\"",
+       "summary": "아침 보도에서 예고된 헌법재판소의 첫 준비기일이 29일 오후 3시 열린다. 헌재는 이해충돌 논란에도 재판관 회피 없이 9인 체제로 심리를 이어가기로 했고, 조 대법원장 측은 기피 신청을 하지 않았다. 국회 측은 증인 32명을 신청하고 2월 종결·3월 선고를 바라는 반면 조 대법원장 측은 증인 없이 본안 전 각하를 주장한다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "update": true,
+       "links": [
+        {
+         "outlet": "뉴스1",
+         "url": "https://news1.kr/society/court-prosecution/6401535",
+         "title": "'회피 없이' 조희대 탄핵심판 진행…법조계 \"재판관 완전체 결론 의지\""
+        }
+       ]
+      },
+      {
+       "title_ko": "국회 올해 마지막 본회의…일몰법 8건·파병 연장안 처리 주목",
+       "title_orig": "국회, 올해 마지막 본회의…일몰법 8건·파병 연장안 처리 주목",
+       "summary": "29일 올해 마지막 본회의에 일몰 연장 법안 8건과 청해부대·아크부대 등 파병 연장 동의안 4건이 오른다. 파병 부대의 파견 기간은 31일 끝난다. 국민의힘이 조희대 탄핵에 반발해 파병안을 뺀 안건에 필리버스터를 예고해 처리 여부가 관건이다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "links": [
+        {
+         "outlet": "아시아경제",
+         "url": "https://view.asiae.co.kr/article/2026122907593322133",
+         "title": "국회, 올해 마지막 본회의…일몰법 8건·파병 연장안 처리 주목"
+        }
+       ]
+      },
+      {
+       "title_ko": "선관위 특검 수사기간 2027년 2월 3일까지 연장…영장 14건 기각, 직원 2명 영장심사 30일",
+       "title_orig": "구속영장 14건 기각·기소 1명…선관위 특검, 마지막 연장에도 \"30일 더\"",
+       "summary": "아침 보도된 선관위 직원 2명의 구속영장 청구와 관련해 영장실질심사가 30일 서울중앙지법에서 열린다. 특검 수사기간은 2027년 2월 3일까지 늘어 현행법상 마지막 연장이 됐고, 심사가 끝난 영장 16건 중 14건이 기각됐다. 특검은 국회의 법 개정을 전제로 30일 추가 연장을 요청하고 있다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-28",
+       "update": true,
+       "links": [
+        {
+         "outlet": "시사저널",
+         "url": "https://www.sisajournal.com/news/articleView.html?idxno=399053",
+         "title": "구속영장 14건 기각·기소 1명…선관위 특검, 마지막 연장에도 \"30일 더\""
+        }
+       ]
+      },
+      {
+       "title_ko": "안와르 총리, 소폭 개각 명단 공개…고등교육부 장관에 루카니스만 아왕",
+       "title_orig": "Anwar unveils latest Cabinet line-up, Lukanisman Awang appointed Higher Education Minister",
+       "summary": "아침에 예고된 말레이시아 안와르 총리의 소폭 개각 명단이 29일 공개됐다. 루카니스만 아왕 사우니가 고등교육부 장관에 임명되고 잠브리 압둘 카디르는 빠졌으며, 아흐마드 자히드 하미디에게는 총리실 소속 장관직이 제안됐다. 국왕이 정부 현상 유지를 결정한 데 이은 조치다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "update": true,
+       "links": [
+        {
+         "outlet": "The Star",
+         "url": "https://www.thestar.com.my/news/nation/2026/12/29/anwar-unveils-latest-cabinet-line-up-lukanisman-awang-appointed-higher-education-minister",
+         "title": "Anwar unveils latest Cabinet line-up, Lukanisman Awang appointed Higher Education Minister"
+        }
+       ]
+      },
+      {
+       "title_ko": "방글라데시, 하시나 귀국 저지…충돌로 최소 7명 사망",
+       "title_orig": "Bangladesh blocks Hasina's return as violence erupts",
+       "summary": "아침에 귀국이 예고됐던 하시나 전 총리가 인도 서벵골 국경 검문소에서 입국하지 못했고, 방글라데시 당국이 국경 게이트를 막고 병력 1,500명 이상을 배치했다. 지지 기반인 고팔간지 인근 충돌로 최소 7명이 숨지고 60여 명이 다쳤다. 철도 27개 노선이 이달 말까지 운행이 중단됐다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-28",
+       "update": true,
+       "links": [
+        {
+         "outlet": "Dawn",
+         "url": "https://www.dawn.com/news/2054519/bangladesh-blocks-hasinas-return-as-violence-erupts",
+         "title": "Bangladesh blocks Hasina's return as violence erupts"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "경제",
+     "items": [
+      {
+       "title_ko": "청와대 '월급방위대' 1호 과제…소득세 과표 구간 6~7% 상향·식대 비과세 월 25만원",
+       "title_orig": "靑 ‘월급방위대’ 1호 과제…소득세 과표 구간 6~7% 상향·식대 비과세 월 25만원",
+       "summary": "청와대가 근로소득세 하위 두 과표 구간 상단을 약 6~7% 올리고 이후 2년마다 물가에 연동해 조정하는 방안을 내놨다. 식대 비과세 한도도 월 20만원에서 25만원으로 높인다. 2023년 이후 소비자물가 누적 상승분을 반영한 것으로, 2027년 소득분부터 적용하며 소득세법 개정안을 서둘러 발의해 국회와 협의할 계획이다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "links": [
+        {
+         "outlet": "헤럴드경제",
+         "url": "https://biz.heraldcorp.com/article/10982965",
+         "title": "靑 ‘월급방위대’ 1호 과제…소득세 과표 구간 6~7% 상향·식대 비과세 월 25만원"
+        },
+        {
+         "outlet": "서울경제",
+         "url": "https://m.sedaily.com/article/20132099",
+         "title": "靑, 직장인 ‘스텔스 증세’ 손본다…2년마다 소득세 과표구간 물가연동 조정"
+        }
+       ]
+      },
+      {
+       "title_ko": "코스피 12/29 장중 5,220선 반등…개인 4,700억 순매수·반도체 강세",
+       "title_orig": "개미 4700억 '사자'에 반도체 반등…코스피 5220선 등락[장중시황]",
+       "summary": "전날 2.05% 급락했던 코스피가 29일 정오 무렵 5,220선에서 등락하며 반등했다. 개인이 약 4,700억원을 순매수했고 외국인·기관은 합계 약 4,600억원을 팔았다. SK하이닉스가 3%대, 삼성전자가 1%대 올랐으며 이 기사는 장중(12시) 기준이다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "update": true,
+       "links": [
+        {
+         "outlet": "뉴스1",
+         "url": "https://www.news1.kr/finance/market-exr/6401521",
+         "title": "개미 4700억 '사자'에 반도체 반등…코스피 5220선 등락[장중시황]"
+        }
+       ]
+      },
+      {
+       "title_ko": "부동산 PF 연체율 4.58%로 소폭 상승…한시 금융규제 완화 6건 내년 6월까지 연장",
+       "title_orig": "부동산 PF 연체율 4.58% 소폭 상승…금융규제 완화 6개월 연장",
+       "summary": "9월 말 기준 부동산 PF 대출 연체율이 4.58%로 직전 분기보다 0.02%포인트 올랐고, 대출 잔액은 118.4조원으로 2.6조원 늘었다. 연말 종료 예정이던 한시 규제 완화 6건은 내년 6월 말까지 연장된다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "links": [
+        {
+         "outlet": "뉴스핌",
+         "url": "https://www.newspim.com/news/view/20261229000227",
+         "title": "부동산 PF 연체율 4.58% 소폭 상승…금융규제 완화 6개월 연장"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "사회 및 문화",
+     "items": [
+      {
+       "title_ko": "제주항공 참사 2주기 기억식…유가족 \"진실·책임 없는 2년\"",
+       "title_orig": "\"진실·책임없는 2년\"…12·29 여객기 참사 2주기 기억식 엄수",
+       "summary": "아침에 2주기를 앞두고 장례 소식이 전해졌던 무안공항 참사의 기억식이 29일 무안국제공항에서 열렸다. 약 700명이 참석해 참사 시각인 오전 9시 3분에 1분간 묵념했고, 유가족은 원인·책임 규명을 요구하며 정부 주관 추모식은 보이콧했다. 사망자는 179명이다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "update": true,
+       "links": [
+        {
+         "outlet": "아시아경제",
+         "url": "https://view.asiae.co.kr/article/2026122910261743602",
+         "title": "\"진실·책임없는 2년\"…12·29 여객기 참사 2주기 기억식 엄수"
+        }
+       ]
+      },
+      {
+       "title_ko": "'조희대 탄핵' 규탄 학생총회 잇따라 성사…경북대 5,746명 참석",
+       "title_orig": "경북대 5746명…새벽까지 이어진 '조희대 탄핵소추 규탄' 학생총회",
+       "summary": "아침에 예정으로 전해졌던 대학 학생총회 결과가 나왔다. 경북대는 약 12년 만의 학생총회에 5,746명이 모여 규탄 결의안을 4,844명 찬성으로 가결했고, 전북대·KAIST·강원대 등도 90%대 찬성으로 통과시켰다. 조선대·목포대는 정족수에 못 미쳤고 29일에는 홍익대·국민대·인하대 등에서 추가 총회가 예정돼 있다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "update": true,
+       "links": [
+        {
+         "outlet": "이투데이",
+         "url": "https://www.etoday.co.kr/news/view/2666083",
+         "title": "경북대 5746명…새벽까지 이어진 '조희대 탄핵소추 규탄' 학생총회"
+        }
+       ]
+      },
+      {
+       "title_ko": "경주시 공무원 캄보디아서 구금…시는 12일간 비공개해 논란",
+       "title_orig": "캄보디아에 공무원 구금된 경주시, 12일간 비공개 논란",
+       "summary": "계절근로자 문제를 해결하러 캄보디아에 간 경주시 팀장이 인신매매 미수 혐의로 구금돼 프놈펜 교도소에 있는 것으로 알려졌다. 사건은 12월 23일 프놈펜 법원에 회부됐다. 시는 12월 16일 구금을 확인하고도 약 12일 뒤 언론 보도 후에야 공개해 논란이 됐다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-12",
+       "links": [
+        {
+         "outlet": "오마이뉴스",
+         "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298186",
+         "title": "캄보디아에 공무원 구금된 경주시, 12일간 비공개 논란"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "사건사고",
+     "items": [
+      {
+       "title_ko": "충남 예산 예당산단 화학공장 폭발·화재…1명 사망 2명 부상",
+       "title_orig": "충남 예산 예당산단 화학공장 폭발 사고로 1명 사망",
+       "summary": "29일 오전 10시 46분쯤 충남 예산군 예당일반산업단지의 화학공장에서 폭발에 이은 화재가 나 노동자 1명이 숨지고 2명이 다쳤다. 불은 완전히 꺼졌고 예산군은 인근 주민에게 연기 흡입 주의 안전문자를 보냈다. 소방당국이 정확한 원인을 조사 중이다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "links": [
+        {
+         "outlet": "오마이뉴스",
+         "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298322&PAGE_CD=N0002&CMPT_CD=M0117",
+         "title": "충남 예산 예당산단 화학공장 폭발 사고로 1명 사망"
+        }
+       ]
+      },
+      {
+       "title_ko": "호주 빅토리아·남호주 '파국적' 산불 위험…폭염 46도·대규모 정전",
+       "title_orig": "Vic and SA extreme heat live updates: Firefighters respond to fires in Winslow in Victoria's west and Wirrina Cove on Fleurieu Peninsula",
+       "summary": "호주 남동부에서 최고 46.5도의 폭염과 강풍 속에 빅토리아와 남호주 일부 지역의 산불 위험이 '파국적' 등급으로 올랐다. 빅토리아 서부에는 실내 대피를 안내하는 비상경보가 유지됐고 남호주 워리나 코브 화재는 40헥타르에서 확산이 멈췄다. 빅토리아 약 1만 6천 가구, 남호주 약 2,300가구가 정전을 겪었다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "links": [
+        {
+         "outlet": "ABC News (Australia)",
+         "url": "https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346",
+         "title": "Vic and SA extreme heat live updates: Firefighters respond to fires in Winslow in Victoria's west and Wirrina Cove on Fleurieu Peninsula"
+        }
+       ]
+      },
+      {
+       "title_ko": "홋카이도 이와나이초 화재, 29일도 1명 수색 계속",
+       "title_orig": "岩内町家族5人不明の火事 現場では29日も捜索続く",
+       "summary": "27일 홋카이도 이와나이초 주택 화재에서 4명의 시신이 발견된 데 이어, 연락이 끊긴 가족 중 나머지 1명의 행방은 29일에도 파악되지 않은 채 경찰 등이 현장 수색을 이어갔다. 사망자 신원과 불이 난 원인은 아직 보도되지 않았다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-27",
+       "update": true,
+       "links": [
+        {
+         "outlet": "NHK",
+         "url": "https://news.web.nhk/newsweb/na/nd-20261229de99201",
+         "title": "岩内町家族5人不明の火事 現場では29日も捜索続く"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "china",
+   "part": "2. 권역별 뉴스",
+   "name": "2) 중국",
+   "groups": [
+    {
+     "name": "정치 및 외교",
+     "items": [
+      {
+       "title_ko": "왕이 외교부장 \"미국의 쿠바 무력 사용 반대…국제법 위반 규탄\"",
+       "title_orig": "China says it opposes US action against Cuba",
+       "summary": "왕이 중국 외교부장이 베이징 댜오위타이에서 열린 중국 외교 세미나에서 미국의 쿠바에 대한 임의적 무력 사용에 반대하며 명백한 국제법 위반을 모두 규탄한다고 밝혔다. 중국 외교부는 전날에도 아바나 공습을 강하게 비판하고 군사작전 즉각 중단을 촉구했는데, 왕 부장은 같은 입장을 되풀이했다. 한편 그는 올해 정상회담을 거치며 미중 관계가 안정을 찾았다는 평가도 내놓았다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "links": [
+        {
+         "outlet": "The Spokesman-Review",
+         "url": "https://www.spokesman.com/stories/2026/dec/28/china-says-it-opposes-us-action-against-cuba/",
+         "title": "China says it opposes US action against Cuba"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "경제",
+     "items": [
+      {
+       "title_ko": "A주 오전장 동반 상승…네트워크 보안주 급등, 리튬전지·부동산 하락",
+       "title_orig": "A股午评：科技爆发日，三大指数集体收涨，超3400只个股飘红",
+       "summary": "29일 오전장에서 상하이종합지수는 0.24%, 선전성분지수는 0.69%, 촉창업판지수는 1.02% 올라 3대 지수가 함께 상승했다. 오전 거래대금은 약 7,660억 위안이고 3,400여 종목이 올랐다. 네트워크 보안주가 급등하고 소프트웨어·통신장비·반도체가 강세였던 반면, 리튬전지와 항공·석탄·부동산 업종은 내렸다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "figure": "상하이종합 +0.24%, 선전성분 +0.69%, 창업판 +1.02% (2026-12-29 오전장 기준, 마감값 아님)",
+       "source": "중신망 보도",
+       "links": [
+        {
+         "outlet": "中国新闻网",
+         "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756483.shtml",
+         "title": "A股午评：科技爆发日，三大指数集体收涨，超3400只个股飘红"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "사회 및 문화",
+     "items": [],
+     "note": ""
+    },
+    {
+     "name": "사건사고",
+     "items": [],
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "usa",
+   "part": "2. 권역별 뉴스",
+   "name": "3) 미국",
+   "groups": [
+    {
+     "name": "정치 및 외교",
+     "items": [
+      {
+       "title_ko": "쿠바 \"압박 아래 협상 없다\"…미 의회서는 전쟁권한결의안·루비오 증언 요구 움직임",
+       "title_orig": "Cuba attack live updates: Trump tells Cuba retaliation would be 'foolish'",
+       "summary": "아침 이후 쿠바의 디아스카넬 대통령이 강압이나 위협 아래에서는 대화하지 않겠다며 무력으로 방어하겠다고 밝혔고, 쿠바는 공격용 무기 보유를 부인하며 유엔에 긴급 회의를 요청했다. 트럼프 대통령은 보복하면 '치명적인' 공격을 받을 것이라고 경고하면서도 루비오 국무장관이 쿠바 지도부와 접촉했다고 말했다. 미 의회에서는 민주당이 다음 주 새 의회가 출범하면 전쟁권한결의안을 추진하겠다고 했고, 슈머 원내대표는 임박한 위협의 증거가 없었다고 비판했으며 쿠온스 상원의원은 1월 루비오 증언을 요구하겠다고 밝혔다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-28",
+       "update": true,
+       "links": [
+        {
+         "outlet": "ABC News (Australia)",
+         "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794",
+         "title": "Cuba attack live updates: Trump tells Cuba retaliation would be 'foolish', Anthony Albanese calls for diplomacy"
+        },
+        {
+         "outlet": "ABC News",
+         "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+         "title": "Cuba live updates: Trump says danger to homeland was not 'remote or theoretical'"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "경제",
+     "items": [
+      {
+       "title_ko": "미 증시 쿠바 공습·칩법 부담에 소폭 하락 마감…반도체는 낙폭 만회",
+       "title_orig": "Stock Market Today: December 28, 2026",
+       "summary": "아침 이후 12월 28일 미국 증시가 거래를 마치며 선물 하락이 소폭 약세 마감으로 이어졌다. S&P 500은 0.2% 내린 7,419, 나스닥은 0.4%, 다우는 0.1% 하락했고 알파벳·메타·테슬라 등 대형 기술주가 지수를 끌어내렸다. 반도체지수는 장 초반 1.7% 하락에서 0.8% 상승 마감으로 돌아섰고, 부진했던 2년·5년물 국채 입찰에도 10년물 금리는 5.03% 부근에서 거의 변하지 않았다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "update": true,
+       "figure": "S&P 500 7,419(-0.2%), 나스닥 -0.4%, 다우 -0.1% (2026-12-28, 마감 직전 업데이트 기준)",
+       "source": "TheStreet",
+       "links": [
+        {
+         "outlet": "TheStreet",
+         "url": "https://pro.thestreet.com/stock-market-today/2026-12-28",
+         "title": "Stock Market Today: December 28, 2026"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "사회 및 문화",
+     "items": [],
+     "note": ""
+    },
+    {
+     "name": "사건사고",
+     "items": [],
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "eu-east",
+   "part": "2. 권역별 뉴스",
+   "name": "4) 유럽 (1) 동유럽",
+   "groups": [
+    {
+     "name": "정치 및 외교",
+     "items": [
+      {
+       "title_ko": "슬로바키아, 쿠바 사태 \"자제 촉구\" EU 27개국 성명 가로막아…26개국만 발표",
+       "title_orig": "Slovakia blocks EU27 statement calling for restraint in Cuba",
+       "summary": "아침 이후 미국의 쿠바 공습에 대한 EU 공동 대응에서 새 사실이 나왔다. 피초 슬로바키아 총리가 거부해 27개국 합의가 무산됐고, 26개국이 칼라스 EU 외교안보 대표를 통해 자제와 확전 방지를 촉구하는 입장을 냈다. 성명은 국제법 존중과 함께 쿠바의 인권 상황 개선과 정치범 석방도 요구했지만 공식 EU 입장은 아니다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-28",
+       "update": true,
+       "links": [
+        {
+         "outlet": "Euronews",
+         "url": "https://www.euronews.com/2026/12/29/slovakia-blocks-eu27-statement-calling-for-restraint-in-cuba",
+         "title": "Slovakia blocks EU27 statement calling for restraint in Cuba"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "경제",
+     "items": [],
+     "note": ""
+    },
+    {
+     "name": "사회 및 문화",
+     "items": [],
+     "note": ""
+    },
+    {
+     "name": "사건사고",
+     "items": [
+      {
+       "title_ko": "러시아, 우크라이나 구호 전달 뒤 킨부른 곶 민간인 30여 명 강제 이주…우크라이나군 주장",
+       "title_orig": "Russia forcibly relocates over 30 civilians from Kinburn Spit after Ukrainian humanitarian mission delivers aid, Ukrainian military says",
+       "summary": "우크라이나군 남부방위군은 러시아가 킨부른 곶에서 최소 33명의 민간인을 이주시켜 FSB 시설로 보냈다고 주장했다. 우크라이나는 12월 초 드론으로 잔류 주민 85명에게 구호품 700kg을 전달했는데, 러시아가 크리스마스 휴전을 틈타 이주를 진행했다는 것이다. 우크라이나 측 주장만 있고 독립 검증은 되지 않았다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-28",
+       "links": [
+        {
+         "outlet": "The Kyiv Independent",
+         "url": "https://kyivindependent.com/russia-forcibly-relocates-over-30-civilians-from-kinburn-spit-after-ukrainian-humanitarian-mission-delivers-aid-ukrainian-military-says/",
+         "title": "Russia forcibly relocates over 30 civilians from Kinburn Spit after Ukrainian humanitarian mission delivers aid, Ukrainian military says"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "eu-west",
+   "part": "2. 권역별 뉴스",
+   "name": "4) 유럽 (2) 서유럽",
+   "groups": [
+    {
+     "name": "정치 및 외교",
+     "items": [
+      {
+       "title_ko": "EU 예산 협상 1월 하순으로 연기…선거철 맞아 4가지 시나리오",
+       "title_orig": "No budget, no deal? Four scenarios for the EU budget as Europe heads into election season",
+       "summary": "코스타 유럽이사회 상임의장이 EU 중기예산 핵심 협상을 12월에서 1월 하순으로 미뤘고 정상회의 일정은 정해지지 않았다. 유로뉴스는 1~2월 타결부터 2028년 1월까지 예산 없는 상태가 이어지는 경우까지 네 가지 시나리오를 제시했다. 프랑스·이탈리아·폴란드 등 7개 회원국이 2027년에 선거를 치르는 점이 변수다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "links": [
+        {
+         "outlet": "Euronews",
+         "url": "https://www.euronews.com/2026/12/29/no-budget-no-deal-four-scenarios-for-the-eu-budget-as-europe-heads-into-election-season",
+         "title": "No budget, no deal? Four scenarios for the EU budget as Europe heads into election season"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "경제",
+     "items": [
+      {
+       "title_ko": "2027년 실질임금 전망: 동유럽은 오르고 이탈리아는 EU 최저",
+       "title_orig": "Real wages in 2027: Where in Europe will workers be better or worse off?",
+       "summary": "EU 집행위 가을 전망에 따르면 2027년 실질임금 상승률은 리투아니아 3.4%, 슬로베니아 3.3%, 헝가리 3.2%로 높은 반면 이탈리아는 -0.2%로 EU에서 가장 낮다. 독일 0.7%, 프랑스·스페인·아일랜드는 0.3%, 영국은 0.1%로 서유럽은 전반적으로 정체한다. EU 평균은 명목 3.7%, 실질 0.6%다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "links": [
+        {
+         "outlet": "Euronews",
+         "url": "https://www.euronews.com/2026/12/29/real-wages-in-2027-where-in-europe-will-workers-be-better-or-worse-off",
+         "title": "Real wages in 2027: Where in Europe will workers be better or worse off?"
+        }
+       ]
+      },
+      {
+       "title_ko": "영국 운전자, 이란 전쟁 이후 연료비 130억 파운드 더 냈다…RAC 재단 추산",
+       "title_orig": "War in Iran 'has added more than £13bn to petrol and diesel bills in the UK'",
+       "summary": "RAC 재단은 2월 말 이란 전쟁이 시작된 뒤 영국 운전자의 휘발유·경유 추가 지출이 130억 파운드를 넘는다고 추산했다. 휘발유 약 39억, 경유 약 92억 파운드이며 재무부에는 추가 부가세 약 22억 파운드가 걷혔다. 12월 21일 기준 가격은 휘발유 리터당 148.3펜스, 경유 181.7펜스다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "links": [
+        {
+         "outlet": "LBC",
+         "url": "https://www.lbc.co.uk/article/war-in-iran-has-added-more-than-13bn-to-petrol-and-diesel-bills-in-the-uk-5HjdpzJ_2/",
+         "title": "War in Iran 'has added more than £13bn to petrol and diesel bills in the UK'"
+        }
+       ]
+      },
+      {
+       "title_ko": "1월 1일 영국 에너지 요금 상한 26% 인상…스코틀랜드 장관 \"대책 불충분\"",
+       "title_orig": "'Not enough action' on energy bills, says Scottish minister",
+       "summary": "Ofgem 가격상한이 1월 1일 26% 오르면 직불 가구의 연간 요금이 1,723파운드에서 2,166파운드로 늘어난다. 영국 정부는 카운슬세 A~D 등급 가구에 100파운드를 지급하고 스코틀랜드는 대상을 넓히기로 했지만, 스코틀랜드 에너지 장관은 이것만으로는 충분하지 않다며 사회적 요금제와 전력망 개선을 요구했다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "links": [
+        {
+         "outlet": "LBC",
+         "url": "https://www.lbc.co.uk/article/53f8f3cc9bc14b3eb9b1ce9a60b6e411-5HjdpzG_2/",
+         "title": "'Not enough action' on energy bills, says Scottish minister"
+        }
+       ]
+      },
+      {
+       "title_ko": "유럽 식품업계, 미국 법안이 고다·카망베르 명칭 훼손할까 우려",
+       "title_orig": "European food producers fear U.S. law could undermine Gouda and Camembert",
+       "summary": "약 1,000쪽 분량의 미국 법안이 미국 농가가 고다·카망베르·프로슈토 등 유럽 지리적 표시 명칭을 통용 명칭으로 쓰도록 허용한다. 네덜란드·프랑스·이탈리아 업계는 저가 미국산 제품에 밀려 자국 제품의 가치가 떨어질 것을 걱정한다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "links": [
+        {
+         "outlet": "NL Times",
+         "url": "https://nltimes.nl/2026/12/29/european-food-producers-fear-us-law-undermine-gouda-camembert",
+         "title": "European food producers fear U.S. law could undermine Gouda and Camembert"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "사회 및 문화",
+     "items": [
+      {
+       "title_ko": "영국 암 환자, NHS 정신건강 지원 평균 114일 대기",
+       "title_orig": "Cancer patients waiting months for NHS mental health support",
+       "summary": "암 환자 지원 단체 매기스(Maggie's)가 잉글랜드 NHS 병원 35곳의 자료를 분석한 결과 정신건강 지원을 받기까지 평균 114.5일을 기다렸고 일부는 18개월을 넘었다. 10월 의심 암 긴급 의뢰의 78.2%만 28일 안에 진단 또는 배제돼 목표 80%에 못 미쳤다. NHS 측은 국가 암 계획 안에서 지원이 이뤄진다고 답했다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "links": [
+        {
+         "outlet": "LBC",
+         "url": "https://www.lbc.co.uk/article/cancer-patients-waiting-months-for-nhs-mental-health-support-5HjdpzK_2/",
+         "title": "Cancer patients waiting months for NHS mental health support"
+        }
+       ]
+      },
+      {
+       "title_ko": "네덜란드 대기업, 처음으로 단체협약에 AI 조항 포함",
+       "title_orig": "For the first time, major Dutch employers include AI rules in labor agreements",
+       "summary": "올해 단체협약(CAO) 협상에서 네덜란드 대기업 여러 곳이 처음으로 직원 교육과 챗봇 사용 등 AI 관련 조항을 넣었다. 노조는 보호가 부족하다며 AI 도입 시기·방식에 대한 영향력과 이익 분배를 요구하고, 사용자단체 AWVN은 노조 요구가 지나치게 경직돼 있다고 반박했다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "links": [
+        {
+         "outlet": "NL Times",
+         "url": "https://nltimes.nl/2026/12/29/first-time-major-dutch-employers-include-ai-rules-labor-agreements",
+         "title": "For the first time, major Dutch employers include AI rules in labor agreements"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "사건사고",
+     "items": [
+      {
+       "title_ko": "독일 레버쿠젠 주택 붕괴, 사망 최소 2명 유지·실종자 10명에서 6명으로 정정",
+       "title_orig": "Mindestens zwei Tote und zehn Vermisste nach Hauseinsturz in Leverkusen",
+       "summary": "아침 보도 이후 레버쿠젠 건물 붕괴 현장의 실종자 수가 10명에서 6명으로 줄었고, 사망자는 최소 2명으로 그대로다. 소방은 거주자 명부가 정확하지 않고 일부는 집에 없었다고 설명했다. 구조대원 200명 이상이 밤샘 수색했으며 붕괴 원인은 밝혀지지 않았고 쾰른 경찰이 수사에 들어갔다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-28",
+       "update": true,
+       "links": [
+        {
+         "outlet": "Der Standard (dpa)",
+         "url": "https://www.derstandard.de/story/3000000356188/mindestens-zwei-tote-und-zehn-vermisste-nach-hauseinsturz-in-leverkusen",
+         "title": "Mindestens zwei Tote und zehn Vermisste nach Hauseinsturz in Leverkusen"
+        }
+       ]
+      },
+      {
+       "title_ko": "네덜란드 아이벤스 은행, \"사이버 활동 증가\"로 예금자 접속 차단…NIBC·BNG도 영향",
+       "title_orig": "Ayvens Bank locks savers out over \"increased cyber activity\"",
+       "summary": "아이벤스 은행이 사이버 활동 증가를 감지해 예금자 로그인과 신규 계좌 개설을 막았고 재개 시점은 정해지지 않았다. 예금 피해나 자금 이상은 없다는 입장이다. NIBC 예금자도 접속이 안 되고, 지방정부 은행 BNG는 보안 사고로 일부 시스템을 닫아 일부 지자체가 급여·수당을 지급하지 못했다. 세 건의 연관성은 불명이다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-28",
+       "links": [
+        {
+         "outlet": "DutchNews",
+         "url": "https://www.dutchnews.nl/2026/12/ayvens-bank-locks-savers-out-over-increased-cyber-activity/",
+         "title": "Ayvens Bank locks savers out over \"increased cyber activity\""
+        }
+       ]
+      }
+     ],
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "latam",
+   "part": "2. 권역별 뉴스",
+   "name": "5) 중남미",
+   "groups": [
+    {
+     "name": "정치 및 외교",
+     "items": [
+      {
+       "title_ko": "디아스카넬 \"대화 나섰다는 건 완전한 거짓…압박 속에선 대화 안 한다\"",
+       "title_orig": "Díaz-Canel sobre diálogo tras ataque: «Es totalmente falso. No dialogamos bajo presión»",
+       "summary": "아침 이후 쿠바 지도부의 공식 부인이 나왔다. 미겔 디아스카넬 대통령은 12월 28일 아바나 주재 미국 대사관 앞 집회에서, 공습 뒤 쿠바가 미국과 대화에 나섰다는 주장은 '완전한 거짓'이며 압박이나 강압 아래서는 협상하지 않는다고 말했다. 다만 상호 존중과 불간섭에 바탕한 이해에는 열려 있다고 덧붙였고, 집회에는 주로 국가기관 직원인 수천 명이 모였다고 EFE가 전했다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-28",
+       "update": true,
+       "links": [
+        {
+         "outlet": "Última Hora",
+         "url": "https://www.ultimahora.es/noticias/internacional/2026/12/29/2778483/diaz-canel-sobre-dialogo-tras-ataque-totalmente-falso-dialogamos-bajo-presion.html",
+         "title": "Díaz-Canel sobre diálogo tras ataque: «Es totalmente falso. No dialogamos bajo presión»"
+        }
+       ]
+      },
+      {
+       "title_ko": "브라질·멕시코·캐나다 외무부 공동성명 \"쿠바에 추가 군사행동 말라\"…룰라 \"용납 못 해\"",
+       "title_orig": "Brasil, México y Canadá piden evitar \"nuevas acciones militares\" en Cuba",
+       "summary": "브라질·멕시코·캐나다 외무부는 공동성명으로 미국에 쿠바에 대한 추가 군사행동을 피하고 자제와 긴장 완화로 외교의 공간을 열라고 촉구했다. 쿠바 국민이 외부 간섭 없이 평화롭게 미래를 정해야 하며 쿠바 민간인·민간 기반시설 보호와 인도적 지원 접근이 우선이라고 했고, 유엔 지원 아래 대화를 돕겠다고 제안했다. 룰라 브라질 대통령은 별도로 미국의 군사행동을 '용납할 수 없다'고 비판했다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-28",
+       "links": [
+        {
+         "outlet": "Unitel (AFP)",
+         "url": "https://unitel.bo/noticias/agencias/brasil-mexico-y-canada-piden-evitar-nuevas-acciones-militares-en-cuba-EI25786255",
+         "title": "Brasil, México y Canadá piden evitar \"nuevas acciones militares\" en Cuba"
+        },
+        {
+         "outlet": "The Times of Israel",
+         "url": "https://www.timesofisrael.com/liveblog_entry/brazil-canada-mexico-issue-joint-call-on-us-to-avoid-further-military-action-in-cuba",
+         "title": "Brazil, Canada, Mexico issue joint call on US to avoid 'further military action' in Cuba"
+        }
+       ]
+      },
+      {
+       "title_ko": "트럼프, 마라라고에서 '아메리카 방패' 정상 만찬…엘니뇨·홍수로 다수 정상 불참",
+       "title_orig": "Trump recibe a los líderes del Escudo de las Américas en Florida tras la operación militar de EEUU contra objetivos militares en Cuba",
+       "summary": "트럼프 대통령은 12월 29일 오후 6시(현지) 플로리다 팜비치 마라라고에서 마약·국제조직범죄 공조 구상인 '아메리카 방패' 참여국 정상들을 맞는다. 14개국이 초청됐지만 블룸버그 보도 기준 대통령 참석이 확인된 곳은 파나마·도미니카공화국·온두라스뿐이다. 에콰도르·파라과이·페루는 엘니뇨와 홍수 대응으로, 콜롬비아·코스타리카는 국내 사정 등으로 부통령이나 장관급을 보내고 칠레 카스트 대통령도 불참한다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "links": [
+        {
+         "outlet": "Infobae",
+         "url": "https://www.infobae.com/estados-unidos/2026/12/29/trump-recibe-a-los-lideres-del-escudo-de-las-americas-en-florida-tras-la-operacion-militar-de-eeuu-contra-objetivos-militares-en-cuba/",
+         "title": "Trump recibe a los líderes del Escudo de las Américas en Florida tras la operación militar de EEUU contra objetivos militares en Cuba"
+        }
+       ]
+      },
+      {
+       "title_ko": "칠레 국가구조위, 부처 25개→17개 통폐합 초안…카스트 정부 겸임부처 번복과 충돌",
+       "title_orig": "De 25 a 17 ministerios: la ambiciosa propuesta de fusión que choca con el fracaso de los biministerios",
+       "summary": "칠레 '국가 새 구조 위원회'가 현재 25개인 부처를 17개로 줄이는 초안을 마련했고 최종 보고서는 다음 주 카스트 대통령에게 제출될 예정이다. 공공사업·교통·주택·국유재산을 묶은 인프라·연결부, 경제·광업·에너지 통합, 사회개발·문화·체육 통합 등이 담겼다. 정부가 초기에 도입한 겸임 부처 여러 곳을 되돌린 터라 실현 가능성에 의문이 나오고, 공화당·UDI 의원은 환영했으나 RN 의원은 체육과 문화 통합에 의문을 제기했다.",
+       "published": "2026-12-29",
+       "links": [
+        {
+         "outlet": "BioBioChile",
+         "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/29/de-25-a-17-ministerios-la-ambiciosa-propuesta-de-fusion-que-choca-con-el-fracaso-de-los-biministerios.shtml",
+         "title": "De 25 a 17 ministerios: la ambiciosa propuesta de fusión que choca con el fracaso de los biministerios"
+        }
+       ]
+      },
+      {
+       "title_ko": "콜롬비아 대통령 \"무장단체 드론 쿠바산인지 조사\"…페트로 \"드론은 슈퍼마켓에서도 판다\"",
+       "title_orig": "Petro cuestionó a Abelardo por pedir investigar si los drones utilizados en Colombia vienen de Cuba",
+       "summary": "아벨라르도 데라에스프리엘라 콜롬비아 대통령은 무장단체가 민간인과 군경에 쓰는 드론이 쿠바에서 왔는지 조사하라고 요청하며 미국의 쿠바 시설 공격에 지지를 밝혔다. 구스타보 페트로 전 대통령은 X에서 드론은 슈퍼마켓에서도 팔리고 무장단체 드론은 콜롬비아에서 만든다며 가설을 반박했다. 쿠바산이라는 근거는 확인되지 않았고, 인용된 엘 파이스 보도에 따르면 전문가들도 증거를 찾지 못했다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-28",
+       "links": [
+        {
+         "outlet": "Publimetro",
+         "url": "https://www.publimetro.co/noticias/2026/12/29/mucho-est-petro-cuestiono-la-hipotesis-de-abelardo-sobre-cuba-y-el-origen-de-los-drones-en-colombia/",
+         "title": "Petro cuestionó a Abelardo por pedir investigar si los drones utilizados en Colombia vienen de Cuba"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "경제",
+     "items": [
+      {
+       "title_ko": "아르헨티나, 연말 환율·금융시장 안정…국가위험 800 아래",
+       "title_orig": "La Argentina termina el año con calma cambiaria y financiera pese a las dudas globales por una ley clave de EEUU",
+       "summary": "아르헨티나 금융시장이 연말에 안정세를 보였다. 도매환율은 중앙은행 개입 없이 달러당 1,630페소로 유지됐고 블루달러는 15페소(0.9%) 올라 1,720페소, 국가위험지수는 약 795포인트로 800 아래였다. 시장은 1월 1일 발효 예정인 미국의 대중 첨단 반도체 수출 금지법에 대한 트럼프 대통령의 거부권 행사 여부와 1월 채권 이자 지급을 주시하고 있다.",
+       "published": "2026-12-29",
+       "figure": "도매환율 1,630페소/달러, 블루달러 1,720페소, 국가위험 약 795포인트",
+       "source": "Infobae(F2 컨설팅 인용)",
+       "links": [
+        {
+         "outlet": "Infobae",
+         "url": "https://www.infobae.com/economia/2026/12/29/la-argentina-termina-el-ano-con-calma-cambiaria-y-financiera-pese-a-las-dudas-globales-por-una-ley-clave-de-eeuu/",
+         "title": "La Argentina termina el año con calma cambiaria y financiera pese a las dudas globales por una ley clave de EEUU"
+        }
+       ]
+      },
+      {
+       "title_ko": "브라질 보베스파 0.01% 상승한 166,997 마감…달러는 5.68헤알로 상승",
+       "title_orig": "Brazil Stocks Edge Up 0.01% as Real Weakens",
+       "summary": "브라질 보베스파 지수는 성탄 연휴 뒤 첫 거래일인 12월 28일 0.01% 오른 166,997포인트로 마감했고 달러는 0.56% 올라 5.68헤알 안팎이 됐다. 미 달러지수 상승과 10년물 미 국채금리 5.03% 부근의 고금리가 신흥국 자금 유출 요인으로 꼽혔고, 프리우의 약 2억 달러 배당과 최대 10% 자사주 매입 발표가 개별 호재였다. 쿠바 공습이 브라질 증시에 미친 영향은 가늠하기 어렵다는 분석이다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-28",
+       "figure": "보베스파 166,997포인트(+0.01%), 달러 R$5.68(+0.56%) (2026-12-28 종가)",
+       "source": "B3, Rio Times",
+       "links": [
+        {
+         "outlet": "The Rio Times",
+         "url": "https://www.riotimesonline.com/brazil-markets-ibovespa-real-monday-december-28-2026/",
+         "title": "Brazil Stocks Edge Up 0.01% as Real Weakens"
+        },
+        {
+         "outlet": "Jovem Pan",
+         "url": "https://jovempan.com.br/economia/ibovespa-fecha-28-12-2026/",
+         "title": "Ibovespa fecha em alta de 0,01%, aos 166.997 pontos, nesta segunda-feira (28/12)"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "사회 및 문화",
+     "items": [
+      {
+       "title_ko": "파라과이 홍수 사망 약 30명…아순시온 강 수위 9.23m로 기록 또 경신",
+       "title_orig": "El río Paraguay marca un récord y agrava las inundaciones en Asunción",
+       "summary": "아침 이후 집계에서 파라과이 홍수 사망자가 약 30명으로 늘고, 파라과이강 수위가 아순시온 관측소에서 9.23m로 1983년 기록을 다시 넘어섰다. 아순시온에서만 1만 2,814세대(4만 4,849명)가 174개 대피소에 머물고 전국 피해 가구는 4만 9,895세대에 이른다. 시 당국자는 강이 1월 초 10m 안팎까지 오를 것으로 내다봤다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "figure": "사망 약 30명, 수위 9.23m, 피해 4만 9,895세대",
+       "source": "EFE",
+       "update": true,
+       "links": [
+        {
+         "outlet": "El Tribuno",
+         "url": "https://www.eltribuno.com/internacionales/2026-12-28-20-26-0-nivel-del-rio-paraguay-sigue-subiendo-en-asuncion-donde-mas-familias-quedan-damnificadas",
+         "title": "El río Paraguay marca un récord y agrava las inundaciones en Asunción"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "사건사고",
+     "items": [],
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "middle-east",
+   "part": "2. 권역별 뉴스",
+   "name": "6) 중동",
+   "groups": [
+    {
+     "name": "정치 및 외교",
+     "items": [
+      {
+       "title_ko": "트럼프 \"호르무즈 완전 통제\"…이란 \"제재·봉쇄 해제 없인 협상 없다\", 7개 조건 거론",
+       "title_orig": "Trump claims 'total control' of Hormuz as two more tankers come under attack off Oman",
+       "summary": "아침 이후 트럼프 대통령은 미국이 호르무즈 해협을 '완전히 통제'하고 있고 전쟁 전보다 더 많은 원유가 빠져나가고 있다고 주장했으나 수치는 제시하지 않았다. 이란 외무부 대변인 바가이는 제재 해제, 해군 봉쇄 종료, 전 전선의 적대행위 중단 없이는 협상하지 않겠다고 재확인했고, 이란 국영TV는 동결자산 해제 등 7개 조건을 보도했다. 협상은 교착 상태이며 이란 외무장관은 오만 외무장관과 통화했다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "update": true,
+       "links": [
+        {
+         "outlet": "Gulf News",
+         "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954",
+         "title": "Trump claims 'total control' of Hormuz as two more tankers come under attack off Oman"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "경제",
+     "items": [
+      {
+       "title_ko": "브렌트유 90달러대 초반 소폭 상승…호르무즈 유조선 피격에 공급 우려, 미 전략비축유 사상 최저",
+       "title_orig": "Oil edges up as Hormuz attacks stoke supply concern",
+       "summary": "아침 이후 12월 29일 아시아 장 초반 브렌트유는 0.5% 올라 배럴당 90.56달러, WTI는 80.33달러로 거래됐다(월요일 정산가 브렌트 90.15달러). 오만 앞바다 유조선 2척 피격과 이란의 협상 거부가 공급 우려를 유지시켰고 쿠바 공습발 급등은 가라앉았다. 미 전략비축유는 2억 5,570만 배럴로 1982년 집계 이래 최저로 떨어졌다.",
+       "published": "2026-12-29",
+       "figure": "브렌트 $90.56, WTI $80.33 (2026-12-29 01:05 GMT)",
+       "source": "로이터",
+       "update": true,
+       "links": [
+        {
+         "outlet": "Business Recorder (로이터)",
+         "url": "https://www.brecorder.com/news/40455779/oil-edges-up-as-hormuz-attacks-stoke-supply-concern",
+         "title": "Oil edges up as Hormuz attacks stoke supply concern"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "사회 및 문화",
+     "items": [],
+     "note": ""
+    },
+    {
+     "name": "사건사고",
+     "items": [
+      {
+       "title_ko": "미 중부사령부, 기뢰 부설 의심 이란 무인정 격추…혁명수비대는 \"유조선 3척 기뢰 폭발\" 주장",
+       "title_orig": "US forces destroy suspected Iranian mine-laying sea drone in Strait of Hormuz; tanker also reported hit",
+       "summary": "아침 이후 미 중부사령부가 12월 28일 호르무즈 해협에서 기뢰 부설이 의심되는 이란 무인 수상정을 정밀 타격으로 파괴했다고 밝혔다. 사령부는 혁명수비대가 이란 중부 해안에서 발진시켰다고 했고, 영국 해사무역작전센터는 해협을 빠져나가던 유조선이 미상 발사체에 맞았으나 승조원은 안전하다고 전했다. 이란 혁명수비대 해군은 별도로 유조선 3척이 기뢰에 걸려 폭발·화재가 났다고 주장했으나 독립적 확인은 없다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-28",
+       "update": true,
+       "links": [
+        {
+         "outlet": "The Tribune (ANI)",
+         "url": "https://tribuneindia.com/news/world/us-forces-destroy-suspected-iranian-mine-laying-sea-drone-in-strait-of-hormuz-tanker-also-reported-hit",
+         "title": "US forces destroy suspected Iranian mine-laying sea drone in Strait of Hormuz; tanker also reported hit"
+        },
+        {
+         "outlet": "Iran International",
+         "url": "https://www.iranintl.com/en/202612299619",
+         "title": "IRGC claims three tankers struck naval mines near Strait of Hormuz"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "africa",
+   "part": "2. 권역별 뉴스",
+   "name": "7) 아프리카",
+   "groups": [
+    {
+     "name": "정치 및 외교",
+     "items": [
+      {
+       "title_ko": "수단, 에티오피아 주재 대사 소환…국경 피란민 3,550명 추가, 유엔 사무총장 \"적대행위 중단\" 촉구",
+       "title_orig": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+       "summary": "아침 이후 수단이 12월 28일 에티오피아 주재 대사를 협의 차 소환했다고 AFP가 전했다. 국제이주기구는 12월 26~27일 가다레프주에서 3,550명이 추가로 피란했다고 밝혔고(바순다 2,550명, 동갈라바트 일대 1,000명), 구테흐스 유엔 사무총장은 즉각적인 적대행위 중단을 촉구했다. 에티오피아는 즉각 휴전과 협상을 요구하며 RSF가 자국 영토에서 공격하지 않았다고 반박했고, 카타르·사우디·이집트 등 6개국은 확전 우려를 표명했다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-28",
+       "update": true,
+       "links": [
+        {
+         "outlet": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise",
+         "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise"
+        },
+        {
+         "outlet": "Taipei Times (AFP)",
+         "url": "https://www.taipeitimes.com/News/world/archives/2026/12/29/2003870278",
+         "title": "Sudan blames RSF raids on Ethiopia; withdraws envoy"
+        }
+       ]
+      },
+      {
+       "title_ko": "잠비아 시민사회, 대통령 임기제한 폐지 개헌 검토 동의안에 반발…'블랙 선데이' 캠페인",
+       "title_orig": "Zambia's Civil Society Rallies Against Bid to Scrap Presidential Term Limits",
+       "summary": "잠비아 의회가 12월 22일 대통령 2회 임기 제한을 없애고 의원 임기를 연장하는 개헌 검토를 정부에 요구하는 동의안을 채택하자 시민사회가 반발하고 있다. 오아시스 포럼과 변호사협회는 반대 입장을 밝히며 법적 대응 가능성을 거론했고, 활동가들은 검은 옷 사진을 올리는 '블랙 선데이' 온라인 캠페인을 시작했다. 집권 UPND는 히체일레마 대통령의 임기 연장 의도를 부인했고 경찰은 거리 시위를 경고했으며, 이 표결 자체가 헌법을 바꾸는 것은 아니다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-22",
+       "links": [
+        {
+         "outlet": "allAfrica (RFI)",
+         "url": "https://allafrica.com/stories/202612290020.html",
+         "title": "Zambia's Civil Society Rallies Against Bid to Scrap Presidential Term Limits"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "경제",
+     "items": [
+      {
+       "title_ko": "티누부 대통령, 오늘 오후 2027년 예산안 국회 제출…취임 후 네 번째",
+       "title_orig": "Nigeria: Tinubu Arrives Abuja Ahead of 2027 Budget Presentation",
+       "summary": "볼라 티누부 나이지리아 대통령이 12월 28일 라고스에서 아부자로 돌아왔고, 29일 오후 1시(현지) 상·하원 합동회의에서 2027년 예산안을 제출할 예정이다. 취임 후 네 번째 연례 예산안으로 세입 전망과 경제 가정, 지출 우선순위가 담길 것으로 예상되며 총액은 아직 공개되지 않았다. 앞서 12월 16일 서명된 개정 2026년 예산법(66.45조 나이라)은 집행 기한이 2027년 3월 31일로 연장됐다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "links": [
+        {
+         "outlet": "allAfrica (Vanguard)",
+         "url": "https://allafrica.com/stories/202612290130.html",
+         "title": "Nigeria: Tinubu Arrives Abuja Ahead of 2027 Budget Presentation"
+        },
+        {
+         "outlet": "Vanguard",
+         "url": "https://www.vanguardngr.com/2026/12/tinubu-arrives-abuja-ahead-of-2027-budget-presentation/",
+         "title": "Tinubu arrives Abuja ahead of 2027 budget presentation"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "name": "사회 및 문화",
+     "items": [],
+     "note": ""
+    },
+    {
+     "name": "사건사고",
+     "items": [
+      {
+       "title_ko": "나이지리아 북서부 잠파라 마을 무장 습격 최소 21명 사망…1월 16일 선거 앞두고 불안",
+       "title_orig": "Gunmen kill at least 21 in Nigeria's northwest ahead of election rally",
+       "summary": "나이지리아 북서부 잠파라주 북쿠윰 지역 퉁가르 사케 마을에서 무장 '산적' 조직의 습격으로 최소 21명이 숨졌다고 알자지라가 전했다(다른 보도는 18명). 주민에 따르면 18명이 총에 맞고 3명이 불에 타 숨졌으며 습격은 약 5시간 이어지다 군이 개입하며 끝났다. 이튿날 시마 부통령이 인근 구사우에서 유세하며 평화 회복을 약속했고, 대통령·의회 선거는 1월 16일로 예정돼 있다.",
+       "published": "2026-12-28",
+       "links": [
+        {
+         "outlet": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally",
+         "title": "Gunmen kill at least 21 in Nigeria's northwest ahead of election rally"
+        },
+        {
+         "outlet": "TimesLIVE",
+         "url": "https://www.timeslive.co.za/news/africa/2026-12-28-gunmen-kill-at-least-18-in-nigeria-village-legislator-and-residents-say/",
+         "title": "Gunmen kill at least 18 in Nigeria village, legislator and residents say"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "economy",
+   "part": "3. 경제",
+   "name": "경제",
+   "dashboard": [
+    {
+     "id": "kr",
+     "name": "한국",
+     "en": "KOREA",
+     "tables": [
+      {
+       "name": "주식시장·환율",
+       "rows": [
+        {
+         "name": "코스피",
+         "value": "5,238.44",
+         "change": "+1.93% (+99.35)",
+         "period": "2026-12-29 종가",
+         "source": "한국거래소(Seoul Economic Daily 보도)",
+         "url": "https://en.sedaily.com/market/2026/12/29/kospi-closes-up-193-percent-at-523844"
+        },
+        {
+         "name": "코스닥",
+         "value": "761.80",
+         "change": "+3.27% (+24.10)",
+         "period": "2026-12-29 종가",
+         "source": "한국거래소(Seoul Economic Daily 보도)",
+         "url": "https://en.sedaily.com/market/2026/12/29/retail-buying-of-520-billion-won-lifts-kospi-back-above-5200"
+        },
+        {
+         "name": "원/달러 환율",
+         "value": "1,330.3원",
+         "change": "-5.5원 (전 거래일 대비)",
+         "period": "2026-12-29 15:30 종가",
+         "source": "서울외환시장(Seoul Economic Daily 보도)",
+         "url": "https://en.sedaily.com/economy/2026/12/29/won-firms-55-to-13303-despite-us-strikes-on-cuba"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "us",
+     "name": "미국",
+     "en": "UNITED STATES",
+     "tables": [
+      {
+       "name": "주식시장",
+       "rows": [
+        {
+         "name": "S&P 500",
+         "value": "7,418.97",
+         "change": "-0.16% (-11.96)",
+         "period": "2026-12-28 종가",
+         "source": "로이터(Free Malaysia Today 게재)",
+         "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/wall-street-ends-lower-as-cuba-attack-dampens-risk-appetite"
+        },
+        {
+         "name": "다우존스",
+         "value": "50,481.92",
+         "change": "-0.11% (-57.23)",
+         "period": "2026-12-28 종가",
+         "source": "로이터(Free Malaysia Today 게재)",
+         "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/wall-street-ends-lower-as-cuba-attack-dampens-risk-appetite"
+        },
+        {
+         "name": "나스닥 종합",
+         "value": "25,090.63",
+         "change": "-0.38% (-96.52)",
+         "period": "2026-12-28 종가",
+         "source": "로이터(Free Malaysia Today 게재)",
+         "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/wall-street-ends-lower-as-cuba-attack-dampens-risk-appetite"
+        },
+        {
+         "name": "VIX",
+         "value": "15.43",
+         "change": "+4.12% (+0.61)",
+         "period": "2026-12-28 종가",
+         "source": "The Rio Times",
+         "url": "https://riotimesonline.com/global-economy-briefing-december-29-2026"
+        },
+        {
+         "name": "미 국채 10년물 금리",
+         "value": "5.029%",
+         "change": "-0.2bp",
+         "period": "2026-12-28 마감 무렵",
+         "source": "The Rio Times",
+         "url": "https://riotimesonline.com/global-economy-briefing-december-29-2026"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "name": "헤드라인",
+     "note": "",
+     "items": [
+      {
+       "title_ko": "한국 12월 기업경기실사지수 2년 만에 최대 낙폭…전산업 업황 BSI 100.7",
+       "title_orig": "Korea Business Sentiment Posts Sharpest Drop in Two Years",
+       "summary": "한국은행 12월 조사에서 전산업 업황 BSI가 2.8포인트 떨어진 100.7로 2개월 연속 내렸고, 낙폭은 2년 만에 가장 컸다. 제조업은 4.0포인트 하락한 100.8, 도소매는 7포인트 급락한 83이었으며 내수 부진이 가장 큰 애로로 꼽혔다. 1월 전망 BSI는 97.7로 3개월 만에 기준선 100 아래로 내려갔다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "figure": "전산업 업황 BSI 100.7 (2026년 12월, 전월비 -2.8p)",
+       "source": "한국은행",
+       "links": [
+        {
+         "outlet": "Seoul Economic Daily",
+         "url": "https://en.sedaily.com/economy/2026/12/29/korea-business-sentiment-posts-sharpest-drop-in-two-years",
+         "title": "Korea Business Sentiment Posts Sharpest Drop in Two Years"
+        }
+       ]
+      },
+      {
+       "title_ko": "4대 경제단체장 신년사 \"수출 호조만으로는 지속 성장 어렵다\"",
+       "title_orig": "Business group chiefs warn exports alone cannot sustain growth",
+       "summary": "상의·경총·무협·전경련 수장들이 신년사에서 사상 최대 수출만으로는 국내 번영을 보장할 수 없다고 경고했다. 무협은 미국 관세와 EU의 자국 제품 우대가 공급망을 바꾸고 있다며 민간 통상외교를 강조했고, 경제단체들은 정부와 국회에 규제 개혁과 노동·규제 완화를 요구했다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "links": [
+        {
+         "outlet": "The Korea Herald",
+         "url": "https://www.koreaherald.com/article/10983184",
+         "title": "Business group chiefs warn exports alone cannot sustain growth"
+        }
+       ]
+      },
+      {
+       "title_ko": "현물 금 3,602달러로 소폭 반등…달러 랠리 숨 고르기, 1월 연준 인상 확률 83%",
+       "title_orig": "Gold ticks up as dollar rally pauses",
+       "summary": "29일 아시아 시간대 현물 금은 0.3% 오른 온스당 3,602달러로, 전날 1% 넘게 떨어진 뒤 숨을 골랐다. 달러가 21개월 고점 부근에 있고 CME 페드워치는 1월 금리 인상 확률을 83%로 반영했으며, 연준 12월 의사록이 한국시간 31일 공개된다. 금은 올해 16% 넘게 내려 2013년 이후 최대 연간 하락폭이 예상된다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "links": [
+        {
+         "outlet": "Business Recorder",
+         "url": "https://www.brecorder.com/news/40455784/gold-ticks-up-as-dollar-rally-pauses",
+         "title": "Gold ticks up as dollar rally pauses"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "한국 주식시장",
+     "note": "",
+     "items": [
+      {
+       "title_ko": "코스피 1.93% 반등한 5,238.44 마감…쿠바 공습·반도체 규제 우려에도 저가 매수",
+       "title_orig": "Seoul shares rebound nearly 2% despite chip curbs, Cuba strikes",
+       "summary": "아침 이후 29일 장이 마감해, 코스피는 전 거래일보다 99.35포인트(1.93%) 오른 5,238.44로 끝났다. 전날 급락 뒤 반도체 저가 매수가 몰려 삼성전자가 1.34%, SK하이닉스가 2.03% 올랐고, 상승 563종목·하락 314종목에 거래대금은 12조 3,900억 원이었다. 수급 집계는 매체마다 차이가 있다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "figure": "코스피 5,238.44(+1.93%)",
+       "source": "한국거래소",
+       "links": [
+        {
+         "outlet": "The Korea Herald",
+         "url": "https://www.koreaherald.com/article/10983279",
+         "title": "Seoul shares rebound nearly 2% despite chip curbs, Cuba strikes"
+        }
+       ],
+       "update": true
+      },
+      {
+       "title_ko": "서울 증시 상승, 미국 쿠바 공습에도 흔들리지 않아…코스닥 3.27% 급등",
+       "title_orig": "Seoul stocks rise, shrugging off US strikes on Cuba",
+       "summary": "아침 이후 마감한 29일 장에서 코스피는 1.93%, 코스닥은 3.27% 올랐고 원/달러 환율은 5.5원 내린 1,330.3원이었다. 개인이 5,248억 원 순매수했고 외국인(-4,150억 원)과 기관(-918억 원)은 팔았다. 한화시스템(+13.12%), 현대로템(+6.49%), LIG넥스원(+6.18%) 등 방산주가 두드러졌다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "links": [
+        {
+         "outlet": "The Korea Times",
+         "url": "https://www.koreatimes.co.kr/economy/20261229/seoul-stocks-rise-shrugging-off-us-strikes-on-cuba",
+         "title": "Seoul stocks rise, shrugging off US strikes on Cuba"
+        }
+       ],
+       "update": true
+      },
+      {
+       "title_ko": "개인 5,200억 순매수에 코스피 5,200 회복…코스닥 이달 처음 760선 위 마감",
+       "title_orig": "Retail Buying of 520 Billion Won Lifts KOSPI Back Above 5,200",
+       "summary": "전날 2조 원 넘게 팔았던 개인이 29일 코스피에서 약 5,195억 원을 순매수하며 반등을 이끌었고, 코스닥은 761.80으로 이달 처음 760선 위에서 끝났다. 코스닥에서는 외국인과 기관이 순매수했고 방산·원전·태양광주와 바이오·2차전지가 강세였다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "links": [
+        {
+         "outlet": "Seoul Economic Daily",
+         "url": "https://en.sedaily.com/market/2026/12/29/retail-buying-of-520-billion-won-lifts-kospi-back-above-5200",
+         "title": "Retail Buying of 520 Billion Won Lifts KOSPI Back Above 5,200"
+        }
+       ],
+       "update": true
+      },
+      {
+       "title_ko": "서울·타이베이 반도체 반등에 신흥 아시아 증시 상승…인니 루피아 사상 최저",
+       "title_orig": "Emerging Markets: Chip Rally in Seoul, Taiwan Boosts Emerging Asia; Rupiah Hits Fresh Low",
+       "summary": "서울과 타이베이의 반도체주 반등으로 MSCI 신흥 아시아 지수가 장중 최대 1.5% 올라 일주일 만에 가장 좋은 하루를 보냈다. 인도네시아 루피아는 달러당 18,487루피아로 사상 최저를 기록했고 자카르타 종합지수는 2% 가까이 내렸다. 원화는 0.3% 올랐다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "links": [
+        {
+         "outlet": "Entrepreneur APAC",
+         "url": "https://apac.entrepreneur.com/business-news/emerging-markets-chip-rally-in-seoul-taiwan-boosts-emerging-asia-rupiah-hits-fresh-low",
+         "title": "Emerging Markets: Chip Rally in Seoul, Taiwan Boosts Emerging Asia; Rupiah Hits Fresh Low"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "미국 주식시장",
+     "note": "",
+     "items": [
+      {
+       "title_ko": "월가, 쿠바 공격에 위험 선호 위축으로 하락 마감…S&P 500 -0.16%",
+       "title_orig": "Wall Street ends lower as Cuba attack dampens risk appetite",
+       "summary": "아침 리포트의 장중 소식 이후 28일 뉴욕 증시가 마감해 S&P 500이 0.16%, 다우가 0.11%, 나스닥이 0.38% 내렸다. 트럼프 대통령이 칩 규제법을 그대로 두겠다고 하면서 기술주가 가장 약했지만 반도체주는 초반 낙폭을 줄이고 소폭 오른 채 마쳤다. 중국의 희토류 수출 제한 검토 보도에 크리티컬 메탈스(+19.4%)와 USA 레어어스(+13.1%)가 급등했다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-28",
+       "figure": "S&P 500 7,418.97(-0.16%)",
+       "source": "Reuters",
+       "links": [
+        {
+         "outlet": "Free Malaysia Today",
+         "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/wall-street-ends-lower-as-cuba-attack-dampens-risk-appetite",
+         "title": "Wall Street ends lower as Cuba attack dampens risk appetite"
+        }
+       ],
+       "update": true
+      }
+     ]
+    },
+    {
+     "name": "주요 기업",
+     "note": "",
+     "items": [
+      {
+       "title_ko": "삼성SDI 11.9% 급등…중국 배터리 공급과잉 완화 기대에 코스피 대형주 1위",
+       "title_orig": "[오늘의 주목주] '중국 배터리 공급과잉 완화 기대' 삼성SDI 주가 11%대 올라, 코스피 '개인 매수'에 5230선 상승 마감",
+       "summary": "삼성SDI가 29일 11.89% 오른 47만 500원으로 마감해 코스피 시총 상위 30개 종목 중 상승률 1위였고, 에코프로비엠(+7.85%)과 LG에너지솔루션(+3.65%)도 올랐다. 중국 공업정보화부가 태양광·리튬배터리 생산능력 조정을 2027년 핵심 과제로 꼽은 점이 공급과잉 완화 기대로 이어졌다. 코스닥에서는 세진시스템이 상한가를 기록했다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "links": [
+        {
+         "outlet": "비즈니스포스트",
+         "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455538",
+         "title": "[오늘의 주목주] '중국 배터리 공급과잉 완화 기대' 삼성SDI 주가 11%대 올라, 코스피 '개인 매수'에 5230선 상승 마감"
+        }
+       ]
+      },
+      {
+       "title_ko": "카운터포인트 \"맞춤형 AI칩용 HBM 수요 2028년까지 35배\"…2027년 삼성 점유율 40% 전망",
+       "title_orig": "AJP Factbox: HBM demand for custom AI chips to surge 35-fold",
+       "summary": "카운터포인트리서치는 ASIC 기반 AI 서버용 HBM 수요가 2024년 대비 2028년 비트 기준 35배로 늘 것으로 내다봤다. 2027년 글로벌 HBM 출하 점유율은 삼성전자 40%, SK하이닉스 37%로 삼성이 앞설 것으로 전망했고, 경쟁 축이 속도에서 용량으로 옮겨갈 것이라고 한다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "links": [
+        {
+         "outlet": "Ajupress",
+         "url": "https://ajupress.com/view/20261229105918075",
+         "title": "AJP Factbox: HBM demand for custom AI chips to surge 35-fold"
+        }
+       ]
+      },
+      {
+       "title_ko": "HL D&I 수주 공시 등 12월 29일 주요 기업 공시",
+       "title_orig": "Corporate Filings [Dec. 29]",
+       "summary": "HL D&I가 고양-은평 광역철도 1구간(2,389억 원)과 시흥시청역 인근 복합개발(4,407억 원) 수주를 공시했다. 대륜E&S는 두산퓨얼셀과 670억 원 규모 도시가스 공급 계약을, CJ씨푸드는 CJ제일제당과 1,711억 원 규모 공급 계약을 맺었다. B2EN은 5대 1 액면병합을 결정했다.",
+       "published": "2026-12-29",
+       "event_date": "2026-12-29",
+       "links": [
+        {
+         "outlet": "Seoul Economic Daily",
+         "url": "https://en.sedaily.com/market/2026/12/29/corporate-filings-dec-29",
+         "title": "Corporate Filings [Dec. 29]"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "stocks",
+   "part": "4. 주식",
+   "name": "주식",
+   "groups": [],
+   "note": "",
+   "dashboard": [
+    {
+     "id": "etf",
+     "name": "주요 ETF",
+     "tables": []
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "part": "5. 기술과학",
+   "name": "기술과학",
+   "groups": [
+    {
+     "name": "주요 기사",
+     "items": [
+      {
+       "title_ko": "스웨덴 연구진, 위암 유발 헬리코박터균 표적 백신으로 쥐 실험서 위암 예방",
+       "title_orig": "This Experimental Vaccine May Stop Stomach Cancer in Its Tracks",
+       "summary": "스웨덴 우메오대 연구팀이 Science Translational Medicine에 실은 논문 두 편을 소개한 기사다. 감염된 사람의 혈액에서 헬리코박터균 부착 단백질 BabA를 막는 항체가 발견됐고, 이 항체가 적을수록 만성 궤양과 위암 위험이 높았다. BabA를 겨냥한 백신을 쥐에 투여하자 항체가 생기고 만성 염증이 줄었으며 새 위암 발생도 막았지만, 사람에서의 안전성과 효과는 아직 확인되지 않았다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "links": [
+        {
+         "outlet": "Gizmodo",
+         "url": "https://gizmodo.com/this-experimental-vaccine-may-stop-stomach-cancer-in-its-tracks-2000857211",
+         "title": "This Experimental Vaccine May Stop Stomach Cancer in Its Tracks"
+        }
+       ]
+      },
+      {
+       "title_ko": "싱가포르, 엔비디아 칩 불법 이전 혐의로 메가스피드 형사 기소",
+       "title_orig": "Singapore Becomes the First Country to File Criminal Charges Against Nvidia Partner Megaspeed",
+       "summary": "수출통제법 논란 속에 싱가포르 경찰이 메가스피드를 엔비디아 H800 서버 576대(약 1억 6,100만 달러 상당)를 불법 이전하는 데 공모한 혐의 2건으로 기소했다. 메가스피드를 형사 기소한 첫 국가이며, 이 사건으로 기소된 업체는 다른 6곳을 합쳐 모두 7곳이다. 미국에서는 아직 메가스피드가 형사 기소되지 않았다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "links": [
+        {
+         "outlet": "Gizmodo",
+         "url": "https://gizmodo.com/singapore-becomes-the-first-country-to-file-criminal-charges-against-nvidia-partner-megaspeed-2000857069",
+         "title": "Singapore Becomes the First Country to File Criminal Charges Against Nvidia Partner Megaspeed"
+        }
+       ],
+       "update": true
+      },
+      {
+       "title_ko": "페이퍼컷 NG/MF 제로데이, AI 보조 공격에 악용",
+       "title_orig": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+       "summary": "인쇄 관리 소프트웨어 페이퍼컷이 NG와 MF의 제로데이 취약점이 여러 단계의 공격 체인에 악용되고 있다고 경고했다. 앤트로픽 보안 연구진이 Claude로 공격 가능성을 찾아 재현한 뒤 회사에 알렸고, 회사는 침해 지표를 공개했다. 26.0.8·25.0.15 패치가 예정돼 있으며 버전 24 이하는 패치 대상이 아니라 업그레이드가 필요하다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "links": [
+        {
+         "outlet": "SecurityWeek",
+         "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+         "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks"
+        }
+       ]
+      },
+      {
+       "title_ko": "2027년 우주 전망: 아르테미스 III·스타십·궤도 데이터센터",
+       "title_orig": "What's next in space for 2027",
+       "summary": "2027년 우주 분야 주요 일정을 짚은 연말 기획 기사다. 아르테미스 III는 4명이 지구 궤도에서 블루오리진·스페이스X 착륙선과의 도킹을 시험하고, 베이슨의 상업 우주정거장 Haven-1 발사와 스타십 개발, 구글 Project Suncatcher 같은 궤도 데이터센터 시험이 예상된다. 유럽 Plato 우주망원경은 4월 발사 예정이다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "links": [
+        {
+         "outlet": "MIT Technology Review",
+         "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+         "title": "What's next in space for 2027"
+        }
+       ]
+      },
+      {
+       "title_ko": "NASA 아르테미스 III 로켓 발사대로 이동…1월 6일 연료 주입 시험",
+       "title_orig": "NASA's Artemis III rocket heads to the pad to test a fix for fuel leaks",
+       "summary": "NASA가 28일 아르테미스 III 코어 스테이지와 부스터 2기를 39B 발사대로 옮기기 시작했다. 1월 6일 액체수소·산소를 주입해 카운트다운 마지막 10분을 시험하며, 앞선 두 임무를 늦춘 수소 누출을 막으려 이음매 밀봉을 한 겹에서 두 겹으로 바꿨다. 이 임무는 달 착륙 없이 약 14일간 지구 궤도에서 착륙선 도킹을 시험하며 발사 목표는 2027년 중반이다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-28",
+       "links": [
+        {
+         "outlet": "The Next Web",
+         "url": "https://thenextweb.com/news/artemis-iii-rocket-rollout-hydrogen-leak-test",
+         "title": "NASA's Artemis III rocket heads to the pad to test a fix for fuel leaks"
+        }
+       ]
+      },
+      {
+       "title_ko": "미스트랄 AI, 코딩 도구 Vibe 클라우드 샌드박스 침해 공개",
+       "title_orig": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+       "summary": "미스트랄 AI는 코딩·생산성 도구 Vibe의 일부 클라우드 샌드박스에 무단 접근이 있었다고 밝혔다. 11월 3~4일 생성돼 공격 당시 활성 상태였던 환경으로, GitHub 저장소의 소스 코드와 업로드 파일, 세션 기록이 노출됐을 수 있다. 회사는 탈취된 자격증명을 폐기하고 해당 샌드박스를 해체했으며 고객에게 비밀 정보 교체를 권고했다.",
+       "published": "2026-12-28",
+       "event_date": "2026-12-24",
+       "links": [
+        {
+         "outlet": "SecurityWeek",
+         "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+         "title": "Mistral AI Discloses Security Breach Affecting Vibe Users"
+        }
+       ]
+      }
+     ],
+     "note": ""
+    }
+   ],
+   "note": ""
+  }
+ ]
 }

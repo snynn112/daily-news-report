@@ -13,7 +13,7 @@
      "name": "시세",
      "rows": [
       {
-       "name": "SPYM · S&P500 (미국)",
+       "name": "SPYM · S&P500",
        "value": "확인 불가",
        "change": "",
        "period": "최신값 확인 못함",
@@ -21,23 +21,23 @@
        "url": ""
       },
       {
-       "name": "iShares S&P500 엔화헤지 (일본 상장·엔)",
-       "value": "368.0엔",
+       "name": "iShares S&P500 엔화헤지",
+       "value": "¥368.0",
        "change": "+1.07% (+3.9)",
        "period": "2026-12-17 종가",
        "source": "Yahoo!ファイナンス",
        "url": "https://finance.yahoo.co.jp/quote/2563.T"
       },
       {
-       "name": "SPPE (독일 상장·유로)",
+       "name": "SPPE",
        "source": "Deutsche Börse",
        "url": "https://live.deutsche-boerse.com/en/etf/ie00byyw2v44",
-       "value": "17.30유로",
+       "value": "€17.30",
        "change": "+0.00% (+0.00)",
        "period": "2026-12-17 종가"
       },
       {
-       "name": "QQQM · 나스닥100 (미국)",
+       "name": "QQQM · 나스닥100",
        "value": "확인 불가",
        "change": "",
        "period": "최신값 확인 못함",
@@ -45,7 +45,7 @@
        "url": ""
       },
       {
-       "name": "SPMO · S&P500 모멘텀 (미국)",
+       "name": "SPMO · S&P500 모멘텀",
        "value": "확인 불가",
        "change": "",
        "period": "최신값 확인 못함",
@@ -53,7 +53,7 @@
        "url": ""
       },
       {
-       "name": "SCHD · 미국 배당 (미국)",
+       "name": "SCHD · 미국 배당",
        "value": "확인 불가",
        "change": "",
        "period": "최신값 확인 못함",
@@ -61,7 +61,7 @@
        "url": ""
       },
       {
-       "name": "IDEV · 선진국 (미국)",
+       "name": "IDEV · 선진국",
        "value": "확인 불가",
        "change": "",
        "period": "최신값 확인 못함",
@@ -69,7 +69,7 @@
        "url": ""
       },
       {
-       "name": "IEMG · 신흥국 (미국)",
+       "name": "IEMG · 신흥국",
        "value": "확인 불가",
        "change": "",
        "period": "최신값 확인 못함",
@@ -88,7 +88,7 @@
      "name": "시세",
      "rows": [
       {
-       "name": "SGOV · 미국 초단기국채 0-3M (미국)",
+       "name": "SGOV · 미국 초단기국채 0-3M",
        "value": "확인 불가",
        "change": "",
        "period": "최신값 확인 못함",
@@ -96,7 +96,7 @@
        "url": ""
       },
       {
-       "name": "VGLT · 미국 장기국채 (미국)",
+       "name": "VGLT · 미국 장기국채",
        "value": "확인 불가",
        "change": "",
        "period": "최신값 확인 못함",
@@ -271,7 +271,7 @@
      "name": "시세",
      "rows": [
       {
-       "name": "DTCR · 데이터센터·디지털 인프라 (미국)",
+       "name": "DTCR · 데이터센터·디지털 인프라",
        "value": "확인 불가",
        "change": "",
        "period": "최신값 확인 못함",
@@ -279,7 +279,7 @@
        "url": ""
       },
       {
-       "name": "GRID · 스마트 그리드 (미국)",
+       "name": "GRID · 스마트 그리드",
        "value": "확인 불가",
        "change": "",
        "period": "최신값 확인 못함",
@@ -287,7 +287,7 @@
        "url": ""
       },
       {
-       "name": "URA · 우라늄 (미국)",
+       "name": "URA · 우라늄",
        "value": "확인 불가",
        "change": "",
        "period": "최신값 확인 못함",
@@ -295,7 +295,7 @@
        "url": ""
       },
       {
-       "name": "FIW · 수자원 (미국)",
+       "name": "FIW · 수자원",
        "value": "확인 불가",
        "change": "",
        "period": "최신값 확인 못함",
@@ -303,7 +303,7 @@
        "url": ""
       },
       {
-       "name": "BOTZ · 로보틱스·AI (미국)",
+       "name": "BOTZ · 로보틱스·AI",
        "value": "확인 불가",
        "change": "",
        "period": "최신값 확인 못함",
@@ -311,7 +311,7 @@
        "url": ""
       },
       {
-       "name": "UFO · 우주 (미국)",
+       "name": "UFO · 우주",
        "value": "확인 불가",
        "change": "",
        "period": "최신값 확인 못함",
@@ -319,7 +319,7 @@
        "url": ""
       },
       {
-       "name": "CIBR · 사이버보안 (미국)",
+       "name": "CIBR · 사이버보안",
        "value": "확인 불가",
        "change": "",
        "period": "최신값 확인 못함",
@@ -327,7 +327,7 @@
        "url": ""
       },
       {
-       "name": "QTUM · 양자컴퓨팅 (미국)",
+       "name": "QTUM · 양자컴퓨팅",
        "value": "확인 불가",
        "change": "",
        "period": "최신값 확인 못함",

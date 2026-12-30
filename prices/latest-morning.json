@@ -13,7 +13,7 @@
      "name": "시세",
      "rows": [
       {
-       "name": "SPYM · S&P500 (미국)",
+       "name": "SPYM · S&P500",
        "value": "$86.62",
        "change": "-0.31% (-0.27)",
        "period": "2026-12-29 종가",
@@ -21,23 +21,23 @@
        "url": "https://m.stock.naver.com/worldstock/etf/SPYM"
       },
       {
-       "name": "iShares S&P500 엔화헤지 (일본 상장·엔)",
-       "value": "389.5엔",
+       "name": "iShares S&P500 엔화헤지",
+       "value": "¥389.5",
        "change": "+0.44% (+1.7)",
        "period": "2026-12-29 종가",
        "source": "Yahoo!ファイナンス",
        "url": "https://finance.yahoo.co.jp/quote/2563.T"
       },
       {
-       "name": "SPPE (독일 상장·유로)",
+       "name": "SPPE",
        "source": "Deutsche Börse",
        "url": "https://live.deutsche-boerse.com/en/etf/ie00byyw2v44",
-       "value": "17.88유로",
+       "value": "€17.88",
        "change": "+0.00% (+0.00)",
        "period": "2026-12-29 종가"
       },
       {
-       "name": "QQQM · 나스닥100 (미국)",
+       "name": "QQQM · 나스닥100",
        "value": "$277.83",
        "change": "-0.59% (-1.66)",
        "period": "2026-12-29 종가",
@@ -45,7 +45,7 @@
        "url": "https://m.stock.naver.com/worldstock/etf/QQQM"
       },
       {
-       "name": "SPMO · S&P500 모멘텀 (미국)",
+       "name": "SPMO · S&P500 모멘텀",
        "value": "$128.15",
        "change": "-0.60% (-0.78)",
        "period": "2026-12-29 종가",
@@ -53,7 +53,7 @@
        "url": "https://m.stock.naver.com/worldstock/etf/SPMO"
       },
       {
-       "name": "SCHD · 미국 배당 (미국)",
+       "name": "SCHD · 미국 배당",
        "value": "$34.97",
        "change": "+0.11% (+0.04)",
        "period": "2026-12-29 종가",
@@ -61,7 +61,7 @@
        "url": "https://m.stock.naver.com/worldstock/etf/SCHD"
       },
       {
-       "name": "IDEV · 선진국 (미국)",
+       "name": "IDEV · 선진국",
        "value": "$86.11",
        "change": "-0.25% (-0.22)",
        "period": "2026-12-29 종가",
@@ -69,7 +69,7 @@
        "url": "https://m.stock.naver.com/worldstock/etf/IDEV"
       },
       {
-       "name": "IEMG · 신흥국 (미국)",
+       "name": "IEMG · 신흥국",
        "value": "$69.06",
        "change": "-0.13% (-0.09)",
        "period": "2026-12-29 종가",
@@ -88,7 +88,7 @@
      "name": "시세",
      "rows": [
       {
-       "name": "SGOV · 미국 초단기국채 0-3M (미국)",
+       "name": "SGOV · 미국 초단기국채 0-3M",
        "value": "$100.39",
        "change": "+0.02% (+0.02)",
        "period": "2026-12-29 종가",
@@ -96,7 +96,7 @@
        "url": "https://m.stock.naver.com/worldstock/etf/SGOV"
       },
       {
-       "name": "VGLT · 미국 장기국채 (미국)",
+       "name": "VGLT · 미국 장기국채",
        "value": "$51.15",
        "change": "-0.25% (-0.13)",
        "period": "2026-12-29 종가",
@@ -271,7 +271,7 @@
      "name": "1. 첨단 연산",
      "rows": [
       {
-       "name": "SMH · 반도체 (미국)",
+       "name": "SMH · 반도체",
        "value": "$444.03",
        "change": "-1.74% (-7.85)",
        "period": "2026-12-29 종가",
@@ -279,7 +279,7 @@
        "url": "https://m.stock.naver.com/worldstock/etf/SMH"
       },
       {
-       "name": "DTCR · 데이터센터·디지털 인프라 (미국)",
+       "name": "DTCR · 데이터센터·디지털 인프라",
        "value": "$24.94",
        "change": "-1.31% (-0.33)",
        "period": "2026-12-29 종가",
@@ -287,7 +287,7 @@
        "url": "https://m.stock.naver.com/worldstock/etf/DTCR"
       },
       {
-       "name": "QTUM · 양자컴퓨팅·머신러닝 (미국)",
+       "name": "QTUM · 양자컴퓨팅·머신러닝",
        "value": "$126.54",
        "change": "-0.70% (-0.89)",
        "period": "2026-12-29 종가",
@@ -300,7 +300,7 @@
      "name": "2. 에너지·전력",
      "rows": [
       {
-       "name": "GRID · 스마트그리드·전력망 (미국)",
+       "name": "GRID · 스마트그리드·전력망",
        "value": "$160.55",
        "change": "-0.27% (-0.43)",
        "period": "2026-12-29 종가",
@@ -308,7 +308,7 @@
        "url": "https://m.stock.naver.com/worldstock/etf/GRID"
       },
       {
-       "name": "URA · 원자력·우라늄 (미국)",
+       "name": "URA · 원자력·우라늄",
        "value": "$30.13",
        "change": "-0.95% (-0.29)",
        "period": "2026-12-29 종가",
@@ -321,7 +321,7 @@
      "name": "3. 자원안보",
      "rows": [
       {
-       "name": "COPX · 구리 (미국)",
+       "name": "COPX · 구리",
        "value": "$59.80",
        "change": "-1.47% (-0.89)",
        "period": "2026-12-29 종가",
@@ -329,7 +329,7 @@
        "url": "https://m.stock.naver.com/worldstock/etf/COPX"
       },
       {
-       "name": "REMX · 희토류·전략광물 (미국)",
+       "name": "REMX · 희토류·전략광물",
        "value": "$47.34",
        "change": "-0.25% (-0.12)",
        "period": "2026-12-29 종가",
@@ -337,7 +337,7 @@
        "url": "https://m.stock.naver.com/worldstock/etf/REMX"
       },
       {
-       "name": "FIW · 수자원·수처리 (미국)",
+       "name": "FIW · 수자원·수처리",
        "value": "$114.51",
        "change": "-0.26% (-0.30)",
        "period": "2026-12-29 종가",
@@ -345,7 +345,7 @@
        "url": "https://www.tradingview.com/symbols/FIW/"
       },
       {
-       "name": "MOO · 농업·식량 (미국)",
+       "name": "MOO · 농업·식량",
        "value": "$78.30",
        "change": "-0.36% (-0.28)",
        "period": "2026-12-29 종가",
@@ -358,7 +358,7 @@
      "name": "4. 첨단 제조",
      "rows": [
       {
-       "name": "BOTZ · 로봇·자동화 (미국)",
+       "name": "BOTZ · 로봇·자동화",
        "value": "$31.36",
        "change": "-0.35% (-0.11)",
        "period": "2026-12-29 종가",
@@ -371,7 +371,7 @@
      "name": "5. 국가안보",
      "rows": [
       {
-       "name": "SHLD · 첨단 방위산업 (미국)",
+       "name": "SHLD · 첨단 방위산업",
        "value": "$66.41",
        "change": "+0.33% (+0.22)",
        "period": "2026-12-29 종가",
@@ -379,7 +379,7 @@
        "url": "https://m.stock.naver.com/worldstock/etf/SHLD"
       },
       {
-       "name": "CIBR · 사이버보안 (미국)",
+       "name": "CIBR · 사이버보안",
        "value": "$120.64",
        "change": "+1.35% (+1.61)",
        "period": "2026-12-29 종가",
@@ -387,7 +387,7 @@
        "url": "https://m.stock.naver.com/worldstock/etf/CIBR"
       },
       {
-       "name": "UFO · 우주산업·위성 (미국)",
+       "name": "UFO · 우주산업·위성",
        "value": "$40.83",
        "change": "-0.44% (-0.18)",
        "period": "2026-12-29 종가",
@@ -400,7 +400,7 @@
      "name": "6. 생명과학",
      "rows": [
       {
-       "name": "XBI · 바이오테크놀로지 (미국)",
+       "name": "XBI · 바이오테크놀로지",
        "value": "$154.72",
        "change": "-0.37% (-0.58)",
        "period": "2026-12-29 종가",
@@ -413,7 +413,7 @@
      "name": "7. 글로벌 공급망",
      "rows": [
       {
-       "name": "BOAT · 해운·물류 (미국)",
+       "name": "BOAT · 해운·물류",
        "value": "$53.25",
        "change": "+4.31% (+2.20)",
        "period": "2026-12-29 종가",

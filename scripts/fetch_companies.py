@@ -29,10 +29,10 @@ def scan(market, names):
 
 def fmt_price(v, cur):
     if cur == 'USD': return f'${v:,.2f}'
-    if cur == 'JPY': return f'{v:,.0f}엔' if v == int(v) else f'{v:,.1f}엔'
+    if cur == 'JPY': return f'¥{v:,.0f}' if v == int(v) else f'¥{v:,.1f}'
     if cur == 'HKD': return f'HK${v:,.2f}'
-    if cur == 'CNY': return f'{v:,.2f}위안'
-    if cur == 'GBX': return f'{v:,.1f}펜스(GBX)'
+    if cur == 'CNY': return f'CN¥{v:,.2f}'
+    if cur == 'GBX': return f'£{v/100:,.2f}'
     return f'{v:,.2f} {cur}'
 
 want = [(c['ticker'], c['tv'], c['mk'], c['no']) for c in W['companies']] + [(e['t'], e['tv'], 'america', 0) for e in W['etfs'] if e['grp'] == 'aux']

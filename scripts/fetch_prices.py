@@ -7,16 +7,16 @@ import json, os, sys, time, urllib.request, urllib.error, datetime as dt
 KST = dt.timezone(dt.timedelta(hours=9))
 # (표시 이름, Yahoo 심볼 또는 None, 통화 표기)
 N = {
- 'spym': ('SPYM · S&P500 (미국)', 'SPYM', 'usd'),
- 'jp_h': ('iShares S&P500 엔화헤지 (일본 상장·엔)', None, 'jpy'),
- 'sppe': ('SPPE (독일 상장·유로)', 'SPPE.DE', 'eur'),
- 'qqqm': ('QQQM · 나스닥100 (미국)', 'QQQM', 'usd'),
- 'spmo': ('SPMO · S&P500 모멘텀 (미국)', 'SPMO', 'usd'),
- 'schd': ('SCHD · 미국 배당 (미국)', 'SCHD', 'usd'),
- 'idev': ('IDEV · 선진국 (미국)', 'IDEV', 'usd'),
- 'iemg': ('IEMG · 신흥국 (미국)', 'IEMG', 'usd'),
- 'sgov': ('SGOV · 미국 초단기국채 0-3M (미국)', 'SGOV', 'usd'),
- 'vglt': ('VGLT · 미국 장기국채 (미국)', 'VGLT', 'usd'),
+ 'spym': ('SPYM · S&P500', 'SPYM', 'usd'),
+ 'jp_h': ('iShares S&P500 엔화헤지', None, 'jpy'),
+ 'sppe': ('SPPE', 'SPPE.DE', 'eur'),
+ 'qqqm': ('QQQM · 나스닥100', 'QQQM', 'usd'),
+ 'spmo': ('SPMO · S&P500 모멘텀', 'SPMO', 'usd'),
+ 'schd': ('SCHD · 미국 배당', 'SCHD', 'usd'),
+ 'idev': ('IDEV · 선진국', 'IDEV', 'usd'),
+ 'iemg': ('IEMG · 신흥국', 'IEMG', 'usd'),
+ 'sgov': ('SGOV · 미국 초단기국채 0-3M', 'SGOV', 'usd'),
+ 'vglt': ('VGLT · 미국 장기국채', 'VGLT', 'usd'),
  'gold': ('금 99.99_1kg (KRX 금시장·원/g)', None, 'krwg'),
  't500': ('TIGER 미국S&P500 (360750)', '360750.KS', 'krw'),
  't100': ('TIGER 미국나스닥100 (133690)', '133690.KS', 'krw'),
@@ -25,21 +25,21 @@ N = {
  'kcd':  ('KODEX CD금리액티브(합성)', None, 'krw'),
  'kmom': ('KIWOOM 미국S&P500모멘텀 (0137V0)', '0137V0.KS', 'krw'),
  'ace':  ('ACE 미국나스닥100미국채혼합50액티브 (438100)', '438100.KS', 'krw'),
- 'smh':  ('SMH · 반도체 (미국)', 'SMH', 'usd'),
- 'dtcr': ('DTCR · 데이터센터·디지털 인프라 (미국)', 'DTCR', 'usd'),
- 'qtum': ('QTUM · 양자컴퓨팅·머신러닝 (미국)', 'QTUM', 'usd'),
- 'grid': ('GRID · 스마트그리드·전력망 (미국)', 'GRID', 'usd'),
- 'ura':  ('URA · 원자력·우라늄 (미국)', 'URA', 'usd'),
- 'copx': ('COPX · 구리 (미국)', 'COPX', 'usd'),
- 'remx': ('REMX · 희토류·전략광물 (미국)', 'REMX', 'usd'),
- 'fiw':  ('FIW · 수자원·수처리 (미국)', 'FIW', 'usd'),
- 'moo':  ('MOO · 농업·식량 (미국)', 'MOO', 'usd'),
- 'botz': ('BOTZ · 로봇·자동화 (미국)', 'BOTZ', 'usd'),
- 'shld': ('SHLD · 첨단 방위산업 (미국)', 'SHLD', 'usd'),
- 'cibr': ('CIBR · 사이버보안 (미국)', 'CIBR', 'usd'),
- 'ufo':  ('UFO · 우주산업·위성 (미국)', 'UFO', 'usd'),
- 'xbi':  ('XBI · 바이오테크놀로지 (미국)', 'XBI', 'usd'),
- 'boat': ('BOAT · 해운·물류 (미국)', 'BOAT', 'usd'),
+ 'smh':  ('SMH · 반도체', 'SMH', 'usd'),
+ 'dtcr': ('DTCR · 데이터센터·디지털 인프라', 'DTCR', 'usd'),
+ 'qtum': ('QTUM · 양자컴퓨팅·머신러닝', 'QTUM', 'usd'),
+ 'grid': ('GRID · 스마트그리드·전력망', 'GRID', 'usd'),
+ 'ura':  ('URA · 원자력·우라늄', 'URA', 'usd'),
+ 'copx': ('COPX · 구리', 'COPX', 'usd'),
+ 'remx': ('REMX · 희토류·전략광물', 'REMX', 'usd'),
+ 'fiw':  ('FIW · 수자원·수처리', 'FIW', 'usd'),
+ 'moo':  ('MOO · 농업·식량', 'MOO', 'usd'),
+ 'botz': ('BOTZ · 로봇·자동화', 'BOTZ', 'usd'),
+ 'shld': ('SHLD · 첨단 방위산업', 'SHLD', 'usd'),
+ 'cibr': ('CIBR · 사이버보안', 'CIBR', 'usd'),
+ 'ufo':  ('UFO · 우주산업·위성', 'UFO', 'usd'),
+ 'xbi':  ('XBI · 바이오테크놀로지', 'XBI', 'usd'),
+ 'boat': ('BOAT · 해운·물류', 'BOAT', 'usd'),
  'btc':  ('BTC · 비트코인 (USD)', None, 'usd'),
  'eth':  ('ETH · 이더리움 (USD)', None, 'usd'),
 }
@@ -189,7 +189,7 @@ def sppe_row(today, ed):
     last, prev = float(j['lastPrice']), float(j['closingPricePrevTradingDay'])
     if ts.hour * 60 + ts.minute >= 17 * 60 + 30:
         diff = last - prev; pct = diff / prev * 100; sg = '+' if diff >= 0 else '-'
-        return dict(value=f'{last:,.2f}유로', change=f'{sg}{abs(pct):.2f}% ({sg}{abs(diff):.2f})', period=f'{d.isoformat()} 종가')
+        return dict(value=f'€{last:,.2f}', change=f'{sg}{abs(pct):.2f}% ({sg}{abs(diff):.2f})', period=f'{d.isoformat()} 종가')
     old = f'prices/{today}.json'  # 장중: 같은 날 Morning 파일(마감 후 수집)에 같은 날짜 종가가 있으면 그 줄을 그대로 쓴다
     pd_ = prev_weekday(d)
     try:
@@ -199,7 +199,7 @@ def sppe_row(today, ed):
                     if w['name'] == N['sppe'][0] and w['value'] != '확인 불가' and w['period'].startswith(pd_.isoformat()):
                         return dict(value=w['value'], change=w['change'], period=w['period'])
     except Exception: pass
-    return dict(value=f'{prev:,.2f}유로', change='', period=f'{pd_.isoformat()} 종가')
+    return dict(value=f'€{prev:,.2f}', change='', period=f'{pd_.isoformat()} 종가')
 
 def coinbase_bars(pair):
     j = json.loads(http(f'https://api.exchange.coinbase.com/products/{pair}/candles?granularity=86400'))
@@ -272,11 +272,25 @@ def fmt(key, bars, sym):
     elif cur == 'usd':
         v = f'${c1:,.2f}'; chg = f'{sg}{abs(pct):.2f}% ({sg}{abs(diff):.2f})'
     elif cur == 'eur':
-        v = f'{c1:,.2f}유로'; chg = f'{sg}{abs(pct):.2f}% ({sg}{abs(diff):.2f})'
+        v = f'€{c1:,.2f}'; chg = f'{sg}{abs(pct):.2f}% ({sg}{abs(diff):.2f})'
     else:
-        v = f'{c1:,.1f}엔'; chg = f'{sg}{abs(pct):.2f}% ({sg}{abs(diff):.1f})'
+        v = f'¥{c1:,.1f}'; chg = f'{sg}{abs(pct):.2f}% ({sg}{abs(diff):.1f})'
     return dict(name=N[key][0], value=v, change=chg, period=f'{d1.isoformat()} 종가',
                 source='Yahoo Finance', url=f'https://finance.yahoo.com/quote/{sym}')
+
+import re as _re
+def tidy_row(r):
+    """표시 통일: 이름 끝 '(미국)' 등 국가 표기 삭제, 유로·엔 → € · ¥ 기호."""
+    if not isinstance(r, dict): return r
+    n = r.get('name')
+    if isinstance(n, str):
+        n = _re.sub(r'\s*\((?:미국|일본 상장·엔|독일 상장·유로)\)$', '', n)
+        r['name'] = n
+    v = r.get('value')
+    if isinstance(v, str):
+        m = _re.fullmatch(r'([\d,\.]+)(유로|엔)', v.strip())
+        if m: r['value'] = ('€' if m.group(2) == '유로' else '¥') + m.group(1)
+    return r
 
 def prev_rows(name):
     """오늘 못 받은 종목은 최근 7일 안의 마지막 정상값을 그대로 보여 준다(period 에 원래 기준일이 남는다)."""
@@ -294,7 +308,8 @@ def prev_rows(name):
         for reg in d.get('dashboard', []):
             for t in reg.get('tables', []):
                 for r in t.get('rows', []):
-                    if r.get('value') and r['value'] != '확인 불가': out.setdefault(r['name'], r)
+                    if r.get('value') and r['value'] != '확인 불가':
+                        tidy_row(r); out.setdefault(r['name'], r)
     return out
 
 def main():
@@ -362,6 +377,9 @@ def main():
     dash = [dict(id=i, name=n, tables=tbls(ks)) for i, n, ks in REGIONS]
     out = dict(date=today, edition=ed, generatedAt=dt.datetime.now(KST).isoformat(timespec='seconds'),
                ok=sum(1 for r in rows.values() if r['value'] != '확인 불가'), total=len(rows), dashboard=dash)
+    for reg in out.get('dashboard', []):
+        for t in reg.get('tables', []):
+            for r in t.get('rows', []): tidy_row(r)
     out['fresh'] = out['ok'] - carried
     os.makedirs('prices', exist_ok=True)
     with open(f'prices/{name}.json', 'w', encoding='utf-8') as f:

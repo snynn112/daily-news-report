@@ -23,9 +23,15 @@
     ]
   },
   "part4": {
-    "status": "",
+    "status": "ok",
     "startedAt": "2026-12-31T16:46:00+09:00",
-    "finishedAt": "",
-    "notes": []
+    "finishedAt": "2026-12-31T16:55:04+09:00",
+    "notes": [
+      "기준: Morning generatedAt 2026-12-31T06:05:03+09:00 이후. 보조 에이전트 2개(시장표·경제 / 기술과학), extended 검색 합계 약 52회(평일 상한 60회) + 열람. headline 8건, economy 기사 9건(헤드라인 3·한국 증시 2·미국 증시 2·주요 기업 2), tech 6건. 모든 note 는 빈 문자열. allowed_domains 미사용, AP·POLITICO·연합뉴스 우회 없음. evening part1 폐지, 권역 직접 조사 없음.",
+      "시장표: 12/31 한국 증시·채권 휴장일이라 코스피 5,177.80·코스닥 779.11·국고채 3년물 3.511%는 Morning 수록 12/30 마감값 유지(검색 안 함). 원/달러만 12/31 15:30 기준 1,325.9원(한국경제TV 열람 확인, 서울파이낸스·데일리굿뉴스 일치)으로 갱신. 미국은 12/30 종가: S&P 7,331.44·다우 49,962.51·나스닥 24,729.82·러셀 2,645.17·VIX 16.82·10년물 5.06%(-1bp). 출처는 CEO Economy(열람 확인; S&P Dow Jones·FTSE Russell·Cboe·미 재무부 자료 인용 표기). 지수 3종은 파이낸셜뉴스·투데이코리아와 일치. 거래소·재무부·Reuters·CNBC·Bloomberg 원문은 열리지 않음. 값이 갈린 것: 10년물 TheStreet·Babypips 5.07% 보합, MortgageNewsDaily 5.074%, Trading Economics 5.09%(+2bp) / 파이낸셜뉴스 VIX 16.84(+8.30%) / 러셀 장중 2,642.48 — 마감 후 기사 2곳 일치값 사용. 10년물은 공식값 미확인(확신 중간).",
+      "링크 메모: Anthropic 해킹 시도는 Reuters 기사를 US News(money.usnews.com) 주소로 연결(검색 결과 확인, 본문은 The Star 재게재본으로 보조 확인). 중국 반도체 장비 의존은 KFGO 재게재 주소. 울워스는 ABC News(호주)를 1순위로, The Star 재게재 Reuters 병기. 메이뱅크는 The Star 게재 Bloomberg 기사(필자 표기 기준). 미니맥스는 SCMP 원문 주소(검색 결과 확인)와 The Star 열람본. 아시아 증시 총평은 Malay Mail(AFP 송고). 유가 기사 수치(브렌트 87.37·WTI 79.15)는 31일 UAE 오전 기준.",
+      "제외: Axios 이란 회의 보도(UTC 20:57~21:13 = 05:57~06:13 KST, 기준 시각 경계), 서울경제 m.sedaily 20132778(06:00 게재), 스페이스X의 Grok 증류 보도(KFGO 12/30, 약 01:54 KST), 구글 칩 물량 TNW(12/30 22:38 KST), TechCrunch 올해 최악의 해킹(회고), 금·은 연간 하락(NationPress, 1차 확인 약함), 아시아 금융사 사이버 팩트박스·2027 지정학 리스크 분석(Reuters 편중·성격 부적합), 삼성SDI 스타플러스에너지 지분 인수(12/30 20:30 KST 공시, 기준 이전), adaderana 유가(수치 불일치), 12월 31일 낮~오후 삼성전자·SK하이닉스·엔비디아 등 새 기업 공시 없음. 열리지 않음: wtop·nasdaq·cnbc·france24·investinglive·digitimes·thecodew·space.com 기사. 기술과학은 사이버보안 편중(AI 모델·우주·바이오·에너지 새 기사 미확인).",
+      "후속 권장: 1/1 반도체 수출통제 현대화법 발효 후 시장·중국 반응, 앤스로픽·구글 침해 수사 진전, 이란 공습 결정, 후티·호르무즈 유조선 사태와 1/2 유가, 미 증시 12/31 마감, 1/4 한국 증시 개장."
+    ]
   }
 }

@@ -1,0 +1,684 @@
+{
+  "date": "2027-01-01",
+  "part": 2,
+  "generatedAt": "2027-01-01T05:12:21+09:00",
+  "sections": [
+    {
+      "id": "asia-pacific",
+      "part": "2. 권역별 뉴스",
+      "name": "1) 아시아-태평양",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "다카이치 총리 신년 소감 \"2027년은 책임 있는 적극재정의 원년\"…식품 소비세 4월 인하 재확인",
+              "title_orig": "Japan PM Takaichi Vows to Make 2027 Fruitful Year",
+              "summary": "다카이치 총리는 1월 1일 서면 신년 소감에서 2027년을 '책임 있는 적극재정의 원년'으로 규정하고 경제 성장의 과실을 국민이 일상에서 느끼게 하겠다고 밝혔다. 4월부터 식품 소비세를 8%에서 1%로 낮추고 근로자 부담 경감 급부를 도입하겠다는 방침을 재확인했으며, 지난해 성과로 전략 분야 집중투자 개시와 안보 3문서 개정을 들었다. 서면 발표라 질의응답은 없었고, 질의가 있는 신년 기자회견 일정은 1일 시점에 공표되지 않았다.",
+              "published": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "nippon.com(지지통신)",
+                  "url": "https://www.nippon.com/en/articles/-/59706",
+                  "title": "Japan PM Takaichi Vows to Make 2027 Fruitful Year"
+                },
+                {
+                  "outlet": "일본 총리관저",
+                  "url": "https://japan.kantei.go.jp/105/speech/202701/0101speech.html",
+                  "title": "Prime Minister's New Year statement"
+                }
+              ]
+            },
+            {
+              "title_ko": "12월 일본 언론사 조사 다카이치 내각 지지율 42~58% 편차…NHK는 51%, 자민당 지지 34.9%",
+              "title_orig": "高市内閣の支持率、FNNは初の6割割れで57.2％ 12月は42％から58％まで各社で差",
+              "summary": "한 집계에 따르면 12월 언론사별 조사에서 다카이치 내각 지지율은 마이니치 42%부터 닛케이·TV도쿄 58%까지 크게 갈렸고, FNN·산케이는 57.2%로 처음 60%를 밑돌았다. NHK의 12월 11~13일 조사에서는 지지 51%, 부지지 34%였고 정당 지지는 자민당 34.9%, 입헌민주당 4.4%, 일본유신회 3.0%, 국민민주당 2.7%였다. 조사 방식에 따라 수치 차이가 커서 한 기관의 결과를 대세로 보기는 어렵다.",
+              "published": "2026-12-31",
+              "figure": "NHK 12월 11~13일: 지지 51%·부지지 34%",
+              "source": "NHK 정례 여론조사",
+              "links": [
+                {
+                  "outlet": "MediaDogs(조사 집계)",
+                  "url": "https://mediadogs.jp/2026/12/31/takaichi-shijiritsu-december",
+                  "title": "高市内閣の支持率、FNNは初の6割割れで57.2％ 12月は42％から58％まで各社で差"
+                },
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261214de91077",
+                  "title": "NHK 世論調査 12月"
+                }
+              ]
+            },
+            {
+              "title_ko": "국회 필리버스터 해넘기기 직전 중단…일몰법 5건 본회의 통과, 3건은 1월로",
+              "title_orig": "[종합] 해 넘기기 직전 멈춘 필리버스터…일몰법안 5건 국회 본회의 통과",
+              "summary": "여야는 12월 29일부터 이어진 필리버스터를 합의로 멈추고 31일 본회의에서 지방세기본법(찬성 154표)과 지방세법(155표)을 통과시켰으며, 국민의힘은 표결에 참여하지 않았다. 일몰 시한이 걸린 법안 8건 가운데 5건이 처리됐고, 지방자치단체기금관리기본법·세종특별법·지방교육재정교부금법은 1월 처리로 합의했으나 국민의힘이 필리버스터 신청을 유지해 효력 상실 가능성이 남았다. 지방세법 개정으로 연 약 1조 5천억 원의 세수가 확보된다.",
+              "published": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261231001043",
+                  "title": "[종합] 해 넘기기 직전 멈춘 필리버스터…일몰법안 5건 국회 본회의 통과"
+                }
+              ]
+            },
+            {
+              "title_ko": "리얼미터 이 대통령 긍정 28.9%·부정 68.9%, 국민의힘 48.0% 대 민주당 29.6%",
+              "title_orig": "李대통령 지지율 28.9%·민주당 29.6%…국힘 48.0% [리얼미터]",
+              "summary": "뉴스핌 의뢰로 리얼미터가 12월 28~29일 전국 만 18세 이상 1,009명(무선 ARS, 표본오차 ±3.1%p, 응답률 3.6%)을 조사한 결과 대통령 국정 긍정 평가는 28.9%, 부정 평가는 68.9%였다. 정당 지지도는 국민의힘 48.0%, 더불어민주당 29.6%, 조국혁신당 5.5%, 개혁신당 2.7%였고, 뉴스핌은 두 당의 격차 18.4%p가 최근 리얼미터 조사 중 가장 크다고 전했다. 단일 조사 결과이므로 다른 기관 조사와 함께 볼 필요가 있다.",
+              "published": "2026-12-31",
+              "event_date": "2026-12-29",
+              "figure": "대통령 긍정 28.9%·부정 68.9% (리얼미터, 12월 28~29일, n=1,009, ±3.1%p)",
+              "source": "리얼미터",
+              "links": [
+                {
+                  "outlet": "헤럴드경제",
+                  "url": "https://biz.heraldcorp.com/article/10985089",
+                  "title": "李대통령 지지율 28.9%·민주당 29.6%…국힘 48.0% [리얼미터]"
+                },
+                {
+                  "outlet": "뉴스핌",
+                  "url": "https://newspim.com/news/view/20261231000586",
+                  "title": "리얼미터 12월 5주 정례조사"
+                }
+              ]
+            },
+            {
+              "title_ko": "라이칭더 \"중국, 군사훈련·회색지대 활동으로 대만해협 현상 변경 시도\"",
+              "title_orig": "Lai says China seeking to unilaterally change Taiwan Strait status quo",
+              "summary": "대만의 라이칭더 총통은 2027년 1월자 장성 진급 신고식에서 중국이 군사훈련과 정부 선박 순찰 같은 회색지대 활동으로 대만해협의 현상을 일방적으로 바꾸려 한다고 말했다. 그는 군에 실전 중심 훈련과 무인체계, 비대칭 전력 강화를 주문했다. 중국 측 반응은 이 기사에 담기지 않았다.",
+              "published": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "Focus Taiwan(CNA)",
+                  "url": "https://focustaiwan.tw/politics/202612300017",
+                  "title": "Lai says China seeking to unilaterally change Taiwan Strait status quo"
+                }
+              ]
+            },
+            {
+              "title_ko": "미얀마 2026 결산: 민 아웅 흘라잉 대통령 선출, 평화 프로세스 정체, 실향민 380만",
+              "title_orig": "Myanmar in 2026: New president, stalled peace process and economic strain as displacement tops 3.8 million",
+              "summary": "연말 결산 기사에 따르면 미얀마에서는 4월 3일 민 아웅 흘라잉이 대통령에 선출됐고, 아웅산 수치는 형량이 약 18년으로 감형된 뒤 4월 30일 자택연금으로 옮겨졌다. 인도적 지원이 필요한 인구는 1,620만 명(아동 490만 명), 실향민은 6월 기준 약 380만 명이며 세계은행은 성장률 전망을 2%에서 1%로 낮췄다. 평화 프로세스는 정체 상태로 전해졌다.",
+              "published": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "Malay Mail(Bernama)",
+                  "url": "https://www.malaymail.com/news/world/2026/12/31/myanmar-in-2026-new-president-stalled-peace-process-and-economic-strain-as-displacement-tops-38-million/249111",
+                  "title": "Myanmar in 2026: New president, stalled peace process and economic strain as displacement tops 3.8 million"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "서울 아파트값 5주 연속 하락·전세 98주 만에 보합…2026년 매매 +8.55%, 전세 +9.89%",
+              "title_orig": "서울 집값 5주째↓…전세가 상승 멈춰",
+              "summary": "한국부동산원 12월 5주(28일 기준) 조사에서 서울 아파트 매매가격은 0.08% 내려(전주 -0.11%) 5주 연속 하락했고, 전세는 0%로 98주 연속 상승 행진을 멈췄다. 연간으로는 매매가 8.55%(2025년 8.71%), 전세가 9.89% 올라 전세 상승률이 2015년 이후 가장 높았다.",
+              "published": "2026-12-31",
+              "figure": "서울 아파트 매매 -0.08%(주간), 2026년 연간 +8.55%·전세 +9.89%",
+              "source": "한국부동산원",
+              "links": [
+                {
+                  "outlet": "한국경제",
+                  "url": "https://www.hankyung.com/article/2026123138501",
+                  "title": "서울 집값 5주째↓…전세가 상승 멈춰"
+                },
+                {
+                  "outlet": "시대신문",
+                  "url": "https://www.sidae.com/article/2026123116373827114",
+                  "title": "올해 서울 아파트값 8.6%, 전셋값 9.9% 올랐다"
+                }
+              ]
+            },
+            {
+              "title_ko": "2027년 달라지는 제도: 최저임금 1만700원, 국민연금 보험료율 인상 등",
+              "title_orig": "[2027년 달라지는 것들] 은행 문 30분 늦게 열고 최저임금 1만700원…",
+              "summary": "2027년 최저임금은 시간당 1만700원으로 올해(1만320원)보다 380원, 3.7% 오르며 월 209시간 기준 약 223만 6천 원이다. 국민연금 보험료율은 9.5%에서 10%로 오르고 대중교통 40% 소득공제는 종료되며, 은행 영업시간은 4월부터 9시 30분 시작으로 바뀐다. 월세 세액공제 한도는 1,400만 원으로 늘지만 일부 항목은 아직 계획 단계다.",
+              "published": "2026-12-30",
+              "event_date": "2027-01-01",
+              "figure": "최저임금 1만700원(+3.7%)",
+              "links": [
+                {
+                  "outlet": "뉴시안",
+                  "url": "https://www.newsian.co.kr/news/articleView.html?idxno=104153",
+                  "title": "[2027년 달라지는 것들] 은행 문 30분 늦게 열고 최저임금 1만700원…"
+                },
+                {
+                  "outlet": "일간투데이",
+                  "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=813988",
+                  "title": "2027년 달라지는 것들"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본, 1월부터 방위특별소득세 신설·사가와 택배 13.8% 인상…가계 영향 정리",
+              "title_orig": "2027年1月から変わるお金、上がるもの下がるもの 佐川は13.8%値上げ、dカードは還元半減、家計に一番効くのは",
+              "summary": "일본에서는 1월 1일부터 소득세의 1%를 걷는 방위특별소득세가 시작되지만 부흥특별소득세가 2.1%에서 1.1%로 내려가 합산 세율은 같고, 기초공제가 오르는 만큼 대부분 월 소득세는 소폭 줄어든다. 사가와택배는 평균 13.8% 요금을 올렸으며(170사이즈 3,360엔에서 4,200엔), d카드 기본 환원율은 1월 4일 1%에서 0.5%로 낮아진다. 전기·가스 요금 보조는 1월 사용분부터 전기 kWh당 1.0엔에서 4.5엔으로 확대된다.",
+              "published": "2027-01-01",
+              "event_date": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "coki(公器)",
+                  "url": "https://coki.jp/article/column/105293/",
+                  "title": "2027年1月から変わるお金、上がるもの下がるもの 佐川は13.8%値上げ、dカードは還元半減、家計に一番効くのは"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "호주, 비 속에서 2027년 맞이…시드니 약 100만 명 불꽃놀이",
+              "title_orig": "Australia welcomes 2027 with fireworks, foodie feasts and more",
+              "summary": "호주는 12월 31일 밤 시드니 하버에 약 100만 명이 모일 것으로 예상된 가운데 비 속에서 새해 불꽃놀이를 열었다. 시드니 불꽃은 4만 개 이상의 효과와 1만 3,500발 이상 규모로 준비됐고, 멜버른은 50만 명 이상, 캔버라는 약 5만 명이 행사장을 찾을 것으로 전망됐다.",
+              "published": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430",
+                  "title": "Australia welcomes 2027 with fireworks, foodie feasts and more"
+                },
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2026-12-31/nye-9pm-fireworks-sydney-harbour/107548724",
+                  "title": "Sydney Harbour 9pm fireworks"
+                }
+              ]
+            },
+            {
+              "title_ko": "노토반도 지진 1일로 3년…니가타 액상화 피해 신사서 오타키아게",
+              "title_orig": "新潟 能登半島地震から元日で3年 被災の神社でおたき上げ",
+              "summary": "2024년 1월 1일 노토반도 지진 발생 3주년을 하루 앞두고, 니가타시 니시구에서 액상화 피해로 도리이가 기울었던 시라야마샤(白山社) 신사가 한 해 쓰임을 다한 부적 등을 태우는 오타키아게 의식을 열었다. NHK는 지진 3년을 맞은 새해 분위기를 전했으며 구체적인 피해 통계는 이 기사에 담기지 않았다.",
+              "published": "2026-12-31",
+              "event_date": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261231de99719",
+                  "title": "新潟 能登半島地震から元日で3年 被災の神社でおたき上げ"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "니가타시 차량 3대 사고, 4세 여아 포함 중국 국적 3명 사망…노면 결빙",
+              "title_orig": "4歳女児含む中国籍の3人死亡 新潟市で車3台絡む事故",
+              "summary": "12월 30일 밤 9시경 니가타시 아키하구 현도에서 승용차와 경차 등 3대가 얽힌 사고로 경차에 탄 4명 중 4세 여아와 남녀 1명씩 3명이 숨지고 38세 남성이 중상을 입었다. 탑승자는 모두 중국 국적으로 알려졌으며, 경찰은 노면 결빙으로 미끄러졌을 가능성을 보고 원인을 조사하고 있다. 상대 차량 운전자 2명은 다치지 않았다.",
+              "published": "2026-12-31",
+              "event_date": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "ANN(테레비아사히)",
+                  "url": "https://news.ksb.co.jp/ann/article/17174054",
+                  "title": "4歳女児含む中国籍の3人死亡 新潟市で車3台絡む事故"
+                }
+              ]
+            },
+            {
+              "title_ko": "홋카이도 데시카가초 살인·차량 탈취 혐의 40세 여성, 강도살인으로 재체포",
+              "title_orig": "強盗殺人容疑で女再逮捕 隣人切り付け、車奪ったか【弟子屈町】",
+              "summary": "홋카이도 경찰은 12월 19일 공동주택에서 남성의 시신이 발견된 사건과 관련해 옆방에 사는 40세 여성을 30일 강도살인 혐의로 재체포했다. 여성은 이웃을 흉기로 살해하고 차량을 빼앗은 혐의를 받고 있으며, 이미 해당 차량을 운전하다 칼 소지 혐의로 현행범 체포된 상태였고 진술을 거부하고 있다. 경찰은 사건 전 두 사람 사이에 갈등이 있었는지 확인 중이다.",
+              "published": "2026-12-31",
+              "event_date": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261230de99538",
+                  "title": "強盗殺人容疑で女再逮捕 隣人切り付け、車奪ったか【弟子屈町】"
+                },
+                {
+                  "outlet": "ANN(테레비아사히)",
+                  "url": "https://news.ksb.co.jp/ann/article/17173656",
+                  "title": "強盗殺人容疑で女再逮捕"
+                }
+              ]
+            },
+            {
+              "title_ko": "퍼스 도심 엘리자베스 키서 보행자 향해 차량 돌진 혐의 남성 구금…부상자 없어",
+              "title_orig": "Perth local news briefing: Wednesday, December 30, 2026",
+              "summary": "호주 퍼스 엘리자베스 키에서 차량이 분수대와 볼라드를 들이받았고 경찰은 직전 몸싸움이 있었던 정황을 확인해 운전자를 구금했다. 보행자를 향해 차량을 몰았다는 혐의를 받지만 부상자는 없었다. 같은 날 퍼스에서는 워른브로에 사는 35세 남성이 폭행 혐의로 기소됐다.",
+              "published": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2026-12-30/perth-local-news-briefing/107544592",
+                  "title": "Perth local news briefing: Wednesday, December 30, 2026"
+                }
+              ]
+            },
+            {
+              "title_ko": "에히메 사이조시, 20대 남성 2명 폭행·금품 강탈 혐의 19~20세 6명 체포",
+              "title_orig": "強盗傷害容疑で6人逮捕 暴行し現金など奪ったか 愛媛 西条",
+              "summary": "에히메현 경찰은 12월 27일 노상에서 20대 남성 2명을 때리고 걷어차 현금과 목걸이를 빼앗은 혐의로 19~20세 6명을 강도치상 혐의로 체포했다고 30일 밝혔다.",
+              "published": "2026-12-30",
+              "event_date": "2026-12-27",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20261230de99525",
+                  "title": "強盗傷害容疑で6人逮捕 暴行し現金など奪ったか 愛媛 西条"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-east",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (1) 동유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "러·우크라이나, 새해 48시간 휴전 속 포로 700명 교환…서로 휴전 위반 주장",
+              "title_orig": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+              "summary": "러시아와 우크라이나는 미국·UAE 중재로 벨라루스에서 각각 350명씩 포로를 맞바꿨고, 12월 중순 이후 교환 규모는 3,400명을 넘었으며 1월 7일경 500명씩 추가 교환이 예정됐다. 휴전은 12월 30일 밤부터 1월 1일 밤까지 48시간인데 러시아 국방부는 우크라이나가 420회 위반했다고 주장했고, 하르키우에서는 드론 공격으로 어린이 1명이 숨졌다고 시장이 밝혔다. 러시아 측은 정교회 성탄 휴전(1월 6~8일)과 협상 다음 라운드를 1월에 열 수 있다고 시사했다.",
+              "published": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners",
+                  "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners"
+                },
+                {
+                  "outlet": "The Korea Herald",
+                  "url": "https://www.koreaherald.com/article/10985504",
+                  "title": "Russia, Ukraine swap prisoners amid New Year truce"
+                },
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/ukraine-returns-350-pows-from-russian-captivity-in-2nd-stage-of-new-years-exchange/",
+                  "title": "Ukraine returns 350 POWs from Russian captivity in 2nd stage of New Year's exchange"
+                }
+              ]
+            },
+            {
+              "title_ko": "튀르키예 최대 야당 새정당 대표 외젤 \"2027년은 선거의 해\"…신년 메시지로 조기 총선 요구",
+              "title_orig": "Main opposition leader calls for early elections in New Year message",
+              "summary": "새정당 대표 오즈귀르 외젤은 서면 신년 메시지에서 모든 진영이 공정하게 경쟁하고 결과를 존중하는 선거를 2027년에 치러야 한다고 요구했다. 그는 정치범 석방과 선출 시장을 임명직으로 대체하는 관행 중단도 촉구했으며, 에르도안 대통령은 신년 메시지에서 선거를 언급하지 않고 올해 1~9월 경제성장률 2.6%를 내세웠다. 조기 선거 동의안에는 의회 600석 중 360표가 필요한데 집권 공정발전당과 민족주의운동당 의석 합은 326석이며, 정규 대선·총선은 2028년 5월 예정이다.",
+              "published": "2026-12-31",
+              "figure": "11월 물가상승률 30.08%(전년동월비)",
+              "links": [
+                {
+                  "outlet": "Hürriyet Daily News",
+                  "url": "https://www.hurriyetdailynews.com/main-opposition-leader-calls-for-early-elections-in-new-year-message-231260",
+                  "title": "Main opposition leader calls for early elections in New Year message"
+                },
+                {
+                  "outlet": "Turkish Minute",
+                  "url": "https://www.turkishminute.com/2026/12/31/turkish-opposition-leader-calls-for-early-elections-in-2027/",
+                  "title": "Turkish opposition leader calls for early elections in 2027"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "폴란드 12월 소비자물가 3.2%…전월 3.1%에서 소폭 상승, 1월엔 3.5% 전망",
+              "title_orig": "Inflation in Poland rises to 3.2% in December 2026",
+              "summary": "폴란드 통계청(GUS)의 12월 잠정치에서 소비자물가는 전년 대비 3.2%로 11월(3.1%)보다 올랐고 전월 대비로는 0.1% 상승했다. 전기·가스 등 가정용 연료가 전년 대비 7.2%, 연료비가 5.1% 오른 반면 식료품은 1.2% 상승에 그쳤다. mBank는 근원물가를 3.1%로 추정하고 유류 소비세 환원 영향으로 1월 물가가 3.5% 안팎까지 오를 것으로 봤으며, 한 자산운용사 전문가는 1분기 중 예방적 금리 인상이 나올 가능성을 거론했다.",
+              "published": "2026-12-31",
+              "figure": "3.2% (2026년 12월 잠정, 전년동월비)",
+              "source": "폴란드 통계청(GUS)",
+              "links": [
+                {
+                  "outlet": "CEO Magazine Poland",
+                  "url": "https://ceo.com.pl/en/poland-inflation-december-2026-food-energy-fuel-prices-63661/",
+                  "title": "Inflation in Poland rises to 3.2% in December 2026"
+                }
+              ]
+            },
+            {
+              "title_ko": "폴란드 1월 1일부터 최저임금 월 4,950즈워티…소득세 12%·32% 구간은 유지",
+              "title_orig": "Poland's minimum wage rises to PLN 4,950 as employers face new payroll rules in 2027",
+              "summary": "폴란드의 2027년 최저임금은 월 4,950즈워티로 144즈워티(약 3%) 오르고 최저 시급은 32.30즈워티가 된다. 사회보험료 부과 소득 상한은 28만 2,600즈워티에서 30만 990즈워티로 올라가며, 소득세율은 12%와 32% 두 구간이 그대로 유지된다. 이 내용은 폴란드 전문 매체 한 곳의 보도에 근거한다.",
+              "published": "2026-12-31",
+              "event_date": "2027-01-01",
+              "figure": "월 4,950즈워티(+144)",
+              "links": [
+                {
+                  "outlet": "Poland Insight",
+                  "url": "https://polandinsight.com/poland-payroll-employment-rules-2027/",
+                  "title": "Poland's minimum wage rises to PLN 4,950 as employers face new payroll rules in 2027"
+                }
+              ]
+            },
+            {
+              "title_ko": "러시아 2027년 국방비 17조 1천억 루블, 지출의 약 35%…우크라 드론군 사령관 \"푸틴, 2년 내 종전 의사 없어\"",
+              "title_orig": "Ukraine war latest: Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says",
+              "summary": "키이우 인디펜던트에 따르면 11월 30일 서명된 러시아의 2027~29년 예산에서 2027년 국방비는 17조 1천억 루블(약 2,060억 달러)로 전체 지출의 약 35%를 차지한다. 우크라이나 드론군 사령관은 푸틴이 향후 2년 안에 전쟁을 끝낼 의사가 없다고 주장했는데 이는 우크라이나 측 평가다. 같은 기사는 루마니아가 미국산 무기 구매 기금(PURL)에 3억 레우를 승인했다고 전했다.",
+              "published": "2026-12-29",
+              "figure": "2027년 러시아 국방비 17.1조 루블(지출의 약 35%)",
+              "links": [
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/ukraine-war-latest-putin-has-no-intention-of-ending-war-in-next-2-years-ukraines-drone-forces-commander-says/",
+                  "title": "Ukraine war latest: Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "헝가리 시골 마을서 9세 로마 소녀 총격 사망, 56세 이웃 체포…마자르 총리 \"인종주의 게시물 올린 것으로 보여\"",
+              "title_orig": "Girl, nine, shot dead at her home in Hungary as man, 56, arrested",
+              "summary": "12월 30일 저녁 헝가리 잘라센트발라주 마을 집에서 9세 소녀가 이웃 남성(56세)이 쏜 산탄총에 머리를 맞아 숨졌고, 남성은 현장에서 체포됐다. 마자르 페테르 총리는 용의자가 범행 전 페이스북에 인종주의적·위협적 게시물을 올린 것으로 보인다고 말했지만 경찰은 인종 동기를 공식 언급하지 않았고, 로마 전국자치기구는 인종 동기 가능성에 주의를 기울인 수사를 요구했다. 총리는 31일 저녁 국민에게 긴급 연설을 하겠다고 예고했고 바카 안드라시 대통령은 마을을 찾아 조의를 표했다.",
+              "published": "2026-12-31",
+              "event_date": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "LBC",
+                  "url": "https://www.lbc.co.uk/article/man-arrested-in-hungary-child-shot-dead-5Hjdq99_2/",
+                  "title": "Girl, nine, shot dead at her home in Hungary as man, 56, arrested"
+                },
+                {
+                  "outlet": "South China Morning Post",
+                  "url": "https://www.scmp.com/news/world/europe/article/3379980/man-shoots-dead-girl-9-hungary-shocking-nation",
+                  "title": "Man shoots dead girl, 9, in Hungary, shocking nation"
+                },
+                {
+                  "outlet": "Infostart",
+                  "url": "https://infostart.hu/belfold/2026/12/31/rendkivuli-beszeddel-erkezik-magyar-peter",
+                  "title": "Rendkívüli beszéddel érkezik Magyar Péter"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "러시아 쿠르스크주 르고프, 우크라 드론 공격으로 최소 19명 사망…휴전 시작 수 시간 전",
+              "title_orig": "At Least 19 Dead After Ukraine Strikes Kursk Region",
+              "summary": "러시아 쿠르스크주 힌시테인 주지사는 르고프에 대한 우크라이나군 공격으로 최소 19명이 숨지고 40명이 다쳤다고 밝혔으며 희생자에는 4세 여아와 그 어머니, 경찰이 포함됐다고 전했다. 약 3만 5천 명이 정전을 겪었고 공격은 새해 휴전이 시작되기 몇 시간 전에 일어났다. 러시아 외무부 자하로바 대변인은 우크라이나와 서방을 비난했으며, 사망자 수는 매체마다 달라 러시아 당국 발표를 기준으로 한 수치이고 우크라이나 측 입장은 확인되지 않았다.",
+              "published": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "The Moscow Times",
+                  "url": "https://www.themoscowtimes.com/2026/12/30/at-least-19-dead-after-ukraine-strikes-kursk-region-a812641",
+                  "title": "At Least 19 Dead After Ukraine Strikes Kursk Region"
+                }
+              ]
+            },
+            {
+              "title_ko": "러 공습 후속: 크리비리흐 광부 223명 갱내 고립, 원전 3기 출력 하향",
+              "title_orig": "Casualties, blackouts reported as Russia targets Kyiv with ballistic missiles hours before New Year's ceasefire begins",
+              "summary": "우크라이나 공군에 따르면 러시아는 탄도미사일 15발, 순항미사일 40발, 드론 350대를 발사해 키이우 등에서 1명이 숨지고 5명이 다쳤다. 크리비리흐는 도시 전체가 정전됐고 광부 223명이 갱내에 고립돼 구조가 진행 중이며 원전 3기가 출력을 낮췄다. 휴전 이후에도 하루 최소 2명이 숨지고 37명이 다쳤다고 전해졌다.",
+              "published": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "Kyiv Independent",
+                  "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
+                  "title": "Casualties, blackouts reported as Russia targets Kyiv with ballistic missiles hours before New Year's ceasefire begins"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
+                  "title": "Russian attacks on Ukraine kill at least one, trap miners underground"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-west",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (2) 서유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "스페인 페이호 총리 인준 토론 1월 12~13일 확정…복스 입각 여부는 15일 내 결정",
+              "title_orig": "Investidura de Feijóo: 15 días a Vox para decidir su entrada en el Gobierno y debate el 12 y 13 de enero",
+              "summary": "스페인 하원의장이 국민당(PP) 페이호 대표의 총리 인준 토론을 1월 12~13일에 열기로 확정했다. PP에 복스(52석)와 UPN을 더하면 186석으로 1차 투표 절대과반(176석)을 넘으며, 복스의 아바스칼 대표는 찬성을 약속했지만 입각 여부는 아직 불투명하다. 사회노동당(PSOE)은 반대 입장이다.",
+              "published": "2026-12-30",
+              "figure": "PP+Vox+UPN 186석(1차 투표 과반 176석)",
+              "links": [
+                {
+                  "outlet": "Moncloa.com",
+                  "url": "https://www.moncloa.com/2026/12/30/investidura-feijoo-15-dias-vox-3496676",
+                  "title": "Investidura de Feijóo: 15 días a Vox para decidir su entrada en el Gobierno y debate el 12 y 13 de enero"
+                },
+                {
+                  "outlet": "El Progreso",
+                  "url": "https://www.elprogreso.es/espana/directo-rey-cierra-martes-consultas-investidura-feijoo-que-preve-que-designe-como-candidato/202612291016152023764.html",
+                  "title": "El Rey cierra el martes las consultas de la investidura de Feijóo"
+                }
+              ]
+            },
+            {
+              "title_ko": "메르츠 총리 신년사 \"우리 자신을 믿자\"…분열 경계, 개혁 지속 강조",
+              "title_orig": "\"Vertrauen wir uns selbst\": In seiner Neujahrsansprache wirbt Kanzler Merz für Zuversicht",
+              "summary": "독일 메르츠 총리는 12월 31일 신년사에서 분열이 나라를 규정하게 두어서는 안 된다며 국민에게 자신감을 갖자고 호소했다. 경제 부담 완화와 보건·요양·연금 개혁을 계속 추진하겠다고 밝혔고 연금을 둘러싼 갈등도 언급했다.",
+              "published": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "ZDFheute",
+                  "url": "https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html",
+                  "title": "\"Vertrauen wir uns selbst\": In seiner Neujahrsansprache wirbt Kanzler Merz für Zuversicht"
+                },
+                {
+                  "outlet": "t-online",
+                  "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101598066/merz-in-neujahrsansprache-keine-spaltung-zulassen-.html",
+                  "title": "Merz in Neujahrsansprache: Keine Spaltung zulassen"
+                }
+              ]
+            },
+            {
+              "title_ko": "마타렐라 이탈리아 대통령 신년 메시지, 전쟁·신식민주의·혐오 경고",
+              "title_orig": "Discorso di fine anno del presidente Mattarella: un monito contro guerre, nuovo colonialismo e odio",
+              "summary": "마타렐라 대통령은 12번째 연말 메시지에서 강대국 정치와 새로운 식민주의, 인공지능 책임 부재, 혐오를 경고하고 공화국 80주년을 맞아 청년에게 참여를 호소했다. 연설에서는 스위스 크랑스몽타나 화재 희생자도 언급했다.",
+              "published": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "Euronews (이탈리아어판)",
+                  "url": "https://it.euronews.com/2026/12/31/discorso-di-fine-anno-del-presidente-mattarella-un-monito-contro-guerre-nuovo-colonialismo",
+                  "title": "Discorso di fine anno del presidente Mattarella: un monito contro guerre, nuovo colonialismo e odio"
+                },
+                {
+                  "outlet": "Sky TG24",
+                  "url": "https://tg24.sky.it/politica/2026/12/31/mattarella-discorso-fine-anno-video",
+                  "title": "Mattarella, il discorso di fine anno"
+                }
+              ]
+            },
+            {
+              "title_ko": "스타머 전 정책 책임자, 번햄 정부에 \"150만 호 주택 목표 후퇴 말라\" 경고",
+              "title_orig": "Burnham warned against 'downgrading aspirations' for housebuilding",
+              "summary": "스타머 전 총리 밑에서 정책 책임자를 지낸 인사가 가디언 기고에서 번햄 정부의 10개년 계획에 150만 호 주택 공급 목표가 언급되지 않은 점을 지적하며 목표를 낮추지 말라고 경고했다. 정부는 160억 파운드 규모 주택은행과 착공 44% 증가를 내세우고 있으며, 목표 달성 가능성이 낮다는 평가에도 포기하지 않겠다는 입장으로 전해졌다.",
+              "published": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "Western Morning News",
+                  "url": "https://westernmorning.news/2026/12/30/burnham-warned-against-downgrading-aspirations-for-housebuilding/",
+                  "title": "Burnham warned against 'downgrading aspirations' for housebuilding"
+                }
+              ]
+            },
+            {
+              "title_ko": "아일랜드 2026 정치 결산: 유류 시위·장관 사임·연정 위기…피어나페일 의원 다수 \"마틴 대표 퇴진\" 응답",
+              "title_orig": "Irish politics in 2026: Fuel protests, ministerial resignations and a year of Coalition crises",
+              "summary": "아이리시 이그재미너는 올해 아일랜드 정치를 유류 시위, 장관 사임, 연정 위기로 정리하면서 12월에는 보건장관 불신임안이 부결됐다고 전했다. 이 신문이 피어나페일 의원 70명에게 자체 설문한 결과 응답한 51명 중 다수가 미할 마틴 대표의 퇴진을 원한다고 답했는데, 이는 여론조사가 아니라 언론사 자체 설문이다.",
+              "published": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "Irish Examiner",
+                  "url": "https://www.irishexaminer.com/news/spotlight/arid-41955085.html",
+                  "title": "Irish politics in 2026: Fuel protests, ministerial resignations and a year of Coalition crises"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "독일 BA 총재 \"2027년도 실업자 300만 명 안팎\"…제조업 일자리 연 16만 개 감소",
+              "title_orig": "Arbeitsmarkt: Auch 2027 wird auf dem Arbeitsmarkt ein schwieriges Jahr",
+              "summary": "독일 연방고용청(BA)의 나흘레스 청장은 dpa 인터뷰에서 적어도 2027년 상반기까지 실업자 수가 300만 명 안팎에서 움직일 것이라며 추세 반전을 기대하지 않는다고 말했다. 제조업은 1년간 약 16만 개 일자리를 잃었고 월 감소폭은 1만 5천 개에서 1만 3,300개로 줄었으며, 11월 등록 실업자는 293만 6천 명(실업률 6.2%)이었다. 12월 전체 통계는 1월 5일 발표된다.",
+              "published": "2026-12-31",
+              "figure": "등록 실업자 293만 6천 명, 실업률 6.2% (2026년 11월)",
+              "source": "연방고용청(BA)",
+              "links": [
+                {
+                  "outlet": "Handelsblatt(dpa)",
+                  "url": "https://www.handelsblatt.com/politik/deutschland/arbeitsmarkt-auch-2027-wird-auf-dem-arbeitsmarkt-ein-schwieriges-jahr/100281193.html",
+                  "title": "Arbeitsmarkt: Auch 2027 wird auf dem Arbeitsmarkt ein schwieriges Jahr"
+                }
+              ]
+            },
+            {
+              "title_ko": "독일 2027년 달라지는 것: 최저임금 14.60유로, 도이칠란트티켓 66.80유로, 유류 감세 종료",
+              "title_orig": "Das ändert sich ab Januar 2027",
+              "summary": "독일 연방정부 안내에 따르면 법정 최저임금이 1월 1일 시간당 13.90유로에서 14.60유로로 오르고 미니잡 소득 한도는 월 633유로가 된다. 도이칠란트티켓은 월 63유로에서 66.80유로로 오르며, 전기세는 낮아져 가계·기업 부담이 약 50억 유로 줄고 담배세와 일부 증류주세는 오른다. 베를리너 차이퉁은 휘발유·경유 감세가 연말에 끝나 리터당 20~30센트 오를 수 있고 6일부터 유가 상한제가 시행된다고 전했다.",
+              "published": "2026-12-31",
+              "event_date": "2027-01-01",
+              "figure": "최저임금 14.60유로(+0.70)",
+              "links": [
+                {
+                  "outlet": "독일 연방정부",
+                  "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604",
+                  "title": "Das ändert sich ab Januar 2027"
+                },
+                {
+                  "outlet": "Berliner Zeitung",
+                  "url": "https://www.berliner-zeitung.de/article/aenderungen-2027-rente-mindestlohn-steuern-und-preise-10747926",
+                  "title": "Rente, Mindestlohn, Krankenversicherung: Das ändert sich 2027"
+                }
+              ]
+            },
+            {
+              "title_ko": "스페인 2027년 평균임금 3.4% 인상 전망, 실질 구매력은 1.2%만 증가",
+              "title_orig": "Los salarios crecen, pero no compensan la inflación: el sueldo medio subiría un 3,4% en 2027",
+              "summary": "아데코 그룹 연구소가 세프레데 모델로 전망한 결과 스페인 평균임금은 2027년 명목 3.4% 오르지만 물가를 반영한 실질 구매력 증가는 1.2%에 그친다. 2026년 물가는 3.5%로 마감했고 스페인은행은 2027년 평균 3.1%를 예상한다. 2027년 최저임금은 5.3% 올라 14회 지급 기준 월 1,286유로다.",
+              "published": "2026-12-30",
+              "figure": "평균임금 +3.4%, 실질 +1.2% (2027 전망)",
+              "source": "Adecco Group Institute",
+              "links": [
+                {
+                  "outlet": "Infobae España",
+                  "url": "https://www.infobae.com/espana/2026/12/30/los-salarios-crecen-pero-no-compensan-la-inflacion-el-sueldo-medio-subiria-un-34-en-2027-pero-el-poder-adquisitivo-solo-un-12/",
+                  "title": "Los salarios crecen, pero no compensan la inflación: el sueldo medio subiría un 3,4% en 2027"
+                }
+              ]
+            },
+            {
+              "title_ko": "이탈리아 1월 교통 파업 줄이어…10일 철도, 15일 항공관제, 19~20일 철도·대중교통",
+              "title_orig": "Sciopero trasporti gennaio 2027: tutte le date a rischio tra treni, aerei e mezzi pubblici",
+              "summary": "이탈리아에서는 1월 10일 코바스 등이 주도하는 FS·RFI 철도 노동자 전국 파업이 하루 종일 예정돼 있다. 15일에는 Enav와 테크노스카이 항공관제 전국 파업이 있고, 19일 밤 9시부터 20일 밤 9시 전까지 철도·화물철도·지역 대중교통 전국 파업이 이어진다. 제노바·피렌체·팔레르모 등 도시별 버스 파업과 29일 시칠리아 트레니탈리아 파업도 예고됐다.",
+              "published": "2026-12-29",
+              "event_date": "2027-01-10",
+              "links": [
+                {
+                  "outlet": "Adnkronos",
+                  "url": "https://www.adnkronos.com/cronaca/scioperi-gennaio-2027-date-fasce-garanzia_4h33fxWFSGMcURcIeOrqt0",
+                  "title": "Sciopero trasporti gennaio 2027: tutte le date a rischio tra treni, aerei e mezzi pubblici"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "프랑스, 영국해협 '택시보트' 단속 전담 경찰대 출범…2026년 도해자 25,636명, 38% 감소",
+              "title_orig": "French police launch new unit to target migrant 'taxi boats' in Channel, UK says",
+              "summary": "영국 내무부는 프랑스가 노르망디를 거점으로 바다에서 '택시보트'를 차단할 전담 경찰대를 운영한다고 밝혔다. 인원과 구체적 방식은 공개되지 않았으며, 칼레·됭케르크 단속이 밀입국 조직을 더 서쪽으로 밀어낼 것을 우려한 조치다. 영국행 소형 보트 도해자는 12월 28일까지 25,636명으로 2025년(41,472명)보다 38% 줄었고, 정부는 성과로 내세운 반면 보수당 필립 예비내무장관은 \"수치가 수치스럽다\"고 비판했다.",
+              "published": "2026-12-30",
+              "figure": "2026년 도해자 25,636명(2025년 41,472명, -38%)",
+              "source": "영국 내무부",
+              "links": [
+                {
+                  "outlet": "LBC",
+                  "url": "https://www.lbc.co.uk/article/new-french-police-unit-to-target-migrant-taxi-boats-amid-channel-crossings-crack-5Hjdq2p_2/",
+                  "title": "French police launch new unit to target migrant 'taxi boats' in Channel, UK says"
+                },
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/30/french-police-launch-new-unit-to-target-migrant-taxi-boats-in-channel-uk-says",
+                  "title": "French police launch new unit to target migrant taxi boats in Channel, UK says"
+                }
+              ]
+            },
+            {
+              "title_ko": "프랑스 1월 1일부터 연금 1.8% 인상·퇴직자 세액공제 한도 축소·건강보험 환급 축소",
+              "title_orig": "Retraites, impôts, énergie… Tout ce qui change à partir du 1er janvier 2027",
+              "summary": "프랑스에서는 1월 1일부터 연금이 1.8% 올라 월 1,500유로 수급자는 총액 기준 27유로를 더 받게 되고, 퇴직자 10% 소득공제 한도는 가구당 4,439유로에서 1,000유로로 줄어든다. 가족수당·주거수당(APL)·활동수당은 동결되고 치과·의료이송 등 일부 건강보험 환급이 줄며, 학교 등록 세액공제는 폐지된다. 규제 가스요금은 3.9% 오르고 에너지수표는 4월이 아닌 1월 14일부터 지급된다.",
+              "published": "2026-12-30",
+              "event_date": "2027-01-01",
+              "figure": "연금 +1.8%",
+              "links": [
+                {
+                  "outlet": "Orange Actualités(L'Express)",
+                  "url": "https://actu.orange.fr/france/retraites-impots-energie-tout-ce-qui-change-a-partir-du-1er-janvier-2027-l-express-via-6medias-CNT000002ujr8U.html",
+                  "title": "Retraites, impôts, énergie… Tout ce qui change à partir du 1er janvier 2027"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "스위스 크랑스몽타나 술집 화재 1주기…사망 41명, 17명 과실 수사 속 원인 감정은 내년 초",
+              "title_orig": "One year on, the sprawling probe into Switzerland's fire disaster",
+              "summary": "2026년 1월 1일 크랑스몽타나 바 '르 콘스텔라시옹' 화재로 41명이 숨지고 115명이 다쳤으며, 업주 모레티 부부와 니콜라 페라르 시장 등 17명이 과실치사·상해·방화 혐의로 수사받고 있다. 수사 기록은 1만 572쪽에 부속서류 3만 쪽 이상이고 원고는 381명이며, 2019년 이후 소방·안전 점검 기록이 없었다는 점이 쟁점이다. 취리히대 법의학연구소의 화재 원인 감정은 2027년 초 나올 예정이고 재판은 아직 멀었다.",
+              "published": "2026-12-31",
+              "event_date": "2027-01-01",
+              "figure": "사망 41명·부상 115명, 수사 대상 17명",
+              "links": [
+                {
+                  "outlet": "The Local Switzerland(AFP)",
+                  "url": "https://www.thelocal.ch/20261231/one-year-on-the-sprawling-probe-into-switzerlands-fire-disaster",
+                  "title": "One year on, the sprawling probe into Switzerland's fire disaster"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,171 @@
+{
+ "date": "2027-01-01",
+ "edition": "evening",
+ "generatedAt": "2027-01-01T00:29:09+09:00",
+ "ok": 15,
+ "total": 15,
+ "dashboard": [
+  {
+   "id": "etf",
+   "name": "주요 ETF",
+   "tables": [
+    {
+     "name": "1. 첨단 연산",
+     "rows": [
+      {
+       "name": "SMH · 반도체",
+       "value": "$437.14",
+       "change": "-1.55% (-6.89)",
+       "period": "2026-12-30 종가",
+       "source": "네이버 증권(해외)",
+       "url": "https://m.stock.naver.com/worldstock/etf/SMH"
+      },
+      {
+       "name": "DTCR · 데이터센터·디지털 인프라",
+       "value": "$22.86",
+       "change": "-8.34% (-2.08)",
+       "period": "2026-12-30 종가",
+       "source": "네이버 증권(해외)",
+       "url": "https://m.stock.naver.com/worldstock/etf/DTCR"
+      },
+      {
+       "name": "QTUM · 양자컴퓨팅·머신러닝",
+       "value": "$126.00",
+       "change": "-0.43% (-0.54)",
+       "period": "2026-12-30 종가",
+       "source": "네이버 증권(해외)",
+       "url": "https://m.stock.naver.com/worldstock/etf/QTUM"
+      }
+     ]
+    },
+    {
+     "name": "2. 에너지·전력",
+     "rows": [
+      {
+       "name": "GRID · 스마트그리드·전력망",
+       "value": "$159.59",
+       "change": "-0.60% (-0.96)",
+       "period": "2026-12-30 종가",
+       "source": "네이버 증권(해외)",
+       "url": "https://m.stock.naver.com/worldstock/etf/GRID"
+      },
+      {
+       "name": "URA · 원자력·우라늄",
+       "value": "$29.92",
+       "change": "+1.32% (+0.39)",
+       "period": "2026-12-30 종가",
+       "source": "TradingView",
+       "url": "https://www.tradingview.com/symbols/URA/"
+      }
+     ]
+    },
+    {
+     "name": "3. 자원안보",
+     "rows": [
+      {
+       "name": "COPX · 구리",
+       "value": "$58.60",
+       "change": "-2.01% (-1.20)",
+       "period": "2026-12-30 종가",
+       "source": "네이버 증권(해외)",
+       "url": "https://m.stock.naver.com/worldstock/etf/COPX"
+      },
+      {
+       "name": "REMX · 희토류·전략광물",
+       "value": "$47.24",
+       "change": "-0.21% (-0.10)",
+       "period": "2026-12-30 종가",
+       "source": "네이버 증권(해외)",
+       "url": "https://m.stock.naver.com/worldstock/etf/REMX"
+      },
+      {
+       "name": "FIW · 수자원·수처리",
+       "value": "$112.33",
+       "change": "-0.76% (-0.86)",
+       "period": "2026-12-30 종가",
+       "source": "TradingView",
+       "url": "https://www.tradingview.com/symbols/FIW/"
+      },
+      {
+       "name": "MOO · 농업·식량",
+       "value": "$77.63",
+       "change": "+0.01% (+0.01)",
+       "period": "2026-12-30 종가",
+       "source": "TradingView",
+       "url": "https://www.tradingview.com/symbols/MOO/"
+      }
+     ]
+    },
+    {
+     "name": "4. 첨단 제조",
+     "rows": [
+      {
+       "name": "BOTZ · 로봇·자동화",
+       "value": "$30.89",
+       "change": "-1.50% (-0.47)",
+       "period": "2026-12-30 종가",
+       "source": "네이버 증권(해외)",
+       "url": "https://m.stock.naver.com/worldstock/etf/BOTZ"
+      }
+     ]
+    },
+    {
+     "name": "5. 국가안보",
+     "rows": [
+      {
+       "name": "SHLD · 첨단 방위산업",
+       "value": "$66.27",
+       "change": "-0.21% (-0.14)",
+       "period": "2026-12-30 종가",
+       "source": "네이버 증권(해외)",
+       "url": "https://m.stock.naver.com/worldstock/etf/SHLD"
+      },
+      {
+       "name": "CIBR · 사이버보안",
+       "value": "$124.30",
+       "change": "+3.03% (+3.66)",
+       "period": "2026-12-30 종가",
+       "source": "네이버 증권(해외)",
+       "url": "https://m.stock.naver.com/worldstock/etf/CIBR"
+      },
+      {
+       "name": "UFO · 우주산업·위성",
+       "value": "$40.38",
+       "change": "-1.10% (-0.45)",
+       "period": "2026-12-30 종가",
+       "source": "네이버 증권(해외)",
+       "url": "https://m.stock.naver.com/worldstock/etf/UFO"
+      }
+     ]
+    },
+    {
+     "name": "6. 생명과학",
+     "rows": [
+      {
+       "name": "XBI · 바이오테크놀로지",
+       "value": "$151.18",
+       "change": "-0.95% (-1.45)",
+       "period": "2026-12-30 종가",
+       "source": "TradingView",
+       "url": "https://www.tradingview.com/symbols/XBI/"
+      }
+     ]
+    },
+    {
+     "name": "7. 글로벌 공급망",
+     "rows": [
+      {
+       "name": "BOAT · 해운·물류",
+       "value": "$49.62",
+       "change": "-6.82% (-3.63)",
+       "period": "2026-12-30 종가",
+       "source": "네이버 증권(해외)",
+       "url": "https://m.stock.naver.com/worldstock/etf/BOAT"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "fresh": 15
+}

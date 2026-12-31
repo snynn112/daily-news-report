@@ -1,0 +1,137 @@
+{
+ "date": "2027-01-01",
+ "issues": [
+  {
+   "title": "미국, 정제구리 15% 관세 발표",
+   "event": "트럼프 대통령이 1/1부터 정제구리 수입에 15% 관세를 부과하고 2028년 1월부터 30%로 올린다고 발표했다.",
+   "companies": [
+    "GLEN"
+   ],
+   "figures": "구리 가격 장중 큰 폭 상승, 글렌코어 런던 +5.42%",
+   "why": "안보 논리가 원자재 무역에 확대 적용돼 구리 가격과 광산주를 함께 움직였다.",
+   "impact": "단기에는 구리 가격 변동성이 커지고, 중장기에는 미국 구리 정련·공급망 재편 압력이 된다.",
+   "watch": "관세 시행 세부 규정과 주요 구리 생산국의 대응을 확인해야 한다.",
+   "links": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+    },
+    {
+     "outlet": "LBC",
+     "url": "https://www.lbc.co.uk/article/77329d11d28a4c29aa044f5baf7ec3a7-5Hjdq95_2/"
+    }
+   ]
+  },
+  {
+   "title": "유가, 미국의 이란 군사행동 재검토 보도에 6% 급등",
+   "event": "12/31 미국 행정부가 이란 군사행동을 다시 검토한다는 보도가 나오자 WTI가 약 6.2% 오른 81.12달러, 브렌트가 약 6.1% 오른 89.46달러가 됐다.",
+   "companies": [
+    "XOM",
+    "SHEL"
+   ],
+   "figures": "WTI 81.12달러, 브렌트 89.46달러(보도 기준)",
+   "why": "호르무즈 해협 불안 속에 한산한 연말 거래에서 유가가 크게 움직였다.",
+   "impact": "에너지 기업 실적과 해운·정유 비용, 인플레이션 우려에 영향을 줄 수 있다.",
+   "watch": "미국의 최종 결정 여부와 호르무즈 해협 선박 운항 상황.",
+   "links": [
+    {
+     "outlet": "EnergyNow",
+     "url": "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+    },
+    {
+     "outlet": "BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/business/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/"
+    }
+   ]
+  },
+  {
+   "title": "미군 쿠바 공격과 해운·에너지 수송 위험",
+   "event": "12/29경 미군이 쿠바를 공격했고, 걸프 연안 에너지 수송로 위험이 부각되며 12/30 미쓰이상선 주가가 연초 이후 최고가를 기록했다.",
+   "companies": [
+    "9104"
+   ],
+   "figures": "미쓰이상선 +4.88%, 거래량 평균의 1.61배",
+   "why": "지정학 긴장이 운임 기대를 통해 일본 해운주 주가에 반영됐다.",
+   "impact": "실제 운항 차질이 커지면 운임·보험료가 오르지만 지금은 기대 중심이다.",
+   "watch": "런던 보험시장의 전쟁위험 구역 지정 여부와 컨테이너·유조선 운임 흐름.",
+   "links": [
+    {
+     "outlet": "Forbes",
+     "url": "https://www.forbes.com/sites/frankahrens/2026/12/30/us-strike-on-cuba-4-data-signals-for-oil-and-shipping-risk/"
+    }
+   ]
+  },
+  {
+   "title": "미국 증시 4일 연속 하락, 유가·금리 급등",
+   "event": "12/31 S&P500이 약 1.4% 내리며 4일 연속 하락했고 나스닥은 1.7% 내렸다. 브렌트유 급등과 국채금리 상승, 칩 규제 우려가 겹쳤다.",
+   "companies": [
+    "IONQ",
+    "JPM",
+    "V"
+   ],
+   "figures": "IONQ -4.70%, V -1.90%, JPM -0.97%",
+   "why": "담당 기업 전반의 하락 배경이 된 시장 환경이다.",
+   "impact": "분석: 이란 리스크와 금리 상승이 이어지면 성장주 변동성이 커질 수 있다.",
+   "watch": "1월 첫 주 ISM·고용지표와 금리 흐름.",
+   "links": [
+    {
+     "outlet": "BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/business/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/"
+    }
+   ]
+  }
+ ],
+ "linkage": [
+  {
+   "title": "지정학 → 에너지·운임 → 물가·금리",
+   "chain": "미국의 이란·쿠바 군사 긴장 → 유가·해운 운임 상승 기대 → 인플레이션 우려·국채금리 상승 → 기술·성장주 약세",
+   "analysis": "12/31 시장은 유가 급등과 금리 상승이 같은 날 겹쳤다. 다만 어느 쪽이 주가 하락의 주된 원인인지는 단정하기 어렵다. FOMC 의사록은 2027년 추가 인상 기조를 보였다(Reuters 보도).",
+   "korea": "유가·금리 상승은 수입 에너지 비용과 반도체 등 성장주 밸류에이션에 부담이 될 수 있다."
+  },
+  {
+   "title": "관세 → 구리 가격 → 전력·데이터센터 공급망",
+   "chain": "미국 정제구리 관세 → 구리 가격 급등 → 전선·변압기 등 전력 인프라 원가 부담",
+   "analysis": "구리는 전력망·데이터센터 설비의 핵심 원료여서 관세가 설비 투자 비용으로 번질 수 있다. 분석: 실제 영향은 관세 세부 규정과 가격 지속 여부에 달려 있다.",
+   "korea": "변압기·전선 등 한국 전력기기 업체의 원가와 대미 수출 경쟁력에 영향을 줄 수 있다."
+  }
+ ],
+ "schedule": [
+  {
+   "date": "2027-01-01",
+   "time": "00:00 KST",
+   "kind": "정책·규제",
+   "text": "미국 정제구리 15% 수입관세와 수출통제현대화법 발효 예정(정확한 시각 미확인)"
+  },
+  {
+   "date": "2027-01-04",
+   "time": "미확인",
+   "kind": "국제정치경제",
+   "text": "아이온큐, S&P 미드캡400 편입 발효(미국 시간 기준)"
+  },
+  {
+   "date": "2027-01-06",
+   "time": "00:00 KST",
+   "kind": "경제지표",
+   "text": "미국 12월 ISM 제조업 PMI·11월 JOLTS 구인건수"
+  },
+  {
+   "date": "2027-01-06",
+   "time": "22:15 KST",
+   "kind": "경제지표",
+   "text": "미국 12월 ADP 민간고용"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "00:00 KST",
+   "kind": "경제지표",
+   "text": "미국 12월 ISM 서비스업 PMI·11월 공장주문"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "22:30 KST",
+   "kind": "경제지표",
+   "text": "미국 12월 고용보고서(비농업 고용·실업률). 다음 FOMC는 1/26~27"
+  }
+ ],
+ "candidates": []
+}

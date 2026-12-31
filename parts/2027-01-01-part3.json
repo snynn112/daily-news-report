@@ -1,0 +1,628 @@
+{
+  "date": "2027-01-01",
+  "part": 3,
+  "generatedAt": "2027-01-01T05:34:33+09:00",
+  "sections": [
+    {
+      "id": "latam",
+      "part": "2. 권역별 뉴스",
+      "name": "5) 중남미",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "쿠바 공습 이후 중남미 정부 반응 갈려…밀레이 '전폭 지지', 파나마는 중재 제안",
+              "title_orig": "Ataque dos Estados Unidos a Cuba divide governos da América Latina",
+              "summary": "미국의 쿠바 공습을 두고 중남미 정부들의 입장이 엇갈렸다. 마라라고 회동에서 아르헨티나 밀레이 대통령은 전적인 지지를 밝혔고, 파나마는 중재자 역할을, 코스타리카는 확전 자제와 대화를 촉구했으며 페루와 칠레는 명시적 지지를 내놓지 않았다. 쿠바 외교장관 브루노 로드리게스는 이 회동이 각국 정부의 동조를 사려는 시도라고 비난했다.",
+              "published": "2026-12-31",
+              "event_date": "2026-12-29",
+              "links": [
+                {
+                  "outlet": "O Povo",
+                  "url": "https://www.opovo.com.br/noticias/mundo/2026/12/31/ataque-dos-estados-unidos-a-cuba-divide-governos-da-america-latina.html",
+                  "title": "Ataque dos Estados Unidos a Cuba divide governos da América Latina"
+                }
+              ]
+            },
+            {
+              "title_ko": "룰라 4기 취임식 1월 5일…26개국 정상 참석 확정",
+              "title_orig": "Lula assume seu quarto mandato em 5 de janeiro com festa na Esplanada dos Ministérios",
+              "summary": "룰라 대통령의 네 번째 임기 취임식이 1월 5일 브라질리아 에스플라나다에서 열린다. 2021년 헌법 개정으로 취임일이 1월 1일에서 5일로 바뀐 뒤 처음 치르는 취임식으로, 개방형 차량 행진과 의회 선서, 연설 순으로 진행된다. 26개국 정상·정부 수반이 참석을 확정했고 약 100개 대표단이 올 예정이다.",
+              "published": "2026-12-29",
+              "event_date": "2027-01-05",
+              "links": [
+                {
+                  "outlet": "Agência Câmara",
+                  "url": "https://www.camara.leg.br/noticias/1332451-lula-assume-seu-quarto-mandato-em-5-de-janeiro-com-festa-na-esplanada-dos-ministerios",
+                  "title": "Lula assume seu quarto mandato em 5 de janeiro com festa na Esplanada dos Ministérios"
+                }
+              ]
+            },
+            {
+              "title_ko": "칠레 카스트 정부, 2027년 의회 구도 험난…하원 과반에 2석 부족",
+              "title_orig": "Congreso 2027: el adverso panorama que deberá enfrentar Gobierno de Kast",
+              "summary": "칠레 여당 연합은 하원 155석 중 76석으로 과반에 2석이 모자라고, 상원에서도 합의가 불안하다는 분석이 나왔다. 정부 지지율은 Cadem 조사에서 21%(부정 평가 74%)로 집계됐다. 1월 3주간 회기 뒤 2월 휴회에 들어가며, 3월에는 추가 연금 인출 법안을 둘러싼 압박이 예상된다.",
+              "published": "2026-12-29",
+              "links": [
+                {
+                  "outlet": "El Dínamo",
+                  "url": "https://www.eldinamo.cl/politica/2026/12/29/el-escenario-en-el-congreso-con-que-gobernara-kast-en-2027/",
+                  "title": "Congreso 2027: el adverso panorama que deberá enfrentar Gobierno de Kast"
+                }
+              ]
+            },
+            {
+              "title_ko": "셰인바움 신년 메시지 \"2027년엔 잘될 것\"…USMCA 재검토·대미 관계가 과제",
+              "title_orig": "Sheinbaum festeja con 'Rollo' el Año Nuevo: 'Estoy segura de que este 2027 nos va a ir muy bien'",
+              "summary": "셰인바움 멕시코 대통령이 12월 31일 SNS 영상으로 신년 인사를 전하며 2027년이 잘될 것이라고 낙관했다. 매체는 새해 과제로 USMCA(T-MEC) 재검토, 안보·이민을 둘러싼 대미 긴장, 중간선거를 꼽았다. 대통령의 아침 정례 회견은 1월 4일 재개된다.",
+              "published": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "El Financiero",
+                  "url": "https://www.elfinanciero.com.mx/nacional/2026/12/31/sheinbaum-festeja-con-rollo-el-ano-nuevo-estoy-segura-de-que-este-2027-nos-va-a-ir-muy-bien/",
+                  "title": "Sheinbaum festeja con 'Rollo' el Año Nuevo: 'Estoy segura de que este 2027 nos va a ir muy bien'"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "아르헨티나 2026년 마감: 국가위험 801, 메르발 달러 기준 24% 하락",
+              "title_orig": "El riesgo país terminó 2026 por encima de los 800 puntos y el Merval cayó 24%: cómo cerró el dólar oficial",
+              "summary": "아르헨티나 국가위험지수는 2026년을 801bp로 마쳐 1년 전보다 약 230bp 높아졌고, 메르발 지수는 달러 기준 24.1% 내렸다(페소 기준 12.3%). 공식 환율은 BNA 소매 1,655페소, 도매 1,630페소였다. 중앙은행은 올해 171억 달러 넘게 사들여 총준비금이 12월 26일 기준 약 529.8억 달러로 2019년 9월 이후 가장 많다.",
+              "published": "2026-12-31",
+              "event_date": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "Canal 26",
+                  "url": "https://www.canal26.com/economia/2026/12/31/el-riesgo-pais-cerro-2026-por-encima-de-los-800-puntos-y-el-merval-cayo-24-como-cerro-el-dolar-oficial/",
+                  "title": "El riesgo país terminó 2026 por encima de los 800 puntos y el Merval cayó 24%"
+                },
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/economia/2026/12/26/semana-financiera-los-activos-argentinos-consolidaron-una-recuperacion-de-fin-de-ano/",
+                  "title": "Semana financiera: los activos argentinos consolidaron una recuperación de fin de año"
+                }
+              ]
+            },
+            {
+              "title_ko": "멕시코 2027년 달라지는 것: 주당 근로시간 단계 감축, 비자 수수료 인상",
+              "title_orig": "Reducción a 40 horas, rentas e impuestos: los cambios que entran en vigor en 2027",
+              "summary": "멕시코는 2027년부터 주당 법정 근로시간을 매년 2시간씩 줄여 2030년 40시간에 맞춘다. 연장근로 상한은 주 9시간에서 12시간으로 늘고, 250명 초과 대기업은 5월 1일부터 전자 근로시간 기록 의무가 생긴다. 일반 비자 수수료는 990.79페소에서 1,639.80페소로 오르고, 통관법 개정과 새 지적·등기법이 1월 1일 시행된다.",
+              "published": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "Expansión Política",
+                  "url": "https://politica.expansion.mx/mexico/2026/12/30/nuevas-disposiciones-mexico-2027",
+                  "title": "Reducción a 40 horas, rentas e impuestos: los cambios que entran en vigor en 2027"
+                }
+              ]
+            },
+            {
+              "title_ko": "볼리비아 재계, 정부에 \"위기 대응 조치 미루지 말라\"",
+              "title_orig": "Empresarios bolivianos piden al Gobierno no postergar medidas para superar la crisis",
+              "summary": "볼리비아 민간기업연합(CEPB)의 조반니 오르투뇨 회장이 로드리고 파스 정부에 명확한 경제 조치와 핵심 법안 공포 지연 해소를 요구했다. 즉흥적 결정은 위기를 키울 수 있다고 경고했다. 정부는 디젤 보조금을 폐지했고, 국제통화기금(IMF) 19억 달러와 미주개발은행(IDB) 57.2억 달러 지원 합의를 맺은 상태다.",
+              "published": "2026-12-30",
+              "event_date": "2026-12-29",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/america/agencias/2026/12/30/empresarios-bolivianos-piden-al-gobierno-no-postergar-medidas-para-superar-la-crisis/",
+                  "title": "Empresarios bolivianos piden al Gobierno no postergar medidas para superar la crisis"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "리우 코파카바나 신년 행사: 드론 2,027대·예상 인파 250만 명",
+              "title_orig": "Año Nuevo en Río de Janeiro: Copacabana recibirá el 2027 con miles de drones y conciertos gratuitos",
+              "summary": "리우데자네이루 코파카바나 해변은 무료 공연 3개 무대와 드론 2,027대 쇼, 2만 4천 발 불꽃으로 새해를 맞는다. 시 당국은 코파카바나에만 약 250만 명, 도시 전체로는 500만 명 이상이 모일 것으로 보고 군경 3천여 명과 해군 400명을 투입했다. 경제 효과는 약 40억 헤알로 추산된다(행사 전 예상치).",
+              "published": "2026-12-30",
+              "event_date": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "Pauta",
+                  "url": "https://www.pauta.cl/actualidad/2026/12/30/ano-nuevo-en-rio-de-janeiro-copacabana-recibira-el-2027-con-miles-de-drones-y-conciertos-gratuitos.html",
+                  "title": "Año Nuevo en Río de Janeiro: Copacabana recibirá el 2027 con miles de drones y conciertos gratuitos"
+                }
+              ]
+            },
+            {
+              "title_ko": "공습 이후 쿠바 주민들 \"먹고사는 일이 우선\"…정전·식량난 속 변화 열망",
+              "title_orig": "La supervivencia diaria en Cuba sigue siendo la prioridad para sus habitantes tras la operación de EEUU",
+              "summary": "미국 공습 이후에도 쿠바 주민들은 정전과 식량 부족, 대중교통 악화 같은 일상의 어려움을 가장 큰 걱정으로 꼽았다. 주민들은 변화를 원한다고 말했고, 역사학자 아리엘 다칼은 공습에는 반대하지만 변화는 필요하다고 봤다. 하바나 공항에서는 항공편 취소·지연으로 승객 수십 명이 발이 묶였다.",
+              "published": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/cuba/2026/12/30/la-supervivencia-diaria-en-cuba-sigue-siendo-la-prioridad-para-sus-habitantes-tras-la-operacion-de-eeuu/",
+                  "title": "La supervivencia diaria en Cuba sigue siendo la prioridad para sus habitantes tras la operación de EEUU"
+                }
+              ]
+            },
+            {
+              "title_ko": "페루 2026년 결산: 후지모리 정부 출범, 치안 악화, 엘니뇨 비상",
+              "title_orig": "Así transcurrió el 2026 en Perú: doce meses entre la transición presidencial, crisis de inseguridad ciudadana, visita Papal y el Fenómeno El Niño",
+              "summary": "페루는 올해 케이코 후지모리가 대선 결선에서 승리해 7월 28일 취임했고, 33년 만에 양원제 의회가 문을 열었다. 치안 위기가 이어져 1~8월 살인이 961건 집계됐고, 엘니뇨에 대비한 긴급사태가 382개 군에 선포됐다. 전력 비상사태는 2027년 5월까지 이어진다.",
+              "published": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/peru/2026/12/31/asi-transcurrio-el-2026-en-peru-doce-meses-entre-la-transicion-presidencial-crisis-de-inseguridad-ciudadana-visita-papal-y-el-fenomeno-el-nino/",
+                  "title": "Así transcurrió el 2026 en Perú"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "콜롬비아 연말 군 겨냥 공격 잇따라…이틀간 군인 5명 사망",
+              "title_orig": "Colombia cierra año con una ola de violencia que deja cinco militares muertos en dos días",
+              "summary": "콜롬비아에서 12월 30~31일 드론·폭발물 공격으로 군인 5명이 숨졌다. 30일에는 노르테데산탄데르와 안티오키아에서 ELN 소행으로 지목된 드론 공격으로 3명이, 31일 안티오키아 세고비아에서는 FARC 이탈 조직 소행이라는 공격으로 2명이 사망했다. 데 라 에스피에야 대통령이 세고비아 사망을 확인했고, 사상자 집계는 매체마다 조금씩 다르다.",
+              "published": "2026-12-31",
+              "event_date": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/america/agencias/2026/12/31/colombia-cierra-ano-con-una-ola-de-violencia-que-deja-cinco-militares-muertos-en-dos-dias/",
+                  "title": "Colombia cierra año con una ola de violencia que deja cinco militares muertos en dos días"
+                }
+              ]
+            },
+            {
+              "title_ko": "브라질 히우그란지두술 폭풍우로 2명 사망, 약 50만 곳 정전",
+              "title_orig": "Chuvas no Rio Grande do Sul causam duas mortes e deixam 16 feridos",
+              "summary": "브라질 남부 히우그란지두술주에서 폭풍우로 2명이 숨졌다. 한 명은 도로에서 쓰러진 나무에 차량이 깔려, 다른 한 명은 카슈에이라두술에서 창고 지붕이 무너져 사망했다. 12월 28일 이후 165개 시에서 178건의 사고가 났고 약 50만 곳이 정전됐으며, 주지사는 구호와 필수 서비스 복구를 우선하겠다고 밝혔다.",
+              "published": "2026-12-31",
+              "event_date": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "Agência Brasil",
+                  "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/chuvas-no-rio-grande-do-sul-causam-duas-mortes-e-deixam-16-feridos",
+                  "title": "Chuvas no Rio Grande do Sul causam duas mortes e deixam 16 feridos"
+                }
+              ]
+            },
+            {
+              "title_ko": "멕시코 푸에블라 타코집·과나후아토 농촌서 총격, 각 3명 사망",
+              "title_orig": "Suman tres muertos por el ataque armado en una taquería en Tepanco de López, Puebla",
+              "summary": "12월 29일 밤 푸에블라주 테판코 데 로페스의 타코집에서 총격으로 3명이 숨졌고, 같은 날 과나후아토주 아파세오 엘 알토 농촌 지역에서도 남성 3명이 피살됐다. 두 사건 모두 동기와 체포자는 공개되지 않았으며 당국이 수사 중이다.",
+              "published": "2026-12-31",
+              "event_date": "2026-12-29",
+              "links": [
+                {
+                  "outlet": "N+",
+                  "url": "https://www.nmas.com.mx/puebla/seguridad/asesinatos/tres-muertos-ataque-armado-balacera-taqueria-luiguis-en-tepanco-de-lopez-puebla/",
+                  "title": "Suman tres muertos por el ataque armado en una taquería en Tepanco de López, Puebla"
+                },
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/mexico/2026/12/30/ataque-armado-deja-tres-hombres-muertos-en-apaseo-el-alto-guanajuato-los-agresores-huyeron/",
+                  "title": "Ataque armado deja tres hombres muertos en Apaseo el Alto, Guanajuato: los agresores huyeron"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "middle-east",
+      "part": "2. 권역별 뉴스",
+      "name": "6) 중동",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "후티, 사우디 홍해 항구 7곳에 '대피' 경고…에너지시설 공격 주장",
+              "title_orig": "Yemen's Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+              "summary": "예멘 후티 반군은 사우디 나지란·자잔의 에너지 저장시설과 아브하 공항 등을 공격했다고 주장했고, 제다·얀부·자잔·네옴 등 항구 7곳에서 즉각 대피하라고 경고했다. 사우디 당국은 이를 즉각 확인하지 않았다. 사우디 주도 연합군은 미사일·드론 부품 조립 시설을 폭격했다고 밝혔고, 영국 해사무역기구(UKMTO)는 자잔 정유소에서 유조선이 미상의 발사체에 맞았으나 선원은 무사하다고 전했다.",
+              "published": "2026-12-30",
+              "event_date": "2026-12-29",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+                  "title": "Yemen's Houthis claim attacks on Saudi energy sites, warn Red Sea ports"
+                },
+                {
+                  "outlet": "The Jerusalem Post",
+                  "url": "https://jpost.com/middle-east/article-919755",
+                  "title": "Houthis claim attacks on Saudi energy sites"
+                }
+              ]
+            },
+            {
+              "title_ko": "유엔 레바논 평화유지군(UNIFIL) 임무 종료…구테흐스 \"경의\"",
+              "title_orig": "Guterres pays tribute to peacekeepers as UN mission in Lebanon ends after nearly 50 years",
+              "summary": "1978년부터 주둔해 온 유엔 레바논 평화유지군(UNIFIL)의 임무가 12월 31일 종료되고 1년간 철수 절차에 들어갔다. 안보리는 3월 31일까지 후속 체제를 정해야 하며, 프랑스 초안은 단계적 철수와 2027년 말까지 시작되는 공식 청산을 담았다. 미국은 종료를, 이스라엘은 철수를 원하고 레바논은 공백을 우려한다고 매체는 전했다.",
+              "published": "2026-12-31",
+              "event_date": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/news/mena/2026/12/31/guterres-pays-tribute-to-unifil-peacekeepers-as-missions-mandate-ends/",
+                  "title": "Guterres pays tribute to peacekeepers as UN mission in Lebanon ends after nearly 50 years"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘 법무장관·검찰, 우파 시위 대응에 신베트 투입 반대 보도",
+              "title_orig": "Times of Israel liveblog, December 30, 2026",
+              "summary": "이스라엘 채널 12·13 보도에 따르면 바하라브-미아라 법무장관과 검찰은 정보기관 신베트가 우파 반정부 시위를 다루는 데 반대한다. 신베트는 테러에만 대응해야 하며 시위 개입은 '미끄러운 경사'라는 논리다. 채널 12는 신베트 고위 인사 일부가 시위가 노골적 반란으로 번지는 것을 막기 위해 개입을 원한다고 전했지만, 모두 언론 보도이며 당국의 공식 발표는 아니다.",
+              "published": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog-december-30-2026/",
+                  "title": "Times of Israel liveblog, December 30, 2026"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "2026년 마지막 거래일 유가 3%대 반등…후티의 리야드 고층빌딩 대피 경고",
+              "title_orig": "Oil rises more than 3% after Houthi threat to Riyadh tower on final trading day of 2026",
+              "summary": "12월 31일 브렌트유는 3.6% 오른 배럴당 87.37달러, WTI는 3.7% 오른 79.15달러(UAE 시간 오전 기준)였다. 후티가 리야드의 54층 빌딩에서 대피하라고 위협하자 사우디 당국이 위험 경보를 냈다가 약 10분 뒤 해제했다. 브렌트는 올해 약 44%, WTI는 약 34% 올라 2021년 이후 최대 연간 상승폭이 될 전망이다.",
+              "published": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/business/energy/2026/12/31/oil-rises-2-after-houthi-threat-to-riyadh-tower-on-final-trading-day-of-2026/",
+                  "title": "Oil rises more than 3% after Houthi threat to Riyadh tower on final trading day of 2026"
+                }
+              ]
+            },
+            {
+              "title_ko": "사우디 증시 TASI, 2년 연속 연간 하락…2026년 6.9% 내려",
+              "title_orig": "Saudi Market Between Earnings Growth and Liquidity Pressures... What Awaits It in 2027?",
+              "summary": "사우디 증시 TASI는 9,765.54로 2025년 말(10,490.69)보다 6.9% 하락해 2년 연속 연간 하락을 기록할 전망이다. 9월과 12월 금리 인상, 유가 변동과 지정학적 긴장, 유동성 위축이 요인으로 꼽혔다. 상장사 순이익은 1~3분기 30.2% 늘었지만 증가분 대부분은 아람코 덕이고, 아람코를 빼면 시가총액은 약 8.6% 줄었다.",
+              "published": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "Asharq Al-Awsat",
+                  "url": "https://english.aawsat.com/business/5358785-saudi-market-between-earnings-growth-and-liquidity-pressures-what-awaits-it-2027",
+                  "title": "Saudi Market Between Earnings Growth and Liquidity Pressures... What Awaits It in 2027?"
+                }
+              ]
+            },
+            {
+              "title_ko": "텔아비브 TA-35, 2026년 16% 상승 마감",
+              "title_orig": "Tel Aviv 35 up 16% in 2026",
+              "summary": "텔아비브 증시 TA-35 지수는 12월 31일 0.80% 내린 4,197.21로 마감했지만 연간으로는 16% 올랐다. 에너지·유틸리티 지수가 39% 올라 업종 1위였고, 팔로알토 네트웍스는 2월 텔아비브 상장 이후 280% 올랐다. 이날 대표 환율은 달러당 3.3640셰켈이었다.",
+              "published": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "Globes",
+                  "url": "https://en.globes.co.il/en/article-Tel-Aviv-35-up-16-in-2026-1001569939",
+                  "title": "Tel Aviv 35 up 16% in 2026"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "헤르조그 대통령, 공격 피해 아랍계 이스라엘인 면담 \"인종주의 무관용\"",
+              "title_orig": "Herzog vows 'zero tolerance' for racism in meeting with Israeli Arabs",
+              "summary": "이츠하크 헤르조그 이스라엘 대통령이 예루살렘 관저에서 최근 공격을 겪은 아랍계 이스라엘인 약 30명을 만나 어떤 형태의 인종주의에도 무관용이라고 밝혔다. 법 집행과 교육 체계를 통해 혐오 현상을 뿌리뽑겠다는 입장이다. 참석자 중 한 명은 아이가 \"아랍인에게 죽음을\" 구호를 듣고 미래를 물었다고 AFP에 전했다.",
+              "published": "2026-12-30",
+              "event_date": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog_entry/herzog-vows-zero-tolerance-for-racism-in-meeting-with-israeli-arabs/",
+                  "title": "Herzog vows 'zero tolerance' for racism in meeting with Israeli Arabs"
+                }
+              ]
+            },
+            {
+              "title_ko": "베이타르 예루살렘 팬 '케피예 쓴 돼지머리' 전시…아랍계 의원들 FIFA 제소",
+              "title_orig": "MKs complain to Fifa after Beitar Jerusalem fans display keffiyeh-clad pig's head",
+              "summary": "12월 29일 베이타르 예루살렘과 브네이 사크닌(아랍계 팀) 경기에서 일부 팬이 케피예를 씌운 돼지머리 모형과 골란 치안장관을 모욕하는 현수막을 내걸었다. 아랍계 정당 공동명단 소속 의원들이 FIFA 회장에게 서한을 보내 항의했다. 구단은 현수막에 대해 사과하고 책임 팬을 찾겠다고 했다.",
+              "published": "2026-12-31",
+              "event_date": "2026-12-29",
+              "links": [
+                {
+                  "outlet": "The Jewish Chronicle",
+                  "url": "https://www.thejc.com/news/israel/mks-complain-fifa-beitar-jerusalem-keffiyeh-pigs-head-ytuwpgia",
+                  "title": "MKs complain to Fifa after Beitar Jerusalem fans display keffiyeh-clad pig's head"
+                }
+              ]
+            },
+            {
+              "title_ko": "B'Tselem \"2026년 이스라엘군·정착민에 팔레스타인인 1,535명 사망\"",
+              "title_orig": "Israel killed one Palestinian every six hours in 2026, B'Tselem says",
+              "summary": "이스라엘 인권단체 B'Tselem은 1월 1일~12월 28일 신원이 확인된 팔레스타인인 사망자가 1,535명이며 이 중 가자 1,429명, 서안·동예루살렘 106명이라고 밝혔다. 단체는 서안에서 건물 1,713채가 철거돼 2006년 이후 연간 최다였고, 수감·구금자 9,089명 중 약 49%가 기소 없이 구금돼 있다고 주장했다. 이는 인권단체의 집계다.",
+              "published": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says",
+                  "title": "Israel killed one Palestinian every six hours in 2026, B'Tselem says"
+                }
+              ]
+            },
+            {
+              "title_ko": "유엔 OCHA, 가자 12월 15~28일 사망 67명…휴전 이후 누적 1,849명",
+              "title_orig": "Humanitarian Situation Report (31 December 2026)",
+              "summary": "유엔 인도지원조정국(OCHA)에 따르면 12월 15~28일 가자지구에서 67명이 숨지고 234명이 다쳤으며, 2025년 10월 휴전 이후 누적 사망자는 1,849명이다. 유니세프 집계로 휴전 이후 숨진 아동은 387명이다. 겨울 폭우로 대피소 63곳의 약 7,900가구가 피해를 입었고, 서안에서는 2주간 정착민 공격 69건이 기록됐다.",
+              "published": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "UN OCHA",
+                  "url": "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+                  "title": "Humanitarian Situation Report (31 December 2026)"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "이스라엘, 레바논 북부 트리폴리 버스 드론 공습…레바논군은 \"무기 없었다\"",
+              "title_orig": "Israel strikes 'Hezbollah weapons shipment' in rare attack on north Lebanon",
+              "summary": "이스라엘군은 12월 30일 저녁 레바논 북부 트리폴리 인근에서 헤즈볼라용 무기를 실은 버스를 정밀 타격했다고 밝혔다. 레바논군은 버스에 무기가 없었다고 반박했으며, 사망·부상은 보도되지 않았다. 6월 휴전 이후 레바논 북부에 대한 첫 공습으로 평가된다.",
+              "published": "2026-12-30",
+              "event_date": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/news/mena/2026/12/30/israel-strikes-hezbollah-weapons-shipment-in-rare-attack-on-north-lebanon/",
+                  "title": "Israel strikes 'Hezbollah weapons shipment' in rare attack on north Lebanon"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june",
+                  "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June"
+                }
+              ]
+            },
+            {
+              "title_ko": "예멘 모카 공습 사망 37명 주장…사우디 지지 예멘 측 \"무장 후티 겨냥\"",
+              "title_orig": "Houthis call for evacuation of all Saudi Red Sea ports after strike said to kill 37",
+              "summary": "후티 보건부 대변인은 예멘 홍해 연안 모카에 대한 공습으로 37명이 숨지고 12명이 다쳤으며 사망자가 더 늘 수 있다고 주장했다. 사우디 지지 예멘 정부 관리는 폐쇄된 군사구역 안의 무장 후티를 겨냥한 것이며 민간인은 표적이 아니었다고 반박했다. 사우디 정부의 직접 입장은 전해지지 않았고, 양측 주장은 독립적으로 확인되지 않았다.",
+              "published": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog_entry/houthis-call-for-evacuation-of-all-saudi-red-sea-ports-after-strike-said-to-kill-37/",
+                  "title": "Houthis call for evacuation of all Saudi Red Sea ports after strike said to kill 37"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘, 아랍계 범죄 대응 각료위 발족…올해 아랍계 사망 226명",
+              "title_orig": "Golan announces ministerial panel to fight crime in Arab community: 'We'll go after their money, weapons'",
+              "summary": "골란 치안장관은 아랍계 사회의 조직범죄에 대응하는 각료위원회를 일요일 발족한다고 밝혔다. 아브라함 이니셔티브 집계로 올해 범죄·폭력으로 숨진 이스라엘 아랍계는 226명(작년 252명)이다. 아이젠코트 총리가 위원장을 맡고, 조직범죄 관련 입법 패키지가 각료 입법위원회에 올라갈 예정이다.",
+              "published": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "Times of Israel",
+                  "url": "https://www.timesofisrael.com/golan-announces-ministerial-panel-to-fight-crime-in-arab-community-well-go-after-their-money-weapons",
+                  "title": "Golan announces ministerial panel to fight crime in Arab community: 'We'll go after their money, weapons'"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "africa",
+      "part": "2. 권역별 뉴스",
+      "name": "7) 아프리카",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "유엔 전문가 보고서 \"르완다, 평화 노력에도 콩고 내 군사 개입 확대\"",
+              "title_orig": "Rwanda deepens role in Congo conflict despite peace push, UN report says",
+              "summary": "유엔 전문가 보고서는 르완다군이 콩고민주공화국 동부에서 철수하지 않고 오히려 주둔을 강화했다고 밝혔다. 7월 이후 최소 1개 사단(약 2,700명)이 남키부로 넘어왔고 르완다 특수부대가 반군 군복으로 전선에 투입됐다는 내용이다. 르완다는 반군 지원을 계속 부인하고 있다.",
+              "published": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "Arab News",
+                  "url": "https://arabnews.com/world/rwanda-deepens-role-in-congo-conflict-despite-peace-push-un-report-says-3018449",
+                  "title": "Rwanda deepens role in Congo conflict despite peace push, UN report says"
+                },
+                {
+                  "outlet": "TimesLIVE",
+                  "url": "https://www.timeslive.co.za/news/africa/2026-12-31-un-report-says-rwanda-has-expanded-its-role-in-congo-conflict/",
+                  "title": "UN report says Rwanda has expanded its role in Congo conflict"
+                }
+              ]
+            },
+            {
+              "title_ko": "무세베니 \"체포 후 48시간 내 법원 출석 규정 재검토 필요\"…야권 인사 구금 옹호",
+              "title_orig": "Museveni Defends Arrests of Opposition Figures, Questions 48-Hour Rule",
+              "summary": "우간다 무세베니 대통령은 12월 30일 연말 연설에서 체포 후 48시간 안에 법원에 세워야 한다는 헌법 규정을 재검토할 필요가 있다고 말했다. 그는 구금된 야권 인사들을 옹호하며 이들이 무엇을 하고 있었는지도 살펴봐야 한다고 했다. 야권은 정치적 탄압이라고 주장한다.",
+              "published": "2026-12-31",
+              "event_date": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "Nile Post",
+                  "url": "https://nilepost.co.ug/news/397476/museveni-defends-arrests-of-opposition-figures-questions-48-hour-rule",
+                  "title": "Museveni Defends Arrests of Opposition Figures, Questions 48-Hour Rule"
+                }
+              ]
+            },
+            {
+              "title_ko": "말리, 군 장교·민간인 연쇄 체포로 군정 내 숙청 우려",
+              "title_orig": "Concerns mount over wave of arrests by Mali's intelligence services",
+              "summary": "프랑스 RFI에 따르면 말리 국가안보 당국이 12월 초부터 국가방위군 지휘관과 장교, 민간인들을 잇따라 체포했다. 민간인 중에는 풀라니족 청년 조직 관계자와 프랑스 NGO 직원이 포함됐고, 정식 기소 없이 구금된 것으로 전해진다. 정부 입장은 나오지 않았으며, 관측통들은 4월 반군 공격과의 관련 여부나 군정 내 권력 다툼 가능성을 두고 의견이 갈린다.",
+              "published": "2026-12-30",
+              "event_date": "2026-12-29",
+              "links": [
+                {
+                  "outlet": "allAfrica",
+                  "url": "https://allafrica.com/stories/202612310028.html",
+                  "title": "Mali: Concerns Mount Over Wave of Arrests By Mali's Intelligence Services"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "나이지리아 티누부 대통령, 2027년 예산 69.4조 나이라 제출",
+              "title_orig": "Nigeria proposes $50 billion budget for 2027",
+              "summary": "티누부 대통령이 의회에 약 69.4조 나이라(약 501억 달러) 규모의 2027년 예산안을 제출했다. 재정적자는 GDP의 4.95%, 부채 상환에 19조 나이라를 배정했고 성장률 4.81%, 물가 12.64%, 유가 배럴당 74달러를 가정했다. 상장사 법인세율을 30%에서 25%로 낮추는 안도 포함됐다.",
+              "published": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "CNBC Africa",
+                  "url": "https://www.cnbcafrica.com/2026/nigeria-proposes-50-billion-budget-for-2027",
+                  "title": "Nigeria proposes $50 billion budget for 2027"
+                }
+              ]
+            },
+            {
+              "title_ko": "라마포사 신년사 \"2027년은 행동의 해\"…3년간 최대 1조 랜드 인프라 투자",
+              "title_orig": "SA's economy in 'better shape', says Ramaphosa in New Year's address",
+              "summary": "남아공 라마포사 대통령은 신년사에서 향후 3년간 물·도로·철도·항만·에너지·주택 등 공공 인프라에 최대 1조 랜드를 투입하겠다고 밝혔다. 그는 경제가 1년 전보다 나아졌고 국가부채가 안정됐으며 에너지 위기는 끝났다고 말했다. 높은 실업과 빈곤, 생활비 부담은 인정하며 개혁 효과가 체감되려면 시간이 걸린다고 했다.",
+              "published": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "The Citizen",
+                  "url": "https://www.citizen.co.za/news/south-africa/sas-economy-in-better-shape-says-ramaphosa-in-new-years-address/",
+                  "title": "SA's economy in 'better shape', says Ramaphosa in New Year's address"
+                }
+              ]
+            },
+            {
+              "title_ko": "말라위, 잠비아산 옥수수 23만 톤 9,000만 달러 수입 계약",
+              "title_orig": "Malawi turns to Zambia for $90m maize deal as forex and food security questions resurface",
+              "summary": "말라위가 잠비아 식량비축청과 민간 상인으로부터 옥수수 23만 톤을 톤당 270달러, 총 약 9,000만 달러에 들여오기로 했다. 국내 매입가가 톤당 약 500달러라 수입이 훨씬 싸다는 게 국가식량비축청의 설명이다. 한 경제학자는 수입 의존이 외환 부족을 악화시킬 수 있다고 경고했다.",
+              "published": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "Nyasa Times",
+                  "url": "https://www.nyasatimes.com/malawi-turns-to-zambia-for-90m-maize-deal-as-forex-and-food-security-questions-resurface/",
+                  "title": "Malawi turns to Zambia for $90m maize deal as forex and food security questions resurface"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "가나 1월 시행 변경 16건: 전기료 3.80%·수도료 2.35% 인상, 최저임금 15% 인상",
+              "title_orig": "16 changes, including bans and tariff hikes, taking effect in Ghana from January 2027",
+              "summary": "가나는 1월 1일부터 전기료를 3.80%, 수도료를 2.35% 올리고 일급 최저임금을 21.77세디에서 25.04세디로 약 15% 인상한다. 예금보험 한도는 두 배로 늘고, 국외 디지털 서비스에는 부가세 20%가 부과된다. 스티로폼 사용과 쓰레기 노천 소각이 금지되며, 가나 카드가 서아프리카경제공동체(ECOWAS) 국경에서 여행 문서로 인정된다.",
+              "published": "2026-12-30",
+              "event_date": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "MyJoyOnline",
+                  "url": "https://www.myjoyonline.com/16-changes-including-bans-and-tariff-hikes-taking-effect-in-ghana-from-january-2027/",
+                  "title": "16 changes, including bans and tariff hikes, taking effect in Ghana from January 2027"
+                }
+              ]
+            },
+            {
+              "title_ko": "가나 공관, 요하네스버그 시장·DW에 국적 오보 사과 요구",
+              "title_orig": "Ghana Demands Apology Over Wrong Nationality Report in South Africa",
+              "summary": "요하네스버그에서 시 미납금 문제로 체포된 나이지리아 남성이 가나인으로 잘못 보도되자, 가나 고등판무관실이 허먼 마샤바 시장과 DW 아프리카에 사과와 정정을 요구했다고 전해졌다. 상세 경위는 일일 뉴스 정리 기사 기준이며 원 보도는 확인되지 않았다.",
+              "published": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "allAfrica",
+                  "url": "https://allafrica.com/stories/202612310170.html",
+                  "title": "Ghana Demands Apology Over Wrong Nationality Report in South Africa"
+                }
+              ]
+            },
+            {
+              "title_ko": "모로코 법무장관, 미성년자 결혼 규제 강화 방안 제시",
+              "title_orig": "Revue de presse de ce jeudi 31 décembre 2026",
+              "summary": "모로코 언론 리뷰에 따르면 압델라티프 우아히 법무장관이 미성년자 결혼을 막기 위한 조항을 제시했다. 일부다처 상황에서 미성년자 결혼 금지, 의무 의료 감정, 법원 허가서에 미성년자 이름 명시, 관련자 형사 처벌 등이 담겼다. 장관은 논의가 소녀에게만 한정돼서는 안 된다고도 했으며, 법안 확정 여부는 확인되지 않았다.",
+              "published": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "Hespress",
+                  "url": "https://fr.hespress.com/502409-revue-de-presse-de-ce-jeudi-31-decembre-2026.html",
+                  "title": "Revue de presse de ce jeudi 31 décembre 2026"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "모잠비크 북부 성당 습격: 34명 참수 보도…정부 \"종교 공동체 공격\" 인정",
+              "title_orig": "Mozambique confirms attacks on \"religious communities\" after reported beheadings of 34 Christians",
+              "summary": "모잠비크 니아사주 지역 주교는 지하디스트가 가톨릭 성당을 습격해 남성 약 50명을 인질로 잡았고 이 중 34명이 참수된 채 발견됐다고 밝혔다. 모잠비크 국방부는 '종교 공동체'에 대한 공격을 인정하며 특히 심각하다고 했지만, 40명 이상 사망 보도에는 입장을 내지 않았다. 총 사망자 수는 변동될 수 있다.",
+              "published": "2026-12-30",
+              "event_date": "2026-12-20",
+              "links": [
+                {
+                  "outlet": "CBS News",
+                  "url": "https://www.cbsnews.com/news/mozambique-confirms-attacks-reported-beheadings-christians/",
+                  "title": "Mozambique confirms attacks on \"religious communities\" after reported beheadings of 34 Christians"
+                }
+              ]
+            },
+            {
+              "title_ko": "소웨토 도브슨빌 폭발로 2명 사망·6명 부상, 가옥 27채 피해",
+              "title_orig": "Two killed in Dobsonville explosion as man faces firearms, vehicle charges",
+              "summary": "12월 30일 밤 남아공 가우텡주 소웨토 도브슨빌에서 폭발이 일어나 2명이 숨지고 어린이를 포함해 6명이 다쳤으며 가옥 약 27채가 피해를 입었다. 원인은 조사 중이다. 경찰은 해당 부지와 관련된 47세 남성을 도난 차량과 무허가 총기 소지 혐의로 체포했으나, 폭발과의 연관성은 확인되지 않았다고 밝혔다.",
+              "published": "2026-12-31",
+              "event_date": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "The Star",
+                  "url": "https://thestar.co.za/news/2026-12-31-two-killed-in-dobsonville-explosion-as-man-faces-firearms-vehicle-charges/",
+                  "title": "Two killed in Dobsonville explosion as man faces firearms, vehicle charges"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

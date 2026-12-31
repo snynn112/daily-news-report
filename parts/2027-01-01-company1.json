@@ -1,0 +1,217 @@
+{
+ "date": "2027-01-01",
+ "part": 1,
+ "generatedAt": "2027-01-01T06:24:42+09:00",
+ "notes": {
+  "AMZN": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "MSFT": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "GOOGL": {
+   "mark": "●",
+   "text": "제미나이 4 모델 두 종의 코드가 해킹으로 유출됐다고 8-K로 공시(회사 발표: 변조·고객 데이터 접근 징후 없음).",
+   "links": [
+    {
+     "outlet": "SEC 8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm"
+    },
+    {
+     "outlet": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    }
+   ]
+  },
+  "META": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "AAPL": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "0700": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "9988": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "SNPS": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "NVDA": {
+   "mark": "●",
+   "text": "1월 1일 발효되는 미국 수출통제법으로 B200·B300의 중국 기업 수출이 사실상 막힐 전망(H200은 물량 제한 조건부 허용, 매체 보도).",
+   "links": [
+    {
+     "outlet": "TrendForce",
+     "url": "https://www.trendforce.com/news/2026/12/28/news-trump-wont-sign-ai-chip-export-bill-over-concerns-about-china-ties-but-will-let-it-become-law-on-january-1"
+    }
+   ]
+  },
+  "AMD": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "AVGO": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "4063": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "ASML": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "AMAT": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "LRCX": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "KLAC": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "TSM": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "0981": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "MU": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "6857": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "EQIX": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "DLR": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "VRT": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "GEV": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "ETN": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "PWR": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "6861": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "6273": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "300124": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "6954": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "300750": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "1211": {
+   "mark": "－",
+   "text": "12월·연간 판매량 자료 미확인"
+  },
+  "TSLA": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "SPCX": {
+   "mark": "●",
+   "text": "스페이스X가 앤트로픽 Claude 출력물로 Grok을 학습시키려던 프로젝트를 항의 후 중단했다는 NYT 인용 보도로 12/30 장중 3%대 하락.",
+   "links": [
+    {
+     "outlet": "Decrypt",
+     "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok"
+    },
+    {
+     "outlet": "JKN",
+     "url": "https://news.jkn.co.kr/editions/english/post/1217402"
+    }
+   ]
+  },
+  "RKLB": {
+   "mark": "△",
+   "text": "회사 고유 뉴스는 확인되지 않았고, 우주주가 함께 약세를 보인 날 3% 넘게 하락.",
+   "cause": "원인 미확인(매체 해석: 금리 상승과 위험회피 속 우주주 동반 약세)",
+   "links": [
+    {
+     "outlet": "24/7 Wall St",
+     "url": "https://247wallst.com/investing/2026/12/31/cathie-wood-holds-rocket-lab-in-three-ark-funds-today-its-dropping-4-as-space-stocks-retreat-leaving-it-down-26-for-2026/"
+    }
+   ]
+  },
+  "PL": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "BA": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  },
+  "GE": {
+   "mark": "△",
+   "text": "회사 고유 호재·악재는 확인되지 않았고 산업재·항공우주주 전반 조정 속에 하락.",
+   "cause": "원인 미확인(매체 해석: 산업재 전반 조정)",
+   "links": [
+    {
+     "outlet": "JKN",
+     "url": "https://news.jkn.co.kr/editions/english/post/1217433"
+    }
+   ]
+  },
+  "PLTR": {
+   "mark": "－",
+   "text": "자료 미확인"
+  },
+  "PANW": {
+   "mark": "○",
+   "text": "특이사항 없음"
+  }
+ },
+ "sectors": {
+  "01": "구글이 제미나이 4 모델 코드 도난 사고를 8-K로 공시했다.",
+  "02": "1월 1일 발효되는 미국 수출통제법이 엔비디아·AMD 최신 칩의 중국 수출을 제한한다.",
+  "07": "12/31 금리 상승과 위험회피 속에 우주·항공주가 동반 약세를 보였다."
+ },
+ "run": [
+  "섹터별 묶음 검색 보조 에이전트 3개(검색 12·12·11회), 시세 이상 기업은 RKLB·GE만 해당",
+  "AVGO 오라클 계약 보도는 단독·미확인이라 제외, TSLA 4분기 인도량은 1/2 발표 예정",
+  "BYD 12월 판매, PLTR 12/31 동향은 신뢰 출처 확인 못해 －"
+ ]
+}

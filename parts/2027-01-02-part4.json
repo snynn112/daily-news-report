@@ -1,0 +1,831 @@
+{
+  "date": "2027-01-02",
+  "part": 4,
+  "generatedAt": "2027-01-02T06:08:41+09:00",
+  "sections": [
+    {
+      "id": "headline",
+      "part": "1. 헤드라인",
+      "name": "헤드라인",
+      "groups": [
+        {
+          "name": "오늘의 헤드라인",
+          "items": [
+            {
+              "title_ko": "이란 외무 \"전쟁 준비 돼 있다\"…트럼프 새 공습 검토 보도",
+              "title_orig": "Foreign Minister Abbas Araghchi says Iran 'ready for war' as Trump weighs fresh strikes",
+              "summary": "아라그치 이란 외무장관은 이란이 어느 때보다 전쟁 준비가 돼 있다며, 공습설은 외교를 흔들려는 것이라고 주장했다. 트럼프 대통령이 참모들과 새 공습 옵션을 논의했다는 보도는 익명 관계자 2명에 근거한다. 이란군은 호르무즈에서 유조선이 기뢰에 피격됐다고 주장했고, 유가는 목요일 6% 올랐다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990",
+                  "title": "Foreign Minister Abbas Araghchi says Iran 'ready for war' as Trump weighs fresh strikes"
+                }
+              ]
+            },
+            {
+              "title_ko": "트럼프, 정제구리 수입에 15% 관세 부과",
+              "title_orig": "Trump hits refined copper imports with 15% tariff",
+              "summary": "트럼프 대통령이 2027년 1월 1일부터 정제구리 수입에 15% 관세를 물리고, 2028년 1월 1일에는 30%로 올린다고 발표했다. 발표 직후 미국 구리 가격은 장중 최대 19%, 런던·상하이 가격은 최대 9% 뛰었다. 미국 내 제련소를 운영하는 프리포트맥모란과 리오틴토는 수혜가 예상되고, 전기장비·자동차 등 구리를 쓰는 제조업체는 비용 부담이 커질 수 있다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/world/20270101/trump-hits-refined-copper-imports-with-15-tariff",
+                  "title": "Trump hits refined copper imports with 15% tariff"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us",
+                  "title": "Trump announces 15 percent tariff on copper imports to US"
+                }
+              ]
+            },
+            {
+              "title_ko": "새해 첫날 가자 전역 공습으로 최소 18명 사망…이스라엘, 하마스 무장해제 시한 경고",
+              "title_orig": "Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day",
+              "summary": "새해 첫날 이스라엘군의 가자 전역 공습으로 어린이 1명을 포함해 최소 18명이 숨졌다고 병원 관계자와 가자 보건부(하마스 산하, 이스라엘은 수치에 이의)가 밝혔다. 이스라엘군은 하마스 대원을 노렸다고 주장했지만 증거는 제시되지 않았다. 아이젠코트 총리는 미국 주도 휴전안을 따르되 무장해제 때까지 표적 작전을 이어가겠다고 했고, 리베르만 국방장관은 90일 안에 무장해제가 안 되면 모든 수단을 쓰겠다고 경고했다.",
+              "published": "2027-01-01",
+              "event_date": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne",
+                  "title": "Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day"
+                }
+              ]
+            },
+            {
+              "title_ko": "미국, 캐나다산 자동차 관세 25%→35% 인상…카니 \"전혀 정당화 안 돼\"",
+              "title_orig": "US raises tariffs on Canadian autos from 25 to 35 percent",
+              "summary": "백악관은 12월 31일 캐나다산 차량·부품 관세를 25%에서 35%로 올린다고 밝혔으며, 연방관보 게재 후 1주일 안에 발효된다. 미·멕·캐 협정(USMCA) 적격 차량은 비미국산 부품 가치에만 부과되고, 8월 트럼프가 위협한 50%보다는 낮다. 카니 총리는 '전혀 정당화될 수 없다'며 시행되면 적절한 대응을 주저하지 않겠다고 밝혔고, 북미 자동차산업 일자리는 캐나다 약 12.5만 개, 멕시코 80만 개, 미국 100만 개라고 언급했다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "figure": "캐나다산 자동차 관세 25%→35%",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
+                  "title": "US raises tariffs on Canadian autos from 25 to 35 percent"
+                }
+              ]
+            },
+            {
+              "title_ko": "쿠바, 공습 후 첫 카스트로 신년 메시지…트럼프 \"카스트로 일가 떠날 것\"",
+              "title_orig": "Castro urges Cuban unity in first message after US strike",
+              "summary": "라울 카스트로가 미국 공습 이후 처음 낸 신년 메시지에서 쿠바인의 단결을 촉구했다. 트럼프 대통령은 12월 31일 플로리다 자택 행사에서 카스트로 일가가 쿠바를 떠날 것으로 본다며, 쿠바가 공격적으로 나서면 훨씬 강한 공격을 받을 것이라고 말했다. 디아스카넬 대통령은 신년사에서 위협이 끝나지 않았다고 밝혔다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "CTV News",
+                  "url": "https://www.ctvnews.ca/world/article/castro-urges-cuban-unity-in-first-message-after-us-strike/",
+                  "title": "Castro urges Cuban unity in first message after US strike"
+                },
+                {
+                  "outlet": "Al Arabiya English",
+                  "url": "https://english.alarabiya.net/News/world/2027/01/01/trump-says-he-expects-castro-family-to-leave-cuba-following-us-strikes",
+                  "title": "Trump says he expects Castro family to leave Cuba following US strikes"
+                },
+                {
+                  "outlet": "El Financiero",
+                  "url": "https://www.elfinanciero.com.mx/mundo/2026/12/31/cuba-recibe-2027-con-advertencia-a-estados-unidos-ni-las-amenazas-ni-los-peligros-han-terminado/",
+                  "title": "Cuba recibe 2027 con advertencia a Estados Unidos: 'Ni las amenazas ni los peligros han terminado'"
+                }
+              ]
+            },
+            {
+              "title_ko": "우크라 \"새해 휴전 중 민간인 6명 사망\"…양측 5천 건 넘는 위반 공방, 다음 휴전 1월 5일",
+              "title_orig": "Ukraine reports six civilians killed during new year truce with Russia",
+              "summary": "우크라이나는 러시아가 휴전을 5,000번 넘게 어겼다며 드론 공격이 약 4,700건이고 하르키우 지역에서 어린이를 포함해 민간인 6명이 숨졌다고 밝혔다. 러시아 국방부는 우크라이나의 위반이 4,007건이라고 주장했다. 크렘린은 1월 중 협상이 재개될 수 있다고 시사했고, 다음 휴전은 정교회 성탄절을 앞둔 1월 5일에 시작한다.",
+              "published": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia",
+                  "title": "Ukraine reports six civilians killed during new year truce with Russia"
+                }
+              ]
+            },
+            {
+              "title_ko": "대기의 강 폭풍, 캘리포니아에 폭우·돌발홍수·시에라 눈보라…로즈 퍼레이드 사상 첫 연기",
+              "title_orig": "Atmospheric river storms blast California with heavy rain, blizzard conditions",
+              "summary": "12월 말부터 이어진 대기의 강 폭풍으로 남부 캘리포니아 해안에 1월 1일 돌발홍수 최고 단계 경보가 내려졌고, 벤투라 카운티 일부에 강제 대피령이 내렸다. 12월 31일 알타디나에서 약한 토네이도가 추정됐고 몬터레이 카운티에서는 급류에 휩쓸린 노인 여성이 숨진 채 발견됐으며, 시에라네바다에는 12월로는 2014년 이후 처음 눈보라 경보가 발효됐다. 폭풍 탓에 파사데나 로즈 퍼레이드는 138년 역사상 처음으로 연기돼 1월 2일 개최가 추진됐다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "Fox Weather",
+                  "url": "https://www.foxweather.com/weather-news/atmospheric-river-bombards-california-dangerous-flash-flooding-blizzard-conditions",
+                  "title": "Atmospheric river storms blast California with heavy rain, blizzard conditions"
+                },
+                {
+                  "outlet": "AccuWeather",
+                  "url": "https://www.accuweather.com/en/winter-weather/california-faces-blizzards-flooding-and-mudslides-into-2027-with-major-travel-disruptions/1981631",
+                  "title": "California faces blizzards, flooding and mudslides into 2027 with major travel disruptions"
+                },
+                {
+                  "outlet": "CBS News Los Angeles",
+                  "url": "https://www.cbsnews.com/losangeles/news/rose-parade-postponed-2027-new-years-day-southern-california-storm/",
+                  "title": "Rose Parade postponed amid powerful Southern California storm, new date to be confirmed"
+                }
+              ]
+            },
+            {
+              "title_ko": "인도령 카슈미르 눈사태 최소 65명 사망…수십 년 만의 폭설",
+              "title_orig": "At least 65 dead in Indian Kashmir avalanche amid worst snowfall in decades",
+              "summary": "구레즈 계곡의 해발 약 2,400m GG 셰이크 마을이 눈사태에 묻혀 최소 65명이 숨졌고 다수가 실종됐다. 군은 금요일 주민 120명을 구조했지만 악천후로 추가 대피가 중단됐다. 주민들이 한 달 전 눈사태 방지 시설을 요청했다는 점과, 12월 초 인도령 카슈미르 다른 눈사태로 약 25명이 숨진 사실도 보도됐다.",
+              "published": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2027-01-01/indian-avalanche-worst-snowfall-kashmir-65-killed/107550254",
+                  "title": "At least 65 dead in Indian Kashmir avalanche amid worst snowfall in decades"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "economy",
+      "part": "3. 경제",
+      "name": "경제",
+      "dashboard": [
+        {
+          "id": "kr",
+          "name": "한국",
+          "en": "KOREA",
+          "tables": [
+            {
+              "name": "주요 거시경제 지표",
+              "rows": [
+                {
+                  "name": "기준금리",
+                  "value": "3.25%",
+                  "change": "전회 3.00%",
+                  "period": "2026-11-26 금통위 결정",
+                  "source": "한국은행(재경일보 보도)",
+                  "url": "https://news.jkn.co.kr/post/1124524"
+                },
+                {
+                  "name": "소비자물가 상승률(전년동월비)",
+                  "value": "2.9%",
+                  "change": "전월 2.8% (기준연도 2025 개편 후 수정치)",
+                  "period": "2026년 12월",
+                  "source": "국가데이터처(아이뉴스24 보도)",
+                  "url": "https://www.inews24.com/view/9993966"
+                },
+                {
+                  "name": "근원물가(식료품·에너지 제외)",
+                  "value": "3.0%",
+                  "change": "4개월 만에 3%대 복귀",
+                  "period": "2026년 12월",
+                  "source": "국가데이터처(아시아경제 보도)",
+                  "url": "https://view.asiae.co.kr/article/2026123109433622584"
+                },
+                {
+                  "name": "실질 GDP 성장률(전기비, 잠정)",
+                  "value": "1.1%",
+                  "change": "속보치 1.0%",
+                  "period": "2026년 3분기(12/9 잠정)",
+                  "source": "한국은행(파이낸셜뉴스 보도)",
+                  "url": "https://www.fnnews.com/news/202612090754597253"
+                },
+                {
+                  "name": "실업률(계절조정)",
+                  "value": "2.6%",
+                  "change": "전월 대비 +0.1%p",
+                  "period": "2026년 11월",
+                  "source": "국가데이터처",
+                  "url": "https://mods.go.kr/board.es?act=view&bid=210&list_no=448328&mid=a10301030100"
+                },
+                {
+                  "name": "취업자 증감(전년동월비)",
+                  "value": "+9.4만명",
+                  "change": "+0.3%",
+                  "period": "2026년 11월",
+                  "source": "국가데이터처",
+                  "url": "https://mods.go.kr/board.es?act=view&bid=210&list_no=448328&mid=a10301030100"
+                },
+                {
+                  "name": "수출(금액·전년동월비)",
+                  "value": "1,413억달러",
+                  "change": "+103.3% (전월 1,216.4억달러)",
+                  "period": "2026년 12월",
+                  "source": "산업통상부(The Korea Herald 보도)",
+                  "url": "https://www.koreaherald.com/article/10985947"
+                },
+                {
+                  "name": "무역수지",
+                  "value": "+615.8억달러 흑자",
+                  "change": "전월 +486.1억달러",
+                  "period": "2026년 12월",
+                  "source": "산업통상부(아시아경제 보도)",
+                  "url": "https://view.asiae.co.kr/article/2027010109344995705"
+                },
+                {
+                  "name": "경상수지",
+                  "value": "+503.6억달러 흑자",
+                  "change": "전월 614.6억달러",
+                  "period": "2026년 10월",
+                  "source": "한국은행",
+                  "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?menuNo=201264&nttId=11067545"
+                }
+              ]
+            },
+            {
+              "name": "주식시장·환율",
+              "rows": [
+                {
+                  "name": "코스피",
+                  "value": "5,177.80",
+                  "change": "-1.16% (-60.64p)",
+                  "period": "2026-12-30 종가(연말 폐장일, 12/31·1/1 휴장)",
+                  "source": "Korea JoongAng Daily",
+                  "url": "https://www.koreajoongangdaily.com/business/kospi-falls-116-as-chip-export-curbs-and-cuba-strikes-rattle-seoul-stocks/13047626"
+                },
+                {
+                  "name": "코스닥",
+                  "value": "779.11",
+                  "change": "+2.27% (+17.31p)",
+                  "period": "2026-12-30 종가",
+                  "source": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/economy/20261230/kospi-ends-year-on-weak-note-kosdaq-jumps-on-battery-biotech-stocks"
+                },
+                {
+                  "name": "원/달러 환율",
+                  "value": "1,325.9원",
+                  "change": "-7.1원 (전일 1,333.0원)",
+                  "period": "2026-12-31 15:30 종가",
+                  "source": "한국경제TV",
+                  "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612310066"
+                },
+                {
+                  "name": "국고채 3년물 금리",
+                  "value": "3.511%",
+                  "change": "보합",
+                  "period": "2026-12-30 종가",
+                  "source": "베타뉴스(연합인포맥스 표 인용)",
+                  "url": "https://www.betanews.net/article/view/beta202612300120"
+                }
+              ]
+            },
+            {
+              "name": "국내 유가",
+              "rows": [
+                {
+                  "name": "휘발유 전국 평균",
+                  "value": "1,802.84원/L",
+                  "change": "-0.68원",
+                  "period": "2026-12-31 13:00 기준",
+                  "source": "한국석유공사 오피넷(게트뉴스 보도)",
+                  "url": "https://www.getnews.co.kr/news/articleView.html?idxno=892606"
+                },
+                {
+                  "name": "경유 전국 평균",
+                  "value": "1,795.35원/L",
+                  "change": "-0.83원",
+                  "period": "2026-12-31 13:00 기준",
+                  "source": "한국석유공사 오피넷(게트뉴스 보도)",
+                  "url": "https://www.getnews.co.kr/news/articleView.html?idxno=892606"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us",
+          "name": "미국",
+          "en": "UNITED STATES",
+          "tables": [
+            {
+              "name": "주요 거시경제 지표",
+              "rows": [
+                {
+                  "name": "연방기금금리 목표 범위",
+                  "value": "4.00~4.25%",
+                  "change": "+25bp 인상(12대 0)",
+                  "period": "2026-12-09 FOMC 결정",
+                  "source": "연방준비제도",
+                  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+                },
+                {
+                  "name": "소비자물가(CPI, 전년동월비)",
+                  "value": "3.7%",
+                  "change": "전월비 -0.1%",
+                  "period": "2026년 11월",
+                  "source": "미 노동통계국(BLS)",
+                  "url": "https://www.bls.gov/news.release/cpi.htm"
+                },
+                {
+                  "name": "근원 CPI(전년동월비)",
+                  "value": "2.9%",
+                  "change": "10월 전월비 +0.3%",
+                  "period": "2026년 11월",
+                  "source": "미 노동통계국(BLS)",
+                  "url": "https://www.bls.gov/news.release/cpi.htm"
+                },
+                {
+                  "name": "근원 PCE 물가(전년동월비)",
+                  "value": "3.4%",
+                  "change": "10월 전월비 +0.3%",
+                  "period": "2026년 11월",
+                  "source": "미 경제분석국(BEA)",
+                  "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+                },
+                {
+                  "name": "실업률",
+                  "value": "4.0%",
+                  "change": "전월 4.1%",
+                  "period": "2026년 11월",
+                  "source": "미 노동통계국(BLS)",
+                  "url": "https://www.bls.gov/news.release/empsit.htm"
+                },
+                {
+                  "name": "비농업 고용 증감",
+                  "value": "-6천명",
+                  "change": "전월 +14.4만명(수정치)",
+                  "period": "2026년 11월",
+                  "source": "미 노동통계국(BLS)",
+                  "url": "https://www.bls.gov/news.release/empsit.htm"
+                }
+              ]
+            },
+            {
+              "name": "주식시장",
+              "rows": [
+                {
+                  "name": "S&P 500",
+                  "value": "7,265.61",
+                  "change": "-0.90% (-65.83p)",
+                  "period": "2026-12-31 종가",
+                  "source": "파이낸스투데이",
+                  "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=414024"
+                },
+                {
+                  "name": "다우존스",
+                  "value": "49,520.78",
+                  "change": "-0.88% (-441.73p)",
+                  "period": "2026-12-31 종가",
+                  "source": "파이낸스투데이",
+                  "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=414024"
+                },
+                {
+                  "name": "나스닥 종합",
+                  "value": "24,493.17",
+                  "change": "-0.96% (-236.65p)",
+                  "period": "2026-12-31 종가",
+                  "source": "파이낸스투데이",
+                  "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=414024"
+                },
+                {
+                  "name": "VIX",
+                  "value": "17.69",
+                  "change": "+5.17% (+0.87)",
+                  "period": "2026-12-31 종가(전일 16.82)",
+                  "source": "TheStreet",
+                  "url": "https://pro.thestreet.com/stock-market-today/2026-12-31"
+                },
+                {
+                  "name": "미 국채 10년물 금리",
+                  "value": "5.20%",
+                  "change": "+12bp",
+                  "period": "2026-12-31 종가",
+                  "source": "TheStreet",
+                  "url": "https://pro.thestreet.com/stock-market-today/2026-12-31"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "name": "세계",
+          "en": "WORLD",
+          "tables": [
+            {
+              "name": "주요 거시경제 지표",
+              "rows": [
+                {
+                  "name": "유로존 물가(HICP, 전년동월비)",
+                  "value": "3.7%",
+                  "change": "전월 4.0%",
+                  "period": "2026년 11월",
+                  "source": "Eurostat(S Ziņas 보도)",
+                  "url": "https://szinas.com/en/ekonomika/euro-area-inflation-falls-to-3-7-percent-latvia-3-5-percent/"
+                },
+                {
+                  "name": "중국 실질 GDP(전년동기비)",
+                  "value": "4.5%",
+                  "change": "전분기 4.3%",
+                  "period": "2026년 3분기",
+                  "source": "중국 국가통계국(신화통신 보도)",
+                  "url": "https://english.news.cn/20261019/6c02c8b4fcdb48f9b6a043076673c046/c.html"
+                },
+                {
+                  "name": "일본은행 정책금리",
+                  "value": "1.50%",
+                  "change": "전회 1.25%",
+                  "period": "2026-12-18 결정(7대 2)",
+                  "source": "일본은행(Reuters 보도)",
+                  "url": "https://www.thestar.com.my/business/business-news/2026/12/18/bank-of-japan-raises-rates-to-31-year-high-signals-more-hikes"
+                }
+              ]
+            },
+            {
+              "name": "국제 유가·원자재",
+              "rows": [
+                {
+                  "name": "브렌트유(ICE 3월물, 근월물 정산가)",
+                  "value": "$90.33/배럴",
+                  "change": "+7.13% (+6.01)",
+                  "period": "2026-12-31 ICE 정산가",
+                  "source": "ICE(이투데이 보도)",
+                  "url": "https://www.etoday.co.kr/news/view/2667539"
+                },
+                {
+                  "name": "WTI(NYMEX 2월물, 근월물 정산가)",
+                  "value": "$80.87/배럴",
+                  "change": "+5.91% (+4.51)",
+                  "period": "2026-12-31 NYMEX 정산가",
+                  "source": "NYMEX(이투데이 보도)",
+                  "url": "https://www.etoday.co.kr/news/view/2667539"
+                },
+                {
+                  "name": "두바이유(현물)",
+                  "value": "$78.90/배럴",
+                  "change": "-4.52% (-3.74)",
+                  "period": "2026-12-30 마감",
+                  "source": "한국석유공사(에너지신문 보도)",
+                  "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=231051"
+                },
+                {
+                  "name": "금 현물",
+                  "value": "$3,579.68/온스",
+                  "change": "+1.6%",
+                  "period": "2026-12-31 종가",
+                  "source": "Reuters(제민일보 보도)",
+                  "url": "https://www.jemin.com/news/articleView.html?idxno=856697"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "헤드라인",
+          "items": [
+            {
+              "title_ko": "국제유가 급등, WTI 5.91% 상승",
+              "title_orig": "[속보] 국제유가, 급등⋯WTI 5.91%↑",
+              "summary": "12월 31일 뉴욕 시장에서 WTI 2월물이 배럴당 80.87달러로 5.91%, 브렌트유 3월물이 90.33달러로 7.13% 올랐다. 미국이 이란에 대한 추가 군사 행동을 검토한다는 보도가 나오고 연말 거래가 한산해 상승 폭이 커졌다. 다만 미국 원유 재고가 늘고 내년 공급 과잉 전망이 나오는 점은 하방 요인으로 꼽혔다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "figure": "WTI $80.87(+5.91%), 브렌트 $90.33(+7.13%)",
+              "source": "NYMEX·ICE",
+              "links": [
+                {
+                  "outlet": "이투데이",
+                  "url": "https://www.etoday.co.kr/news/view/2667539",
+                  "title": "[속보] 국제유가, 급등⋯WTI 5.91%↑"
+                },
+                {
+                  "outlet": "CNBC",
+                  "url": "https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+                  "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes"
+                }
+              ]
+            },
+            {
+              "title_ko": "12월 소비자물가 2.9% 상승, 연간 2.7%로 3년 만에 최고",
+              "title_orig": "12월 소비자물가 2.9%↑…연간 2.7% 올라 3년 만에 최고(종합)",
+              "summary": "국가데이터처에 따르면 12월 소비자물가는 1년 전보다 2.9% 올라 11월(2.8%)보다 오름폭이 커졌고, 식료품·에너지를 뺀 근원물가는 3.0%로 4개월 만에 3%대로 복귀했다. 잦은 비로 채소·과일 값이 뛰어 농축수산물이 전월보다 3.5% 올랐다. 2026년 연간 상승률은 2.7%로 2023년(3.6%) 이후 가장 높으며, 이번 발표부터 기준연도가 2025년으로 바뀌어 11월 수치가 2.7%에서 2.8%로 수정됐다.",
+              "published": "2026-12-31",
+              "figure": "CPI +2.9%, 근원 +3.0%",
+              "source": "국가데이터처",
+              "links": [
+                {
+                  "outlet": "아이뉴스24",
+                  "url": "https://www.inews24.com/view/9993966",
+                  "title": "기름값·컴퓨터값에 올해 물가 2.7%…근원물가 2%→3%"
+                },
+                {
+                  "outlet": "아시아경제",
+                  "url": "https://view.asiae.co.kr/article/2026123109433622584",
+                  "title": "12월 소비자물가 2.9%↑…연간 2.7% 올라 3년 만에 최고(종합)"
+                }
+              ]
+            },
+            {
+              "title_ko": "국제 금값 연말 3,579달러선 회복, 13년 만에 최대 연간 하락",
+              "title_orig": "국제 금값, 연말 3,579달러선 회복…13년 만에 최대 연간 하락폭",
+              "summary": "12월 31일 금 현물은 온스당 3,579.68달러로 전날보다 1.6% 올랐고 미국 2월물 선물은 3,596.70달러로 1.8% 상승해 연말에 소폭 반등했다. 그러나 2026년 연간으로는 약 17% 떨어져 2013년 이후 가장 큰 낙폭이었고, 1월에 세운 사상 최고가 5,594.82달러보다 약 36% 낮다. 금리 인상 기조와 강달러가 금 약세의 배경으로 지목된다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "figure": "금 현물 $3,579.68(+1.6%)",
+              "source": "Reuters(제민일보 인용)",
+              "links": [
+                {
+                  "outlet": "제민일보",
+                  "url": "https://www.jemin.com/news/articleView.html?idxno=856697",
+                  "title": "국제 금값, 연말 3,579달러선 회복…13년 만에 최대 연간 하락폭"
+                },
+                {
+                  "outlet": "Forbes Middle East",
+                  "url": "https://forbesmiddleeast.com/industry/economy/metals-in-2026-gold-heads-for-worst-year-since-2013-as-silver-loses-two-thirds-of-its-value-from-record-high",
+                  "title": "Gold Posts Worst Year Since 2013 As Silver Ends 65% Below Record High"
+                }
+              ]
+            },
+            {
+              "title_ko": "휘발유 최고가격제 1월 1일 해제, 경유·등유는 동결",
+              "title_orig": "휘발유 최고가격 1월 1일부터 해제…경유·등유는 1713원·1320원 동결",
+              "summary": "산업통상부는 12월 31일 제15차 석유 최고가격을 발표하고 2027년 1월 1일 0시부터 휘발유 최고가격제와 수출 제한을 풀기로 했다. 국제 휘발유 가격이 10월 139달러에서 12월 30일 99달러로 내려 안정됐다는 판단이다. 경유(리터당 1,713원)와 등유(1,320원)는 화물차 운전자와 난방 수요를 고려해 현 수준을 유지하며, 해제 후 2주간 범부처 특별점검이 이뤄진다.",
+              "published": "2026-12-31",
+              "source": "산업통상부",
+              "links": [
+                {
+                  "outlet": "데일리안",
+                  "url": "https://www.dailian.co.kr/news/view/1734459/%ED%9C%98%EB%B0%9C%EC%9C%A0-%EC%B5%9C%EA%B3%A0%EA%B0%80%EA%B2%A9-1%EC%9B%94-1%EC%9D%BC-%ED%95%B4%EC%A0%9C%EA%B2%BD%EC%9C%A0%EB%93%B1-2026",
+                  "title": "휘발유 최고가격 1월 1일부터 해제…경유·등유는 1713원·1320원 동결"
+                }
+              ]
+            },
+            {
+              "title_ko": "트럼프, 정제구리 수입에 15% 관세 부과",
+              "title_orig": "Trump hits refined copper imports with 15% tariff",
+              "summary": "트럼프 대통령이 2027년 1월 1일부터 정제구리 수입에 15% 관세를 물리고, 2028년 1월 1일에는 30%로 올린다고 발표했다. 발표 직후 미국 구리 가격은 장중 최대 19%, 런던·상하이 가격은 최대 9% 뛰었다. 미국 내 제련소를 운영하는 프리포트맥모란과 리오틴토는 수혜가 예상되고, 전기장비·자동차 등 구리를 쓰는 제조업체는 비용 부담이 커질 수 있다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/world/20270101/trump-hits-refined-copper-imports-with-15-tariff",
+                  "title": "Trump hits refined copper imports with 15% tariff"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us",
+                  "title": "Trump announces 15 percent tariff on copper imports to US"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "한국 주식시장",
+          "items": [
+            {
+              "title_ko": "9천피 찍고 5천피로…코스피 올해 22.9% 상승으로 폐장",
+              "title_orig": "9천피 찍고 5천피로…코스피, 올해 22.9% 상승으로 폐장 [마켓인사이트]",
+              "summary": "코스피는 마지막 거래일인 12월 30일 1.16% 내린 5,177.80으로 마감해 연간 22.9% 올랐지만, 6월 22일 종가 기준 고점 9,114.55보다 43.2% 낮다. 코스닥은 당일 2.27% 올라 779.11로 마쳤으나 연간으로는 15.8% 하락했다. 삼성전자(176,100원)와 SK하이닉스(1,124,000원)는 올해 각각 46.9%, 72.7% 올랐다.",
+              "published": "2026-12-30",
+              "figure": "코스피 5,177.80(-1.16%), 코스닥 779.11(+2.27%)",
+              "source": "한국거래소",
+              "links": [
+                {
+                  "outlet": "한국경제TV",
+                  "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300160",
+                  "title": "9천피 찍고 5천피로…코스피, 올해 22.9% 상승으로 폐장 [마켓인사이트]"
+                }
+              ]
+            },
+            {
+              "title_ko": "2026년 코스피 5177.80으로 폐장, 외국인 232조원 순매도 역대 최대",
+              "title_orig": "[KDF 시황] 2026년 코스피 5177.80으로 폐장… 올해 22.9% 상승, 외국인 232조원 순매도 '역대 최대'",
+              "summary": "올해 외국인은 유가증권시장에서 232조 5,597억원을 순매도해 1998년 이후 연간 최대를 기록했고, 개인(88조 1,947억원)과 기관(54조 4,943억원)은 역대 최대 순매수로 받아냈다. 시가총액은 지난해 말 3,477조원에서 4,238조원으로 늘었다. 마지막 거래일에는 전기·전자 업종이 2.31% 내렸고 삼성바이오로직스(+8.45%), 셀트리온(+3.56%), LG에너지솔루션(+3.53%)이 올랐다.",
+              "published": "2026-12-30",
+              "figure": "외국인 순매도 232.6조원",
+              "source": "한국거래소",
+              "links": [
+                {
+                  "outlet": "한국면세뉴스",
+                  "url": "https://www.kdfnews.com/news/articleView.html?idxno=192954",
+                  "title": "[KDF 시황] 2026년 코스피 5177.80으로 폐장… 올해 22.9% 상승, 외국인 232조원 순매도 '역대 최대'"
+                }
+              ]
+            },
+            {
+              "title_ko": "PER 3.5 코스피, 새해 반등 열쇠는 '126조 삼성전자'",
+              "title_orig": "\"작년엔 9000까지 갔는데\"…PER 3.5 코스피, 새해 반등 열쇠는 '126조 삼성전자'",
+              "summary": "대신증권은 코스피의 12개월 선행 PER이 3.52배로 역사적 저점 구간이며 이익과 주가의 괴리가 좁혀지지 않고 있다고 짚었다. 삼성전자 4분기 영업이익 컨센서스는 약 126조원으로 1월 8일께 잠정 실적이 나올 예정이며, 반등의 변수로 꼽힌다. 반면 미국의 대중국 반도체 수출통제 강화법 시행, 중국 공장 장비 반입 허가 갱신, 1월 금리 인상 가능성 같은 위험 요인도 남아 있다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "figure": "코스피 선행 PER 3.52배",
+              "source": "대신증권",
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612311021198269",
+                  "title": "\"작년엔 9000까지 갔는데\"…PER 3.5 코스피, 새해 반등 열쇠는 '126조 삼성전자'"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "미국 주식시장",
+          "items": [
+            {
+              "title_ko": "미 10년물 국채금리, 25년 만의 연말 최고 수준",
+              "title_orig": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
+              "summary": "미국 10년물 국채금리가 2026년 마지막 거래일 5.2% 안팎으로 올라 1999년 이후 가장 높은 연말 수준을 기록했다. 구리 관세, 이란 추가 공격 검토 보도에 따른 유가 급등, 연준의 추가 금리 인상 기대가 금리를 밀어올렸고 연말 거래가 얇아 변동이 더 커졌다. 금리 급등은 주식 밸류에이션에 부담으로 작용했다.",
+              "published": "2026-12-31",
+              "figure": "10년물 약 5.2%",
+              "source": "Bloomberg",
+              "links": [
+                {
+                  "outlet": "Bloomberg",
+                  "url": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+                  "title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak"
+                }
+              ]
+            },
+            {
+              "title_ko": "30년 만에 가장 씁쓸한 폐장일…뉴욕 끝내 못 웃었다",
+              "title_orig": "[속보] 30년 만에 가장 씁쓸한 폐장일…뉴욕, 끝내 못 웃었다",
+              "summary": "12월 31일 뉴욕 3대 지수는 나흘 연속 하락했고, 블룸버그는 1996년 이후 가장 부진한 연말 마지막 거래일이라고 전했다. 이란 긴장, 신규 관세, 국채금리 상승에 더해 AI 투자 지속성에 대한 의구심이 커지면서 필라델피아 반도체지수가 1.60%, 엔비디아가 1.33%, 마이크론이 2.61% 내렸다. 그래도 S&P 500(+6.13%), 나스닥(+5.38%), 다우(+3.03%) 모두 연간으로는 올랐다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "figure": "필라델피아 반도체지수 -1.60%",
+              "source": "Bloomberg 인용",
+              "links": [
+                {
+                  "outlet": "한국경제TV",
+                  "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202701010020",
+                  "title": "[속보] 30년 만에 가장 씁쓸한 폐장일…뉴욕, 끝내 못 웃었다"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "주요 기업",
+          "items": [
+            {
+              "title_ko": "삼성·SK 중국 반도체 공장 미국 장비 허가 31일 만료, 연말 막판 승인 재연될까",
+              "title_orig": "삼성·SK 中 반도체 공장 美 장비 허가 31일 만료…'연말 막판 승인' 재연되나",
+              "summary": "삼성전자 시안 낸드 공장과 SK하이닉스 우시 D램·다롄 낸드 공장의 미국산 장비 반입 연간 허가가 12월 31일 만료되는데, 30일 오전(미국 시간)까지 갱신 승인이 나오지 않았다. 지난해에는 만료 하루 전에 승인됐고, 이미 들여온 장비는 계속 쓸 수 있어 당장의 생산 차질은 없다. 다만 갱신이 길어지면 개별 허가가 필요해지고 공정 전환 투자가 지연될 수 있다.",
+              "published": "2026-12-30",
+              "event_date": "2026-12-31",
+              "source": "미 상무부 산업보안국(BIS)",
+              "links": [
+                {
+                  "outlet": "전자신문",
+                  "url": "https://www.etnews.com/20261230000306",
+                  "title": "삼성·SK 中 반도체 공장 美 장비 허가 31일 만료…'연말 막판 승인' 재연되나"
+                },
+                {
+                  "outlet": "아이뉴스24",
+                  "url": "https://www.inews24.com/view/9994181",
+                  "title": "삼성전자·SK하이닉스, 中 공장 장비 반입 허가 해 넘기나"
+                }
+              ]
+            },
+            {
+              "title_ko": "엔비디아, 삼성전기 AI 반도체 기판 증설에 68억 달러 투자 추진",
+              "title_orig": "Nvidia to invest $6.8 billion in Samsung Electro-Mechanics' AI chip substrate expansion",
+              "summary": "한국경제 영문판 KED Global 보도에 따르면 엔비디아가 삼성전기에 약 9조 원(68억 달러)을 투자할 예정이다. 자금은 세종과 부산의 신규 공장에서 고성능 반도체 패키징 기판 생산능력을 늘리는 데 쓰이며, AI 칩 핵심 부품의 공급을 확보하려는 목적이다. 투자 조건과 일정은 공개되지 않았다.",
+              "published": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "KED Global",
+                  "url": "https://www.kedglobal.com/corporate-investment/newsView/ked202612310010",
+                  "title": "Nvidia to invest $6.8 billion in Samsung Electro-Mechanics' AI chip substrate expansion"
+                }
+              ]
+            },
+            {
+              "title_ko": "팰로앨토 네트웍스 주가 2026년 184% 급등, 인수합병으로 성장",
+              "title_orig": "Palo Alto shares surged 184% in 2026 as Nikesh Arora turned the company into an acquisition machine",
+              "summary": "팰로앨토 네트웍스 주가는 12월 30일 522.92달러로 올해 약 184% 올랐고 시가총액은 약 4,290억 달러로 커졌다. 올해 CyberArk(약 250억 달러)와 Chronosphere(약 33.5억 달러) 인수를 마무리했고, 11월에는 Applied Compute(약 45억 달러) 인수에 합의했으며 12월에도 이스라엘 보안 스타트업 인수를 잇달아 발표했다. 회계 1분기 매출은 39% 늘어난 34.4억 달러다.",
+              "published": "2026-12-31",
+              "figure": "주가 +184%, 시총 약 $429B",
+              "source": "Calcalist",
+              "links": [
+                {
+                  "outlet": "Calcalist",
+                  "url": "https://www.calcalistech.com/ctechnews/article/3wkx66q03",
+                  "title": "Palo Alto shares surged 184% in 2026 as Nikesh Arora turned the company into an acquisition machine"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "tech",
+      "part": "5. 기술과학",
+      "name": "기술과학",
+      "groups": [
+        {
+          "name": "주요 기사",
+          "items": [
+            {
+              "title_ko": "엔비디아의 AI 칩 시장 장악력 약화, 구글 TPU 물량 내년 엔비디아와 비슷해질 전망",
+              "title_orig": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+              "summary": "로이터 보도에 따르면 구글은 TSMC 등 위탁 생산업체에서 만드는 2027년 자사 AI 칩(TPU) 물량이 엔비디아 물량과 비슷한 수준이 될 것으로 보고 있다. 메타가 구글·블랙스톤 합작 벤처 Crux AI의 2027년 TPU 용량 대부분을 임대하기로 했다는 전언도 나왔다. 엔비디아는 여전히 수요가 공급을 웃돈다며 다음 회계연도 매출이 75% 늘어 7,000억 달러를 넘을 것으로 보지만, 일부 유통업체에서는 주문 취소가 늘고 있다. 마이크로소프트가 자체 칩 개발을 이어가고 AI 보조 소프트웨어 덕에 CUDA 의존도가 낮아지는 점도 경쟁 구도 변화 요인으로 꼽혔다.",
+              "published": "2026-12-30",
+              "event_date": "2026-12-29",
+              "links": [
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/world/20261230/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist",
+                  "title": "Nvidia's grip on AI market loosens as Huang's troubles persist"
+                },
+                {
+                  "outlet": "The Next Web",
+                  "url": "https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027",
+                  "title": "Google expects to match Nvidia on AI chip volume in 2027, Reuters reports"
+                }
+              ]
+            },
+            {
+              "title_ko": "폭싯 관리자 콘솔 침해, 마이크로소프트 Entra 앱 비밀키 탈취돼 100개 테넌트에 로그인 시도",
+              "title_orig": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+              "summary": "PDF 소프트웨어 업체 폭싯(Foxit)이 관리자 콘솔의 테넌트 간 권한 검증 결함이 악용돼 고객의 연동 설정과 마이크로소프트 Entra ID 앱 클라이언트 비밀키가 유출됐다고 밝혔다. 보안업체 헌트레스(Huntress)에 따르면 12월 31일 한 IP가 탈취한 비밀키로 16분간 100개 테넌트에서 591회 로그인했다. 최초 무단 활동은 11월 24일로 거슬러 올라가며, 긴급 핫픽스는 이미 빼간 비밀키를 무효화하지 못해 고객이 직접 비밀키를 폐기하고 디렉터리 동기화를 중단한 뒤 로그를 점검해야 한다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "The Hacker News",
+                  "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+                  "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets"
+                }
+              ]
+            },
+            {
+              "title_ko": "미 연방항공청, 항공 교통관리 AI 스타트업 ASI 지분 인수권 확보",
+              "title_orig": "The government squeezes in one more startup stake before 2027",
+              "summary": "미 연방항공청(FAA)이 AI 기반 항공 교통관리 소프트웨어를 만드는 보스턴 스타트업 Air Space Intelligence(ASI)의 최대 10% 지분을 살 수 있는 워런트를 확보했다. 선행 비용은 없고 행사 의무도 없다. ASI는 지난 6월 약 8억 7,500만 달러 규모의 12년짜리 FAA 계약을 따냈고, 10월 기업가치 30억 달러로 3억 2,500만 달러를 유치했다. 이번 건으로 미 정부의 민간기업 지분 보유는 약 30곳으로 늘었다.",
+              "published": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+                  "title": "The government squeezes in one more startup stake before 2027"
+                }
+              ]
+            },
+            {
+              "title_ko": "지열 발전, 2027년 전력망 판도 바꾼다…초고온 암반 시추 경쟁",
+              "title_orig": "Geothermal promises to start reshaping the grid in 2027",
+              "summary": "미국 지열 발전 잠재량은 현재 발전 설비의 20~45배에 이른다는 추정이 나온다. 올해 상장한 퍼보 에너지는 유타 케이프 스테이션에서 첫 발전소를 23개월 만에 완공했고 구글을 핵심 고객으로 두고 있다. 카이사(Quaise)는 밀리미터파 자이로트론 시추로 구글에 오리건 50MW를 공급하기로 했고, 마자마는 이산화탄소를 이용해 371도 이상 암반에 도달했으며, 테라웨이브는 레이저 시추를 2027년 현장 시험에서 검증할 계획이다.",
+              "published": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+                  "title": "Geothermal promises to start reshaping the grid in 2027"
+                }
+              ]
+            },
+            {
+              "title_ko": "2027년 주목할 공학 이정표: 핵융합 SPARC 가동, 라피더스 2나노 양산 등",
+              "title_orig": "Exciting Engineering Milestones to Look for in 2027",
+              "summary": "IEEE 스펙트럼은 2027년에 기대되는 11가지 공학 이정표를 꼽았다. 커먼웰스 퓨전 시스템즈가 SPARC 토카막을 가동해 민간 기업 최초로 순에너지 달성을 노리고, 중국과학원은 EAST에서 첫 자립 점화를 기대한다. 일본 라피더스는 2나노 칩 본격 양산에 들어가고, 국제도량형국 결정에 따라 윤초 폐지가 5월 발효된다. 이 밖에 인도 유인 우주선 가가냔 4호, 해수 우라늄 추출 실증, 남미 해저 케이블 3종 등이 포함됐다.",
+              "published": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "IEEE Spectrum",
+                  "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+                  "title": "Exciting Engineering Milestones to Look for in 2027"
+                }
+              ]
+            },
+            {
+              "title_ko": "2026년 기후 기술·정책 결산: 배출량 0.4% 감소, 데이터센터는 배출 급증",
+              "title_orig": "Here are the climate highs and lows of 2026",
+              "summary": "MIT 테크놀로지 리뷰는 올해 전 세계 온실가스 배출이 약 0.4% 줄 것으로 보면서도 상당 부분이 이란 전쟁발 에너지 충격 탓이라고 짚었다. 전기차·태양광·풍력은 2028년까지 늘어나는 전력 수요에서 나오는 배출의 64~79%를 상쇄할 것으로 추정되고, 17개국에서 90GW 넘는 원전이 건설 중이다. 반면 11월 지구 평균기온이 산업화 이전보다 2도를 넘었고, 2024~2025년 구글·마이크로소프트·메타의 보고 배출량이 각각 18%·25%·45% 늘었다. 데이터센터 수요가 미국 천연가스 발전소 신설 붐을 다시 일으키고 있다는 점도 지적됐다.",
+              "published": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "MIT Technology Review",
+                  "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+                  "title": "Here are the climate highs and lows of 2026"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

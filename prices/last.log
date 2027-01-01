@@ -1,4 +1,4 @@
-2027-01-02T00:55:24+09:00 evening
+2027-01-02T06:10:09+09:00 morning
 FAIL smh yahoo:SMH HTTPError: HTTP Error 429: Too Many Requests
 OK   smh   naver-world:SMH $431.04 2026-12-31 종가
 FAIL dtcr yahoo:DTCR HTTPError: HTTP Error 429: Too Many Requests
@@ -9,17 +9,17 @@ FAIL grid yahoo:GRID RuntimeError: Yahoo 429 반복(이번 실행에서 건너�
 OK   grid  naver-world:GRID $157.80 2026-12-31 종가
 FAIL ura yahoo:URA RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
 FAIL ura naver-world:URA HTTPError: HTTP Error 409: Conflict
-OK   ura   tradingview:URA $29.76 2026-12-31 종가
+OK   ura   tradingview:URA $29.76 2027-01-01 종가
 FAIL copx yahoo:COPX RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
 OK   copx  naver-world:COPX $62.87 2026-12-31 종가
 FAIL remx yahoo:REMX RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
 OK   remx  naver-world:REMX $48.38 2026-12-31 종가
 FAIL fiw yahoo:FIW RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
 FAIL fiw naver-world:FIW HTTPError: HTTP Error 409: Conflict
-OK   fiw   tradingview:FIW $112.06 2026-12-31 종가
+OK   fiw   tradingview:FIW $112.06 2027-01-01 종가
 FAIL moo yahoo:MOO RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
 FAIL moo naver-world:MOO HTTPError: HTTP Error 409: Conflict
-OK   moo   tradingview:MOO $77.39 2026-12-31 종가
+OK   moo   tradingview:MOO $77.39 2027-01-01 종가
 FAIL botz yahoo:BOTZ RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
 OK   botz  naver-world:BOTZ $30.86 2026-12-31 종가
 FAIL shld yahoo:SHLD RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
@@ -30,7 +30,7 @@ FAIL ufo yahoo:UFO RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
 OK   ufo   naver-world:UFO $40.22 2026-12-31 종가
 FAIL xbi yahoo:XBI RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
 FAIL xbi naver-world:XBI HTTPError: HTTP Error 409: Conflict
-OK   xbi   tradingview:XBI $152.01 2026-12-31 종가
+OK   xbi   tradingview:XBI $152.01 2027-01-01 종가
 FAIL boat yahoo:BOAT RuntimeError: Yahoo 429 반복(이번 실행에서 건너뜀)
 OK   boat  naver-world:BOAT $49.58 2026-12-31 종가
--> prices/2027-01-02-evening.json ok=15/15 fresh=15
+-> prices/2027-01-02.json ok=15/15 fresh=15

@@ -1,0 +1,486 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T06:56:21+09:00",
+  "status": "complete",
+  "issues": [
+    {
+      "title": "미국 정제동 관세·국방부 중국산 자석 규제 시행",
+      "event": "미국이 1/1부터 정제동 수입에 15% 관세(2028년 30%)를 부과했고, 국방부의 강화된 중국산 광물·자석 조달 규정도 같은 날 시행됐다.",
+      "companies": [
+        "GLEN",
+        "MP"
+      ],
+      "figures": "정제동 관세 15%→30%(2028.1.1)",
+      "why": "핵심 광물 무역이 관세·조달 규정으로 재편되며 비중국 공급망의 가치가 커진다.",
+      "impact": "단기적으로 구리 가격과 광산주 변동성이 커지고, 중장기로는 미국 내 정련·자석 투자 유인이 커진다(분석).",
+      "watch": "칠레 등 공급국의 면제 요청과 중국의 대응을 확인해야 한다.",
+      "links": [
+        {
+          "outlet": "IBTimes UK",
+          "url": "https://www.ibtimes.co.uk/ftse-100-copper-miners-us-tariff-sixth-gain-1842113"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "url": "https://scmp.com/news/china/military/article/3376715/friendly-fire-pentagons-tougher-china-mineral-rules-risk-disrupting-us-weapons-supply"
+        }
+      ]
+    },
+    {
+      "title": "이란 재공습 검토 보도에 유가·금리 급등",
+      "event": "12/31 미국의 이란 재공습 검토 보도로 유가가 5~7% 급등하고 미 국채금리도 올라 증시가 약세로 마감했다.",
+      "companies": [
+        "XOM",
+        "IONQ",
+        "9104"
+      ],
+      "figures": "",
+      "why": "에너지 공급 불안과 금리 상승이 동시에 나타나 성장주 부담과 해운·에너지 업종의 차별화로 이어진다.",
+      "impact": "단기에는 에너지주 강세와 성장주 조정이, 중장기에는 중동 공급 리스크의 가격 반영이 쟁점이다(분석).",
+      "watch": "이란 주변국 외무장관 회동과 미국의 추가 조치를 확인해야 한다.",
+      "links": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+        },
+        {
+          "outlet": "BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/"
+        }
+      ]
+    },
+    {
+      "title": "미국 수출통제 현대화법 1/1 발효",
+      "event": "미국 수출통제 현대화법이 대통령 서명 없이 1/1 발효되어 중국 등 우려국에 고성능 AI 칩 수출 허가가 금지된다.",
+      "companies": [
+        "NVDA"
+      ],
+      "figures": "",
+      "why": "AI 칩 대중국 수출 규제가 행정 재량에서 법률로 올라가 정책 변동성이 줄고 제약은 고착된다.",
+      "impact": "엔비디아 등 AI 반도체 기업의 중국 매출 구조에 중장기 영향을 준다(분석).",
+      "watch": "세부 시행규칙과 H200급 판매 유지 범위를 확인해야 한다.",
+      "links": [
+        {
+          "outlet": "CBS News",
+          "url": "https://cbsnews.com/news/trump-chip-law-export-controls-modernization-act"
+        }
+      ]
+    },
+    {
+      "title": "구글 Gemini 4 코드 유출 침해 공시",
+      "event": "알파벳이 클라우드 테스트 환경 침해로 Gemini 4 두 모델의 코드가 유출됐다고 공시했다. 고객·학습 데이터 접근 흔적은 없다고 한다.",
+      "companies": [
+        "GOOGL"
+      ],
+      "figures": "",
+      "why": "AI 모델 자산의 보안 리스크가 기업 경쟁력 문제로 부각된다.",
+      "impact": "모델 보안 투자와 규제 논의가 늘어날 수 있다(분석).",
+      "watch": "유출 범위와 후속 조사 결과를 확인해야 한다.",
+      "links": [
+        {
+          "outlet": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+        }
+      ]
+    },
+    {
+      "title": "릴리 비만약 자가부담 가격 경쟁",
+      "event": "릴리가 1/1~3/31 젠바운드 신규 자가부담 환자에게 첫 2회 충전 100달러 할인을 시작했다.",
+      "companies": [
+        "LLY"
+      ],
+      "figures": "",
+      "why": "비만약 시장이 보험 중심에서 자가부담 가격 경쟁으로 넓어지고 있다.",
+      "impact": "판매량은 늘 수 있으나 제품당 단가 압력이 커질 수 있다(분석).",
+      "watch": "경쟁사 가격 대응과 1분기 처방 추이를 확인해야 한다.",
+      "links": [
+        {
+          "outlet": "Eli Lilly 투자자 사이트(회사 발표)",
+          "url": "https://investor.lilly.com/news-releases/news-release-details/new-year-lilly-introduces-new-zepbound-tirzepatide-savings-offer"
+        }
+      ]
+    }
+  ],
+  "linkage": [
+    {
+      "title": "탈중국 공급망 규제의 동시 확산",
+      "chain": "수출통제 법제화 → 중국산 자석·광물 조달 제한 → 구리 관세 → 비중국 광물·정련 투자 유인",
+      "analysis": "AI 칩, 희토류 자석, 구리 모두 미국이 같은 시점에 공급망 규제를 시행했다. 다만 이것이 조율된 정책인지는 자료로 확인되지 않았고, 상관을 인과로 볼 수는 없다.",
+      "korea": "삼성전자·SK하이닉스는 중국 공장·고객 관련 규제 변화를 점검할 필요가 있다(분석)."
+    },
+    {
+      "title": "중동 긴장과 금리가 만든 자산 차별화",
+      "chain": "이란 재공습 검토 → 유가 급등 → 금리 상승 → 성장주 조정·에너지주 상대 강세",
+      "analysis": "12/31 유가와 국채금리가 함께 오르며 증시가 약세였고 아이온큐 같은 고변동 성장주의 낙폭이 컸다. 일부 요인은 지수 편입 전 차익실현일 수 있어 원인을 단정하기 어렵다."
+    }
+  ],
+  "schedule": [
+    {
+      "date": "2027-01-04",
+      "time": "23:30 KST",
+      "kind": "정책·규제",
+      "text": "아이온큐 S&P 미드캡400 편입 발효 예정(보도 기준)"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "시간 미정",
+      "kind": "국제정치경제",
+      "text": "이란 주변국 외무장관들의 테헤란 회동 예정(보도 기준)"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "12:00 KST",
+      "kind": "제품·기술",
+      "text": "CES 2027 미디어데이, 삼성전자 'The First Look' 행사"
+    },
+    {
+      "date": "2027-01-06",
+      "time": "00:00 KST",
+      "kind": "경제지표",
+      "text": "미국 12월 ISM 제조업 PMI·JOLTS 구인건수 발표"
+    },
+    {
+      "date": "2027-01-06",
+      "time": "03:00 KST",
+      "kind": "제품·기술",
+      "text": "CES에서 AMD 키노트 기자회견"
+    },
+    {
+      "date": "2027-01-06",
+      "time": "19:00 KST",
+      "kind": "경제지표",
+      "text": "유로존 12월 flash 인플레이션 발표"
+    },
+    {
+      "date": "2027-01-06",
+      "time": "22:15 KST",
+      "kind": "경제지표",
+      "text": "미국 12월 ADP 민간고용 발표"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "00:00 KST",
+      "kind": "경제지표",
+      "text": "미국 12월 ISM 서비스업 PMI 발표"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "22:30 KST",
+      "kind": "경제지표",
+      "text": "미국 12월 비농업 고용·실업률 발표(다음 FOMC 1/27 전 핵심 지표)"
+    }
+  ],
+  "candidates": [],
+  "sectors": {
+    "01": "알파벳이 Gemini 4 모델 코드 유출 침해를 공시해 AI 모델 보안 리스크가 부각됐다.",
+    "02": "미국 수출통제 현대화법이 1/1 서명 없이 발효 예정이라 엔비디아 등 AI 칩 기업의 대중국 수출 규제가 법제화된다.",
+    "06": "BYD의 2026년 판매가 정체했고 해외 판매가 내수 부진을 메웠다.",
+    "09": "12/31 이란 재공습 검토 보도로 유가가 5~7% 급등해 연말 원유 시장 불안이 커졌다.",
+    "10": "미국의 정제동 관세(1/1 발효)로 구리와 광산주가 급등했고, 국방부의 중국산 자석 조달 규제도 1/1 시행됐다.",
+    "11": "디어가 콜로라도 수리권 합의로 농기계 수리 규제 부담이 부각됐다.",
+    "13": "미국·쿠바 긴장이 운임 기대로 이어져 일본 해운주가 강세를 보였다.",
+    "14": "릴리가 젠바운드 자가부담 할인을 1~3월 한시로 시행하며 비만약 가격 경쟁이 이어진다.",
+    "15": "12/31 미 10년물 금리와 유가가 급등하며 증시가 약세로 마감했다.",
+    "16": "아이온큐는 1/4 S&P 미드캡400 편입을 앞두고 올랐다가 12/31 위험회피 장세에서 조정받았다."
+  },
+  "notes": {
+    "AMZN": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "MSFT": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "GOOGL": {
+      "mark": "●",
+      "text": "클라우드 테스트 환경 침해로 Gemini 4 두 모델의 코드가 유출됐다고 회사가 공시했다. 고객·학습 데이터 접근 흔적은 없다고 한다.",
+      "links": [
+        {
+          "outlet": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+        }
+      ]
+    },
+    "META": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "AAPL": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "0700": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "9988": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "SNPS": {
+      "mark": "－",
+      "text": "자료 미확인"
+    },
+    "NVDA": {
+      "mark": "●",
+      "text": "미국 수출통제 현대화법이 대통령 서명 없이 1/1 발효 예정으로, 중국 등 우려국에 고성능 AI 칩 수출 허가가 금지된다(H200급 판매는 유지).",
+      "links": [
+        {
+          "outlet": "CBS News",
+          "url": "https://cbsnews.com/news/trump-chip-law-export-controls-modernization-act"
+        }
+      ]
+    },
+    "AMD": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "AVGO": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "4063": {
+      "mark": "－",
+      "text": "자료 미확인"
+    },
+    "ASML": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "AMAT": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "LRCX": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "KLAC": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "TSM": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "0981": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "MU": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "6857": {
+      "mark": "－",
+      "text": "자료 미확인"
+    },
+    "EQIX": {
+      "mark": "－",
+      "text": "자료 미확인"
+    },
+    "DLR": {
+      "mark": "－",
+      "text": "자료 미확인"
+    },
+    "VRT": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "GEV": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "ETN": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "PWR": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "6861": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "6273": {
+      "mark": "－",
+      "text": "자료 미확인"
+    },
+    "300124": {
+      "mark": "－",
+      "text": "자료 미확인"
+    },
+    "6954": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "300750": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "1211": {
+      "mark": "●",
+      "text": "2026년 연간 판매 460만 5,774대로 전년 대비 0.07% 증가에 그쳤고, 해외 판매는 185만 대로 76.5% 늘었다. 12월은 48만 3,860대(+15.1%).",
+      "links": [
+        {
+          "outlet": "CnEVPost",
+          "url": "https://cnevpost.com/2027/01/01/byd-sales-dec-2026"
+        }
+      ]
+    },
+    "TSLA": {
+      "mark": "－",
+      "text": "자료 미확인"
+    },
+    "SPCX": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "RKLB": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "PL": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "BA": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "GE": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "PLTR": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "PANW": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "XOM": {
+      "mark": "●",
+      "text": "12/31 미국의 이란 재공습 검토 보도로 국제유가가 5~7% 급등했다. 분석: 중동 공급 불안이 커지면 상류 부문 비중이 큰 엑슨모빌의 실적 민감도가 높아진다.",
+      "links": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+        },
+        {
+          "outlet": "BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/"
+        }
+      ]
+    },
+    "SHEL": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "CCJ": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "GLEN": {
+      "mark": "●",
+      "text": "미국이 1/1부터 정제동 수입에 15% 관세(2028년 30%로 인상)를 부과하기로 해 구리 가격과 광산주가 급등했다. 구리 대형 생산사의 무역 구도에 중요한 변화다.",
+      "cause": "미국의 정제동 수입 관세 발표로 구리 가격과 유럽 광산주가 동반 상승(기사 기준). 분석: 구리 가격 상승 기대가 반영된 것으로 보인다.",
+      "links": [
+        {
+          "outlet": "IBTimes UK",
+          "url": "https://www.ibtimes.co.uk/ftse-100-copper-miners-us-tariff-sixth-gain-1842113"
+        }
+      ]
+    },
+    "MP": {
+      "mark": "●",
+      "text": "1/1부터 미 국방부의 강화된 중국산 광물·자석 조달 규정이 시행됐다. 분석: 중국 외 희토류·자석 공급망의 전략적 가치가 커지는 흐름이다.",
+      "links": [
+        {
+          "outlet": "South China Morning Post",
+          "url": "https://scmp.com/news/china/military/article/3376715/friendly-fire-pentagons-tougher-china-mineral-rules-risk-disrupting-us-weapons-supply"
+        }
+      ]
+    },
+    "DE": {
+      "mark": "●",
+      "text": "콜로라도 주 검찰이 수리권 법 위반 혐의 합의를 발표했다. 디어는 80만 달러를 내고 10년간 독립 수리업체와 농가에 수리 자원을 제공하기로 했으며 혐의는 부인했다.",
+      "links": [
+        {
+          "outlet": "Denver Gazette",
+          "url": "https://www.denvergazette.com/2026/12/31/john-deere-to-pay-800k-in-colorado-right-to-repair-settlement/"
+        }
+      ]
+    },
+    "ADM": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "XYL": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "9104": {
+      "mark": "●",
+      "text": "미국의 쿠바 군사시설 공격으로 지정학 위험이 커지며 운임 시황 상승 기대가 생겨 해운주가 강세를 보였다.",
+      "cause": "미국의 쿠바 공격에 따른 지정학 위험 확대와 운임 시황 기대(보도 기준).",
+      "links": [
+        {
+          "outlet": "みんかぶ",
+          "url": "https://s.minkabu.jp/news/4694456"
+        }
+      ]
+    },
+    "LLY": {
+      "mark": "●",
+      "text": "릴리가 1/1~3/31 젠바운드 신규 자가부담 환자에게 첫 2회 충전 100달러 할인을 시작했다. 비만약 자가부담 가격 경쟁이 2027년에도 이어지는 모습이다.",
+      "links": [
+        {
+          "outlet": "Eli Lilly 투자자 사이트(회사 발표)",
+          "url": "https://investor.lilly.com/news-releases/news-release-details/new-year-lilly-introduces-new-zepbound-tirzepatide-savings-offer"
+        }
+      ]
+    },
+    "VRTX": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "TMO": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "ISRG": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "JPM": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "V": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "CME": {
+      "mark": "○",
+      "text": "특이사항 없음"
+    },
+    "IONQ": {
+      "mark": "●",
+      "text": "12/31 유가·국채금리 급등으로 미국 증시가 약세를 보이는 가운데 아이온큐가 약 4% 하락했다. 1/4 S&P 미드캡400 편입을 앞두고 한 달간 오른 뒤의 조정 성격이 있다는 보도다.",
+      "cause": "회사 고유 공시는 확인되지 않음. 시장 전반의 위험회피와 급등 후 차익실현이 거론되나 기사도 확정 원인은 제시하지 않음. 거래량 급증 원인은 미확인.",
+      "links": [
+        {
+          "outlet": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/31/ionq-is-down-4-today-but-up-24-in-a-month-ahead-of-its-sp-midcap-index-addition-what-will-it-take-to-get-ionq-stock-back-to-40/"
+        },
+        {
+          "outlet": "BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/"
+        }
+      ]
+    }
+  }
+}

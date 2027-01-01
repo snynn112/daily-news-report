@@ -1,0 +1,369 @@
+{
+  "date": "2027-01-01",
+  "edition": "evening",
+  "part": 3,
+  "generatedAt": "2027-01-01T15:33:56+09:00",
+  "sections": [
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "중국 반도체 업체, 핵심 장비 외국 의존 심각…미국 수출통제 강화 앞두고 부각",
+              "title_orig": "China reliant on foreign chipmaking gear as US curbs loom, records show",
+              "summary": "로이터가 중국 기업 내부 문서 50여 건을 검토한 결과, 중국 반도체 업체들이 노광·코팅 같은 핵심 공정 장비와 기술 인력을 외국에 크게 기대고 있는 것으로 나타났다. 2012년부터 2026년 초까지 ASML 액침 노광장비 약 343대를 들여온 것으로 추정되고, 도쿄일렉트론은 지난 11월 상하이 업체로부터 코팅·현상 장비 5대를 수주했다. 1월 1일 발효가 예상되는 미국 수출통제현대화법에는 중국에 이미 들어간 장비의 재판매·정비까지 겨냥한 조항(MATCH 법)이 들어 있다.",
+              "published": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "Taipei Times",
+                  "url": "https://www.taipeitimes.com/News/biz/archives/2027/01/01/2003870412",
+                  "title": "China reliant on foreign chipmaking gear as US curbs loom, records show"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "트럼프, 쿠바 정권 연계 개인·단체에 '공산주의통제법' 적용 검토 지시",
+              "title_orig": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+              "summary": "트럼프 대통령이 1954년 공산주의통제법을 '쿠바 공산 정권과 관련된 개인·단체'에 적용할 수 있는지 검토하라는 각서를 법무장관 등 안보 당국자들에게 보냈고, 백악관이 목요일 이를 공개했다. 구체적인 대상은 적시되지 않았으며, 트럼프는 '극단주의·선동 조직'이 쿠바 정부와 공모하는 것을 막으려는 조치라고 설명했다. 이 법은 거의 집행된 적이 없고 표현·결사의 자유 논란을 불러온 법이며, 이번 각서는 아바나 항구 시설 공습 직후 나왔다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba",
+                  "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba"
+                }
+              ]
+            },
+            {
+              "title_ko": "트럼프 \"이란 공습, 당장 임박하지 않았다\"…군사 옵션은 유지",
+              "title_orig": "Trump signals no imminent Iran strikes as Tehran says it is 'ready for war'",
+              "summary": "아침 이후 트럼프 대통령이 이란에 대한 새 공습이 당장 임박하지 않았다고 밝혀, 전날 보도된 재공습 검토에서 한발 물러선 모습이다. 다만 이란이 '말썽을 부리고 있다'며 군사 옵션은 열어 뒀고, 마러라고에서 안보 관계자들과 대응책을 논의한 데 이어 카타르 국왕(에미르)과 통화해 긴장 완화를 논의했다. 이란 아라그치 외무장관은 전쟁에 어느 때보다 준비돼 있다고 맞받았고, 크리스 머피 상원의원은 공격 재개가 불법적이고 무모하다고 비판했다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+                  "title": "Trump signals no imminent Iran strikes as Tehran says it is 'ready for war'"
+                },
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog-january-1-2027/",
+                  "title": "Trump says 'nothing imminent' planned against Iran, even though it's 'misbehaving'"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "로즈 퍼레이드 1월 2일 토요일 개최 확정…남가주 폭풍, 카마리요 산사태로 대피령",
+              "title_orig": "Live weather updates: Tornado touches down in Altadena, NWS confirms, as storm continues to drench Southern California",
+              "summary": "아침 보도 이후 토너먼트 오브 로지스가 폭풍으로 연기된 로즈 퍼레이드를 1월 2일 토요일 오전에 열기로 확정했고, 로즈볼 경기는 예정대로 1월 1일 오후 5시에 치러진다. 같은 폭풍으로 벤투라카운티 카마리요 하이츠에서 산사태가 발생해 주택 14채에 대피령이 내려졌고, 로스앤젤레스강 수위가 높아져 소방 수난구조대가 헬기로 대기했다. 로스앤젤레스에서는 웨이모 운행도 중단됐다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "ABC7 Los Angeles",
+                  "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/",
+                  "title": "Live weather updates: Tornado touches down in Altadena, NWS confirms, as storm continues to drench Southern California"
+                },
+                {
+                  "outlet": "ABC7 Los Angeles",
+                  "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/entry/20216355/",
+                  "title": "Mudslide prompts evacuation orders for 14 Camarillo homes as storms batter SoCal"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "latam",
+      "part": "2. 권역별 뉴스",
+      "name": "5) 중남미",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "칠레 카스트 대통령, 올해 마지막 대국민 연설서 \"2027년은 성장과 고용의 해\"",
+              "title_orig": "Presidente Kast en su última cadena nacional de 2026: \"El 2027 será el año del crecimiento y empleo\"",
+              "summary": "카스트 대통령이 12월 31일 밤 올해 마지막 대국민 연설에서 취임 9개월을 돌아보며 2027년을 '성장과 고용의 해'로 삼겠다고 밝혔다. 정부는 잠정 집계로 살인 사건이 4년 만에 1,000건 아래로 내려갔고 북부 국경의 불법 입국이 약 85% 줄었다고 주장했으며, 1월 1일부터 시행되는 경제 조치도 예고했다. 올해 화재·폭풍·수도권 홍수 등 재난도 언급했다.",
+              "published": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "BioBioChile",
+                  "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/31/presidente-kast-en-su-ultima-cadena-nacional-de-2026-el-2027-sera-el-ano-del-crecimiento-y-empleo.shtml",
+                  "title": "Presidente Kast en su última cadena nacional de 2026: \"El 2027 será el año del crecimiento y empleo\""
+                }
+              ]
+            },
+            {
+              "title_ko": "밀레이 신년 메시지 \"2027년엔 물가 더 안정, 임금·연금 회복\"",
+              "title_orig": "En su saludo de fin de año, Milei prometió menos inflación y recuperación de salarios y jubilaciones",
+              "summary": "밀레이 아르헨티나 대통령이 12월 31일 밤 X에 올린 신년 메시지에서 2027년은 2026년보다 나을 것이라며 물가가 다시 내려가고 임금·연금의 구매력이 회복될 것이라고 약속했다. RIGI 투자와 인프라 민간 위탁을 통해 지역 개발이 시작되고 소비도 늘 것이라고 했으며, 안정화의 혜택이 아직 모든 가구에 닿지 않았다는 점도 인정했다. 10월 선거에서 방향이 재신임되면 2028년은 '역사적'일 수 있다고 말했다.",
+              "published": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/politica/2027/01/01/en-su-saludo-de-fin-de-ano-milei-prometio-menos-inflacion-y-recuperacion-de-salarios-y-jubilaciones-lo-mas-dificil-ya-lo-hicimos-juntos/",
+                  "title": "En su saludo de fin de año, Milei prometió menos inflación y recuperación de salarios y jubilaciones: \"Lo más difícil ya lo hicimos juntos\""
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "트럼프 구리 관세 발표에 멕시코 광산주 급등…그루포 멕시코 5%↑",
+              "title_orig": "Anuncio de Trump sobre aranceles al cobre impulsa acciones de mineras mexicanas",
+              "summary": "아침 이후 트럼프 대통령의 정제 구리 관세(15%, 2028년 30%) 발표에 시장이 반응해, 그루포 멕시코 주가가 5.15% 올라 221페소로 멕시코 증시 상승률 1위를 기록했다(장중 최대 7.9%). 미국 상장 자회사 서던코퍼도 강세를 보였고 런던 구리 가격은 1.9% 올라 톤당 1만2,238달러가 됐다. 관세는 구리 정광과 스크랩은 제외하고 음극동·와이어바·황동 등 합금에 적용된다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://infobae.com/mexico/2027/01/01/anuncio-de-trump-sobre-aranceles-al-cobre-impulsa-acciones-de-mineras-mexicanas",
+                  "title": "Anuncio de Trump sobre aranceles al cobre impulsa acciones de mineras mexicanas"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "middle-east",
+      "part": "2. 권역별 뉴스",
+      "name": "6) 중동",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "이란, 미국과 협상 재개 위한 지역 회의 주최…5개국 외무장관 일요일 테헤란 방문 전망",
+              "title_orig": "Iran to host regional summit in bid to resume US war talks; Qatar, Turkey, Saudi Arabia, Egypt and Pakistan expected",
+              "summary": "이란 외무부 대변인 바가이는 미국과의 협상 재개를 모색하는 지역 회의를 며칠 안에 테헤란에서 열겠다고 밝혔다. 악시오스는 카타르·튀르키예·사우디·이집트·파키스탄 외무장관이 일요일 테헤란을 찾을 것이라고 전했다. 바가이는 전쟁은 해법이 아니지만 이란이 남의 요구에 끌려다니지는 않겠다고 강조했다.",
+              "published": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "The Tribune",
+                  "url": "https://www.tribuneindia.com/news/baghaei/iran-to-host-regional-summit-in-bid-to-resume-us-war-talks-qatar-turkey-saudi-arabia-egypt-and-pakistan-expected",
+                  "title": "Iran to host regional summit in bid to resume US war talks; Qatar, Turkey, Saudi Arabia, Egypt and Pakistan expected"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+                  "title": "Trump signals no imminent Iran strikes as Tehran says it is 'ready for war'"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘 국방장관 \"평화위원회, 4월 중순까지 하마스 무장해제해야\"",
+              "title_orig": "Israel gives Board of Peace until April to disarm Hamas in Gaza",
+              "summary": "이스라엘의 새 국방장관 리베르만이 평화위원회가 4월 중순까지 가자지구 하마스를 무장해제해야 하며, 시한이 지나면 이스라엘이 '행동의 자유'를 갖게 된다고 밝혔다. 이스라엘 언론은 에이젠코트 총리가 위원회와의 논의에서 4월 15일을 시한으로 정했다고 보도했으나 위원회는 공개 시한을 내놓지 않았다. 리베르만은 4월 16일에 침공하겠다고 말하지는 않았다.",
+              "published": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "Free Malaysia Today",
+                  "url": "https://www.freemalaysiatoday.com/category/highlight/2027/01/01/israel-gives-board-of-peace-until-april-to-disarm-hamas-in-gaza",
+                  "title": "Israel gives Board of Peace until April to disarm Hamas in Gaza"
+                }
+              ]
+            },
+            {
+              "title_ko": "사우디 주도 연합군, 후티 순항미사일·드론·폭발물 보트 요격…오만 앞바다 유조선 폭발",
+              "title_orig": "US-Iran Tensions Escalate: 7 Key Updates UAE Residents Must Know (Jan. 1, 2027)",
+              "summary": "아침 이후 사우디 주도 연합군이 1월 1일 새벽 후티의 순항미사일 1발과 드론 2대, 폭발물을 실은 보트를 요격했다고 밝혔다. 영국 UKMTO는 12월 31일 오만 소하르 북방 약 9해리에서 유조선 폭발을 경보했고 인명 피해는 없었으며, 이란 군은 호르무즈 인근에서 선박 13척이 기뢰에 부딪혔다고 주장했으나 로이터가 검증하지 못한 주장이다. 연합군은 홍해에서 떠다니는 기뢰 26개를 제거했다고 밝혔다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/world/mena/us-iran-war-7-things-uae-residents-need-to-know-today-jan-1-2027-1.500802207",
+                  "title": "US-Iran Tensions Escalate: 7 Key Updates UAE Residents Must Know (Jan. 1, 2027)"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "이란 남부서 폭발음 보도…백악관 \"미국 공습 없다\"",
+              "title_orig": "US denies carrying out strikes in Iran amid reported explosions in country's south",
+              "summary": "이란 남부에서 폭발이 있었다는 보도가 나오자 미국 당국자는 '가짜 뉴스이며 미국의 공습은 없었다'고 부인했다. 이 관계자는 다른 나라 군대의 이란 공습 역시 파악하지 못했다고 밝혔다. 같은 시각 트럼프 대통령은 이란에 대한 공격이 당장 임박하지 않았다고 말한 상태였다.",
+              "published": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog_entry/us-denies-carrying-out-strikes-in-iran-amid-reported-explosions-in-countrys-south/",
+                  "title": "US denies carrying out strikes in Iran amid reported explosions in country's south"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘 신년 행사 중 116명 부상…교통사고 94명·폭력 22명",
+              "title_orig": "116 people hurt in Israel amid New Year's celebrations, says Magen David Adom",
+              "summary": "이스라엘 응급구조 기관 마겐 다비드 아돔에 따르면 신년 전야 행사 중 전국에서 116명이 다쳤다. 교통사고 부상자가 94명(중상 2명)이고 이 가운데 오토바이 사고로 남성 1명이 숨졌으며, 폭력 사건 부상자는 22명으로 대부분 경상이다. 알코올 과다 섭취로 치료받은 청소년·청년도 약 105명이었다.",
+              "published": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog_entry/116-people-hurt-in-israel-amid-new-years-celebrations-says-magen-david-adom",
+                  "title": "116 people hurt in Israel amid New Year's celebrations, says Magen David Adom"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "africa",
+      "part": "2. 권역별 뉴스",
+      "name": "7) 아프리카",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "티누부 신년 메시지 \"1월 16일 대선 자유·공정하게\"…표 매수·폭력 경고, 세금 감면 예고",
+              "title_orig": "Tinubu Promises Free, Fair, Credible, Peaceful Elections",
+              "summary": "티누부 나이지리아 대통령이 신년 메시지에서 1월 16일 대통령·국회의원 선거와 2월 6일 주지사·주의회 선거를 자유롭고 공정하게 치르겠다고 약속하고, 유권자에게 표를 팔지 말고 폭력을 멀리하라고 당부했다. 경제가 '고비를 넘겼다'고 주장하며 면세 소득 한도를 80만 나이라에서 120만 나이라로 올리고 상장사 법인세를 30%에서 25%로 낮추겠다고 했고, 법 체계가 갖춰지면 주(州) 경찰도 도입하겠다고 밝혔다.",
+              "published": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "ThisDay",
+                  "url": "https://www.thisdaylive.com/2027/01/01/tinubu-promises-free-fair-credible-peaceful-elections/",
+                  "title": "Tinubu Promises Free, Fair, Credible, Peaceful Elections"
+                },
+                {
+                  "outlet": "Leadership",
+                  "url": "https://leadership.ng/dont-sell-your-votes-shun-violence-tinubu-tells-nigerians-in-new-year-message/",
+                  "title": "Don’t Sell Your Votes, Shun Violence, Tinubu Tells Nigerians In New Year Message"
+                }
+              ]
+            },
+            {
+              "title_ko": "루토 신년 메시지 \"선거 지면 권력 이양\"…2027년 8월 총선 앞두고 평화·공정 강조",
+              "title_orig": "Bold vision, renewed determination: Ruto’s message to Kenyans as 2027 begins",
+              "summary": "루토 케냐 대통령이 12월 31일 카카메가 주 관저에서 신년 메시지를 내고 2027년 총선을 평화롭고 공정하게 치러야 하며 선거관리위원회(IEBC)가 정치적 간섭 없이 운영돼야 한다고 말했다. 대선에서 패하면 권력을 넘길 준비가 돼 있다고 밝혔고, 성과로는 저렴주택 사업 계약 1조 2,000억 실링 체결과 금리 하락·외환보유액 증가를 꼽았다. 총선은 2027년 8월로 예상된다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "K24 Digital",
+                  "url": "https://k24.digital/entertainment/celebrity/bold-vision-renewed-determination-rutos-message-to-kenyans-as-2027-begins",
+                  "title": "Bold vision, renewed determination: Ruto’s message to Kenyans as 2027 begins"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

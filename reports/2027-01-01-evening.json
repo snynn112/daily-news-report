@@ -1,0 +1,1131 @@
+{
+  "date": "2027-01-01",
+  "edition": "evening",
+  "title": "2027. 01. 01. Daily News Report · Evening",
+  "since": "2027-01-01T06:11:27+09:00",
+  "generatedAt": "2027-01-01T16:55:03+09:00",
+  "status": "complete",
+  "counts": {
+    "items": 43,
+    "emptyGroups": 18
+  },
+  "notes": [],
+  "sections": [
+    {
+      "id": "headline",
+      "part": "1. 헤드라인",
+      "name": "헤드라인",
+      "groups": [
+        {
+          "name": "오늘의 헤드라인",
+          "items": [
+            {
+              "title_ko": "트럼프 \"이란 공습, 당장 임박하지 않았다\"…군사 옵션은 유지",
+              "title_orig": "Trump signals no imminent Iran strikes as Tehran says it is 'ready for war'",
+              "summary": "아침 이후 트럼프 대통령이 이란에 대한 새 공습이 당장 임박하지 않았다고 밝혀, 전날 보도된 재공습 검토에서 한발 물러선 모습이다. 다만 이란이 '말썽을 부리고 있다'며 군사 옵션은 열어 뒀고, 마러라고에서 안보 관계자들과 대응책을 논의한 데 이어 카타르 국왕(에미르)과 통화해 긴장 완화를 논의했다. 이란 아라그치 외무장관은 전쟁에 어느 때보다 준비돼 있다고 맞받았고, 크리스 머피 상원의원은 공격 재개가 불법적이고 무모하다고 비판했다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+                  "title": "Trump signals no imminent Iran strikes as Tehran says it is 'ready for war'"
+                },
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog-january-1-2027/",
+                  "title": "Trump says 'nothing imminent' planned against Iran, even though it's 'misbehaving'"
+                }
+              ]
+            },
+            {
+              "title_ko": "러·우 새해 휴전 위반 집계 공방…우크라 3,940건 vs 러 420건, 1/7 포로 500명 교환 잠정 합의",
+              "title_orig": "Russia, Ukraine trade accusations of breaking new year truce as 700 POWs exchanged",
+              "summary": "아침 이후 양측이 위반 집계를 내놨다. 우크라이나 총참모부는 러시아의 위반이 3,940건(대부분 드론)이고 휴전 발효 뒤 3명이 숨졌다고 했고, 러시아 국방부는 우크라이나의 위반이 420건이라고 주장했다. 12/31 미국·UAE 중재로 양측이 350명씩 700명을 교환했으며 1/7 약 500명 규모의 추가 교환이 잠정 합의됐고, 새해 휴전은 1/2까지, 정교회 성탄 휴전은 1/6~8로 예정돼 있다. AFP 보도에 따르면 러시아는 르고프 공격 사망자가 21명이라고 밝혔고 크렘린 보좌관 우샤코프는 미국 중재 협상이 1월 중 열릴 수 있다고 말했다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294",
+                  "title": "Russia, Ukraine trade accusations of breaking new year truce as 700 POWs exchanged"
+                },
+                {
+                  "outlet": "Taipei Times",
+                  "url": "https://www.taipeitimes.com/News/front/archives/2027/01/01/2003870428",
+                  "title": "New Year's truce between Russia and Ukraine holds"
+                }
+              ]
+            },
+            {
+              "title_ko": "트럼프, 쿠바 정권 연계 개인·단체에 '공산주의통제법' 적용 검토 지시",
+              "title_orig": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+              "summary": "트럼프 대통령이 1954년 공산주의통제법을 '쿠바 공산 정권과 관련된 개인·단체'에 적용할 수 있는지 검토하라는 각서를 법무장관 등 안보 당국자들에게 보냈고, 백악관이 목요일 이를 공개했다. 구체적인 대상은 적시되지 않았으며, 트럼프는 '극단주의·선동 조직'이 쿠바 정부와 공모하는 것을 막으려는 조치라고 설명했다. 이 법은 거의 집행된 적이 없고 표현·결사의 자유 논란을 불러온 법이며, 이번 각서는 아바나 항구 시설 공습 직후 나왔다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba",
+                  "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba"
+                }
+              ]
+            },
+            {
+              "title_ko": "한국 12월 수출 1,413억 달러 역대 최대…연간 수출 처음 1조 달러 돌파",
+              "title_orig": "Korea's monthly exports hit $141.3 bil. in Dec. on record chip sales",
+              "summary": "2026년 12월 수출이 1,413억 달러로 역대 최대를 기록했고 전년 같은 달보다 103.3% 늘었다. 반도체 수출이 744.5억 달러로 258% 급증했고, 수입은 약 797억 달러, 무역수지는 약 616억 달러 흑자였다. 연간으로는 수출이 약 1조 1,930억 달러(+68%)로 처음 1조 달러를 넘어섰고 무역흑자는 4,048억 달러, 수출은 19개월 연속 증가했다.",
+              "published": "2027-01-01",
+              "event_date": "2027-01-01",
+              "figure": "1,413억 달러 (2026년 12월, 전년동월비 +103.3%)",
+              "links": [
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales",
+                  "title": "Korea's monthly exports hit $141.3 bil. in Dec. on record chip sales"
+                },
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/economy/idustry-trade/6405238",
+                  "title": "韓 수출 1조 1931억 달러 '역대 최대'…무역흑자도 신기록(종합)"
+                }
+              ]
+            },
+            {
+              "title_ko": "미 증시 2026년 마지막 거래일 하락 마감…S&P 500 7,265.61(-0.90%), 연간 6.1% 상승",
+              "title_orig": "미국 증시, 2026년 마지막 거래일 하락 마감…S&P500 상승률 3년 만에 최저",
+              "summary": "아침 리포트 때 장중이던 미국 증시가 마감해 S&P 500은 0.90% 내린 7,265.61, 다우존스는 49,520.78, 나스닥 종합은 24,493.17로 한 해를 마쳤고 S&P 500은 4거래일 연속 하락했다. 2026년 연간 상승률은 S&P 500 6.1%, 나스닥 5.4%, 다우 3.0%로 세 지수 모두 4년 연속 올랐다. 유가와 금리 급등 여파로 미 10년물 국채금리는 5.2%대로 올랐고 VIX는 16.82에서 17.69로 높아졌다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "파이낸스투데이",
+                  "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=414024",
+                  "title": "미국 증시, 2026년 마지막 거래일 하락 마감…S&P500 상승률 3년 만에 최저"
+                },
+                {
+                  "outlet": "더페어",
+                  "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99560",
+                  "title": "[뉴욕증시 주간결산] 연말 나흘 연속 하락…S&P500 주간 2.2%↓, 올해 6.1% 상승으로 마감"
+                },
+                {
+                  "outlet": "TheStreet",
+                  "url": "https://pro.thestreet.com/stock-market-today/2026-12-31",
+                  "title": "Stock Market Today: December 31, 2026"
+                }
+              ]
+            },
+            {
+              "title_ko": "라이칭더 \"중국 회색지대 활동, 수중·원해로 확대…서태평양에 '신규범' 세우려 해\"",
+              "title_orig": "Lai says China expanding gray-zone activities around Taiwan",
+              "summary": "12/30 '회색지대' 발언에 이어 라이칭더 대만 총통이 1일 중국의 활동이 수중과 먼 바다까지 범위와 빈도를 넓혔다고 말했다. 그는 베이징이 서태평양에 '새로운 규범'을 만들려 한다고 지적했고, 배경으로 12/27 펑후 해안에서 발견된 중국제 추정 수중드론과 대만 동쪽 중국 해경 활동 증가를 들었다. 2027년 침공 가능성을 묻는 질문에는 '힘을 통한 평화'로 억지하겠다며 방어 태세에 자신감을 보였다.",
+              "published": "2027-01-01",
+              "event_date": "2027-01-01",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Focus Taiwan",
+                  "url": "https://focustaiwan.tw/politics/202701010008",
+                  "title": "Lai says China expanding gray-zone activities around Taiwan"
+                }
+              ]
+            },
+            {
+              "title_ko": "사우디 주도 연합군, 후티 순항미사일·드론·폭발물 보트 요격…오만 앞바다 유조선 폭발",
+              "title_orig": "US-Iran Tensions Escalate: 7 Key Updates UAE Residents Must Know (Jan. 1, 2027)",
+              "summary": "아침 이후 사우디 주도 연합군이 1월 1일 새벽 후티의 순항미사일 1발과 드론 2대, 폭발물을 실은 보트를 요격했다고 밝혔다. 영국 UKMTO는 12월 31일 오만 소하르 북방 약 9해리에서 유조선 폭발을 경보했고 인명 피해는 없었으며, 이란 군은 호르무즈 인근에서 선박 13척이 기뢰에 부딪혔다고 주장했으나 로이터가 검증하지 못한 주장이다. 연합군은 홍해에서 떠다니는 기뢰 26개를 제거했다고 밝혔다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/world/mena/us-iran-war-7-things-uae-residents-need-to-know-today-jan-1-2027-1.500802207",
+                  "title": "US-Iran Tensions Escalate: 7 Key Updates UAE Residents Must Know (Jan. 1, 2027)"
+                }
+              ]
+            },
+            {
+              "title_ko": "이란, 미국과 협상 재개 위한 지역 회의 주최…5개국 외무장관 일요일 테헤란 방문 전망",
+              "title_orig": "Iran to host regional summit in bid to resume US war talks; Qatar, Turkey, Saudi Arabia, Egypt and Pakistan expected",
+              "summary": "이란 외무부 대변인 바가이는 미국과의 협상 재개를 모색하는 지역 회의를 며칠 안에 테헤란에서 열겠다고 밝혔다. 악시오스는 카타르·튀르키예·사우디·이집트·파키스탄 외무장관이 일요일 테헤란을 찾을 것이라고 전했다. 바가이는 전쟁은 해법이 아니지만 이란이 남의 요구에 끌려다니지는 않겠다고 강조했다.",
+              "published": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "The Tribune",
+                  "url": "https://www.tribuneindia.com/news/baghaei/iran-to-host-regional-summit-in-bid-to-resume-us-war-talks-qatar-turkey-saudi-arabia-egypt-and-pakistan-expected",
+                  "title": "Iran to host regional summit in bid to resume US war talks; Qatar, Turkey, Saudi Arabia, Egypt and Pakistan expected"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+                  "title": "Trump signals no imminent Iran strikes as Tehran says it is 'ready for war'"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "asia-pacific",
+      "part": "2. 권역별 뉴스",
+      "name": "1) 아시아-태평양",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "라이칭더 \"중국 회색지대 활동, 수중·원해로 확대…서태평양에 '신규범' 세우려 해\"",
+              "title_orig": "Lai says China expanding gray-zone activities around Taiwan",
+              "summary": "12/30 '회색지대' 발언에 이어 라이칭더 대만 총통이 1일 중국의 활동이 수중과 먼 바다까지 범위와 빈도를 넓혔다고 말했다. 그는 베이징이 서태평양에 '새로운 규범'을 만들려 한다고 지적했고, 배경으로 12/27 펑후 해안에서 발견된 중국제 추정 수중드론과 대만 동쪽 중국 해경 활동 증가를 들었다. 2027년 침공 가능성을 묻는 질문에는 '힘을 통한 평화'로 억지하겠다며 방어 태세에 자신감을 보였다.",
+              "published": "2027-01-01",
+              "event_date": "2027-01-01",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Focus Taiwan",
+                  "url": "https://focustaiwan.tw/politics/202701010008",
+                  "title": "Lai says China expanding gray-zone activities around Taiwan"
+                }
+              ]
+            },
+            {
+              "title_ko": "이 대통령, 새해 첫 일정으로 국립서울현충원 참배…국무위원 20명 동행",
+              "title_orig": "Lee Opens New Year at National Cemetery, Vows 'Korea That Grows Together'",
+              "summary": "이재명 대통령이 1일 오전 8시 국립서울현충원을 찾아 현충탑에 분향하고 묵념하며 올해 첫 공식 일정을 시작했다. 한성숙 국무총리 등 국무위원 약 20명과 대통령실 참모 17명이 동행했다. 같은 날 공개된 신년사에서는 양극화 완화와 민생 전환에 국정 자원을 집중하겠다고 밝혔고, 임기 남은 3년 5개월 동안 계속 일하겠다고 했다.",
+              "published": "2027-01-01",
+              "event_date": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/politics/2027/01/01/lee-opens-new-year-at-national-cemetery-vows-korea-that",
+                  "title": "Lee Opens New Year at National Cemetery, Vows 'Korea That Grows Together'"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "한국 12월 수출 1,413억 달러 역대 최대…연간 수출 처음 1조 달러 돌파",
+              "title_orig": "Korea's monthly exports hit $141.3 bil. in Dec. on record chip sales",
+              "summary": "2026년 12월 수출이 1,413억 달러로 역대 최대를 기록했고 전년 같은 달보다 103.3% 늘었다. 반도체 수출이 744.5억 달러로 258% 급증했고, 수입은 약 797억 달러, 무역수지는 약 616억 달러 흑자였다. 연간으로는 수출이 약 1조 1,930억 달러(+68%)로 처음 1조 달러를 넘어섰고 무역흑자는 4,048억 달러, 수출은 19개월 연속 증가했다.",
+              "published": "2027-01-01",
+              "event_date": "2027-01-01",
+              "figure": "1,413억 달러 (2026년 12월, 전년동월비 +103.3%)",
+              "links": [
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales",
+                  "title": "Korea's monthly exports hit $141.3 bil. in Dec. on record chip sales"
+                },
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/economy/idustry-trade/6405238",
+                  "title": "韓 수출 1조 1931억 달러 '역대 최대'…무역흑자도 신기록(종합)"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "새해 첫날 호남 폭설·한파…해맞이 행사 줄줄이 취소",
+              "title_orig": "전남광주 새해 첫날 폭설·한파…해맞이 행사도 줄취소",
+              "summary": "1일 오전 8시 기준 광주 광산 14cm, 함평 9.8cm, 나주 8.2cm의 눈이 쌓였고 광주·나주·담양 등에 대설주의보가 내려졌다. 아침 최저기온은 영하 11도 안팎이었으며 눈은 3일까지 이어질 전망이다. 버스·항공·여객선 운행에 차질이 생겼고 해남·나주·광주 동구 등은 해맞이 행사를 취소했다.",
+              "published": "2027-01-01",
+              "event_date": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "아시아투데이",
+                  "url": "https://www.asiatoday.co.kr/kn/view.php?key=20270101010000006",
+                  "title": "전남광주 새해 첫날 폭설·한파…해맞이 행사도 줄취소"
+                }
+              ]
+            },
+            {
+              "title_ko": "홋카이도 폭풍설…JR 약 300편 운휴, 신치토세공항 24편 결항",
+              "title_orig": "北海道内の広範囲で暴風雪見通し JR300本運休 新千歳24便欠航",
+              "summary": "1~3일 강한 겨울형 기압배치로 홋카이도 넓은 지역에 폭풍설이 예상되며, 27개 시정촌에 폭풍설 경보가 나왔다. JR홋카이도는 약 300편을 운휴했고 삿포로권 운행은 평소의 약 6할 수준이며, 신치토세공항은 24편이 결항했다. 삿포로관구기상대는 2일 새벽부터 아침 사이 동해 쪽 북부에 '수년에 한 번' 수준의 맹폭풍설이 우려된다며 불요불급한 외출을 삼가라고 당부했다.",
+              "published": "2027-01-01",
+              "event_date": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "홋카이도신문",
+                  "url": "https://www.hokkaido-np.co.jp/article/1435886/",
+                  "title": "北海道内の広範囲で暴風雪見通し JR300本運休 新千歳24便欠航"
+                },
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20270101de99965",
+                  "title": "暴風雪 JR間引き運転 通常の6割ほどの運行本数に"
+                }
+              ]
+            },
+            {
+              "title_ko": "서호주 새해 폭염…퍼스 금요일 39도·토요일 42도 예보, 신년 전야 133명 체포",
+              "title_orig": "West Australians welcome 2027 with fireworks and searing heat",
+              "summary": "서호주가 불꽃놀이로 새해를 맞은 뒤 폭염에 들어섰다. 퍼스는 1일 39도, 2일 42도가 예보돼 올여름 가장 더운 날이 될 전망이고, 킴벌리에는 극심한 폭염 경보, 필바라에는 심한 폭염 경보가 일요일까지 내려졌다. 서호주 경찰은 신년 전야에 133명을 체포하고 약 500건의 위반 통고를 했으며, 퍼스는 사상 최대 규모의 불꽃놀이를 열었다.",
+              "published": "2027-01-01",
+              "event_date": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2027-01-01/perth-weather-wa-faces-hot-start-to-the-new-year/107549594",
+                  "title": "West Australians welcome 2027 with fireworks and searing heat"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "설날 아침 일본 주택 화재 잇따라…요코하마 3명 사망, 나가노·후쿠시마서 각 2명 시신 발견",
+              "title_orig": "元日に住宅火災相次ぐ ３人死亡 ２人の遺体発見 横浜・長野",
+              "summary": "1일 오전 6시 10분경 요코하마시 미나미구 주택 밀집지에서 불이 났다는 신고가 들어와 소방차 약 30대가 출동했고, 1시간 반 정도 뒤 대부분 꺼졌지만 90대 여성과 60대 남녀 등 3명이 숨졌다. 원인은 알려지지 않았다. 나가노시의 주택 화재 현장에서도 2명이 숨진 채 발견됐고, 후쿠시마현 이즈미자키촌에서도 주택 화재로 2명의 시신이 발견됐다.",
+              "published": "2027-01-01",
+              "event_date": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "KSB(ANN 계열)",
+                  "url": "https://news.ksb.co.jp/ann/article/17174699",
+                  "title": "横浜市南区で住宅火災 3人死亡 京急本線弘明寺駅近く"
+                },
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20270101de00031",
+                  "title": "元日に住宅火災相次ぐ ３人死亡 ２人の遺体発見 横浜・長野"
+                },
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20270101de99884",
+                  "title": "福島 泉崎村の住宅で火災 2人の遺体が見つかる"
+                }
+              ]
+            },
+            {
+              "title_ko": "히로시마 후쿠야마 신사에서 나무 쓰러져 참배객 3명 부상",
+              "title_orig": "神社で倒木 子ども含む参拝客3人がけが 病院に搬送 広島 福山",
+              "summary": "1일 오전 9시 40분경 히로시마현 후쿠야마시 구사도 이나리 신사에서 나무가 쓰러져 참배객 3명이 다쳤다. 소방에 따르면 성인 남성 2명과 초등학생 정도의 남자아이 1명이 병원으로 옮겨졌다.",
+              "published": "2027-01-01",
+              "event_date": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20270101de99945",
+                  "title": "神社で倒木 子ども含む参拝客3人がけが 病院に搬送 広島 福山"
+                }
+              ]
+            },
+            {
+              "title_ko": "제주 한림항 어선 2척 화재…불붙은 배 강풍에 표류, 인명피해 없어",
+              "title_orig": "새해 첫날 제주 한림항 어선 2척 불…강풍에 불붙은 선박 표류(종합)",
+              "summary": "1일 오전 9시 54분경 제주시 한림항에 정박한 32t급 연승어선에서 불이 나 옆의 31t급 어선으로 번졌고, 소방은 10시 27분 대응 1단계를 발령했다. 밧줄이 타 끊어지면서 불붙은 배가 강풍에 떠밀렸으나 해경이 육지에 고정했다. 큰불은 오후 1시 50분경 잡혔고 두 배 모두 사람이 없어 인명 피해는 확인되지 않았다.",
+              "published": "2027-01-01",
+              "event_date": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202701011444568976",
+                  "title": "새해 첫날 제주 한림항 어선 2척 불…강풍에 불붙은 선박 표류(종합)"
+                }
+              ]
+            },
+            {
+              "title_ko": "퀸즐랜드 마운트모건서 수제 폭죽 추정 폭발로 55세 남성 사망",
+              "title_orig": "Police investigate whether homemade firework explosion killed man on NYE in Rockhampton",
+              "summary": "12/31 밤 10시 35분경 퀸즐랜드주 중부 록햄프턴 인근 마운트모건의 한 주택에서 폭발이 일어나 55세 남성이 현장에서 숨졌다. 경찰은 수제 폭죽이 집 안에서 터진 것으로 보고 경위를 조사 중이며, 다른 부상자와 추가 위협은 없다고 밝혔다. 검시관에게 보고서를 제출할 예정이다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2027-01-01/investigation-after-man-killed-by-suspected-homemade-firework/107549770",
+                  "title": "Police investigate whether homemade firework explosion killed man on NYE in Rockhampton"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "중국 반도체 업체, 핵심 장비 외국 의존 심각…미국 수출통제 강화 앞두고 부각",
+              "title_orig": "China reliant on foreign chipmaking gear as US curbs loom, records show",
+              "summary": "로이터가 중국 기업 내부 문서 50여 건을 검토한 결과, 중국 반도체 업체들이 노광·코팅 같은 핵심 공정 장비와 기술 인력을 외국에 크게 기대고 있는 것으로 나타났다. 2012년부터 2026년 초까지 ASML 액침 노광장비 약 343대를 들여온 것으로 추정되고, 도쿄일렉트론은 지난 11월 상하이 업체로부터 코팅·현상 장비 5대를 수주했다. 1월 1일 발효가 예상되는 미국 수출통제현대화법에는 중국에 이미 들어간 장비의 재판매·정비까지 겨냥한 조항(MATCH 법)이 들어 있다.",
+              "published": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "Taipei Times",
+                  "url": "https://www.taipeitimes.com/News/biz/archives/2027/01/01/2003870412",
+                  "title": "China reliant on foreign chipmaking gear as US curbs loom, records show"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "트럼프, 쿠바 정권 연계 개인·단체에 '공산주의통제법' 적용 검토 지시",
+              "title_orig": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+              "summary": "트럼프 대통령이 1954년 공산주의통제법을 '쿠바 공산 정권과 관련된 개인·단체'에 적용할 수 있는지 검토하라는 각서를 법무장관 등 안보 당국자들에게 보냈고, 백악관이 목요일 이를 공개했다. 구체적인 대상은 적시되지 않았으며, 트럼프는 '극단주의·선동 조직'이 쿠바 정부와 공모하는 것을 막으려는 조치라고 설명했다. 이 법은 거의 집행된 적이 없고 표현·결사의 자유 논란을 불러온 법이며, 이번 각서는 아바나 항구 시설 공습 직후 나왔다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba",
+                  "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba"
+                }
+              ]
+            },
+            {
+              "title_ko": "트럼프 \"이란 공습, 당장 임박하지 않았다\"…군사 옵션은 유지",
+              "title_orig": "Trump signals no imminent Iran strikes as Tehran says it is 'ready for war'",
+              "summary": "아침 이후 트럼프 대통령이 이란에 대한 새 공습이 당장 임박하지 않았다고 밝혀, 전날 보도된 재공습 검토에서 한발 물러선 모습이다. 다만 이란이 '말썽을 부리고 있다'며 군사 옵션은 열어 뒀고, 마러라고에서 안보 관계자들과 대응책을 논의한 데 이어 카타르 국왕(에미르)과 통화해 긴장 완화를 논의했다. 이란 아라그치 외무장관은 전쟁에 어느 때보다 준비돼 있다고 맞받았고, 크리스 머피 상원의원은 공격 재개가 불법적이고 무모하다고 비판했다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+                  "title": "Trump signals no imminent Iran strikes as Tehran says it is 'ready for war'"
+                },
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog-january-1-2027/",
+                  "title": "Trump says 'nothing imminent' planned against Iran, even though it's 'misbehaving'"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "로즈 퍼레이드 1월 2일 토요일 개최 확정…남가주 폭풍, 카마리요 산사태로 대피령",
+              "title_orig": "Live weather updates: Tornado touches down in Altadena, NWS confirms, as storm continues to drench Southern California",
+              "summary": "아침 보도 이후 토너먼트 오브 로지스가 폭풍으로 연기된 로즈 퍼레이드를 1월 2일 토요일 오전에 열기로 확정했고, 로즈볼 경기는 예정대로 1월 1일 오후 5시에 치러진다. 같은 폭풍으로 벤투라카운티 카마리요 하이츠에서 산사태가 발생해 주택 14채에 대피령이 내려졌고, 로스앤젤레스강 수위가 높아져 소방 수난구조대가 헬기로 대기했다. 로스앤젤레스에서는 웨이모 운행도 중단됐다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "ABC7 Los Angeles",
+                  "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/",
+                  "title": "Live weather updates: Tornado touches down in Altadena, NWS confirms, as storm continues to drench Southern California"
+                },
+                {
+                  "outlet": "ABC7 Los Angeles",
+                  "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/entry/20216355/",
+                  "title": "Mudslide prompts evacuation orders for 14 Camarillo homes as storms batter SoCal"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-east",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (1) 동유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "러·우 새해 휴전 위반 집계 공방…우크라 3,940건 vs 러 420건, 1/7 포로 500명 교환 잠정 합의",
+              "title_orig": "Russia, Ukraine trade accusations of breaking new year truce as 700 POWs exchanged",
+              "summary": "아침 이후 양측이 위반 집계를 내놨다. 우크라이나 총참모부는 러시아의 위반이 3,940건(대부분 드론)이고 휴전 발효 뒤 3명이 숨졌다고 했고, 러시아 국방부는 우크라이나의 위반이 420건이라고 주장했다. 12/31 미국·UAE 중재로 양측이 350명씩 700명을 교환했으며 1/7 약 500명 규모의 추가 교환이 잠정 합의됐고, 새해 휴전은 1/2까지, 정교회 성탄 휴전은 1/6~8로 예정돼 있다. AFP 보도에 따르면 러시아는 르고프 공격 사망자가 21명이라고 밝혔고 크렘린 보좌관 우샤코프는 미국 중재 협상이 1월 중 열릴 수 있다고 말했다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294",
+                  "title": "Russia, Ukraine trade accusations of breaking new year truce as 700 POWs exchanged"
+                },
+                {
+                  "outlet": "Taipei Times",
+                  "url": "https://www.taipeitimes.com/News/front/archives/2027/01/01/2003870428",
+                  "title": "New Year's truce between Russia and Ukraine holds"
+                }
+              ]
+            },
+            {
+              "title_ko": "헝가리 바카 대통령 신년 연설 \"헝가리는 선거 승자의 것이 아니라 모두의 것\"",
+              "title_orig": "Köztársasági elnök Baka András újévi beszéde",
+              "summary": "바카 안드라시 헝가리 대통령은 신년 연설에서 2026년을 변화의 해, 2027년을 건설과 화해의 해로 만들자고 말했다. 법치 기관 재건과 독립 사법부 강화를 언급하며 죄의 판단은 정치가 아닌 독립 법원의 몫이고 정의가 복수가 되어서는 안 된다고 했고, 의회 토론의 인신공격을 비판했다. 마자르 페테르 총리는 대통령이 12/31에 연설하기로 한 점을 고려해 자신의 신년 연설을 1/1 정오로 미뤘다.",
+              "published": "2027-01-01",
+              "event_date": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "Telex",
+                  "url": "https://telex.hu/belfold/2027/01/01/koztarsasagi-elnok-baka-andras-ujevi-beszed-koszonto",
+                  "title": "Köztársasági elnök Baka András újévi beszéde"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-west",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (2) 서유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "유럽, 불꽃놀이·포도 열두 알로 2027년 맞아…프랑스 경찰 9만 3천 명 배치",
+              "title_orig": "Europe welcomes 2027 with fireworks, grapes and hopes for peace",
+              "summary": "파리에서는 비가 오는 가운데 수십만 명이 샹젤리제에 모였고 프랑스는 전국에 경찰 9만 3천 명(파리 1만 500명)을 배치했다. 마드리드 푸에르타 델 솔에서는 12알 포도 풍습이 이어졌고, 로마는 시장의 폭죽 금지령에도 콜로세움 주변에 사람이 모였으며, 런던과 베를린도 불꽃놀이로 새해를 열었다. 러·우 새해 휴전은 위반 공방 속에서도 대체로 유지되는 것으로 전해졌다.",
+              "published": "2027-01-01",
+              "event_date": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "Euronews",
+                  "url": "https://www.euronews.com/2027/01/01/europe-welcomes-2027-with-fireworks-grapes-and-hopes-for-peace",
+                  "title": "Europe welcomes 2027 with fireworks, grapes and hopes for peace"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "독일 신년 전야 폭죽 사건 잇따라…베를린 200명 이상 체포, 니더작센서 39세 남성 사망",
+              "title_orig": "Jahreswechsel: Berliner Polizei rund 200 Festnahmen in der Silvesternacht",
+              "summary": "베를린 경찰은 위험한 폭죽 공격과 경찰·구조대 공격 등으로 최소 200명을 체포했다고 밝혔다. 평소보다 약 3,000명 많은 약 4,000명이 투입됐고 사전 압수한 폭죽은 약 5만 1,400개이며, 소방은 새해 첫 2시간에만 화재 600건 이상에 출동했다. dpa를 인용한 t-online에 따르면 니더작센 자터란트에서는 39세 남성이 폭죽을 터뜨리다 머리를 다쳐 숨졌고, 베를린 노이쾰른에서는 폭죽 공격 혐의로 8명가량이 체포됐다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "Tagesspiegel",
+                  "url": "https://www.tagesspiegel.de/berlin/dpa-jahreswechsel-berliner-polizei-rund-200-festnahmen-in-der-silvesternacht-16471982.html",
+                  "title": "Jahreswechsel: Berliner Polizei rund 200 Festnahmen in der Silvesternacht"
+                },
+                {
+                  "outlet": "t-online",
+                  "url": "https://www.t-online.de/nachrichten/panorama/gesellschaft/id_101598854/silvester-in-deutschland-polizei-greift-vielfach-ein-erste-bilanz.html",
+                  "title": "Silvester in Deutschland: Polizei greift vielfach ein – erste Bilanz"
+                }
+              ]
+            },
+            {
+              "title_ko": "네덜란드 신년 전야 폭죽 사고로 1명 사망…쿨렘보르흐·드라흐턴·레이르스타트 긴급명령",
+              "title_orig": "2027 wordt ingeluid: noodbevel Culemborg, dode in Oldenzaal",
+              "summary": "12/31 밤 9시경 오르덴잘에서 폭죽 사고로 1명이 숨졌고 경찰이 경위를 조사 중이다. 쿨렘보르흐는 방화와 구조대 공격으로, 드라흐턴은 청소년들이 단속 요원에게 불법 폭죽과 화염병을 던져 시장이 긴급명령을 내렸으며, 레이르스타트에도 1/1 정오까지 국지 긴급명령이 발령됐다. 델프트 7명, 헤이그 두인도르프 9명, 흐로닝언 6명 등 여러 도시에서 체포가 이어졌다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "NOS",
+                  "url": "https://nos.nl/liveblog/2645965-2027-wordt-ingeluid-noodbevel-culemborg-dode-in-oldenzaal",
+                  "title": "2027 wordt ingeluid: noodbevel Culemborg, dode in Oldenzaal"
+                }
+              ]
+            },
+            {
+              "title_ko": "프랑스 오아즈 몽타테르 신년 모닥불 점화 중 폭발…약 20명 부상, 6명 중상",
+              "title_orig": "Au moins 20 blessés dont six graves dans l'Oise après l'allumage d'un feu de joie à Montataire",
+              "summary": "12/31 밤 11시 55분경 오아즈도 몽타테르에서 신년 모닥불에 불을 붙이는 도중 폭발이 일어나 약 20명이 다쳤다. 6명은 화상·외상으로 위중해 릴과 파리 병원으로 옮겨졌고 14명은 경상이며, 도청은 사망자는 없다고 밝혔다. 주변 건물 3동의 유리창이 깨졌고 소방 약 120명과 경찰 약 100명이 투입됐으며 원인은 확인되지 않았다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "Ouest-France",
+                  "url": "https://www.ouest-france.fr/hauts-de-france/montataire-60160/au-moins-20-blesses-dont-six-graves-dans-loise-apres-lallumage-dun-feu-de-joie-a-montataire-516d1ed6-0585-11f2-9efb-48a3d252f214",
+                  "title": "Au moins 20 blessés dont six graves dans l'Oise après l'allumage d'un feu de joie à Montataire"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "latam",
+      "part": "2. 권역별 뉴스",
+      "name": "5) 중남미",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "칠레 카스트 대통령, 올해 마지막 대국민 연설서 \"2027년은 성장과 고용의 해\"",
+              "title_orig": "Presidente Kast en su última cadena nacional de 2026: \"El 2027 será el año del crecimiento y empleo\"",
+              "summary": "카스트 대통령이 12월 31일 밤 올해 마지막 대국민 연설에서 취임 9개월을 돌아보며 2027년을 '성장과 고용의 해'로 삼겠다고 밝혔다. 정부는 잠정 집계로 살인 사건이 4년 만에 1,000건 아래로 내려갔고 북부 국경의 불법 입국이 약 85% 줄었다고 주장했으며, 1월 1일부터 시행되는 경제 조치도 예고했다. 올해 화재·폭풍·수도권 홍수 등 재난도 언급했다.",
+              "published": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "BioBioChile",
+                  "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/31/presidente-kast-en-su-ultima-cadena-nacional-de-2026-el-2027-sera-el-ano-del-crecimiento-y-empleo.shtml",
+                  "title": "Presidente Kast en su última cadena nacional de 2026: \"El 2027 será el año del crecimiento y empleo\""
+                }
+              ]
+            },
+            {
+              "title_ko": "밀레이 신년 메시지 \"2027년엔 물가 더 안정, 임금·연금 회복\"",
+              "title_orig": "En su saludo de fin de año, Milei prometió menos inflación y recuperación de salarios y jubilaciones",
+              "summary": "밀레이 아르헨티나 대통령이 12월 31일 밤 X에 올린 신년 메시지에서 2027년은 2026년보다 나을 것이라며 물가가 다시 내려가고 임금·연금의 구매력이 회복될 것이라고 약속했다. RIGI 투자와 인프라 민간 위탁을 통해 지역 개발이 시작되고 소비도 늘 것이라고 했으며, 안정화의 혜택이 아직 모든 가구에 닿지 않았다는 점도 인정했다. 10월 선거에서 방향이 재신임되면 2028년은 '역사적'일 수 있다고 말했다.",
+              "published": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/politica/2027/01/01/en-su-saludo-de-fin-de-ano-milei-prometio-menos-inflacion-y-recuperacion-de-salarios-y-jubilaciones-lo-mas-dificil-ya-lo-hicimos-juntos/",
+                  "title": "En su saludo de fin de año, Milei prometió menos inflación y recuperación de salarios y jubilaciones: \"Lo más difícil ya lo hicimos juntos\""
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "트럼프 구리 관세 발표에 멕시코 광산주 급등…그루포 멕시코 5%↑",
+              "title_orig": "Anuncio de Trump sobre aranceles al cobre impulsa acciones de mineras mexicanas",
+              "summary": "아침 이후 트럼프 대통령의 정제 구리 관세(15%, 2028년 30%) 발표에 시장이 반응해, 그루포 멕시코 주가가 5.15% 올라 221페소로 멕시코 증시 상승률 1위를 기록했다(장중 최대 7.9%). 미국 상장 자회사 서던코퍼도 강세를 보였고 런던 구리 가격은 1.9% 올라 톤당 1만2,238달러가 됐다. 관세는 구리 정광과 스크랩은 제외하고 음극동·와이어바·황동 등 합금에 적용된다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://infobae.com/mexico/2027/01/01/anuncio-de-trump-sobre-aranceles-al-cobre-impulsa-acciones-de-mineras-mexicanas",
+                  "title": "Anuncio de Trump sobre aranceles al cobre impulsa acciones de mineras mexicanas"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "middle-east",
+      "part": "2. 권역별 뉴스",
+      "name": "6) 중동",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "이란, 미국과 협상 재개 위한 지역 회의 주최…5개국 외무장관 일요일 테헤란 방문 전망",
+              "title_orig": "Iran to host regional summit in bid to resume US war talks; Qatar, Turkey, Saudi Arabia, Egypt and Pakistan expected",
+              "summary": "이란 외무부 대변인 바가이는 미국과의 협상 재개를 모색하는 지역 회의를 며칠 안에 테헤란에서 열겠다고 밝혔다. 악시오스는 카타르·튀르키예·사우디·이집트·파키스탄 외무장관이 일요일 테헤란을 찾을 것이라고 전했다. 바가이는 전쟁은 해법이 아니지만 이란이 남의 요구에 끌려다니지는 않겠다고 강조했다.",
+              "published": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "The Tribune",
+                  "url": "https://www.tribuneindia.com/news/baghaei/iran-to-host-regional-summit-in-bid-to-resume-us-war-talks-qatar-turkey-saudi-arabia-egypt-and-pakistan-expected",
+                  "title": "Iran to host regional summit in bid to resume US war talks; Qatar, Turkey, Saudi Arabia, Egypt and Pakistan expected"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+                  "title": "Trump signals no imminent Iran strikes as Tehran says it is 'ready for war'"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘 국방장관 \"평화위원회, 4월 중순까지 하마스 무장해제해야\"",
+              "title_orig": "Israel gives Board of Peace until April to disarm Hamas in Gaza",
+              "summary": "이스라엘의 새 국방장관 리베르만이 평화위원회가 4월 중순까지 가자지구 하마스를 무장해제해야 하며, 시한이 지나면 이스라엘이 '행동의 자유'를 갖게 된다고 밝혔다. 이스라엘 언론은 에이젠코트 총리가 위원회와의 논의에서 4월 15일을 시한으로 정했다고 보도했으나 위원회는 공개 시한을 내놓지 않았다. 리베르만은 4월 16일에 침공하겠다고 말하지는 않았다.",
+              "published": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "Free Malaysia Today",
+                  "url": "https://www.freemalaysiatoday.com/category/highlight/2027/01/01/israel-gives-board-of-peace-until-april-to-disarm-hamas-in-gaza",
+                  "title": "Israel gives Board of Peace until April to disarm Hamas in Gaza"
+                }
+              ]
+            },
+            {
+              "title_ko": "사우디 주도 연합군, 후티 순항미사일·드론·폭발물 보트 요격…오만 앞바다 유조선 폭발",
+              "title_orig": "US-Iran Tensions Escalate: 7 Key Updates UAE Residents Must Know (Jan. 1, 2027)",
+              "summary": "아침 이후 사우디 주도 연합군이 1월 1일 새벽 후티의 순항미사일 1발과 드론 2대, 폭발물을 실은 보트를 요격했다고 밝혔다. 영국 UKMTO는 12월 31일 오만 소하르 북방 약 9해리에서 유조선 폭발을 경보했고 인명 피해는 없었으며, 이란 군은 호르무즈 인근에서 선박 13척이 기뢰에 부딪혔다고 주장했으나 로이터가 검증하지 못한 주장이다. 연합군은 홍해에서 떠다니는 기뢰 26개를 제거했다고 밝혔다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/world/mena/us-iran-war-7-things-uae-residents-need-to-know-today-jan-1-2027-1.500802207",
+                  "title": "US-Iran Tensions Escalate: 7 Key Updates UAE Residents Must Know (Jan. 1, 2027)"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "이란 남부서 폭발음 보도…백악관 \"미국 공습 없다\"",
+              "title_orig": "US denies carrying out strikes in Iran amid reported explosions in country's south",
+              "summary": "이란 남부에서 폭발이 있었다는 보도가 나오자 미국 당국자는 '가짜 뉴스이며 미국의 공습은 없었다'고 부인했다. 이 관계자는 다른 나라 군대의 이란 공습 역시 파악하지 못했다고 밝혔다. 같은 시각 트럼프 대통령은 이란에 대한 공격이 당장 임박하지 않았다고 말한 상태였다.",
+              "published": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog_entry/us-denies-carrying-out-strikes-in-iran-amid-reported-explosions-in-countrys-south/",
+                  "title": "US denies carrying out strikes in Iran amid reported explosions in country's south"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘 신년 행사 중 116명 부상…교통사고 94명·폭력 22명",
+              "title_orig": "116 people hurt in Israel amid New Year's celebrations, says Magen David Adom",
+              "summary": "이스라엘 응급구조 기관 마겐 다비드 아돔에 따르면 신년 전야 행사 중 전국에서 116명이 다쳤다. 교통사고 부상자가 94명(중상 2명)이고 이 가운데 오토바이 사고로 남성 1명이 숨졌으며, 폭력 사건 부상자는 22명으로 대부분 경상이다. 알코올 과다 섭취로 치료받은 청소년·청년도 약 105명이었다.",
+              "published": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog_entry/116-people-hurt-in-israel-amid-new-years-celebrations-says-magen-david-adom",
+                  "title": "116 people hurt in Israel amid New Year's celebrations, says Magen David Adom"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "africa",
+      "part": "2. 권역별 뉴스",
+      "name": "7) 아프리카",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "티누부 신년 메시지 \"1월 16일 대선 자유·공정하게\"…표 매수·폭력 경고, 세금 감면 예고",
+              "title_orig": "Tinubu Promises Free, Fair, Credible, Peaceful Elections",
+              "summary": "티누부 나이지리아 대통령이 신년 메시지에서 1월 16일 대통령·국회의원 선거와 2월 6일 주지사·주의회 선거를 자유롭고 공정하게 치르겠다고 약속하고, 유권자에게 표를 팔지 말고 폭력을 멀리하라고 당부했다. 경제가 '고비를 넘겼다'고 주장하며 면세 소득 한도를 80만 나이라에서 120만 나이라로 올리고 상장사 법인세를 30%에서 25%로 낮추겠다고 했고, 법 체계가 갖춰지면 주(州) 경찰도 도입하겠다고 밝혔다.",
+              "published": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "ThisDay",
+                  "url": "https://www.thisdaylive.com/2027/01/01/tinubu-promises-free-fair-credible-peaceful-elections/",
+                  "title": "Tinubu Promises Free, Fair, Credible, Peaceful Elections"
+                },
+                {
+                  "outlet": "Leadership",
+                  "url": "https://leadership.ng/dont-sell-your-votes-shun-violence-tinubu-tells-nigerians-in-new-year-message/",
+                  "title": "Don’t Sell Your Votes, Shun Violence, Tinubu Tells Nigerians In New Year Message"
+                }
+              ]
+            },
+            {
+              "title_ko": "루토 신년 메시지 \"선거 지면 권력 이양\"…2027년 8월 총선 앞두고 평화·공정 강조",
+              "title_orig": "Bold vision, renewed determination: Ruto’s message to Kenyans as 2027 begins",
+              "summary": "루토 케냐 대통령이 12월 31일 카카메가 주 관저에서 신년 메시지를 내고 2027년 총선을 평화롭고 공정하게 치러야 하며 선거관리위원회(IEBC)가 정치적 간섭 없이 운영돼야 한다고 말했다. 대선에서 패하면 권력을 넘길 준비가 돼 있다고 밝혔고, 성과로는 저렴주택 사업 계약 1조 2,000억 실링 체결과 금리 하락·외환보유액 증가를 꼽았다. 총선은 2027년 8월로 예상된다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "K24 Digital",
+                  "url": "https://k24.digital/entertainment/celebrity/bold-vision-renewed-determination-rutos-message-to-kenyans-as-2027-begins",
+                  "title": "Bold vision, renewed determination: Ruto’s message to Kenyans as 2027 begins"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "economy",
+      "part": "3. 경제",
+      "name": "경제",
+      "dashboard": [
+        {
+          "id": "kr",
+          "name": "한국",
+          "en": "KOREA",
+          "tables": [
+            {
+              "name": "주식시장·환율",
+              "rows": [
+                {
+                  "name": "코스피",
+                  "value": "5,177.80",
+                  "change": "-1.16% (-60.64p)",
+                  "period": "2026-12-30 종가(연말 폐장일, 12/31·1/1 휴장)",
+                  "source": "Korea JoongAng Daily",
+                  "url": "https://www.koreajoongangdaily.com/business/kospi-falls-116-as-chip-export-curbs-and-cuba-strikes-rattle-seoul-stocks/13047626"
+                },
+                {
+                  "name": "코스닥",
+                  "value": "779.11",
+                  "change": "+2.27% (+17.31p)",
+                  "period": "2026-12-30 종가",
+                  "source": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/economy/20261230/kospi-ends-year-on-weak-note-kosdaq-jumps-on-battery-biotech-stocks"
+                },
+                {
+                  "name": "원/달러 환율",
+                  "value": "1,325.9원",
+                  "change": "-7.1원 (전일 1,333.0원)",
+                  "period": "2026-12-31 15:30 종가",
+                  "source": "한국경제TV",
+                  "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612310066"
+                },
+                {
+                  "name": "국고채 3년물 금리",
+                  "value": "3.511%",
+                  "change": "보합",
+                  "period": "2026-12-30 종가",
+                  "source": "베타뉴스(연합인포맥스 표 인용)",
+                  "url": "https://www.betanews.net/article/view/beta202612300120"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us",
+          "name": "미국",
+          "en": "UNITED STATES",
+          "tables": [
+            {
+              "name": "주식시장",
+              "rows": [
+                {
+                  "name": "S&P 500",
+                  "value": "7,265.61",
+                  "change": "-0.90% (-65.83p)",
+                  "period": "2026-12-31 종가",
+                  "source": "파이낸스투데이",
+                  "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=414024"
+                },
+                {
+                  "name": "다우존스",
+                  "value": "49,520.78",
+                  "change": "-0.88% (-441.73p)",
+                  "period": "2026-12-31 종가",
+                  "source": "파이낸스투데이",
+                  "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=414024"
+                },
+                {
+                  "name": "나스닥 종합",
+                  "value": "24,493.17",
+                  "change": "-0.96% (-236.65p)",
+                  "period": "2026-12-31 종가",
+                  "source": "파이낸스투데이",
+                  "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=414024"
+                },
+                {
+                  "name": "VIX",
+                  "value": "17.69",
+                  "change": "+5.17% (+0.87)",
+                  "period": "2026-12-31 종가(전일 16.82)",
+                  "source": "TheStreet",
+                  "url": "https://pro.thestreet.com/stock-market-today/2026-12-31"
+                },
+                {
+                  "name": "미 국채 10년물 금리",
+                  "value": "5.20%",
+                  "change": "+12bp",
+                  "period": "2026-12-31 종가",
+                  "source": "TheStreet",
+                  "url": "https://pro.thestreet.com/stock-market-today/2026-12-31"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "헤드라인",
+          "items": [
+            {
+              "title_ko": "반도체 호황에 12월 수출 사상 최대 1,413억 달러…무역흑자 615.8억 달러",
+              "title_orig": "Chip boom drives Korea exports to record $141.3 billion in December",
+              "summary": "한국의 12월 수출이 1,413억 달러로 월간 사상 최대를 기록했고 반도체 수출은 258% 늘어난 744.5억 달러였다. 수입은 39% 증가한 797.2억 달러로 월간 무역흑자는 615.8억 달러였다. 대중국 수출은 146.7% 늘어난 319.8억 달러, 대미국 수출은 163% 늘어난 324.4억 달러였고, 2026년 연간 수출은 68% 증가한 1조 1,900억 달러대, 연간 무역흑자는 4,048억 달러로 집계됐다.",
+              "published": "2027-01-01",
+              "event_date": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "Korea JoongAng Daily",
+                  "url": "https://www.koreajoongangdaily.com/business/chip-boom-drives-korea-exports-to-record-1413-billion-in-december/13049874",
+                  "title": "Chip boom drives Korea exports to record $141.3 billion in December"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "한국 주식시장",
+          "items": [
+            {
+              "title_ko": "2027년 증시 전망 '1월만 조심하면'…코스피 4,700~7,500 제시, 새해 첫 거래일은 1월 4일",
+              "title_orig": "[펜앤경제] 2027년 증시 전망...“1월만 조심하면”",
+              "summary": "한 투자자문사 대표는 12월 말 방송 인터뷰에서 2027년 코스피 범위를 4,700~7,500으로 보고 상반기 강세·하반기 약세를 예상했다. 1월 둘째 주부터 미국 물가지표와 FOMC 등으로 조정 가능성이 있고 3월 FOMC가 반등 계기가 될 수 있으며, 2026년 외국인 순매도가 약 240조 원이었지만 정부 연계 자금이 5,000선을 받칠 수 있다는 견해다. 1인의 전망이다. 한국 증시의 새해 첫 거래일은 1월 4일(월)이며 개장식 때문에 오전 10시에 시작한다.",
+              "published": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "펜앤마이크",
+                  "url": "https://www.pennmike.com/news/articleView.html?idxno=135797",
+                  "title": "[펜앤경제] 2027년 증시 전망...“1월만 조심하면”"
+                },
+                {
+                  "outlet": "싱글리스트",
+                  "url": "https://www.slist.kr/news/articleView.html?idxno=793650",
+                  "title": "코스피·코스닥 새해 개장일은 1월 4일…오전 10시 거래 시작"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "미국 주식시장",
+          "items": [
+            {
+              "title_ko": "미 증시 2026년 마지막 거래일 하락 마감…S&P 500 7,265.61(-0.90%), 연간 6.1% 상승",
+              "title_orig": "미국 증시, 2026년 마지막 거래일 하락 마감…S&P500 상승률 3년 만에 최저",
+              "summary": "아침 리포트 때 장중이던 미국 증시가 마감해 S&P 500은 0.90% 내린 7,265.61, 다우존스는 49,520.78, 나스닥 종합은 24,493.17로 한 해를 마쳤고 S&P 500은 4거래일 연속 하락했다. 2026년 연간 상승률은 S&P 500 6.1%, 나스닥 5.4%, 다우 3.0%로 세 지수 모두 4년 연속 올랐다. 유가와 금리 급등 여파로 미 10년물 국채금리는 5.2%대로 올랐고 VIX는 16.82에서 17.69로 높아졌다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "파이낸스투데이",
+                  "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=414024",
+                  "title": "미국 증시, 2026년 마지막 거래일 하락 마감…S&P500 상승률 3년 만에 최저"
+                },
+                {
+                  "outlet": "더페어",
+                  "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99560",
+                  "title": "[뉴욕증시 주간결산] 연말 나흘 연속 하락…S&P500 주간 2.2%↓, 올해 6.1% 상승으로 마감"
+                },
+                {
+                  "outlet": "TheStreet",
+                  "url": "https://pro.thestreet.com/stock-market-today/2026-12-31",
+                  "title": "Stock Market Today: December 31, 2026"
+                }
+              ]
+            },
+            {
+              "title_ko": "서학개미 2026년 최다 순매수 SOXL, 연간 19.8% 하락…고점 대비 88.8% 급락",
+              "title_orig": "[뉴욕증시 연간결산] S&P500 6.1% 올랐는데…서학개미 5조3천억원 산 반도체 3배 ETF는 19.8% 하락",
+              "summary": "2026년 한국 투자자가 가장 많이 순매수한 미국 상장 종목은 반도체 3배 레버리지 ETF인 SOXL로, 순매수액이 39억 7,000만 달러(약 5조 3,000억 원)에 달했다. 2위는 스페이스X(34억 6,000만 달러), 3위는 알파벳A(24억 6,000만 달러)다. SOXL은 올해 19.8% 내려 6월 22일 고점 300.77달러 대비 88.8% 낮은 33.70달러로 마감했는데, 같은 기간 필라델피아반도체지수는 31.9% 올랐다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "더페어",
+                  "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99561",
+                  "title": "[뉴욕증시 연간결산] S&P500 6.1% 올랐는데…서학개미 5조3천억원 산 반도체 3배 ETF는 19.8% 하락"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "주요 기업",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "stocks",
+      "part": "4. 주식",
+      "name": "주식",
+      "groups": [],
+      "note": "",
+      "dashboard": [
+        {
+          "id": "etf",
+          "name": "주요 ETF",
+          "tables": []
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "part": "5. 기술과학",
+      "name": "기술과학",
+      "groups": [
+        {
+          "name": "주요 기사",
+          "items": [
+            {
+              "title_ko": "재피어(Zapier), 내부 분석도구 무단 접근으로 고객 정보 유출 확인",
+              "title_orig": "Security Bulletin December 31, 2026: Unauthorized access to internal analytics tool",
+              "summary": "자동화 플랫폼 재피어는 제3자가 직원 계정을 이용해 내부 분석 도구 Looker에 접근했다고 밝혔다. 접근 기간은 2026년 3월 30일부터 7월 27일까지이며, 고객 이름·이메일, 해시된 비밀번호, 일부 지원 티켓, Zap 설정 데이터가 조회됐고 Zap 단계에 직접 입력한 API 키·토큰은 노출된 것으로 봐야 한다고 안내했다. 표준 앱 연결의 자격증명과 Zap 실행 데이터는 확인되지 않았고, 영향 고객 수는 공개되지 않았으며 재피어는 해당 계정을 정지하고 내부 분석 도구에 SSO·MFA를 의무화했다.",
+              "published": "2026-12-31",
+              "event_date": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "Zapier",
+                  "url": "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool",
+                  "title": "Security Bulletin December 31, 2026: Unauthorized access to internal analytics tool"
+                },
+                {
+                  "outlet": "Cryptika",
+                  "url": "https://cryptika.com/zapier-confirms-data-breach-affecting-customer-records-and-automation-configurations",
+                  "title": "Zapier Confirms Data Breach Affecting Customer Records and Automation Configurations"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

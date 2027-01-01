@@ -1,0 +1,403 @@
+{
+  "date": "2027-01-01",
+  "edition": "evening",
+  "part": 4,
+  "generatedAt": "2027-01-01T16:55:03+09:00",
+  "sections": [
+    {
+      "id": "headline",
+      "part": "1. 헤드라인",
+      "name": "헤드라인",
+      "groups": [
+        {
+          "name": "오늘의 헤드라인",
+          "items": [
+            {
+              "title_ko": "트럼프 \"이란 공습, 당장 임박하지 않았다\"…군사 옵션은 유지",
+              "title_orig": "Trump signals no imminent Iran strikes as Tehran says it is 'ready for war'",
+              "summary": "아침 이후 트럼프 대통령이 이란에 대한 새 공습이 당장 임박하지 않았다고 밝혀, 전날 보도된 재공습 검토에서 한발 물러선 모습이다. 다만 이란이 '말썽을 부리고 있다'며 군사 옵션은 열어 뒀고, 마러라고에서 안보 관계자들과 대응책을 논의한 데 이어 카타르 국왕(에미르)과 통화해 긴장 완화를 논의했다. 이란 아라그치 외무장관은 전쟁에 어느 때보다 준비돼 있다고 맞받았고, 크리스 머피 상원의원은 공격 재개가 불법적이고 무모하다고 비판했다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+                  "title": "Trump signals no imminent Iran strikes as Tehran says it is 'ready for war'"
+                },
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog-january-1-2027/",
+                  "title": "Trump says 'nothing imminent' planned against Iran, even though it's 'misbehaving'"
+                }
+              ]
+            },
+            {
+              "title_ko": "러·우 새해 휴전 위반 집계 공방…우크라 3,940건 vs 러 420건, 1/7 포로 500명 교환 잠정 합의",
+              "title_orig": "Russia, Ukraine trade accusations of breaking new year truce as 700 POWs exchanged",
+              "summary": "아침 이후 양측이 위반 집계를 내놨다. 우크라이나 총참모부는 러시아의 위반이 3,940건(대부분 드론)이고 휴전 발효 뒤 3명이 숨졌다고 했고, 러시아 국방부는 우크라이나의 위반이 420건이라고 주장했다. 12/31 미국·UAE 중재로 양측이 350명씩 700명을 교환했으며 1/7 약 500명 규모의 추가 교환이 잠정 합의됐고, 새해 휴전은 1/2까지, 정교회 성탄 휴전은 1/6~8로 예정돼 있다. AFP 보도에 따르면 러시아는 르고프 공격 사망자가 21명이라고 밝혔고 크렘린 보좌관 우샤코프는 미국 중재 협상이 1월 중 열릴 수 있다고 말했다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294",
+                  "title": "Russia, Ukraine trade accusations of breaking new year truce as 700 POWs exchanged"
+                },
+                {
+                  "outlet": "Taipei Times",
+                  "url": "https://www.taipeitimes.com/News/front/archives/2027/01/01/2003870428",
+                  "title": "New Year's truce between Russia and Ukraine holds"
+                }
+              ]
+            },
+            {
+              "title_ko": "트럼프, 쿠바 정권 연계 개인·단체에 '공산주의통제법' 적용 검토 지시",
+              "title_orig": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+              "summary": "트럼프 대통령이 1954년 공산주의통제법을 '쿠바 공산 정권과 관련된 개인·단체'에 적용할 수 있는지 검토하라는 각서를 법무장관 등 안보 당국자들에게 보냈고, 백악관이 목요일 이를 공개했다. 구체적인 대상은 적시되지 않았으며, 트럼프는 '극단주의·선동 조직'이 쿠바 정부와 공모하는 것을 막으려는 조치라고 설명했다. 이 법은 거의 집행된 적이 없고 표현·결사의 자유 논란을 불러온 법이며, 이번 각서는 아바나 항구 시설 공습 직후 나왔다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba",
+                  "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba"
+                }
+              ]
+            },
+            {
+              "title_ko": "한국 12월 수출 1,413억 달러 역대 최대…연간 수출 처음 1조 달러 돌파",
+              "title_orig": "Korea's monthly exports hit $141.3 bil. in Dec. on record chip sales",
+              "summary": "2026년 12월 수출이 1,413억 달러로 역대 최대를 기록했고 전년 같은 달보다 103.3% 늘었다. 반도체 수출이 744.5억 달러로 258% 급증했고, 수입은 약 797억 달러, 무역수지는 약 616억 달러 흑자였다. 연간으로는 수출이 약 1조 1,930억 달러(+68%)로 처음 1조 달러를 넘어섰고 무역흑자는 4,048억 달러, 수출은 19개월 연속 증가했다.",
+              "published": "2027-01-01",
+              "event_date": "2027-01-01",
+              "figure": "1,413억 달러 (2026년 12월, 전년동월비 +103.3%)",
+              "links": [
+                {
+                  "outlet": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales",
+                  "title": "Korea's monthly exports hit $141.3 bil. in Dec. on record chip sales"
+                },
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/economy/idustry-trade/6405238",
+                  "title": "韓 수출 1조 1931억 달러 '역대 최대'…무역흑자도 신기록(종합)"
+                }
+              ]
+            },
+            {
+              "title_ko": "미 증시 2026년 마지막 거래일 하락 마감…S&P 500 7,265.61(-0.90%), 연간 6.1% 상승",
+              "title_orig": "미국 증시, 2026년 마지막 거래일 하락 마감…S&P500 상승률 3년 만에 최저",
+              "summary": "아침 리포트 때 장중이던 미국 증시가 마감해 S&P 500은 0.90% 내린 7,265.61, 다우존스는 49,520.78, 나스닥 종합은 24,493.17로 한 해를 마쳤고 S&P 500은 4거래일 연속 하락했다. 2026년 연간 상승률은 S&P 500 6.1%, 나스닥 5.4%, 다우 3.0%로 세 지수 모두 4년 연속 올랐다. 유가와 금리 급등 여파로 미 10년물 국채금리는 5.2%대로 올랐고 VIX는 16.82에서 17.69로 높아졌다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "파이낸스투데이",
+                  "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=414024",
+                  "title": "미국 증시, 2026년 마지막 거래일 하락 마감…S&P500 상승률 3년 만에 최저"
+                },
+                {
+                  "outlet": "더페어",
+                  "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99560",
+                  "title": "[뉴욕증시 주간결산] 연말 나흘 연속 하락…S&P500 주간 2.2%↓, 올해 6.1% 상승으로 마감"
+                },
+                {
+                  "outlet": "TheStreet",
+                  "url": "https://pro.thestreet.com/stock-market-today/2026-12-31",
+                  "title": "Stock Market Today: December 31, 2026"
+                }
+              ]
+            },
+            {
+              "title_ko": "라이칭더 \"중국 회색지대 활동, 수중·원해로 확대…서태평양에 '신규범' 세우려 해\"",
+              "title_orig": "Lai says China expanding gray-zone activities around Taiwan",
+              "summary": "12/30 '회색지대' 발언에 이어 라이칭더 대만 총통이 1일 중국의 활동이 수중과 먼 바다까지 범위와 빈도를 넓혔다고 말했다. 그는 베이징이 서태평양에 '새로운 규범'을 만들려 한다고 지적했고, 배경으로 12/27 펑후 해안에서 발견된 중국제 추정 수중드론과 대만 동쪽 중국 해경 활동 증가를 들었다. 2027년 침공 가능성을 묻는 질문에는 '힘을 통한 평화'로 억지하겠다며 방어 태세에 자신감을 보였다.",
+              "published": "2027-01-01",
+              "event_date": "2027-01-01",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Focus Taiwan",
+                  "url": "https://focustaiwan.tw/politics/202701010008",
+                  "title": "Lai says China expanding gray-zone activities around Taiwan"
+                }
+              ]
+            },
+            {
+              "title_ko": "사우디 주도 연합군, 후티 순항미사일·드론·폭발물 보트 요격…오만 앞바다 유조선 폭발",
+              "title_orig": "US-Iran Tensions Escalate: 7 Key Updates UAE Residents Must Know (Jan. 1, 2027)",
+              "summary": "아침 이후 사우디 주도 연합군이 1월 1일 새벽 후티의 순항미사일 1발과 드론 2대, 폭발물을 실은 보트를 요격했다고 밝혔다. 영국 UKMTO는 12월 31일 오만 소하르 북방 약 9해리에서 유조선 폭발을 경보했고 인명 피해는 없었으며, 이란 군은 호르무즈 인근에서 선박 13척이 기뢰에 부딪혔다고 주장했으나 로이터가 검증하지 못한 주장이다. 연합군은 홍해에서 떠다니는 기뢰 26개를 제거했다고 밝혔다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Gulf News",
+                  "url": "https://gulfnews.com/world/mena/us-iran-war-7-things-uae-residents-need-to-know-today-jan-1-2027-1.500802207",
+                  "title": "US-Iran Tensions Escalate: 7 Key Updates UAE Residents Must Know (Jan. 1, 2027)"
+                }
+              ]
+            },
+            {
+              "title_ko": "이란, 미국과 협상 재개 위한 지역 회의 주최…5개국 외무장관 일요일 테헤란 방문 전망",
+              "title_orig": "Iran to host regional summit in bid to resume US war talks; Qatar, Turkey, Saudi Arabia, Egypt and Pakistan expected",
+              "summary": "이란 외무부 대변인 바가이는 미국과의 협상 재개를 모색하는 지역 회의를 며칠 안에 테헤란에서 열겠다고 밝혔다. 악시오스는 카타르·튀르키예·사우디·이집트·파키스탄 외무장관이 일요일 테헤란을 찾을 것이라고 전했다. 바가이는 전쟁은 해법이 아니지만 이란이 남의 요구에 끌려다니지는 않겠다고 강조했다.",
+              "published": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "The Tribune",
+                  "url": "https://www.tribuneindia.com/news/baghaei/iran-to-host-regional-summit-in-bid-to-resume-us-war-talks-qatar-turkey-saudi-arabia-egypt-and-pakistan-expected",
+                  "title": "Iran to host regional summit in bid to resume US war talks; Qatar, Turkey, Saudi Arabia, Egypt and Pakistan expected"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+                  "title": "Trump signals no imminent Iran strikes as Tehran says it is 'ready for war'"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "economy",
+      "part": "3. 경제",
+      "name": "경제",
+      "dashboard": [
+        {
+          "id": "kr",
+          "name": "한국",
+          "en": "KOREA",
+          "tables": [
+            {
+              "name": "주식시장·환율",
+              "rows": [
+                {
+                  "name": "코스피",
+                  "value": "5,177.80",
+                  "change": "-1.16% (-60.64p)",
+                  "period": "2026-12-30 종가(연말 폐장일, 12/31·1/1 휴장)",
+                  "source": "Korea JoongAng Daily",
+                  "url": "https://www.koreajoongangdaily.com/business/kospi-falls-116-as-chip-export-curbs-and-cuba-strikes-rattle-seoul-stocks/13047626"
+                },
+                {
+                  "name": "코스닥",
+                  "value": "779.11",
+                  "change": "+2.27% (+17.31p)",
+                  "period": "2026-12-30 종가",
+                  "source": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/economy/20261230/kospi-ends-year-on-weak-note-kosdaq-jumps-on-battery-biotech-stocks"
+                },
+                {
+                  "name": "원/달러 환율",
+                  "value": "1,325.9원",
+                  "change": "-7.1원 (전일 1,333.0원)",
+                  "period": "2026-12-31 15:30 종가",
+                  "source": "한국경제TV",
+                  "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612310066"
+                },
+                {
+                  "name": "국고채 3년물 금리",
+                  "value": "3.511%",
+                  "change": "보합",
+                  "period": "2026-12-30 종가",
+                  "source": "베타뉴스(연합인포맥스 표 인용)",
+                  "url": "https://www.betanews.net/article/view/beta202612300120"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us",
+          "name": "미국",
+          "en": "UNITED STATES",
+          "tables": [
+            {
+              "name": "주식시장",
+              "rows": [
+                {
+                  "name": "S&P 500",
+                  "value": "7,265.61",
+                  "change": "-0.90% (-65.83p)",
+                  "period": "2026-12-31 종가",
+                  "source": "파이낸스투데이",
+                  "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=414024"
+                },
+                {
+                  "name": "다우존스",
+                  "value": "49,520.78",
+                  "change": "-0.88% (-441.73p)",
+                  "period": "2026-12-31 종가",
+                  "source": "파이낸스투데이",
+                  "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=414024"
+                },
+                {
+                  "name": "나스닥 종합",
+                  "value": "24,493.17",
+                  "change": "-0.96% (-236.65p)",
+                  "period": "2026-12-31 종가",
+                  "source": "파이낸스투데이",
+                  "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=414024"
+                },
+                {
+                  "name": "VIX",
+                  "value": "17.69",
+                  "change": "+5.17% (+0.87)",
+                  "period": "2026-12-31 종가(전일 16.82)",
+                  "source": "TheStreet",
+                  "url": "https://pro.thestreet.com/stock-market-today/2026-12-31"
+                },
+                {
+                  "name": "미 국채 10년물 금리",
+                  "value": "5.20%",
+                  "change": "+12bp",
+                  "period": "2026-12-31 종가",
+                  "source": "TheStreet",
+                  "url": "https://pro.thestreet.com/stock-market-today/2026-12-31"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "헤드라인",
+          "items": [
+            {
+              "title_ko": "반도체 호황에 12월 수출 사상 최대 1,413억 달러…무역흑자 615.8억 달러",
+              "title_orig": "Chip boom drives Korea exports to record $141.3 billion in December",
+              "summary": "한국의 12월 수출이 1,413억 달러로 월간 사상 최대를 기록했고 반도체 수출은 258% 늘어난 744.5억 달러였다. 수입은 39% 증가한 797.2억 달러로 월간 무역흑자는 615.8억 달러였다. 대중국 수출은 146.7% 늘어난 319.8억 달러, 대미국 수출은 163% 늘어난 324.4억 달러였고, 2026년 연간 수출은 68% 증가한 1조 1,900억 달러대, 연간 무역흑자는 4,048억 달러로 집계됐다.",
+              "published": "2027-01-01",
+              "event_date": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "Korea JoongAng Daily",
+                  "url": "https://www.koreajoongangdaily.com/business/chip-boom-drives-korea-exports-to-record-1413-billion-in-december/13049874",
+                  "title": "Chip boom drives Korea exports to record $141.3 billion in December"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "한국 주식시장",
+          "items": [
+            {
+              "title_ko": "2027년 증시 전망 '1월만 조심하면'…코스피 4,700~7,500 제시, 새해 첫 거래일은 1월 4일",
+              "title_orig": "[펜앤경제] 2027년 증시 전망...“1월만 조심하면”",
+              "summary": "한 투자자문사 대표는 12월 말 방송 인터뷰에서 2027년 코스피 범위를 4,700~7,500으로 보고 상반기 강세·하반기 약세를 예상했다. 1월 둘째 주부터 미국 물가지표와 FOMC 등으로 조정 가능성이 있고 3월 FOMC가 반등 계기가 될 수 있으며, 2026년 외국인 순매도가 약 240조 원이었지만 정부 연계 자금이 5,000선을 받칠 수 있다는 견해다. 1인의 전망이다. 한국 증시의 새해 첫 거래일은 1월 4일(월)이며 개장식 때문에 오전 10시에 시작한다.",
+              "published": "2027-01-01",
+              "links": [
+                {
+                  "outlet": "펜앤마이크",
+                  "url": "https://www.pennmike.com/news/articleView.html?idxno=135797",
+                  "title": "[펜앤경제] 2027년 증시 전망...“1월만 조심하면”"
+                },
+                {
+                  "outlet": "싱글리스트",
+                  "url": "https://www.slist.kr/news/articleView.html?idxno=793650",
+                  "title": "코스피·코스닥 새해 개장일은 1월 4일…오전 10시 거래 시작"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "미국 주식시장",
+          "items": [
+            {
+              "title_ko": "미 증시 2026년 마지막 거래일 하락 마감…S&P 500 7,265.61(-0.90%), 연간 6.1% 상승",
+              "title_orig": "미국 증시, 2026년 마지막 거래일 하락 마감…S&P500 상승률 3년 만에 최저",
+              "summary": "아침 리포트 때 장중이던 미국 증시가 마감해 S&P 500은 0.90% 내린 7,265.61, 다우존스는 49,520.78, 나스닥 종합은 24,493.17로 한 해를 마쳤고 S&P 500은 4거래일 연속 하락했다. 2026년 연간 상승률은 S&P 500 6.1%, 나스닥 5.4%, 다우 3.0%로 세 지수 모두 4년 연속 올랐다. 유가와 금리 급등 여파로 미 10년물 국채금리는 5.2%대로 올랐고 VIX는 16.82에서 17.69로 높아졌다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "파이낸스투데이",
+                  "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=414024",
+                  "title": "미국 증시, 2026년 마지막 거래일 하락 마감…S&P500 상승률 3년 만에 최저"
+                },
+                {
+                  "outlet": "더페어",
+                  "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99560",
+                  "title": "[뉴욕증시 주간결산] 연말 나흘 연속 하락…S&P500 주간 2.2%↓, 올해 6.1% 상승으로 마감"
+                },
+                {
+                  "outlet": "TheStreet",
+                  "url": "https://pro.thestreet.com/stock-market-today/2026-12-31",
+                  "title": "Stock Market Today: December 31, 2026"
+                }
+              ]
+            },
+            {
+              "title_ko": "서학개미 2026년 최다 순매수 SOXL, 연간 19.8% 하락…고점 대비 88.8% 급락",
+              "title_orig": "[뉴욕증시 연간결산] S&P500 6.1% 올랐는데…서학개미 5조3천억원 산 반도체 3배 ETF는 19.8% 하락",
+              "summary": "2026년 한국 투자자가 가장 많이 순매수한 미국 상장 종목은 반도체 3배 레버리지 ETF인 SOXL로, 순매수액이 39억 7,000만 달러(약 5조 3,000억 원)에 달했다. 2위는 스페이스X(34억 6,000만 달러), 3위는 알파벳A(24억 6,000만 달러)다. SOXL은 올해 19.8% 내려 6월 22일 고점 300.77달러 대비 88.8% 낮은 33.70달러로 마감했는데, 같은 기간 필라델피아반도체지수는 31.9% 올랐다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "더페어",
+                  "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99561",
+                  "title": "[뉴욕증시 연간결산] S&P500 6.1% 올랐는데…서학개미 5조3천억원 산 반도체 3배 ETF는 19.8% 하락"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "주요 기업",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "tech",
+      "part": "5. 기술과학",
+      "name": "기술과학",
+      "groups": [
+        {
+          "name": "주요 기사",
+          "items": [
+            {
+              "title_ko": "재피어(Zapier), 내부 분석도구 무단 접근으로 고객 정보 유출 확인",
+              "title_orig": "Security Bulletin December 31, 2026: Unauthorized access to internal analytics tool",
+              "summary": "자동화 플랫폼 재피어는 제3자가 직원 계정을 이용해 내부 분석 도구 Looker에 접근했다고 밝혔다. 접근 기간은 2026년 3월 30일부터 7월 27일까지이며, 고객 이름·이메일, 해시된 비밀번호, 일부 지원 티켓, Zap 설정 데이터가 조회됐고 Zap 단계에 직접 입력한 API 키·토큰은 노출된 것으로 봐야 한다고 안내했다. 표준 앱 연결의 자격증명과 Zap 실행 데이터는 확인되지 않았고, 영향 고객 수는 공개되지 않았으며 재피어는 해당 계정을 정지하고 내부 분석 도구에 SSO·MFA를 의무화했다.",
+              "published": "2026-12-31",
+              "event_date": "2026-12-31",
+              "links": [
+                {
+                  "outlet": "Zapier",
+                  "url": "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool",
+                  "title": "Security Bulletin December 31, 2026: Unauthorized access to internal analytics tool"
+                },
+                {
+                  "outlet": "Cryptika",
+                  "url": "https://cryptika.com/zapier-confirms-data-breach-affecting-customer-records-and-automation-configurations",
+                  "title": "Zapier Confirms Data Breach Affecting Customer Records and Automation Configurations"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "notes": []
+}

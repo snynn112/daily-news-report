@@ -1,0 +1,827 @@
+{
+  "date": "2027-01-02",
+  "edition": "evening",
+  "title": "2027. 01. 02. Daily News Report · Evening",
+  "since": "2027-01-02T06:08:56+09:00",
+  "generatedAt": "2027-01-02T16:47:49+09:00",
+  "status": "complete",
+  "counts": {
+    "items": 27,
+    "emptyGroups": 25
+  },
+  "notes": [],
+  "sections": [
+    {
+      "id": "headline",
+      "part": "1. 헤드라인",
+      "name": "헤드라인",
+      "groups": [
+        {
+          "name": "오늘의 헤드라인",
+          "items": [
+            {
+              "title_ko": "트럼프, 이란 재공습 개시 공식화…미·이스라엘 합동 작전 \"오래 갈 것\"",
+              "title_orig": "Iran live updates: US, Israel launch fresh strikes on Iran, Eisenkot says operation may be 'prolonged'",
+              "summary": "아침까지 재공습 여부를 정하지 않았다던 트럼프 대통령이 2일 오전 트루스소셜에 이란 공습의 책임이 자신에게 있다고 밝히며 미국·이스라엘 합동 공격이 시작됐다. 트럼프는 폭스뉴스에 작전이 \"오래 갈 것\"이라고 말했고, 뉴욕타임스에는 최고지도자와 혁명수비대 수장이 있던 것으로 보는 회의를 타격했으며 둘 다 숨졌을 가능성이 \"50대 50, 많게는 70대 30\"이라고 했다. 미 중부사령부는 주요 전투 작전이 계속되고 있다고 밝혔다.",
+              "published": "2027-01-02",
+              "event_date": "2027-01-02",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+                  "title": "Iran live updates: US, Israel launch fresh strikes on Iran, Eisenkot says operation may be 'prolonged'"
+                }
+              ]
+            },
+            {
+              "title_ko": "미·이스라엘, 이란 재공격…최고지도자 제거 시도 보도, 이란 \"결정적 대응\" 선언",
+              "title_orig": "US and Israel attack Iran again: What we know so far",
+              "summary": "아침 보도가 전한 재공습 검토가 현실이 됐다. 2일 미국과 이스라엘이 테헤란·마샤드 등 이란 약 11개 도시를 합동 공격했고, 이스라엘은 지휘관·미사일 발사대·방공망을 노린 '진정한 동맹' 작전이라고 밝혔다. 폭스뉴스와 액시오스는 마샤드에서 최고지도자 모즈타바 하메네이 제거가 시도됐다고 보도했으나 양국 정부는 확인하지 않았고, 이란군은 \"분쇄적이고 결정적인 대응\"을 시작했다고 밝혔으며 사우디는 알카르즈 방향 탄도미사일 5발을 격추했다고 발표했다.",
+              "published": "2027-01-02",
+              "event_date": "2027-01-02",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+                  "title": "US and Israel attack Iran again: What we know so far"
+                }
+              ]
+            },
+            {
+              "title_ko": "UAE, 새벽 대피 경보…에미레이트 두바이 출발 체크인 중단, 미·영 여행 경보",
+              "title_orig": "UAE wakes up to further turmoil as strikes on Iran resume",
+              "summary": "UAE에서는 토요일 새벽 4시 23분쯤 국가비상위기재난관리청이 창문을 피해 집 안에 머물라는 경보를 보냈고, 방공망이 미사일 위협을 감지할 때마다 경보가 이어졌다. 에미레이트항공은 두바이 출발 체크인을 잠정 중단하고 공항에 오지 말라고 안내했으며, 이라크 영공은 3일 새벽 1시 57분까지 닫혔다. 미 국무부는 UAE 등 걸프 7개국에 최고 수준 여행 경보를 내렸고 영국은 필수 목적 외 방문을 자제하라며 테헤란 대사관 직원을 일시 철수시켰다.",
+              "published": "2027-01-02",
+              "event_date": "2027-01-02",
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/news/uae/2027/01/02/uae-wakes-up-to-further-turmoil-as-strikes-on-iran-resume/",
+                  "title": "UAE wakes up to further turmoil as strikes on Iran resume"
+                }
+              ]
+            },
+            {
+              "title_ko": "이라크 인민동원군 시설 공습…최소 10명 사망, 바그다드 그린존 참모본부 포함",
+              "title_orig": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces",
+              "summary": "이란 친화 무장조직 연합체인 이라크 인민동원군(PMF)은 2일 새벽 자신들의 시설이 공격받아 최소 10명이 숨지고 10명이 다쳤다고 밝혔다. 공격 대상에는 바그다드 그린존의 참모본부가 포함됐고, PMF는 책임 주체를 특정하지 않았다. 공격은 미국과 이스라엘의 이란 공습 직후 벌어졌다.",
+              "published": "2027-01-02",
+              "event_date": "2027-01-02",
+              "links": [
+                {
+                  "outlet": "Al-Monitor",
+                  "url": "https://www.al-monitor.com/originals/2027/01/least-10-killed-strikes-iraqs-popular-mobilisation-forces",
+                  "title": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces"
+                }
+              ]
+            },
+            {
+              "title_ko": "이란 재공습에 유가 추가 상승 압력…주말 거래서 WTI 약 8% 급등",
+              "title_orig": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+              "summary": "아침 리포트 이후 미국·이스라엘이 이란을 다시 공격하면서 원유 선물이 주말 거래에서 한 번 더 뛰었다. 로이터 보도를 전한 기사에 따르면 WTI는 IG 플랫폼 기준 약 8% 올랐고, 직전 거래일인 12월 31일 종가는 브렌트 배럴당 90.33달러(+7.1%), WTI 80.87달러(+5.9%)였다. 월요일 개장 뒤 상승 폭은 이란의 보복 범위와 석유 시설 피해 여부에 달려 있다는 분석이 나온다.",
+              "published": "2027-01-02",
+              "event_date": "2027-01-02",
+              "update": true,
+              "figure": "WTI 80.87달러·브렌트 90.33달러 (2026-12-31 종가), 주말 WTI 약 +8%",
+              "source": "Reuters",
+              "links": [
+                {
+                  "outlet": "Business Recorder",
+                  "url": "https://www.brecorder.com/news/40456446/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices",
+                  "title": "Renewed attacks on Iran put fresh upward pressure on oil prices"
+                }
+              ]
+            },
+            {
+              "title_ko": "미국, 쿠바 2차 공격 준비 중…WSJ \"장비 이동하며 트럼프 명령 대기\"",
+              "title_orig": "Trump mueve más tropas: EU prepara segundo ataque a Cuba y nueva ofensiva contra Irán",
+              "summary": "아침 이후 월스트리트저널을 인용한 보도에서, 미국 관리들이 쿠바에 대한 두 번째 공격에 대비해 군 장비를 옮기며 트럼프 대통령의 명령을 기다리고 있다고 전해졌다. 워싱턴은 하바나에 국영기업 민영화, 금융 개혁, 정치범 석방 같은 대폭 개혁과 러시아·중국에 맞선 안보 협력을 요구하고 있다. 트럼프는 연말에 \"모든 선택지가 테이블 위에 있다\"며 지상군 투입 가능성을 배제하지 않았다.",
+              "published": "2027-01-01",
+              "event_date": "2027-01-01",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "El Financiero",
+                  "url": "https://elfinanciero.com.mx/mundo/2027/01/01/trump-mueve-mas-tropas-eu-prepara-segundo-ataque-a-cuba-y-nueva-ofensiva-contra-iran",
+                  "title": "Trump mueve más tropas: EU prepara segundo ataque a Cuba y nueva ofensiva contra Irán"
+                }
+              ]
+            },
+            {
+              "title_ko": "카슈미르 구레즈 눈사태 사망 72명·실종 10명으로 늘어…주정부, 산림 허가 거부 의혹 조사 지시",
+              "title_orig": "Gurez Avalanche Death Toll Rises To 72 As Search Intensifies For 10 Missing; Probe Ordered, Forest Officer Attached",
+              "summary": "아침에 최소 65명으로 보도됐던 인도령 카슈미르 구레즈 눈사태의 사망자가 2일 현지 매체 집계로 72명으로 늘었고 실종자는 10명이다. 오마르 압둘라 주총리는 눈사태 방지 공사를 위한 산림지 사용 허가가 거부됐다는 의혹을 조사하라고 지시했으며, 카슈미르 산림 총책임자가 7일 안에 결과를 제출해야 한다. 마노즈 신하 부총독은 반디포라 산림관을 즉시 다른 부서로 발령했다.",
+              "published": "2027-01-02",
+              "event_date": "2027-01-02",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Daily Jagran",
+                  "url": "https://www.thedailyjagran.com/india/news/jammu-kashmir-gurez-avalanche-death-toll-missing-rescue-operation-gund-gul-sheikh-village-abdulahan-tulail-valley-snowfall-avalanche-warning-10342190",
+                  "title": "Gurez Avalanche Death Toll Rises To 72 As Search Intensifies For 10 Missing; Probe Ordered, Forest Officer Attached"
+                }
+              ]
+            },
+            {
+              "title_ko": "조희대 대법원장 측 직무정지 가처분 신청 움직임…소추위원단 \"파면 가능성만 높일 것\"",
+              "title_orig": "탄핵소추단, 조희대 가처분 신청 움직임에 \"파면 가능성만 높일 것\"",
+              "summary": "아침 이후 조희대 대법원장 측이 헌재의 직무정지에 맞서 효력정지 가처분을 신청하려는 움직임이 전해졌고, 국회 소추위원단이 2일 이를 비판했다. 소추위원단은 시간을 끌려는 계산으로 보이며 오히려 파면 가능성을 키울 뿐이라고 주장했다. 법조계에서는 조 대법원장 측이 신청서 초안을 마련했다고 전했으나 실제 접수 여부는 확인되지 않았다.",
+              "published": "2027-01-02",
+              "event_date": "2027-01-02",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/politics/assembly/6405537",
+                  "title": "탄핵소추단, 조희대 가처분 신청 움직임에 \"파면 가능성만 높일 것\""
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "asia-pacific",
+      "part": "2. 권역별 뉴스",
+      "name": "1) 아시아-태평양",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "조희대 대법원장 측 직무정지 가처분 신청 움직임…소추위원단 \"파면 가능성만 높일 것\"",
+              "title_orig": "탄핵소추단, 조희대 가처분 신청 움직임에 \"파면 가능성만 높일 것\"",
+              "summary": "아침 이후 조희대 대법원장 측이 헌재의 직무정지에 맞서 효력정지 가처분을 신청하려는 움직임이 전해졌고, 국회 소추위원단이 2일 이를 비판했다. 소추위원단은 시간을 끌려는 계산으로 보이며 오히려 파면 가능성을 키울 뿐이라고 주장했다. 법조계에서는 조 대법원장 측이 신청서 초안을 마련했다고 전했으나 실제 접수 여부는 확인되지 않았다.",
+              "published": "2027-01-02",
+              "event_date": "2027-01-02",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "뉴스1",
+                  "url": "https://www.news1.kr/politics/assembly/6405537",
+                  "title": "탄핵소추단, 조희대 가처분 신청 움직임에 \"파면 가능성만 높일 것\""
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "일왕 부부, 새해 일반 참하…\"올해가 편안하고 좋은 해 되길\"",
+              "title_orig": "皇居で新年の一般参賀 天皇陛下「安らかで良い年に」",
+              "summary": "신년 축하 의식 예고(1일자)에 이어 2일 도쿄 황거에서 새해 일반 참하가 실제로 열렸고, 오전 10시가 조금 지나 시작됐다. 일왕 부부와 딸 아이코 공주 등 황족이 발코니에서 모인 사람들에게 손을 흔들었으며, 일왕은 어려운 일이 있겠지만 올해가 평안한 한 해가 되길 바란다고 말했다. 상황(上皇) 부부는 고령과 건강을 고려해 참석하지 않았다.",
+              "published": "2027-01-02",
+              "event_date": "2027-01-02",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "ANN (KSB)",
+                  "url": "https://news.ksb.co.jp/ann/article/17175801",
+                  "title": "皇居で新年の一般参賀 天皇陛下「安らかで良い年に」"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "카슈미르 구레즈 눈사태 사망 72명·실종 10명으로 늘어…주정부, 산림 허가 거부 의혹 조사 지시",
+              "title_orig": "Gurez Avalanche Death Toll Rises To 72 As Search Intensifies For 10 Missing; Probe Ordered, Forest Officer Attached",
+              "summary": "아침에 최소 65명으로 보도됐던 인도령 카슈미르 구레즈 눈사태의 사망자가 2일 현지 매체 집계로 72명으로 늘었고 실종자는 10명이다. 오마르 압둘라 주총리는 눈사태 방지 공사를 위한 산림지 사용 허가가 거부됐다는 의혹을 조사하라고 지시했으며, 카슈미르 산림 총책임자가 7일 안에 결과를 제출해야 한다. 마노즈 신하 부총독은 반디포라 산림관을 즉시 다른 부서로 발령했다.",
+              "published": "2027-01-02",
+              "event_date": "2027-01-02",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Daily Jagran",
+                  "url": "https://www.thedailyjagran.com/india/news/jammu-kashmir-gurez-avalanche-death-toll-missing-rescue-operation-gund-gul-sheikh-village-abdulahan-tulail-valley-snowfall-avalanche-warning-10342190",
+                  "title": "Gurez Avalanche Death Toll Rises To 72 As Search Intensifies For 10 Missing; Probe Ordered, Forest Officer Attached"
+                }
+              ]
+            },
+            {
+              "title_ko": "일본 간토 북부·니가타·나가노 적설 급증 우려…후쿠시마엔 '단시간 대설' 속보, 귀성 복귀 교통 경계",
+              "title_orig": "関東北部や新潟 長野で積雪急増おそれ 交通影響警戒を",
+              "summary": "일본 기상 당국은 강한 겨울형 기압배치와 상공 한기 때문에 3일까지 간토 북부와 니가타, 나가노의 주로 산간에서 눈이 급격히 쌓일 수 있다며 귀성 복귀 교통에 주의를 당부했다. 후쿠시마 지방기상대는 2일 오전 9시 58분 '단시간 대설' 속보를 내렸는데, 9시까지 6시간 동안 니시아이즈 37cm, 가네야마 39cm가 관측됐다. 강한 눈은 3일 아침까지 이어질 전망이고, 아이즈 북부·중부에는 대규모 교통 장애 우려가 있다.",
+              "published": "2027-01-02",
+              "event_date": "2027-01-02",
+              "links": [
+                {
+                  "outlet": "NHK",
+                  "url": "https://news.web.nhk/newsweb/na/nd-20270102de00388",
+                  "title": "関東北部や新潟 長野で積雪急増おそれ 交通影響警戒を"
+                },
+                {
+                  "outlet": "tenki.jp",
+                  "url": "https://tenki.jp/forecaster/deskpart/2027/01/02/41865.html",
+                  "title": "福島県で強い雪 大規模な交通障害が発生するおそれ「短時間大雪」"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "china",
+      "part": "2. 권역별 뉴스",
+      "name": "2) 중국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "usa",
+      "part": "2. 권역별 뉴스",
+      "name": "3) 미국",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "트럼프, 이란 재공습 개시 공식화…미·이스라엘 합동 작전 \"오래 갈 것\"",
+              "title_orig": "Iran live updates: US, Israel launch fresh strikes on Iran, Eisenkot says operation may be 'prolonged'",
+              "summary": "아침까지 재공습 여부를 정하지 않았다던 트럼프 대통령이 2일 오전 트루스소셜에 이란 공습의 책임이 자신에게 있다고 밝히며 미국·이스라엘 합동 공격이 시작됐다. 트럼프는 폭스뉴스에 작전이 \"오래 갈 것\"이라고 말했고, 뉴욕타임스에는 최고지도자와 혁명수비대 수장이 있던 것으로 보는 회의를 타격했으며 둘 다 숨졌을 가능성이 \"50대 50, 많게는 70대 30\"이라고 했다. 미 중부사령부는 주요 전투 작전이 계속되고 있다고 밝혔다.",
+              "published": "2027-01-02",
+              "event_date": "2027-01-02",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "ABC News (Australia)",
+                  "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+                  "title": "Iran live updates: US, Israel launch fresh strikes on Iran, Eisenkot says operation may be 'prolonged'"
+                }
+              ]
+            },
+            {
+              "title_ko": "민주당 지도부, 이란 재공습에 \"전쟁 끝내겠다\" 공언…거부권 벽은 여전",
+              "title_orig": "Jeffries, Schumer vow to end 'reckless' war after renewed Iran strikes",
+              "summary": "아침 기사에서 제한 추진 방침이 전해졌던 민주당이 재공습 직후 수위를 높였다. 슈머 상원 민주당 대표와 제프리스 하원 민주당 대표는 이란전을 \"무모한 전쟁\"이라 부르며 끝내겠다고 공언했다. 알자지라는 민주당이 하원 260석, 상원 56석을 갖지만 거부권을 뒤집으려면 공화당 표가 필요하고 2026년에는 공화당 이탈이 없었다고 짚었다.",
+              "published": "2027-01-01",
+              "event_date": "2027-01-01",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "The Hill",
+                  "url": "https://thehill.com/the-120/6312272-schumer-jeffries-slam-iran-strikes/",
+                  "title": "Jeffries, Schumer vow to end 'reckless' war after renewed Iran strikes"
+                },
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics",
+                  "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-east",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (1) 동유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "eu-west",
+      "part": "2. 권역별 뉴스",
+      "name": "4) 유럽 (2) 서유럽",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "latam",
+      "part": "2. 권역별 뉴스",
+      "name": "5) 중남미",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "미국, 쿠바 2차 공격 준비 중…WSJ \"장비 이동하며 트럼프 명령 대기\"",
+              "title_orig": "Trump mueve más tropas: EU prepara segundo ataque a Cuba y nueva ofensiva contra Irán",
+              "summary": "아침 이후 월스트리트저널을 인용한 보도에서, 미국 관리들이 쿠바에 대한 두 번째 공격에 대비해 군 장비를 옮기며 트럼프 대통령의 명령을 기다리고 있다고 전해졌다. 워싱턴은 하바나에 국영기업 민영화, 금융 개혁, 정치범 석방 같은 대폭 개혁과 러시아·중국에 맞선 안보 협력을 요구하고 있다. 트럼프는 연말에 \"모든 선택지가 테이블 위에 있다\"며 지상군 투입 가능성을 배제하지 않았다.",
+              "published": "2027-01-01",
+              "event_date": "2027-01-01",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "El Financiero",
+                  "url": "https://elfinanciero.com.mx/mundo/2027/01/01/trump-mueve-mas-tropas-eu-prepara-segundo-ataque-a-cuba-y-nueva-ofensiva-contra-iran",
+                  "title": "Trump mueve más tropas: EU prepara segundo ataque a Cuba y nueva ofensiva contra Irán"
+                }
+              ]
+            },
+            {
+              "title_ko": "셰인바움 지지율 70%…CE리서치 12월 말 조사",
+              "title_orig": "Claudia Sheinbaum inicia 2027 con 70% de aprobación ciudadana: CE Research",
+              "summary": "CE리서치가 12월 26~30일 전국 1,200명을 자동응답 전화로 조사한 결과 셰인바움 대통령에 대한 긍정 평가가 70%였다(매우 좋음 32%, 좋음 38%). 부정 평가는 30%(나쁨 19%, 매우 나쁨 11%)이며, 긍정 평가는 11월보다 1%포인트 높고 2026년 내내 비슷한 수준을 유지했다. 오차범위는 95% 신뢰수준에서 ±2.83%포인트다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "La Razón de México",
+                  "url": "https://www.razon.com.mx/mexico/2027/01/01/claudia-sheinbaum-inicia-2027-con-70-de-aprobacion-ciudadana-ce-research/",
+                  "title": "Claudia Sheinbaum inicia 2027 con 70% de aprobación ciudadana: CE Research"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "팜플로나 군부대 공격 사망자 신원 확인…군·대통령 \"ELN 소행\" 잠정 지목",
+              "title_orig": "Atentado del ELN en Pamplona dejó 2 muertas, una militante del Pacto Histórico",
+              "summary": "팜플로나 군부대 인근 폭발 사망자 2명의 신원이 1일 오후 확인됐다. 80세 상인 플로렌시아 몬타녜스 몬티야와 좌파 정당 '역사협약' 당원인 22세 라우라 헬베스로, 육군 제2사단과 아벨라르도 데 라 에스프리엘라 대통령은 이를 잠정적으로 ELN의 소행으로 지목했다. 대통령은 폭력을 규탄하며 수사를 서두르라고 지시했고, 폭발물의 출처를 가릴 탄도 분석 결과는 아직 나오지 않았다.",
+              "published": "2027-01-01",
+              "event_date": "2027-01-01",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/colombia/2027/01/02/una-militante-del-pacto-historico-y-una-adulta-mayor-fueron-las-victimas-del-atentado-del-eln-contra-batallon-del-ejercito-en-pamplona-estas-eran-sus-identidades/",
+                  "title": "Atentado del ELN en Pamplona dejó 2 muertas, una militante del Pacto Histórico"
+                }
+              ]
+            },
+            {
+              "title_ko": "우루과이 북부 홍수로 2,879명 집 떠나…살토에서 2명 사망",
+              "title_orig": "Más de 900 familias uruguayas inician el 2027 fuera de sus hogares debido a inundaciones",
+              "summary": "우루과이 국가비상체계(Sinae)에 따르면 쿠아레임·우루과이·네그로·이 강이 넘치면서 북부와 중부에서 936가구, 2,879명이 집을 떠났다. 이 가운데 527명은 당국이 대피시켰고 아르티가스 주가 2,046명으로 가장 많다. 12월 30일 하루 151mm가 내린 살토에서는 2명이 숨져 원인을 조사 중이며 도로 7곳이 막혔다.",
+              "published": "2027-01-01",
+              "event_date": "2026-12-30",
+              "links": [
+                {
+                  "outlet": "El Comercio (Perú)",
+                  "url": "https://elcomercio.pe/mundo/latinoamerica/mas-de-900-familias-uruguayas-inician-el-2027-fuera-de-sus-hogares-debido-a-inundaciones-ultimas-noticia",
+                  "title": "Más de 900 familias uruguayas inician el 2027 fuera de sus hogares debido a inundaciones"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "middle-east",
+      "part": "2. 권역별 뉴스",
+      "name": "6) 중동",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [
+            {
+              "title_ko": "미·이스라엘, 이란 재공격…최고지도자 제거 시도 보도, 이란 \"결정적 대응\" 선언",
+              "title_orig": "US and Israel attack Iran again: What we know so far",
+              "summary": "아침 보도가 전한 재공습 검토가 현실이 됐다. 2일 미국과 이스라엘이 테헤란·마샤드 등 이란 약 11개 도시를 합동 공격했고, 이스라엘은 지휘관·미사일 발사대·방공망을 노린 '진정한 동맹' 작전이라고 밝혔다. 폭스뉴스와 액시오스는 마샤드에서 최고지도자 모즈타바 하메네이 제거가 시도됐다고 보도했으나 양국 정부는 확인하지 않았고, 이란군은 \"분쇄적이고 결정적인 대응\"을 시작했다고 밝혔으며 사우디는 알카르즈 방향 탄도미사일 5발을 격추했다고 발표했다.",
+              "published": "2027-01-02",
+              "event_date": "2027-01-02",
+              "update": true,
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+                  "title": "US and Israel attack Iran again: What we know so far"
+                }
+              ]
+            },
+            {
+              "title_ko": "이집트 외무장관 2일 테헤란 방문 예정이었으나…공습으로 5개국 회동 불투명",
+              "title_orig": "US and Israel Strike Iran Before Egypt's Planned Tehran Talks",
+              "summary": "이집트의 바드르 압델아티 외무장관은 2일 테헤란에서 아바스 아락치 이란 외무장관을 만나고, 3일에는 이란·사우디·튀르키예·카타르·파키스탄 외무장관이 모이는 회동에 참석할 예정이었다. 그러나 미·이스라엘 공습이 시작되면서 방문과 회동이 예정대로 열릴지 카이로 시각 2일 오전 7시까지 공개되지 않았다. 이란·이라크·이스라엘은 정기 여객기 영공을 닫았고 테헤란 공항 운항도 중단됐다.",
+              "published": "2027-01-02",
+              "event_date": "2027-01-02",
+              "links": [
+                {
+                  "outlet": "Egyptian Streets",
+                  "url": "https://egyptianstreets.com/2027/01/02/us-israel-strikes-iran-egypt-foreign-minister-tehran-flights/",
+                  "title": "US and Israel Strike Iran Before Egypt's Planned Tehran Talks"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [
+            {
+              "title_ko": "이란 공습 재개에 유가 급등 전망…브렌트 90.33달러 마감 뒤 주초 장 개시 주목",
+              "title_orig": "Oil prices expected to surge further after latest strikes on Iran",
+              "summary": "토요일 시작된 미·이스라엘의 공습으로 주초 장이 열리면 국제유가가 더 오를 것이라는 전망이 나왔다. 브렌트유는 12월 31일 하루 7.1% 올라 90.33달러로 마감했고 2026년 연간 상승률은 약 48%로 5년 만에 가장 컸다. 한 전문가는 브렌트가 95달러에 근접할 것으로 봤으며, 100달러 이상이 이어질지는 이란의 보복과 사우디·UAE의 우회 수출로 차질 여부에 달렸다고 했다.",
+              "published": "2027-01-02",
+              "event_date": "2027-01-02",
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/",
+                  "title": "Oil prices expected to surge further after latest strikes on Iran"
+                }
+              ],
+              "figure": "브렌트유 90.33달러 (2026-12-31 종가)",
+              "source": "The National 인용 시장 데이터"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [
+            {
+              "title_ko": "UAE, 새벽 대피 경보…에미레이트 두바이 출발 체크인 중단, 미·영 여행 경보",
+              "title_orig": "UAE wakes up to further turmoil as strikes on Iran resume",
+              "summary": "UAE에서는 토요일 새벽 4시 23분쯤 국가비상위기재난관리청이 창문을 피해 집 안에 머물라는 경보를 보냈고, 방공망이 미사일 위협을 감지할 때마다 경보가 이어졌다. 에미레이트항공은 두바이 출발 체크인을 잠정 중단하고 공항에 오지 말라고 안내했으며, 이라크 영공은 3일 새벽 1시 57분까지 닫혔다. 미 국무부는 UAE 등 걸프 7개국에 최고 수준 여행 경보를 내렸고 영국은 필수 목적 외 방문을 자제하라며 테헤란 대사관 직원을 일시 철수시켰다.",
+              "published": "2027-01-02",
+              "event_date": "2027-01-02",
+              "links": [
+                {
+                  "outlet": "The National",
+                  "url": "https://www.thenationalnews.com/news/uae/2027/01/02/uae-wakes-up-to-further-turmoil-as-strikes-on-iran-resume/",
+                  "title": "UAE wakes up to further turmoil as strikes on Iran resume"
+                }
+              ]
+            },
+            {
+              "title_ko": "이스라엘 전국 집회 제한·학교 휴업…일요일 밤 상황 재평가",
+              "title_orig": "Trump says 50-50 chance Khamenei killed as US, Israel target Iran's leaders, weapons sites in major strikes",
+              "summary": "이란의 탄도미사일 공격에 대비해 이스라엘 당국은 전국 집회를 제한하고 학교와 비필수 사업장을 일요일 오후 8시까지 닫도록 했으며, 그 시각에 상황을 다시 평가한다. 이스라엘공항공사는 모든 공항의 민간 항공을 중단시켰고 전국에 사이렌과 휴대전화 경보가 울렸다. 이스라엘군은 이란 쪽에 가담하는 대리 세력은 \"큰 대가를 치를 것\"이라고 경고했다.",
+              "published": "2027-01-02",
+              "event_date": "2027-01-02",
+              "links": [
+                {
+                  "outlet": "The Times of Israel",
+                  "url": "https://www.timesofisrael.com/liveblog-january-2-2027/",
+                  "title": "Trump says 50-50 chance Khamenei killed as US, Israel target Iran's leaders, weapons sites in major strikes"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [
+            {
+              "title_ko": "이란 내 사상 보도 잇따라…최고지도자 고문 잘릴리 가족 사망설, 2세 어린이 숨져",
+              "title_orig": "Iran fires missiles after new joint US-Israeli attack",
+              "summary": "이란 매체 보도를 인용한 알자지라에 따르면 최고지도자 고문 사이드 잘릴리가 가족과 함께 숨졌고, 이란에서는 두 살 어린이가 숨지고 다른 어린이들이 다쳤다. 이란 국영TV는 군이 이스라엘을 향해 미사일을 발사하기 시작했다고 전했고, 요르단군은 영공에 들어온 미사일을 요격했다고 밝혔다. 이 기사 작성 시점에는 이스라엘의 인명 피해가 보고되지 않았다.",
+              "published": "2027-01-01",
+              "event_date": "2027-01-02",
+              "links": [
+                {
+                  "outlet": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+                  "title": "Iran fires missiles after new joint US-Israeli attack"
+                }
+              ]
+            },
+            {
+              "title_ko": "이라크 인민동원군 시설 공습…최소 10명 사망, 바그다드 그린존 참모본부 포함",
+              "title_orig": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces",
+              "summary": "이란 친화 무장조직 연합체인 이라크 인민동원군(PMF)은 2일 새벽 자신들의 시설이 공격받아 최소 10명이 숨지고 10명이 다쳤다고 밝혔다. 공격 대상에는 바그다드 그린존의 참모본부가 포함됐고, PMF는 책임 주체를 특정하지 않았다. 공격은 미국과 이스라엘의 이란 공습 직후 벌어졌다.",
+              "published": "2027-01-02",
+              "event_date": "2027-01-02",
+              "links": [
+                {
+                  "outlet": "Al-Monitor",
+                  "url": "https://www.al-monitor.com/originals/2027/01/least-10-killed-strikes-iraqs-popular-mobilisation-forces",
+                  "title": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "africa",
+      "part": "2. 권역별 뉴스",
+      "name": "7) 아프리카",
+      "groups": [
+        {
+          "name": "정치 및 외교",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "경제",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사회 및 문화",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "사건사고",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "economy",
+      "part": "3. 경제",
+      "name": "경제",
+      "dashboard": [
+        {
+          "id": "kr",
+          "name": "한국",
+          "en": "KOREA",
+          "tables": [
+            {
+              "name": "주식시장·환율",
+              "rows": [
+                {
+                  "name": "코스피",
+                  "value": "5,177.80",
+                  "change": "-1.16% (-60.64p)",
+                  "period": "2026-12-30 종가(연말 폐장일, 12/31·1/1 휴장)",
+                  "source": "Korea JoongAng Daily",
+                  "url": "https://www.koreajoongangdaily.com/business/kospi-falls-116-as-chip-export-curbs-and-cuba-strikes-rattle-seoul-stocks/13047626"
+                },
+                {
+                  "name": "코스닥",
+                  "value": "779.11",
+                  "change": "+2.27% (+17.31p)",
+                  "period": "2026-12-30 종가",
+                  "source": "The Korea Times",
+                  "url": "https://www.koreatimes.co.kr/economy/20261230/kospi-ends-year-on-weak-note-kosdaq-jumps-on-battery-biotech-stocks"
+                },
+                {
+                  "name": "원/달러 환율",
+                  "value": "1,325.9원",
+                  "change": "-7.1원 (전일 1,333.0원)",
+                  "period": "2026-12-31 15:30 종가",
+                  "source": "한국경제TV",
+                  "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612310066"
+                },
+                {
+                  "name": "국고채 3년물 금리",
+                  "value": "3.511%",
+                  "change": "보합",
+                  "period": "2026-12-30 종가",
+                  "source": "베타뉴스(연합인포맥스 표 인용)",
+                  "url": "https://www.betanews.net/article/view/beta202612300120"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us",
+          "name": "미국",
+          "en": "UNITED STATES",
+          "tables": [
+            {
+              "name": "주식시장",
+              "rows": [
+                {
+                  "name": "S&P 500",
+                  "value": "7,265.61",
+                  "change": "-0.90% (-65.83p)",
+                  "period": "2026-12-31 종가",
+                  "source": "파이낸스투데이",
+                  "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=414024"
+                },
+                {
+                  "name": "다우존스",
+                  "value": "49,520.78",
+                  "change": "-0.88% (-441.73p)",
+                  "period": "2026-12-31 종가",
+                  "source": "파이낸스투데이",
+                  "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=414024"
+                },
+                {
+                  "name": "나스닥 종합",
+                  "value": "24,493.17",
+                  "change": "-0.96% (-236.65p)",
+                  "period": "2026-12-31 종가",
+                  "source": "파이낸스투데이",
+                  "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=414024"
+                },
+                {
+                  "name": "VIX",
+                  "value": "17.69",
+                  "change": "+5.17% (+0.87)",
+                  "period": "2026-12-31 종가(전일 16.82)",
+                  "source": "TheStreet",
+                  "url": "https://pro.thestreet.com/stock-market-today/2026-12-31"
+                },
+                {
+                  "name": "미 국채 10년물 금리",
+                  "value": "5.20%",
+                  "change": "+12bp",
+                  "period": "2026-12-31 종가",
+                  "source": "TheStreet",
+                  "url": "https://pro.thestreet.com/stock-market-today/2026-12-31"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "헤드라인",
+          "items": [
+            {
+              "title_ko": "이란 재공습에 유가 추가 상승 압력…주말 거래서 WTI 약 8% 급등",
+              "title_orig": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+              "summary": "아침 리포트 이후 미국·이스라엘이 이란을 다시 공격하면서 원유 선물이 주말 거래에서 한 번 더 뛰었다. 로이터 보도를 전한 기사에 따르면 WTI는 IG 플랫폼 기준 약 8% 올랐고, 직전 거래일인 12월 31일 종가는 브렌트 배럴당 90.33달러(+7.1%), WTI 80.87달러(+5.9%)였다. 월요일 개장 뒤 상승 폭은 이란의 보복 범위와 석유 시설 피해 여부에 달려 있다는 분석이 나온다.",
+              "published": "2027-01-02",
+              "event_date": "2027-01-02",
+              "update": true,
+              "figure": "WTI 80.87달러·브렌트 90.33달러 (2026-12-31 종가), 주말 WTI 약 +8%",
+              "source": "Reuters",
+              "links": [
+                {
+                  "outlet": "Business Recorder",
+                  "url": "https://www.brecorder.com/news/40456446/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices",
+                  "title": "Renewed attacks on Iran put fresh upward pressure on oil prices"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        },
+        {
+          "name": "한국 주식시장",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "미국 주식시장",
+          "items": [],
+          "note": ""
+        },
+        {
+          "name": "주요 기업",
+          "items": [],
+          "note": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "stocks",
+      "part": "4. 주식",
+      "name": "주식",
+      "groups": [],
+      "note": "",
+      "dashboard": [
+        {
+          "id": "etf",
+          "name": "주요 ETF",
+          "tables": []
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "part": "5. 기술과학",
+      "name": "기술과학",
+      "groups": [
+        {
+          "name": "주요 기사",
+          "items": [
+            {
+              "title_ko": "CES 2027 개막 앞두고 로봇 한·미·중 격돌…삼성·LG 첫 휴머노이드 공개 예정",
+              "title_orig": "Korea, U.S., China Robot Makers Clash at CES 2027 Next Week",
+              "summary": "1월 6일 라스베이거스에서 개막하는 CES 2027의 로봇 분야 참가 신청은 12월 24일 기준 793곳으로, 중국이 237곳(전년 대비 59% 증가)으로 가장 많고 미국 212곳, 한국 145곳이 뒤따른다. 삼성전자는 첫 휴머노이드 로봇과 AI 글라스를, LG전자는 첫 이족 보행 휴머노이드 'CLOi'd'를 선보일 예정이며 미국 애질리티는 차세대 휴머노이드 'Digit 5'를 공개한다. 엔비디아 젠슨 황 CEO는 1월 5일 미디어 브리핑에 나선다.",
+              "published": "2027-01-02",
+              "event_date": "2027-01-06",
+              "links": [
+                {
+                  "outlet": "Seoul Economic Daily",
+                  "url": "https://en.sedaily.com/business/2027/01/02/korea-us-china-robot-makers-clash-at-ces-2027-next-week",
+                  "title": "Korea, U.S., China Robot Makers Clash at CES 2027 Next Week"
+                }
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

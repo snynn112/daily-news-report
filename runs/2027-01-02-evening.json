@@ -24,9 +24,15 @@
     ]
   },
   "part4": {
-    "status": "",
+    "status": "partial",
     "startedAt": "2027-01-02T16:46:00+09:00",
-    "finishedAt": "",
-    "notes": []
+    "finishedAt": "2027-01-02T17:12:00+09:00",
+    "notes": [
+      "기준: Morning generatedAt 2027-01-02T06:08:56+09:00 이후(토요일, 주말 상한 45회). 보조 에이전트 1개(기술과학, extended 22회) + 직접 extended 약 18회 + 열람. 주식시장 조사 생략(증시 휴장): 경제 dashboard 는 2027-01-01 Evening 의 직전 마감값(코스피·코스닥·국고채 12-30, 환율 12-31, 미국 12-31 종가)을 그대로 유지. 러셀 2000 은 직전 표에 없어 넣지 않음.",
+      "새 기사: economy 헤드라인 1(유가 update), tech 1(CES 로봇 프리뷰, 서울경제), headline 8(part2·3·경제 재수록). 한국 주식시장·미국 주식시장·주요 기업 그룹 빈 칸(휴장·기준 시각 이후 신규 기사 없음).",
+      "기술과학 제외: TechCrunch SPAC 로봇(01-01 17:00 UTC), HaloPSA 취약점(The Hacker News 01-01), VMware vCenter(SecurityWeek 12-31), 수출통제현대화법(CBS 12-31, 01-01 발효, Reuters 인용 roic.ai 01-01 14:34 UTC — 발효일 01-01/01-02 출처 불일치), XPeng 휴머노이드(12-29) — 모두 기준 시각 이전 게시. Mistral CEO 컴퓨트 발언(officechai 12-25)·Nvidia Nemotron 전망(집계 사이트)은 출처·시점 요건 미달. 검색 색인에 Reuters·MIT TR·Nature·The Register 1월 2일자 기사는 잡히지 않음.",
+      "제외(기준 시각 이전·집계 출처): 코스피 연초 전망(Matrix News 집계, 날짜 불명), 삼성 휴머노이드·레인보우로보틱스(뉴스1/JKN 01-01 15:50 KST), Daily Sabah 유가(열리지 않음).",
+      "후속 권장: 1/4 대발회와 일요일 밤 원유·미국 선물 개장, 1/5 젠슨 황·LG, 1/6 CES 개막, 삼성전자 4Q 잠정실적 1/8경, 수출통제현대화법 중국 보복(희토류 등) 여부. 링크는 실제 확인한 주소만 사용, 모든 note 는 빈 문자열."
+    ]
   }
 }
